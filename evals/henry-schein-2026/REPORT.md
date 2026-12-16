@@ -1,6 +1,6 @@
 # Skill test: Sonnet 5.5 (high) vs Opus 5.5 (medium) on one 10-K
 
-Run 2026-12-16 with skill v0.4.0 (commit 292d66f) and Claude Code 2.1.330, in headless mode (`claude -p`).
+Run 2026-12-16 with skill v0.4.0 (commit b24c3f7) and Claude Code 2.1.330, in headless mode (`claude -p`).
 
 ## Setup
 
