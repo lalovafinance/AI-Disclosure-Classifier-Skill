@@ -27,6 +27,7 @@ ai-disclosure-classifier/        the skill (this folder is what you install)
     examples.md                  34 worked examples
     measures.md                  how labels become firm-year measures
     validation.md                human labels, quality bars, tuning, distillation, tests
+    papers.md                    full citations for the papers the skill relies on
     earnings_calls_deferred.md   earlier earnings-call rules, not used now
   assets/
     output_schema.json           JSON schema for the output

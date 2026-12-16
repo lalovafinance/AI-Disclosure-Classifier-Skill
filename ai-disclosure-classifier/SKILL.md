@@ -270,5 +270,6 @@ looks sensitive out of context. Solution: count it, label it by hand, and keep i
 | `references/examples.md` | the 34 worked examples | before labeling or answering a question (labeling and question modes) |
 | `references/measures.md` | how labels become firm-year variables, the established-method benchmark, the nested forecast tests | building measures (measures mode) |
 | `references/validation.md` | human labeling, quality bars, model choice, DSPy/GEPA tuning, calibration, distillation, hindsight checks, tests for this skill | validating, tuning, distilling or testing (validation mode) |
+| `references/papers.md` | full citations for the papers behind the benchmark measures, the tuning, the point-in-time check and the regression correction, and where each is used | citing a method or answering where a measure comes from (measures and validation modes) |
 | `references/earnings_calls_deferred.md` | the v0.1 earnings-call rules | only when earnings calls are added back; not used now |
 | `assets/output_schema.json` | the JSON schema for the output | writing or checking labeling output (Step 5) |

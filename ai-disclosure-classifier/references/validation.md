@@ -1,6 +1,6 @@
 # Validating and tuning the classifier
 
-Instruction version v0.4 (10-K only). How to build human labels, measure accuracy, tune the instructions with DSPy, distill to a small model and check for hindsight. Matches Parts 6 and 9 of `AI_Disclosure_Classifier_Skill_10K_v0.4.docx`.
+Instruction version v0.4 (10-K only). How to build human labels, measure accuracy, tune the instructions with DSPy, distill to a small model and check for hindsight. Matches Parts 6 and 9 of `AI_Disclosure_Classifier_Skill_10K_v0.4.docx`. Full citations for the papers named here are in `papers.md`.
 
 ## Contents
 1. Human labels
@@ -44,6 +44,7 @@ Run Opus, Sonnet and Haiku with the same instructions on **select**. Choose the 
 
 ## 4. Tuning the instructions (DSPy / GEPA)
 
+- **Method:** GEPA (Agrawal et al. 2025), a reflective prompt optimizer run through DSPy.
 - The text optimized is the body of `SKILL.md` plus `examples.md` (Parts 4 and 5 of the Word document).
 - **Score:** macro F1 on **train**, with Current counted twice, plus a penalty when `label` disagrees with the class implied by owner/timing/kind.
 - **Feedback for GEPA:** for each wrong label, the human label, the model's label and its `why`. This text is what GEPA reads to propose a revision.
@@ -67,13 +68,13 @@ Claude does not report token probabilities, so there are two options:
 ## 7. Distillation and the point-in-time check
 
 - **Student:** a small model trained on the main classifier's labels for all sentences. It is cheaper and gives the same answer every time. Scored on human **test** like everything else. It inherits any hindsight the teacher has.
-- **ChronoBERT:** a language model whose training text ends at a fixed date, fine-tuned only on human labels filed before each forecast date. It has no knowledge of later events, so it is the cleanest test that the results are not driven by hindsight.
+- **ChronoBERT** (He et al. 2025): a language model whose training text ends at a fixed date, fine-tuned only on human labels filed before each forecast date. It has no knowledge of later events, so it is the cleanest test that the results are not driven by hindsight.
 - **TF-IDF + multinomial logistic regression** on human labels: the simplest point-in-time baseline.
 - The main classifier's training data run to June 2026, so it may know outcomes for every test year 2019–2025. Masking names and years reduces this but does not remove it. The 2027 forecast is free of it.
 
 ## 8. Using LLM labels in regressions
 
-Even accurate labels can bias regression coefficients. For coefficients that are interpreted (for example Agg×AICur), apply design-based supervised learning (Egami et al.), which combines the LLM labels with the random human-labeled sample. The forecast comparisons do not need this correction.
+Even accurate labels can bias regression coefficients. For coefficients that are interpreted (for example Agg×AICur), apply design-based supervised learning (Egami et al. 2023), which combines the LLM labels with the random human-labeled sample. The forecast comparisons do not need this correction.
 
 ## 9. Testing the skill (following Anthropic's "Complete Guide to Building Skills for Claude")
 

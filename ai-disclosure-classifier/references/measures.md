@@ -40,15 +40,16 @@ Because the keyword total stays in the model, each class coefficient is measured
 - **Hard labels:** 1 for the top class instead of probabilities.
 - **Concrete only:** AICurConc in place of AICur.
 - **Item 1A Current:** add Current sentences from Item 1A to AICur.
-- **Other classifiers:** the distilled student, the point-in-time ChronoBERT classifier, and TF-IDF with logistic regression (see `validation.md`).
+- **Other classifiers:** the distilled student, the point-in-time ChronoBERT classifier (He et al. 2025), and TF-IDF with logistic regression (see `validation.md`).
 
 ## 5. Benchmark built with established methods
 
 `pipeline/ai_context.py` and `pipeline/10_ai_context_measures.ipynb` build the same classes with transparent word
 lists and grammar rules, plus continuous measures: exposure and ±10-word risk and sentiment windows (Hassan et al.
 2019; Loughran & McDonald 2011), forward-looking share (Li 2010), specificity (Hope, Hu & Lu 2016), boilerplate
-(Lang & Stice-Lawrence 2015) and year-to-year change (Brown & Tucker 2011; Cohen, Malloy & Nguyen 2020). The LLM
-measures must beat this benchmark.
+(Lang & Stice-Lawrence 2015) and year-to-year change (Brown & Tucker 2011; Cohen, Malloy & Nguyen 2020). The class
+keyword sets follow Sautner et al. (2023). The LLM measures must beat this benchmark. Full citations and the
+measure-by-measure table are in `papers.md`.
 
 ## 6. Aggregate AI measure (Agg)
 
