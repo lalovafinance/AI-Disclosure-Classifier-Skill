@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "owner", "timing", "kind", "label", "concrete", "probs", "why"],
+  "properties": {
+    "id": {"type": "string"},
+    "owner": {"type": "string", "enum": ["firm", "customers", "others", "none"]},
+    "timing": {"type": "string", "enum": ["now", "planned", "hypothetical", "none"]},
+    "kind": {"type": "string", "enum": ["use", "sell", "build", "invest", "demand", "threat", "regulation", "general", "not_ai"]},
+    "label": {"type": "string", "enum": ["Current", "Plan", "Demand", "Risk", "Generic", "NotAI"]},
+    "concrete": {"type": "boolean"},
+    "probs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["Current", "Plan", "Demand", "Risk", "Generic", "NotAI"],
+      "properties": {
+        "Current": {"type": "number"},
+        "Plan": {"type": "number"},
+        "Demand": {"type": "number"},
+        "Risk": {"type": "number"},
+        "Generic": {"type": "number"},
+        "NotAI": {"type": "number"}
+      }
+    },
+    "why": {"type": "string"}
+  }
+}
