@@ -84,7 +84,7 @@ def build(raw, company, variants, prefix):
     if tp.word_count(sec.get("7")) < 300:
         sec["7"] = tp.find_mdna_fallback(full)
 
-    seen, records = set(), []
+    seen, records, found = set(), [], []                # found: every AI match, for the parse checks
     for code in ("1", "7", "1a"):                       # assignment order for repeated sentences
         lines = sec.get(code, "").split("\n")
         flat, sub = [], ""                              # (sentence, subheading)
@@ -98,6 +98,7 @@ def build(raw, company, variants, prefix):
             hits = [h for h in tp.ai_matches(s, own_rx) if not h[2]]
             if not hits:
                 continue
+            found += [{"sentence": s, "match": h[1], "excluded": ""} for h in hits]
             key = re.sub(r"\s+", " ", s).strip().lower()
             if key in seen:
                 continue
@@ -111,7 +112,10 @@ def build(raw, company, variants, prefix):
                 "next": mask(flat[i + 1][0]) if i + 1 < len(flat) else "",
                 "subheading": mask(sub),
             })
-    return records, {code: tp.word_count(sec.get(code)) for code in ("1", "1a", "7")}
+    words = {code: tp.word_count(sec.get(code)) for code in ("1", "1a", "7")}
+    warnings = tp.parse_warnings({"words_doc": tp.word_count(full), **{"words_" + c: n for c, n in words.items()}},
+                                 found)
+    return records, words, warnings
 
 
 def main():
@@ -124,7 +128,7 @@ def main():
     ap.add_argument("--out", required=True, help="output JSONL of classifier inputs")
     a = ap.parse_args()
 
-    records, words = build(read_filing(a.filing), a.company, a.names or [a.company], a.prefix)
+    records, words, warnings = build(read_filing(a.filing), a.company, a.names or [a.company], a.prefix)
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", encoding="utf-8") as f:
@@ -140,6 +144,8 @@ def main():
         n = sum(r["item"] == code for r in records)
         print(f"  Item {code.upper():2}: {n:3} sentences, {words[code]:6} words"
               + ("   (section not found)" if not words[code] else ""))
+    if warnings:
+        print(f"Parse warnings: {warnings}. Read some records before labeling; see parse_warnings in tenk_parse.py.")
     print("Check the records for people's names and replace them with [PERSON].")
 
 

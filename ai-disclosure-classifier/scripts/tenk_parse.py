@@ -9,6 +9,7 @@ Standard library only (Python 3.9+).
 import html
 import re
 from html.parser import HTMLParser
+from collections import Counter
 
 # ---------------------------------------------------------------- HTML -> text
 
@@ -342,7 +343,8 @@ AI_TERMS = [
     ("GPT", r"\bGPT(?:-?\d(?:\.\d)?o?)?\b", CS),
     ("foundation model", r"\bfoundation[\s\-]+models?\b", CI),   # not "foundational model" (business sense)
     ("copilot", r"\bcopilots?\b", CI),
-    ("AI", r"(?<![A-Za-z0-9.&])(?:AI|A\.I\.)(?![A-Za-z0-9])", CS),
+    # not a product code or brand: "AI-1" (Enovix's battery platform), "AI™", "AI®"
+    ("AI", r"(?<![A-Za-z0-9.&])(?:AI|A\.I\.)(?![A-Za-z0-9])(?!-\d)(?!\s?[™®])", CS),
 ]
 GENAI_TERMS = {"generative AI", "large language model", "LLM", "ChatGPT", "GPT", "foundation model", "copilot"}
 _AI_RX = [(lab, re.compile(p, f)) for lab, p, f in AI_TERMS]
@@ -359,19 +361,31 @@ EXCLUDE = {
 # GitHub Copilot always counts.
 NEEDS_AI_CONTEXT = {"GPT", "LLM", "copilot"}
 _COPILOT_BRAND = re.compile(r"\b(?:Microsoft|GitHub|M365|365)\s+Copilot", re.I)
-_AI_CONTEXT = re.compile(r"(?<![A-Za-z0-9.&])AI(?![A-Za-z0-9])|artificial\s+intelligence|language\s+models?|generative"
+_AI_CONTEXT = re.compile(r"(?<![A-Za-z0-9.&])AI(?![A-Za-z0-9])(?!-\d)|artificial\s+intelligence|language\s+models?|generative"
                          r"|OpenAI|chatbot|machine\s+learning|neural|Chat[\s\-]?GPT", re.I)
 INVEST_WORDS = re.compile(r"\b(?:develop\w*|invest\w*|products?|platforms?|engineer\w*|R&D|research\s+and\s+development"
                           r"|launch\w*|build\w*|deploy\w*)\b", re.I)
 
 _SENT_SPLIT = re.compile(r"(?<=[.!?])[\"')\]]?\s+(?=[A-Z\"(\[])")
+# a period that never ends a sentence: titles, "e.g.", "i.e.", "et al.", a middle initial ("William K. Daniel";
+# not "I.", which is usually "Part I.")
+_ALWAYS_JOIN = re.compile(r"(?:^|[\s(])(?:Mr|Mrs|Ms|Messrs|Dr|Prof|Sr|Jr|St|vs|approx|e\.g|i\.e|cf|al|[A-HJ-Z])\.$")
+# a company or country abbreviation followed by "(": 'MikaMonu Group Ltd. ("MikaMonu"), a ...'
+_CORP_END = re.compile(r"(?:Inc|Ltd|Corp|Co|Cos|LLC|L\.L\.C|L\.P|LP|N\.A|S\.A|N\.V|B\.V|A\.G|AG|S\.p\.A|plc|PLC|U\.S|U\.K)\.$")
 
 
 def sentences(s):
     for para in (s or "").split("\n"):
-        for sent in _SENT_SPLIT.split(para):
-            if sent.strip():
-                yield sent.strip()
+        out = []
+        for piece in _SENT_SPLIT.split(para):
+            piece = piece.strip()
+            if not piece:
+                continue
+            if out and (_ALWAYS_JOIN.search(out[-1]) or (piece[0] == "(" and _CORP_END.search(out[-1]))):
+                out[-1] += " " + piece
+            else:
+                out.append(piece)
+        yield from out
 
 
 def _own_name_rx(company):
@@ -525,4 +539,44 @@ def parse_filing(raw, company="", ex13_raw=None):
     emp, emp_sent = employee_count(sec.get("1", ""), text)
     rec["employees"] = emp if emp is not None else ""
     rec["employees_sentence"] = emp_sent
+    rec["parse_warnings"] = parse_warnings(rec, sents_out)
     return rec, sents_out
+
+
+# ---------------------------------------------------------------- checks on one filing's output
+
+_FRAGMENT_START = re.compile(r"^[a-z(),;]")
+_MAX_SHARE = {"1": 0.5, "1a": 0.65, "7": 0.4}        # largest share seen when parsed correctly: .41, .58, .31
+_PLAIN_SUFFIX = re.compile(r"^-[a-z]+(?:-[a-z]+)*$")      # "AI-powered", "AI-driven": ordinary wording
+
+
+def parse_warnings(rec, sents_out):
+    """Codes for output that looks wrong, separated by ';' ('' when nothing looks wrong). Read the flagged filings
+    instead of all of them:
+      fragments        a quarter or more of the AI sentences start in lowercase or with '(' or are under 6 words
+                       (the sentence splitter or the HTML reader broke them)
+      token:X          one word containing an AI term, such as a product code, is 20% or more of the AI matches
+                       (a brand name the dictionary should exclude)
+      long_section:N   item N is a larger share of the document than any correctly parsed filing in a check of
+                       204 filings (item 1 over 50%, 1A over 65%, 7 over 40%): the section finder missed its end"""
+    out = []
+    good = [d for d in sents_out if not d["excluded"]]
+    uniq = {d["sentence"] for d in good}
+    if len(uniq) >= 5:
+        frag = sum(bool(_FRAGMENT_START.match(s)) or len(s.split()) < 6 for s in uniq)
+        if frag / len(uniq) >= 0.25:
+            out.append("fragments")
+    tokens = Counter()
+    for d in good:
+        m = re.search(re.escape(d["match"]) + r"(\S*)", d["sentence"])
+        rest = m.group(1).rstrip(".,;:)\"'”") if m else ""
+        if rest and not _PLAIN_SUFFIX.match(rest):
+            tokens[d["match"] + rest] += 1
+    for tok, n in tokens.most_common(1):
+        if n >= 5 and n / len(good) >= 0.2:
+            out.append("token:" + tok)
+    doc = rec.get("words_doc") or 0
+    for code in SECTIONS:
+        if doc >= 20000 and rec.get(f"words_{code}", 0) > _MAX_SHARE[code] * doc:
+            out.append("long_section:" + code)
+    return ";".join(out)

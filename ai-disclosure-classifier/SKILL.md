@@ -75,8 +75,10 @@ scripts in `scripts/`. They need Python 3.9 or later and no packages.
    1A and 7, keeps sentences that match the AI dictionary, adds the previous and next sentence and the subheading,
    and masks names and years.
 3. **Check the records** for people's names (replace them with `[PERSON]`) and for name variants the masking
-   missed. Then label every record in `records.jsonl`. The item for each record is in `records.meta.jsonl`, for the
-   measures only. Do not show it to the labeler.
+   missed. If the script prints parse warnings, read some records first and tell the user what looks wrong:
+   `fragments` means broken sentences, `token:X` means a product name such as X may be counted as AI, and
+   `long_section:N` means item N runs past its end. Then label every record in `records.jsonl`. The item for each
+   record is in `records.meta.jsonl`, for the measures only. Do not show it to the labeler.
 
 ## Instructions
 

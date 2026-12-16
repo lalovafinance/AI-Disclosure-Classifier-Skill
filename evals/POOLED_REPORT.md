@@ -16,7 +16,7 @@ Records come from the skill's `scripts/build_records.py`, with the fixed parser.
 | Filing | Filed | AI sentences | What it tests |
 |---|---|---|---|
 | Henry Schein | 2026-02 | 19 | Current vs Risk in a risk-heavy filing |
-| Enovix (batteries) | 2026-02 | 40 | Demand from AI devices; a battery brand named "AI-1" |
+| Enovix (batteries) | 2026-02 | 40 | Demand from AI devices; a battery brand named "AI-1" (now excluded) |
 | GSI Technology (AI chips, memory) | 2024-06 | 20 | the boundary between Current (selling AI chips) and Demand |
 | DarioHealth (digital health) | 2026-03 | 54 | Current, Plan and Generic in AI-heavy marketing text |
 | Extreme Networks | 2018-08 | 12 | Generic, before ChatGPT |
@@ -110,11 +110,21 @@ human review, a new version number and updated examples before it is adopted.
 
 1. **Page-layout filings:** fixed earlier today in `tenk_parse.html_to_text` (see `henry-schein-2026/REPORT.md`).
 2. **Dictionary false positive, "AI-1":** Enovix's battery platform is called "AI-1™". 9 of Enovix's 40 dictionary
-   matches are only this brand. All 15 runs labeled them NotAI, but `tenk_parse.AI_TERMS` counts them, so Enovix's
-   keyword measures are inflated. A possible fix is to exclude "AI" followed by "-digit" or "™".
-3. **The sentence splitter breaks after "Ltd." and similar abbreviations** before a parenthesis. In GSI Technology
-   this leaves `("MikaMonu"), a development-stage …` as its own target, which both models then mislabeled in some
-   runs. The CCC Intelligent Solutions filing in the cache shows the same pattern with "("EvolutionIQ")".
+   matches were only this brand. All 15 runs labeled them NotAI, but `tenk_parse.AI_TERMS` counted them, so Enovix's
+   keyword measures were inflated. **Fixed:** "AI" followed by a hyphen and a digit, or by ™ or ®, no longer counts.
+3. **The sentence splitter broke after "Ltd." and similar abbreviations** before a parenthesis. In GSI Technology
+   this left `("MikaMonu"), a development-stage …` as its own target, which both models then mislabeled in some
+   runs. The CCC Intelligent Solutions filing in the cache showed the same pattern with "("EvolutionIQ")".
+   **Fixed:** the splitter no longer splits after a company abbreviation (Inc., Ltd., Corp., …) followed by "(",
+   or after a title, "e.g.", "i.e." or a middle initial.
+
+Both fixes changed 6 of the 204 cached filings, all in the intended way. The parser now also returns
+`parse_warnings` for output that looks wrong (fragments, one AI token dominating, an oversized item), which flags
+the earlier Henry Schein, Enovix and Coronado problems and none of the 204 filings after the fixes.
+
+The records in this folder were built before these fixes and are kept as tested. Rebuilding them now gives Enovix 31
+records (the 9 "AI-1" sentences drop out) and the whole MikaMonu sentence for GSI; the other three filings are
+unchanged.
 
 ## Limits
 
