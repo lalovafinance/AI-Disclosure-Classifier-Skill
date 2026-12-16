@@ -1,0 +1,475 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.5743812,
+  "duration_s": 150.1,
+  "input_tokens": 71003,
+  "output_tokens": 17107,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 57,
+   "outputs_expected": 57,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 18,
+   "majority_matches_judge": 19,
+   "mean_run_accuracy_vs_judge": 0.982,
+   "cost_usd_mean": 0.157,
+   "duration_s_mean": 30.4,
+   "output_tokens_mean": 4389,
+   "label_counts_majority": {
+    "Current": 3,
+    "Risk": 16
+   }
+  },
+  "opus55-medium": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 57,
+   "outputs_expected": 57,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 19,
+   "majority_matches_judge": 19,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.291,
+   "duration_s_mean": 33.9,
+   "output_tokens_mean": 3983,
+   "label_counts_majority": {
+    "Current": 3,
+    "Risk": 16
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "hsic26-1-001",
+   "target": "• We sell practice management, business analytics, revenue cycle management, clinical workflow, artificial intelligence, patient engagement and patient demand creation software solutions to our dental customers.",
+   "subheading": "Global Technology",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3, Current (firm, now, sell). Example 4 says selling AI software to a named customer group is Current and concrete. Both candidates agree on every field. B's note that AI is one item in a list is correct but changes nothing, because a list entry still asserts the sale.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1-002",
+   "target": "The FDA has become increasingly active in addressing the regulation of computer software and digital health products intended for use in health care settings, including, for example, most recently, with respect to artificial intelligence and machine learning-enabled medical devices, and the cybersecurity of medical devices.",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation, even described neutrally' gives Risk. Concrete follows example 21 because the sentence names the regulator (FDA) and the regulated application (AI/ML-enabled medical devices). Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1-003",
+   "target": "Laws and regulations relating to privacy and data protection are continually evolving and subject to potentially differing interpretations, including those relating to artificial intelligence, the proliferation of which may result in additional regulation.",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation, even described neutrally' gives Risk. The main claim is that laws are evolving now. The 'may' sits in a relative clause, so timing is now. It names no law or jurisdiction, so it is not concrete (example 23 pattern). Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1-004",
+   "target": "Our products and services utilize new technologies, such as AI.",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3, Current. The sentence asserts the firm's AI use now, and the 'Product descriptions count' rule applies. It sits among regulation sentences, but per the last hard case row the sentence decides, not the section. No application is named, so it is not concrete, like example 3. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1-005",
+   "target": "The regulatory landscape for AI is changing rapidly, with both domestic and international activity.",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation, even described neutrally' gives Risk. 'Domestic and international activity' names no regulator, law or action, so it is not concrete. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1-006",
+   "target": "While there is currently no comprehensive federal legislation in the U.S. concerning the use, development or deployment of AI, regulators pursue AI-related enforcement actions under existing federal consumer protection laws and have issued related guidance.",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "Hard case 'AI laws and regulation' gives Risk. On concrete, example 21 says a stated government action in a named jurisdiction is concrete. Here that is U.S. federal enforcement under consumer protection laws, plus guidance. A went wrong at Step 4 by treating this like vague 'evolving laws'. Step 4 gives no criterion for regulation sentences.",
+   "rule_gap": "Hard cases row: AI regulation naming a specific jurisdiction or regulator and a law or enforcement action (FDA, EU AI Act, U.S. federal enforcement) | Risk (concrete) | unnamed jurisdictions or 'evolving laws' are not concrete."
+  },
+  {
+   "id": "hsic26-1-007",
+   "target": "Further, state privacy, consumer protection and AI-specific laws are proliferating and may be applicable to our business.",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Hard case 'AI laws and regulation' gives Risk, and both candidates agree on it. They differ only on timing. The claim this sentence adds is possible exposure ('may be applicable'), and Q2 lists 'may' as hypothetical. A went wrong at Step 2 Q2 by timing the laws rather than the exposure. The rules do not settle this, and the label is unaffected.",
+   "rule_gap": "Hard cases row: A Risk sentence asserting a possible harm or exposure from existing AI or AI laws ('may be applicable to our business', 'poses risks of potential misdiagnosis') | Risk | timing hypothetical; timing now only when the harm or government action is stated as occurring."
+  },
+  {
+   "id": "hsic26-1-008",
+   "target": "Other countries are also applying their data and consumer protection laws to AI, particularly generative AI, and are considering and implementing specific legal frameworks with respect to AI.",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation, even described neutrally' gives Risk. 'Other countries' names no jurisdiction or law, unlike example 21 or the EU AI Act in the next sentence, so it is not concrete. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1-009",
+   "target": "Regulation (EU) [YEAR]/1689 on harmonized rules on artificial intelligence (the EU AI Act), for example, establishes a comprehensive regulatory framework for AI that became law in August [YEAR] with implementation phased through into [YEAR].",
+   "subheading": "Regulated Software; Electronic Health Records; Privacy",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The hard case row 'AI laws and regulation (EU AI Act, state laws)' and example 21 give Risk, and naming a specific enacted law makes it concrete. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1a-010",
+   "target": "Our future success depends on our ability to timely develop (or obtain the right to sell) competitive and innovative (particularly for our Global Technology and Global Specialty Products segments) products and services and utilize new technologies, such as artificial intelligence (“AI”) (among other emerging technologies) and to market them and/or utilize them quickly and cost-effectively.",
+   "subheading": "Our future growth (especially for our Global Technology and Global Specialty Products segments) is dependent upon our ability to develop or acquire and maintain and protect new products and services and utilize new technologies that achieve market acceptance with acceptable margins.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "There is no use or stated intention, so Current and Plan fail (Step 3, 'Vague aspirations'). Q3 'threat' covers uncertainty from AI, which gives Risk over Generic. No rule or example covers 'success depends on our ability to adopt AI', so Generic keeps real probability. Both candidates agree.",
+   "rule_gap": "Hard cases row: 'Our success depends on our ability to adopt or use AI' | Risk (not concrete) | asserts uncertainty about adopting AI, not a use or a stated intention."
+  },
+  {
+   "id": "hsic26-1a-011",
+   "target": "We have increased and expect to continue to increase our use of AI technologies in various contexts to improve customer and patient experiences and drive efficiencies in certain areas of our business, including, without limitation, making AI features available within our practice management systems, which, among other things, helps dentists and clinical staff detect caries.",
+   "subheading": "Our future growth (especially for our Global Technology and Global Specialty Products segments) is dependent upon our ability to develop or acquire and maintain and protect new products and services and utilize new technologies that achieve market acceptance with acceptable margins.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "Step 3, Current. 'Expect to continue to increase' presupposes existing use, so it is not Plan (Step 3, 'Plan is for activities not yet underway'). Step 2 says to answer for the most important claim, which is 'increased our use of AI', so kind is use. B went wrong at Step 2 Q3 by answering for the illustrative product feature. The label and concrete flag are the same either way.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1a-012",
+   "target": "The use of AI in healthcare offerings poses certain clinical risks resulting from potential misdiagnosis or misinformation provided from AI applications, diminishing critical judgment, or loss of interpersonal care from clinicians.",
+   "subheading": "Our future growth (especially for our Global Technology and Global Specialty Products segments) is dependent upon our ability to develop or acquire and maintain and protect new products and services and utilize new technologies that achieve market acceptance with acceptable margins.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Example 18 and the rule 'Asserted, not presupposed' give Risk. What the sentence asserts is potential harm (misdiagnosis, misinformation), so it is timed hypothetical, consistent with records 13, 14 and 16. A went wrong at Step 2 Q2 by timing the presupposed use. The rules do not settle Risk timing, and the label is unaffected.",
+   "rule_gap": "Hard cases row: A Risk sentence asserting a possible harm or exposure from existing AI or AI laws ('poses risks of potential misdiagnosis', 'may be applicable to our business') | Risk | timing hypothetical; timing now only when the harm or government action is stated as occurring."
+  },
+  {
+   "id": "hsic26-1a-013",
+   "target": "These deficiencies could undermine the decisions, predictions, or analysis AI applications produce, as well as their adoption, subjecting us to competitive harm, legal liability (including under new proposed legislation regulating AI in jurisdictions such as the EU or new applications of existing data protection, privacy, intellectual property, and other laws), regulatory actions, and reputational harm.",
+   "subheading": "Our future growth (especially for our Global Technology and Global Specialty Products segments) is dependent upon our ability to develop or acquire and maintain and protect new products and services and utilize new technologies that achieve market acceptance with acceptable margins.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "By example 18, 'could' harm from the firm's AI applications is Risk with hypothetical timing. The mention of proposed EU legislation is also Risk, so priority changes nothing. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1a-014",
+   "target": "In addition, some AI scenarios, such as using AI applications to generate patient data (including, without limitation, using AI to capture and summarize patient interactions, and voice-activated perio charting), present ethical, privacy, or other social issues, risking reputational harm and/or reduced market demand or acceptance of AI solutions.",
+   "subheading": "Our future growth (especially for our Global Technology and Global Specialty Products segments) is dependent upon our ability to develop or acquire and maintain and protect new products and services and utilize new technologies that achieve market acceptance with acceptable margins.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The rule 'Asserted, not presupposed' gives Risk: patient-interaction summaries and perio charting are named as examples of scenarios, not stated as deployments. Naming them makes the sentence concrete under Step 4, which also says the flag does not change the class. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1a-015",
+   "target": "The safeguards we have designed to promote the ethical implementation of AI may not be sufficient to protect us against negative outcomes.",
+   "subheading": "Our future growth (especially for our Global Technology and Global Specialty Products segments) is dependent upon our ability to develop or acquire and maintain and protect new products and services and utilize new technologies that achieve market acceptance with acceptable margins.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "The rule 'AI governance is Risk', the hard case row on responsible-AI policies and example 22 give Risk. The asserted claim is 'may not be sufficient', and Q2 lists 'may' as hypothetical. B went wrong at Step 2 Q2 by timing the already-designed safeguards rather than the claim. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1a-016",
+   "target": "Additionally, widely accessible generative AI that rapidly surpasses our organizational ability to understand associated risks and opportunities (including employees' failure to comply with principles, policies and processes governing AI usage) could endanger our intellectual property, lead to misuse or loss of data and cause reputational harm and other fines, penalties or losses.",
+   "subheading": "Our future growth (especially for our Global Technology and Global Specialty Products segments) is dependent upon our ability to develop or acquire and maintain and protect new products and services and utilize new technologies that achieve market acceptance with acceptable margins.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "'Could' harm makes it Risk (example 18). The AI is publicly available generative AI, not deployed or provided by the company, so the owner is others under Q1. Employees' policy breaches appear only in a parenthetical. A went wrong at Step 2 Q1. Q1 lists both employees (firm) and society (others), so the owner is not fully settled.",
+   "rule_gap": "Hard cases row: Employees' possible misuse of publicly available generative AI tools | Risk | owner others: the tools are third parties'; owner firm only when the company deploys or provides the tool."
+  },
+  {
+   "id": "hsic26-1a-017",
+   "target": "They increasingly exploit AI and machine learning techniques, such as generative AI-phishing, deepfake impersonations, automated vulnerability discovery, adaptive malware and large- scale credential-stuffing campaigns.",
+   "subheading": "INDUSTRY RISKS",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The hard case row 'Attackers using AI in cyberattacks' and example 20 give Risk, timed now and concrete because specific attack techniques are named. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1a-018",
+   "target": "The FDA regulates certain computer software and digital health products intended for use in health care settings, including, for example, AI and machine learning-enabled medical devices and the cybersecurity of medical devices.",
+   "subheading": "Failure to comply with existing and future regulatory requirements could materially adversely affect our business.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The hard case row 'AI laws and regulation, even described neutrally' gives Risk. Naming the regulator and the regulated AI application makes it concrete, as in record 1-002 and example 21. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "hsic26-1a-019",
+   "target": "Laws and regulations relating to privacy and data protection are continually evolving and subject to potentially differing interpretations, including those relating to AI.",
+   "subheading": "If we fail to comply with laws and regulations relating to the collection, storage and processing of sensitive personal information or standards in electronic health records or transmissions, we could be required to make significant changes to our products, or incur substantial fines, penalties, or other liabilities.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The hard case row 'AI laws and regulation, even described neutrally' gives Risk. No specific law, regulator or action is named, so it is not concrete. This matches record 1-003, and both candidates agree.",
+   "rule_gap": null
+  }
+ ]
+}

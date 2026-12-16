@@ -1,0 +1,757 @@
+{
+ "n_sentences": 145,
+ "filings": [
+  "henry-schein-2026",
+  "enovix-2026",
+  "gsi-technology-2024",
+  "dariohealth-2026",
+  "extreme-networks-2018"
+ ],
+ "judge_classes": {
+  "Current": 47,
+  "Risk": 35,
+  "Demand": 21,
+  "NotAI": 9,
+  "Generic": 32,
+  "Plan": 1
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 15,
+   "skill_triggered": 15,
+   "outputs": 435,
+   "expected": 435,
+   "contract_violations": 3,
+   "violations": [
+    "sonnet55-high-r2 gsit24-1-007: why > 25 words",
+    "sonnet55-high-r2 gsit24-7-017: why > 25 words",
+    "sonnet55-high-r3 gsit24-1-008: why > 25 words"
+   ],
+   "majority_accuracy": 0.938,
+   "macro_f1": 0.792,
+   "per_class": {
+    "Current": {
+     "n": 47,
+     "recall": 0.957,
+     "precision": 0.9
+    },
+    "Plan": {
+     "n": 1,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "Demand": {
+     "n": 21,
+     "recall": 0.905,
+     "precision": 1.0
+    },
+    "Risk": {
+     "n": 35,
+     "recall": 1.0,
+     "precision": 0.946
+    },
+    "Generic": {
+     "n": 32,
+     "recall": 0.875,
+     "precision": 0.933
+    },
+    "NotAI": {
+     "n": 9,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   },
+   "confusion_judge_x_model": {
+    "Current->Generic": 1,
+    "Current->Risk": 1,
+    "Demand->Current": 1,
+    "Demand->Generic": 1,
+    "Generic->Current": 3,
+    "Generic->Risk": 1,
+    "Plan->Current": 1
+   },
+   "unanimous_3_runs": 132,
+   "concrete_matches_judge": 131,
+   "owner_timing_kind_match_judge": 118,
+   "judge_says_fields_right": 109,
+   "cost_usd_total": 2.7,
+   "cost_usd_per_100_sentences": 0.62
+  },
+  "opus55-medium": {
+   "runs": 15,
+   "skill_triggered": 15,
+   "outputs": 435,
+   "expected": 435,
+   "contract_violations": 1,
+   "violations": [
+    "opus55-medium-r2 gsit24-1-011: label Current != implied Generic"
+   ],
+   "majority_accuracy": 0.917,
+   "macro_f1": 0.779,
+   "per_class": {
+    "Current": {
+     "n": 47,
+     "recall": 0.936,
+     "precision": 0.88
+    },
+    "Plan": {
+     "n": 1,
+     "recall": 0.0,
+     "precision": 0.0
+    },
+    "Demand": {
+     "n": 21,
+     "recall": 0.905,
+     "precision": 0.95
+    },
+    "Risk": {
+     "n": 35,
+     "recall": 1.0,
+     "precision": 0.921
+    },
+    "Generic": {
+     "n": 32,
+     "recall": 0.812,
+     "precision": 0.963
+    },
+    "NotAI": {
+     "n": 9,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   },
+   "confusion_judge_x_model": {
+    "Current->Plan": 1,
+    "Current->Risk": 2,
+    "Demand->Current": 1,
+    "Demand->Generic": 1,
+    "Generic->Current": 4,
+    "Generic->Demand": 1,
+    "Generic->Risk": 1,
+    "Plan->Current": 1
+   },
+   "unanimous_3_runs": 138,
+   "concrete_matches_judge": 131,
+   "owner_timing_kind_match_judge": 122,
+   "judge_says_fields_right": 111,
+   "cost_usd_total": 5.08,
+   "cost_usd_per_100_sentences": 1.169
+  }
+ },
+ "judge_cost_usd": 3.58,
+ "models_disagree": [
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-026",
+   "target": "This could limit our ability to deliver to certain applications, including, but not limited to smartphones, IoT, smart eyewear, action cameras, portable gaming and smartwatches, and other AI-powered devices.",
+   "judge": "Demand",
+   "sonnet55-high": [
+    "Generic",
+    "Risk",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Risk",
+    "Demand",
+    "Demand"
+   ],
+   "note": "This has the same structure as envx26-1a-025 (see its rule_gap): the risk comes from battery performance, not AI. B went wrong at Step 3: the battery is an input to customers' AI devices ('AI products versus AI-driven demand'), not commentary. A went wrong at Step 4: delivering to named applications and customer groups is concrete."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-012",
+   "target": "Furthermore, [FIRM]'s expertise in developing radiation-tolerant components creates new opportunities in the growing market for AI products that can be used in low earth orbit and space applications, where other AI products are not able to survive the harsh environment.",
+   "judge": "Demand",
+   "sonnet55-high": [
+    "Demand",
+    "Generic",
+    "Plan"
+   ],
+   "opus55-medium": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "note": "In the Step 3 table, Demand allows any timing, so a market opportunity that has not turned into sales is still Demand. B went wrong at Step 2. It set timing to hypothetical and kind to general, then ruled out Demand because demand was not realized, which the table does not require. No rule covers opportunities explicitly, so Generic stays plausible."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-7-019",
+   "target": "(\"MikaMonu\"), a development-stage, Israel-based company that specialized in in-place associative computing for markets including big data, computer vision and cyber security.",
+   "judge": "Generic",
+   "sonnet55-high": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Current",
+    "Generic",
+    "Current"
+   ],
+   "note": "Critical rule 1 says context never adds claims, and the troubleshooting rule for fragments says to label only what the fragment states. A went wrong at Step 2 by bringing the acquisition in from prev. B has the correct label but should set owner to others (MikaMonu), not none. Under the proposal below, this would be Current, like gsit24-1a-020."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1a-020",
+   "target": "In November [YEAR], we acquired all of the outstanding capital stock of privately held MikaMonu Group Ltd., a development-stage, Israel-based company that specializes in in-place associative computing for markets including big data, computer vision and cyber security.",
+   "judge": "Current",
+   "sonnet55-high": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "note": "A finished acquisition of an AI-targeted computing company is Current under the Hard cases row for completed acquisitions, as in example 5. The risk subheading does not decide the label (Hard cases). B went wrong at Step 1 by treating AI as 'only a market'. Under the proposal below, this would become Generic."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-030",
+   "target": "To help manage the risks associated with AI deployment, we are developing [FIRM]SHIFT under the oversight of a Center of Excellence intended to promote safe, scalable and compliant implementation of AI capabilities across the organization.",
+   "judge": "Current",
+   "sonnet55-high": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "note": "Step 3 says AI governance is Risk \"unless the sentence also states a specific deployment\", and the priority rule applies (example 9). A went wrong at Step 3: it stopped at the governance clause and missed that the sentence also asserts ongoing development of [FIRM]SHIFT, a named initiative. That makes it Current."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-033",
+   "target": "We will also continue to mature [FIRM]SHIFT with the meaningful usage and deployment of AI agents and tools and monitor the impact on operational costs and revenue ratios.",
+   "judge": "Current",
+   "sonnet55-high": [
+    "Current",
+    "Current",
+    "Plan"
+   ],
+   "opus55-medium": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "note": "Step 3 says \"Plan is for activities not yet underway\", and the hard case \"We continue to invest in AI\" is Current: continuing a named deployment that already exists is underway. B went wrong at Step 2 Q2 by reading \"will\" as planned. Example 11 (expanding use is Plan) pulls the other way, so the probabilities are split."
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-1-010",
+   "target": "AI, ML and NA have increased the relevance and importance of the network in the enterprise.",
+   "judge": "Generic",
+   "sonnet55-high": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Demand",
+    "Demand",
+    "Generic"
+   ],
+   "note": "Hard case \"AI is transforming our industry\" applies, and \"What not to do\" bars inferring unstated activity. B went wrong at Step 2 Q1 and Q3. It inferred (\"implies\") that customers demand the company's products, but the sentence says only that networks matter more. It does not state increased demand for what the company sells, as example 15 does."
+  }
+ ],
+ "unstable": [
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1a-010",
+   "sonnet55-high": [
+    "Generic",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1-001",
+   "sonnet55-high": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1-013",
+   "sonnet55-high": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-7-017",
+   "sonnet55-high": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-7-019",
+   "sonnet55-high": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-025",
+   "sonnet55-high": [
+    "Demand",
+    "Risk",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Risk",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-026",
+   "sonnet55-high": [
+    "Generic",
+    "Risk",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Risk",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-010",
+   "sonnet55-high": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": [
+    "Demand",
+    "Demand",
+    "Current"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-011",
+   "sonnet55-high": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Generic",
+    "Current",
+    "Generic"
+   ],
+   "judge": "Generic"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-012",
+   "sonnet55-high": [
+    "Demand",
+    "Generic",
+    "Plan"
+   ],
+   "opus55-medium": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Demand"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-015",
+   "sonnet55-high": [
+    "Generic",
+    "Current",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-7-019",
+   "sonnet55-high": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Current",
+    "Generic",
+    "Current"
+   ],
+   "judge": "Generic"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1a-020",
+   "sonnet55-high": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-033",
+   "sonnet55-high": [
+    "Current",
+    "Current",
+    "Plan"
+   ],
+   "opus55-medium": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Current"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-043",
+   "sonnet55-high": [
+    "Current",
+    "Current",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Generic"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1a-053",
+   "sonnet55-high": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": [
+    "Risk",
+    "Risk",
+    "Generic"
+   ],
+   "judge": "Generic"
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-1-010",
+   "sonnet55-high": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": [
+    "Demand",
+    "Demand",
+    "Generic"
+   ],
+   "judge": "Generic"
+  }
+ ],
+ "both_wrong": [
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-7-017",
+   "target": "We are a provider of high-performance semiconductor memory solutions for in-place associative computing applications in high growth markets such as artificial intelligence and high-performance computing, including natural language processing and computer vision.",
+   "judge": "Demand",
+   "sonnet55-high": "Current",
+   "opus55-medium": "Current",
+   "note": "The Step 3 rule 'AI products versus AI-driven demand' lists memory as an input that customers use for their own AI, and example 16 makes that Demand. Both candidates went wrong at Step 3: they treated 'memory solutions' as an AI product. Compute-in-memory blurs the line between memory and an AI chip, so Current is close."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-014",
+   "target": "AI has been instrumental in harnessing the power of data to deliver precise, proactive, and personalized care.",
+   "judge": "Generic",
+   "sonnet55-high": "Current",
+   "opus55-medium": "Current",
+   "note": "Critical rule 1 and \"Do not infer activity\" decide this. The sentence has no \"we\", \"our\" or product, so like example 24 it is Generic. Both candidates went wrong at Step 2 Q1 by taking the firm from the nearby sentences; their own reasons say the sentence only \"implies\" use. This is a close call, so the probabilities are split."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-018",
+   "target": "Our proprietary datasets span multiple health conditions, providing a unique foundation for developing advanced AI models tailored to real-world patient needs.",
+   "judge": "Generic",
+   "sonnet55-high": "Current",
+   "opus55-medium": "Current",
+   "note": "\"Asserted, not presupposed\" and \"Do not infer activity\" decide this. The claim is about what the data is worth; building AI is only a possibility, so like example 26 it is Generic. Both candidates went wrong at Step 2 Q2 and Q3 by reading \"foundation for developing\" as building now; B even calls the evidence weak."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-043",
+   "target": "US 10,813,584 B2 titled \"ASSESSING ADHERENCE FIDELITY TO BEHAVIORAL INTERVENTIONS USING INTERACTIVITY AND NATURAL LANGUAGE PROCESSING\".",
+   "judge": "Generic",
+   "sonnet55-high": "Current",
+   "opus55-medium": "Current",
+   "note": "Troubleshooting (fragment) and \"Do not label by section or subheading\" decide this: the target only names a patent, so it is Generic. Both candidates went wrong at Step 2 Q1 and Q2 by taking ownership and the completed acquisition from the subheading. The hard cases for AI patents and completed acquisitions would apply if the target itself said so."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-7-045",
+   "target": "Presently, we have deployed solutions for diabetes, hypertension, pre-diabetes, MSK and behavioral health, which conditions will also be powered by our AI-driven behavior change platform.",
+   "judge": "Plan",
+   "sonnet55-high": "Current",
+   "opus55-medium": "Current",
+   "note": "Step 3 says \"Plan is for activities not yet underway\", and example 11 treats extending existing AI to new uses as a stated intention. The deployed solutions are not described as AI. Both candidates went wrong at Step 2 Q2 by treating the presupposed platform as the claim. The rule that \"AI revenue to double\" is Current pulls the other way, so the probabilities are split."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1a-052",
+   "target": "Our AI capabilities rely on large datasets, including proprietary and third-party data, and the use of such data may raise privacy, data protection and intellectual property risks, including allegations that our models improperly use, reproduce or derive value from protected data or content.",
+   "judge": "Current",
+   "sonnet55-high": "Risk",
+   "opus55-medium": "Risk",
+   "note": "The priority rule and example 9 apply: a standalone clause stating a fact about the firm's own AI (like record 019), followed by a risk clause, is Current. Both candidates went wrong at Step 3 by treating that clause as presupposed, as in example 18, where use appears only as a noun phrase. Where a clause stops being presupposed is unclear, so the probabilities are split."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1a-053",
+   "target": "In addition, we may rely on third-party models, tools and infrastructure to develop or operate certain AI capabilities.",
+   "judge": "Generic",
+   "sonnet55-high": "Risk",
+   "opus55-medium": "Risk",
+   "note": "Under Step 3, firm plus hypothetical plus use fits neither Current nor Plan. Q3 threat needs a harm, which appears only in the next sentence (Critical rule 1: context never adds claims), so this is Generic. Both candidates went wrong at Step 2 Q3 by bringing in the dependency risk from the following sentence."
+  }
+ ],
+ "rule_gaps": [
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1-006",
+   "gap": "Hard cases row: AI regulation naming a specific jurisdiction or regulator and a law or enforcement action (FDA, EU AI Act, U.S. federal enforcement) | Risk (concrete) | unnamed jurisdictions or 'evolving laws' are not concrete."
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1-007",
+   "gap": "Hard cases row: A Risk sentence asserting a possible harm or exposure from existing AI or AI laws ('may be applicable to our business', 'poses risks of potential misdiagnosis') | Risk | timing hypothetical; timing now only when the harm or government action is stated as occurring."
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1a-010",
+   "gap": "Hard cases row: 'Our success depends on our ability to adopt or use AI' | Risk (not concrete) | asserts uncertainty about adopting AI, not a use or a stated intention."
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1a-012",
+   "gap": "Hard cases row: A Risk sentence asserting a possible harm or exposure from existing AI or AI laws ('poses risks of potential misdiagnosis', 'may be applicable to our business') | Risk | timing hypothetical; timing now only when the harm or government action is stated as occurring."
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1a-016",
+   "gap": "Hard cases row: Employees' possible misuse of publicly available generative AI tools | Risk | owner others: the tools are third parties'; owner firm only when the company deploys or provides the tool."
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1-001",
+   "gap": "Hard cases row: A supplier lists AI devices among the markets for its non-AI product but states no demand or sales | Demand, concrete if it names its product or customers | the product is an input to customers' AI."
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1-003",
+   "gap": "Hard cases row: A non-AI product whose brand name contains AI (e.g., a battery line called AI-1), with no other AI claim | NotAI | branding, like the Step 1 copilot row; the Troubleshooting Generic rule covers fragments only."
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-025",
+   "gap": "Hard cases row: A risk to supplying a non-AI product into an AI-device market (scale-up, reliability) | Demand | the harm does not come from AI, so kind is not threat."
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-032",
+   "gap": "Hard cases row: AI regulation that could raise the cost of the company's own AI use | Risk, owner firm | Q1 asks whose AI is regulated, not who regulates."
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-035",
+   "gap": "Hard cases row: 'We are working to incorporate' or 'rolling out' AI tools in named functions | Current | the deployment is underway; Plan only if the sentence says nothing is in use yet."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-004",
+   "gap": "Hard cases row: A description of the firm's existing AI product with no stated sale or development stage → Current, kind sell."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-010",
+   "gap": "Hard cases row: Customer demand for the company's own AI product → Demand if no sales or revenue are stated; Current if they are."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-011",
+   "gap": "Step 3 sentence: Firm AI activity stated only as possible ('may', 'could', 'has the potential to') is Generic with kind general, unless it is a threat."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-012",
+   "gap": "Step 3 sentence: A growing AI market that the company says creates opportunities for its products is Demand, even with no sales yet."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-014",
+   "gap": "Step 2 Q2 sentence: 'Can' describing what the company's existing AI product does is timing now; 'could', 'may' and 'has the potential to' are hypothetical."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-016",
+   "gap": "Hard cases row: Directing sales, marketing or development effort at AI products or markets → Current; naming AI as a focus or target market with no action → Generic."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-7-017",
+   "gap": "Hard cases row: Memory the sentence says performs AI computation (compute-in-memory) → AI chip, Current; memory only supplied to customers' AI → Demand."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-7-019",
+   "gap": "Troubleshooting row: When the target is the tail of a sentence split at a parenthesis or abbreviation and prev holds its start, label the rejoined sentence."
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1a-020",
+   "gap": "Step 1 sentence: Technology described as 'for markets including' AI and non-AI fields is AI only if the sentence says it performs AI or is designed for AI workloads."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-001",
+   "gap": "Step 3: When a sentence names the firm's own AI without an activity verb, take kind from the word tied to the AI: built, trained or developed means build; offered to customers or setting the offering apart means sell; applied to run the business means use."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-006",
+   "gap": "Hard cases row: | A data volume or result stated loosely or for a bundle in which AI is one item ('billions of data points', 'ROIs exceed 5:1') | Current (not concrete) | for the flag, an amount must describe the AI activity itself |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-011",
+   "gap": "Hard cases row: | A value-chain statement that names no owner ('Data and AI is what drives improved user experience') | Generic | no product, 'we' or 'our'; context does not supply the owner |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-014",
+   "gap": "Hard cases row: | An AI claim with no owner inside a passage about the firm ('AI has been instrumental in delivering personalized care') | Generic | the owner must be stated in the sentence or come from a word it points to ('this', 'it'); nearby sentences do not supply it |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-018",
+   "gap": "Hard cases row: | Firm assets described as a foundation for AI ('our data provides a foundation for developing AI models') | Generic | being able to build AI is not building it; Current needs stated development |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-033",
+   "gap": "Hard cases row: | 'We will continue to [use/develop] X' for an existing named AI activity | Current | the work is underway; it is Plan only if the sentence extends AI to new products, markets or functions (example 11) |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-034",
+   "gap": "Hard cases row: | A result or amount stated for a bundle in which AI is one item ('leveraged our AI investments, engagement and care to deliver ROIs above 5:1') | Current (not concrete) | for the flag, the number must belong to the AI activity |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-036",
+   "gap": "Step 3: When a sentence names the firm's own AI without an activity verb, take kind from the word tied to the AI: built, trained or developed means build; offered to customers or setting the offering apart means sell; applied to run the business means use."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-038",
+   "gap": "Hard cases row: | A list of generic AI purposes ('personalize interventions, predict outcomes, optimize care pathways') | Current (not concrete) | purposes are not a named application, product, amount or result |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-043",
+   "gap": "Hard cases row: | A list item whose owner appears only in its lead-in ('we have acquired the following patents:' followed by an AI patent title) | Current | the lead-in and the item form one sentence; read the lead-in as the item's subject (under this row the label changes to Current) |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-7-045",
+   "gap": "Hard cases row: | A future-tense extension of an existing AI platform to new products or conditions ('which conditions will also be powered by our AI platform') | Plan | example 11 governs; the 'expect AI revenue to double' rule (Current) covers only forecasts of activity that already exists |"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1a-052",
+   "gap": "Step 3: A separate clause stating a fact about the firm's own AI (its data, models or training) asserts that the AI exists and counts toward Current under the priority rule; a noun phrase such as 'our use of AI' is only presupposed."
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1a-053",
+   "gap": "Hard cases row: | A hedged possible use or dependency with no harm stated ('we may rely on third-party AI models') | Generic | Risk needs a threat stated in the sentence itself; harm in the next sentence is only context |"
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-1-005",
+   "gap": "Hard cases row: \"What AI can do or achieve, with no actor ('AI can be applied to', 'when AI is used, administrators can')\" | Generic | timing none: a general statement about the technology, not a hypothetical about anyone's activity."
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-1-009",
+   "gap": "Hard cases row: \"What AI can do or achieve, with no actor ('AI can be applied to', 'when AI is used, administrators can')\" | Generic | timing none: a general statement about the technology, not a hypothetical about anyone's activity."
+  }
+ ]
+}

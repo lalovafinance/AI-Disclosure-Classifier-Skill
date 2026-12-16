@@ -1,0 +1,50 @@
+{
+ "extr18-1-001": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "extr18-1-002": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "extr18-1-003": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "extr18-1-004": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "extr18-1-005": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "extr18-1-006": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "extr18-1-007": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "extr18-1-008": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "extr18-1-009": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "extr18-1-010": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "extr18-1-011": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "extr18-7-012": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ }
+}

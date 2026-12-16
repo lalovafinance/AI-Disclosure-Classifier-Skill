@@ -1,0 +1,819 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md",
+  "Read:output_schema.json"
+ ],
+ "is_error": false,
+ "cost_usd": 0.8547726,
+ "duration_s": 235.1,
+ "turns": 6,
+ "input_tokens": 85276,
+ "output_tokens": 28349,
+ "outputs": [
+  {
+   "id": "envx26-1-001",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.8,
+    "Risk": 0.0,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "silicon-anode batteries \"for ... emerging edge-AI applications\": a non-AI input sold into customers' AI devices",
+   "verdict": "A",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand': the battery is an input to customers' edge-AI devices. Both candidates agree on Demand. The sentence names the product (silicon-anode Li-ion batteries) and the customer group (edge-AI applications), so under Step 4 it is concrete. B went wrong at Step 4.",
+   "rule_gap": "Hard cases row: A supplier lists AI devices among the markets for its non-AI product but states no demand or sales | Demand, concrete if it names its product or customers | the product is an input to customers' AI."
+  },
+  {
+   "id": "envx26-1-002",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.95,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"emerging edge-AI applications, increasingly require batteries that can deliver higher energy density\"",
+   "verdict": "both",
+   "explanation": "This follows example 15 and the Step 3 rule 'AI products versus AI-driven demand': customers' edge-AI devices need denser batteries, which are a non-AI product. The sentence names the product and the requirement, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-003",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.85
+   },
+   "why": "\"AI-1TM battery platform\" is the brand name of a battery; the sentence makes no claim about AI",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 false-match table, copilot row ('a non-AI product name'): AI-1 names a battery and the sentence asserts nothing about AI. Both candidates follow it. But the Troubleshooting rule says a product name with AI and no claim is Generic, so the two rules conflict.",
+   "rule_gap": "Hard cases row: A non-AI product whose brand name contains AI (e.g., a battery line called AI-1), with no other AI claim | NotAI | branding, like the Step 1 copilot row; the Troubleshooting Generic rule covers fragments only."
+  },
+  {
+   "id": "envx26-1-004",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.85,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "AI-1 applicability \"across ... smart eyewear and other AI-powered applications that require higher energy density\"",
+   "verdict": "A",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand'. For timing, the main claim, 'We believe ... will thereafter serve as a benchmark', is a forecast with no commitment, so Q2 gives hypothetical. B went wrong at Step 2 by timing the relative clause 'require' instead of the main claim. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-005",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "\"AI-1TM smartphone battery\" is a battery brand name; partnering on its development makes no claim about AI",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-006",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "\"delivered over 1,000 AI-1TM battery packs\": AI appears only in a battery brand name",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. The sentence says nothing about AI devices. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-007",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.9,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\"",
+   "verdict": "both",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand': 'Artificial Intelligence Class' batteries do not perform AI, so this is not Current. They are an input to customers' AI devices, like the memory/power supplier hard case. The sentence names the product and the requirement, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-008",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "energy-density test of the \"AI-1TM smartphone battery\"; AI is only a product name",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Critical rule 1 applies too: the AI-device claim in prev cannot be added to this sentence. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-009",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.9,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"Energy requirements continue to become more demanding as OEMs seek to launch ... on-device AI\"",
+   "verdict": "A",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand'. Under Step 4, the sentence names a customer group (OEMs) and a specific application (on-device AI) that raises energy requirements, so it is concrete. B went wrong at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-010",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.8,
+    "Risk": 0.0,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "\"constant appetite in this market for power-hungry features such as ... integration of AI and generative AI\"",
+   "verdict": "both",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand': AI features in the company's market raise power needs. Under Step 4 it is not concrete, because it is a broad market statement that names no product, customer or result. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-011",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.7,
+    "Risk": 0.0,
+    "Generic": 0.3,
+    "NotAI": 0.0
+   },
+   "why": "\"on-device Gen AI applications require significantly more power\" in the company's market",
+   "verdict": "both",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand'. Generic is plausible because the target alone states a trend, and under critical rule 1 the battery link in next cannot be added. Under Step 4 it is not concrete: no product or customer is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-012",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.8,
+    "Risk": 0.0,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "\"Increased energy density is needed for ... the use of Gen AI applications\"",
+   "verdict": "both",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand': customers' Gen AI use needs the energy density the company sells. Under Step 4 it is not concrete, because no product, customer or result is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-013",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.8,
+    "Risk": 0.0,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "\"optimizing battery performance for our target applications, including smartphones, smart eyewear, and other AI-enabled devices\"",
+   "verdict": "neither",
+   "explanation": "Both candidates are right on Demand under Step 3, 'AI products versus AI-driven demand'. Under Step 4, though, the sentence names the product (batteries) and the customer groups (smartphones, smart eyewear, AI-enabled devices), so it is concrete, matching both candidates on envx26-7-017. Both candidates went wrong at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-014",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "\"launched the AI-1™ product platform\": a battery brand name, with no claim about AI",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Under critical rule 1, the AI-device claim in next stays out of this label. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-015",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.95,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "AI-1 platform \"designed to support AI-enabled smartphones and smart eyewear, as well as other emerging edge-AI devices\"",
+   "verdict": "both",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand': the battery platform powers customers' AI devices, so this is Demand, not Current. The sentence names the product and the device types, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-016",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "\"UN38.3 certification for our first AI-1 smartphone battery\": AI appears only in a product name",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-017",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.9,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "silicon-anode batteries for devices \"such as smartphones, smart eyewear and next generation AI-enabled devices\"",
+   "verdict": "both",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand': batteries are a non-AI input to customers' AI devices. The sentence names the product and the customer groups, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-018",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.9,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\"",
+   "verdict": "both",
+   "explanation": "This is the same as envx26-1-007. Under Step 3, 'AI products versus AI-driven demand', 'Artificial Intelligence Class' batteries do not perform AI, so this is Demand, not Current. The sentence names the product and the requirement, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-019",
+   "owner": "customers",
+   "timing": "planned",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.8,
+    "Risk": 0.0,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "\"pursuing deployment of our technology across other edge-AI applications\": selling batteries into customers' AI devices",
+   "verdict": "both",
+   "explanation": "Demand allows any timing, and 'pursuing' is not yet underway, so Q2 gives planned. The company's battery technology is not AI, so Plan does not apply. Under Step 4 it is not concrete: 'our technology' and 'other edge-AI applications' are broad. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-020",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "\"launched the AI-1™ product platform, a core battery architecture\": a brand name, not AI",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-021",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "\"delivered AI-1™ battery samples to leading smartphone OEM customers\": AI is only a product name",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-022",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.95,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "1,000 battery packs to lead customer \"as market adoption of AI-enabled smart eyewear grows\"",
+   "verdict": "both",
+   "explanation": "This follows example 15 and the Step 3 rule 'AI products versus AI-driven demand': growing adoption of AI eyewear drives sales of a non-AI battery. The sentence names an amount, a customer and the product, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-023",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.95,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "AI-1 opportunities in smart eyewear \"as AI workloads migrate onto compact, always-on devices\"",
+   "verdict": "both",
+   "explanation": "The class comes from Step 3, 'AI products versus AI-driven demand': AI moving onto devices creates demand for dense batteries. The sentence names the product (AI-1 platform) and the market (smart eyewear, from prev), so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-024",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"established a research and development center in India to focus on developing machine learning algorithms\"",
+   "verdict": "both",
+   "explanation": "This is decided by the hard case 'AI engineers, AI teams ...' (Current): the company built an R&D center that develops ML algorithms. It names a team and a place, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-025",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.6,
+    "Risk": 0.2,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "scaling challenges for \"new uses of our batteries, including ... the market for AI-powered devices\"; the risk is not from AI",
+   "verdict": "B",
+   "explanation": "In Q3, 'threat' means harm from AI, but this harm is production scale-up, so it is not Risk. Step 3, 'AI products versus AI-driven demand', gives Demand. Under Step 4, the sentence names the product (batteries) and the customer group (the AI-powered device market), so it is concrete. A went wrong at Step 4.",
+   "rule_gap": "Hard cases row: A risk to supplying a non-AI product into an AI-device market (scale-up, reliability) | Demand | the harm does not come from AI, so kind is not threat."
+  },
+  {
+   "id": "envx26-1a-026",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "demand",
+   "label": "Demand",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.55,
+    "Risk": 0.15,
+    "Generic": 0.3,
+    "NotAI": 0.0
+   },
+   "why": "battery issues \"could limit our ability to deliver to certain applications, including ... other AI-powered devices\"",
+   "verdict": "neither",
+   "explanation": "This has the same structure as envx26-1a-025 (see its rule_gap): the risk comes from battery performance, not AI. B went wrong at Step 3: the battery is an input to customers' AI devices ('AI products versus AI-driven demand'), not commentary. A went wrong at Step 4: delivering to named applications and customer groups is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-027",
+   "owner": "none",
+   "timing": "none",
+   "kind": "not_ai",
+   "label": "NotAI",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.9
+   },
+   "why": "manufacturing challenges for \"products from the AI-1 platform\"; AI-1 is a battery brand name",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. The yield and cost risks are not from AI, so it is not Risk. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-028",
+   "owner": "others",
+   "timing": "now",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"are subject to ... evolving threats, including ... deep fakes ... attacks facilitated or enhanced by artificial intelligence\"",
+   "verdict": "B",
+   "explanation": "This is decided by the hard case 'Attackers using AI in cyberattacks' (Risk) and example 20 (concrete). The sentence says 'are subject to', which is present, and names deep-fake social engineering as a specific application. A went wrong at Step 2 (Q2: hypothetical) and at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-029",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"sensitive information ... could be leaked ... in connection with the use by our employees ... of generative artificial intelligence\"",
+   "verdict": "both",
+   "explanation": "This follows example 18 and the Step 3 rule 'Asserted, not presupposed': employee use of GenAI is assumed, and the claim is the leak risk. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-030",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.85,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "employees \"instructed by [FIRM] IT not to use unauthorized generative AI\": an AI use policy",
+   "verdict": "B",
+   "explanation": "This is decided by the hard case 'Responsible-AI policies and AI governance' (Risk), since no deployment is stated, and by example 22, where a governance statement is not concrete. A went wrong at Step 4 by treating the use policy as a concrete application.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-031",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"indirect use of generative AI ... may still occur, risking the inadvertent disclosure of personal data\"",
+   "verdict": "both",
+   "explanation": "This follows example 18: possible unapproved employee use of GenAI and the resulting data-leak risk. The claim is the risk, not a deployment. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-032",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"laws regulating generative AI, our use of this technology could result in additional compliance costs\"",
+   "verdict": "B",
+   "explanation": "This is decided by the hard case 'AI laws and regulation' (Risk). Q1 asks whose AI, and here it is 'our use of this technology', so owner is firm. A went wrong at Step 2: being presupposed affects the class, not the owner. The label is unaffected. Q1 lists regulators as others, which leaves the owner ambiguous.",
+   "rule_gap": "Hard cases row: AI regulation that could raise the cost of the company's own AI use | Risk, owner firm | Q1 asks whose AI is regulated, not who regulates."
+  },
+  {
+   "id": "envx26-1a-033",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"If we are unable to use generative AI, it could make our business less efficient and result in competitive disadvantages\"",
+   "verdict": "both",
+   "explanation": "This is decided by the Step 3 rule 'Asserted, not presupposed' and example 18: the sentence asserts only a hypothetical harm to the company's AI use. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-034",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"We are exposed to risks related to the use of AI by us and others in our industry\"",
+   "verdict": "both",
+   "explanation": "This follows example 18 and the Step 3 rule 'Asserted, not presupposed': use is assumed and risk is the claim. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-035",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.65,
+    "Plan": 0.35,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"working to incorporate AI and GenAI tools into ... research and development, battery design, manufacturing optimization\"",
+   "verdict": "both",
+   "explanation": "Q2 counts work 'being built' as now, so the rollout is underway and this is Current. Naming R&D, battery design and manufacturing makes it concrete. Step 5 calls 'we are rolling out' a real Current/Plan boundary without deciding it, so the probabilities are split. Both candidates follow the rules.",
+   "rule_gap": "Hard cases row: 'We are working to incorporate' or 'rolling out' AI tools in named functions | Current | the deployment is underway; Plan only if the sentence says nothing is in use yet."
+  },
+  {
+   "id": "envx26-1a-036",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"AI-based technologies are complex, rapidly evolving and may not produce the intended benefits\"",
+   "verdict": "A",
+   "explanation": "Under critical rule 1, prev resolves 'the intended benefits' to the company's own AI tools ('We are working to incorporate AI'), so Q1 is firm. The risk is to that use, as in example 18. B went wrong at Step 2 (Q1: others). The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-037",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.1,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"If AI-assisted outputs are relied upon in product development, performance modeling, safety analysis ... and prove to be incorrect\"",
+   "verdict": "both",
+   "explanation": "This follows example 18, not example 9: 'If ... relied upon' presupposes use and asserts only the risk ('Asserted, not presupposed'). It names specific processes, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-038",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"The use of AI may also increase the risk of intellectual property infringement, trade secret exposure\"",
+   "verdict": "both",
+   "explanation": "This follows example 18: a generic risk from AI use, with no application named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-039",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"competitors may more effectively leverage AI technologies, which could impair our competitive position\"",
+   "verdict": "both",
+   "explanation": "This is decided by example 19 and the hard case 'Competitors using AI, described as a threat' (Risk). Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-040",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"The evolving regulatory landscape governing AI may impose additional compliance obligations\"",
+   "verdict": "both",
+   "explanation": "This is decided by the hard case 'AI laws and regulation, even described neutrally' (Risk). The subject is regulation of AI in general, so owner is others; contrast envx26-1a-032, where the subject is 'our use'. No specific law is named, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

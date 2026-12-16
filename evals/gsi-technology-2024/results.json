@@ -1,0 +1,505 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.6608034,
+  "duration_s": 205.2,
+  "input_tokens": 66463,
+  "output_tokens": 22640,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 60,
+   "outputs_expected": 60,
+   "contract_violations": 3,
+   "violation_examples": [
+    "sonnet55-high-r2 gsit24-1-007: why > 25 words",
+    "sonnet55-high-r2 gsit24-7-017: why > 25 words",
+    "sonnet55-high-r3 gsit24-1-008: why > 25 words"
+   ],
+   "unanimous_across_runs": 16,
+   "majority_matches_judge": 18,
+   "mean_run_accuracy_vs_judge": 0.85,
+   "cost_usd_mean": 0.159,
+   "duration_s_mean": 45.9,
+   "output_tokens_mean": 6895,
+   "label_counts_majority": {
+    "Current": 9,
+    "Generic": 8,
+    "Demand": 3
+   }
+  },
+  "opus55-medium": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 60,
+   "outputs_expected": 60,
+   "contract_violations": 1,
+   "violation_examples": [
+    "opus55-medium-r2 gsit24-1-011: label Current != implied Generic"
+   ],
+   "unanimous_across_runs": 17,
+   "majority_matches_judge": 17,
+   "mean_run_accuracy_vs_judge": 0.833,
+   "cost_usd_mean": 0.293,
+   "duration_s_mean": 46.9,
+   "output_tokens_mean": 5629,
+   "label_counts_majority": {
+    "Current": 11,
+    "Generic": 7,
+    "Demand": 2
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "gsit24-1-001",
+   "target": "[FIRM] provides in-place associative computing solutions for applications in high growth markets such as artificial intelligence (\"AI\") and high-performance computing (\"HPC\"), including natural language processing and computer vision.",
+   "subheading": "",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 1 counts chips designed for AI workloads as AI, and the Hard cases row 'A chip maker selling AI accelerators' makes selling them Current. 'Provides' says the firm is selling now. The in-place associative computing solutions are a named product, so concrete is true. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-002",
+   "target": "Similarity search is used in search queries for ecommerce, computer vision, drug discovery, cyber security and service markets such as NoSQL, Elasticsearch, and OpenSearch.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "The sentence describes where a technology is used and ties it to no one, so the Step 3 class is 'anything else' (Generic). A gets the same label but went wrong at Step 2 Q1: it set owner to customers, although the target never mentions the firm's customers or its market. The APU link is in prev, and Critical rule 1 says context adds no claims.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-003",
+   "target": "Our extensive historical experience in developing high speed synchronous static random access memory, or SRAM, facilitated our ability to transform the focus of our business to the development of reliable hardware AI products and solutions.",
+   "subheading": "",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Under Step 2 Q3, developing AI is build, and the shift is complete and still in place, so it is Current. Development is an action, unlike the 'a focus, not an action' Hard cases row. 'Hardware AI products' is a category rather than a named product, so concrete is false. Both candidates agree with this.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-004",
+   "target": "This chip is designed for various AI applications to tackle key challenges in the Department of the Air Force, including in-aircraft search and rescue, object detection, moving target indication, change detection, and structural similarity index measure (\"SSIM\") in GPS-absent situations.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "This is a product description of a chip designed for AI (the Step 3 rule 'Product descriptions count as the company's'), so it is Current. B gets the same label but went wrong at Step 2 Q3: it chose build by reading 'under development' from the award in prev, and Critical rule 1 says context adds no claims. Concrete is true because the sentence names applications and a customer.",
+   "rule_gap": "Hard cases row: A description of the firm's existing AI product with no stated sale or development stage → Current, kind sell."
+  },
+  {
+   "id": "gsit24-1-005",
+   "target": "APU technology is implemented in a series of Gemini AI chips.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This is a product description of the firm's AI chips, so the Step 3 rule 'Product descriptions count as the company's' and example 10 make it Current. 'Gemini' here is the name of the firm's own chip line (prev and the Gemini® APU), not the third-party AI product with that name. A named product line makes it concrete. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-006",
+   "target": "The review is being administered by a special committee of the Board of Directors to bring focus on strategic alternatives while our management focuses on the development of our family of compute in memory solutions for high performance computing and Artificial Intelligence.",
+   "subheading": "Exploring Strategic Alternatives",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "'Focuses on the development of' a product family states ongoing building, so under Step 2 Q3 it is build and the class is Current. This differs from the Hard cases row 'Our strategy focuses on ... AI', which is a focus without an action. The boundary is close; see the proposal under gsit24-1-016. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-007",
+   "target": "The growth in demand for associative processing computing solutions is being driven by the increasing market adoption and usage of graphics processing unit (\"GPU\") and CPU farms for AI processing of large data collections, including parallel computing in scientific research.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "The sentence asserts that the market's AI processing drives demand for what the firm sells, so Step 3 makes it Demand, as in example 15. B went wrong at Step 4: the sentence names the product category and a specific application (AI processing of large data collections in scientific research), so concrete is true, as in example 15.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-008",
+   "target": "However, the large-scale usage of GPU and CPU farms for AI processing of data is demonstrating the limits of GPU and CPU processing speeds and resulting in ever higher energy consumption.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is industry commentary: it asserts no firm activity, no demand for the firm's products and no threat to the firm. That is the Hard cases row 'AI is transforming our industry' and example 24, so it is Generic. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-009",
+   "target": "Our APU has been demonstrated to outperform CPU's and GPU's in the market for AI search of large data collections by providing lower latency and increased capacity in a smaller form-factor and achieve such results with lower power consumption.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The sentence describes the firm's AI chip with a demonstrated result. The Step 3 rule 'Product descriptions count as the company's' and the AI chip Hard cases row make it Current. The stated result makes it concrete (Step 4). Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-010",
+   "target": "As a result, we see demand for the APU in artificial intelligence applications, including approximate nearest neighbor searches, natural language processing, cryptography, and synthetic aperture radar as well as other fields whose processing in the datacenter can benefit from the APU's smaller footprint, superior productivity, and low system power consumption.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Current"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The sentence asserts demand, and Step 2 Q3 classes customer AI driving demand as kind demand. The Step 3 rule 'AI products versus AI-driven demand' only says that selling an AI product is Current, and no sale is stated here. No rule decides demand for an AI product the firm already sells, so Current is close. Both candidates are correct.",
+   "rule_gap": "Hard cases row: Customer demand for the company's own AI product → Demand if no sales or revenue are stated; Current if they are."
+  },
+  {
+   "id": "gsit24-1-011",
+   "target": "This combination of sensor processing, image processing, and computer vision at high performance has the potential to bring application processing that normally requires several resources in a data center to real-time edge applications.",
+   "subheading": "New Markets for the APU",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Current",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "'Has the potential' is hypothetical, and Current needs timing now, so under Step 3 this is Generic. B gets the same label but went wrong at Step 2 Q3, where it chose sell although no sale is asserted, and at Step 4. The named items are fields of computing, and the edge applications are broad, so concrete is false.",
+   "rule_gap": "Step 3 sentence: Firm AI activity stated only as possible ('may', 'could', 'has the potential to') is Generic with kind general, unless it is a threat."
+  },
+  {
+   "id": "gsit24-1-012",
+   "target": "Furthermore, [FIRM]'s expertise in developing radiation-tolerant components creates new opportunities in the growing market for AI products that can be used in low earth orbit and space applications, where other AI products are not able to survive the harsh environment.",
+   "subheading": "New Markets for the APU",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Generic",
+    "Plan"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "In the Step 3 table, Demand allows any timing, so a market opportunity that has not turned into sales is still Demand. B went wrong at Step 2. It set timing to hypothetical and kind to general, then ruled out Demand because demand was not realized, which the table does not require. No rule covers opportunities explicitly, so Generic stays plausible.",
+   "rule_gap": "Step 3 sentence: A growing AI market that the company says creates opportunities for its products is Demand, even with no sales yet."
+  },
+  {
+   "id": "gsit24-1-013",
+   "target": "Recent excitement relating to ChatGPT has brought the market for AI search to the forefront of consumer awareness.",
+   "subheading": "New Markets for the APU",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "This is market commentary, so it is Generic. Both candidates went wrong at Step 4: the sentence names a specific AI product (ChatGPT), and Step 4 sets concrete to true when a specific product is named. Examples 20 and 27 show that concrete is independent of the class.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-014",
+   "target": "Applications using ChatGPT for natural language processing can directly apply the [FIRM] APU technology to reduce hallucinations through the use of the technology for focused retrieval augmented generation improving speed and accuracy of specialized search applications.",
+   "subheading": "New Markets for the APU",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This is a product description under the Step 3 rule 'Product descriptions count as the company's': 'can' states what the existing APU does now, so it is Current. Naming retrieval augmented generation makes it concrete. Q2 does not say whether 'can' is now or hypothetical, which is why Generic is plausible. Both candidates are correct.",
+   "rule_gap": "Step 2 Q2 sentence: 'Can' describing what the company's existing AI product does is timing now; 'could', 'may' and 'has the potential to' are hypothetical."
+  },
+  {
+   "id": "gsit24-1-015",
+   "target": "Our initial focus is in the markets for artificial intelligence and high-performance computing, including natural language processing, computer vision and cyber security with a focus in this area being for similarity search applications including facial recognition, drug discovery and drug toxicity, signal and object detection and cryptography.",
+   "subheading": "Business Transformation Strategy",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Current",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This matches the Hard cases row 'Our strategy focuses on cloud, AI and IoT' (a focus, not an action) and example 26, so it is Generic. The named applications (facial recognition, drug discovery) make it concrete under Step 4. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-1-016",
+   "target": "For our compute-in-memory associative computing solutions, we are focusing sales and marketing efforts in the markets for artificial intelligence and high-performance computing, with leading applications in natural language processing, computer vision and synthetic aperture radar.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Ongoing sales and marketing effort is an action, so this is Current under Step 3. It is not the Hard cases row 'Our strategy focuses on ... AI'. The line between this sentence and gsit24-1-015 rests only on the word 'efforts', so the rules should state it. Both candidates are correct.",
+   "rule_gap": "Hard cases row: Directing sales, marketing or development effort at AI products or markets → Current; naming AI as a focus or target market with no action → Generic."
+  },
+  {
+   "id": "gsit24-7-017",
+   "target": "We are a provider of high-performance semiconductor memory solutions for in-place associative computing applications in high growth markets such as artificial intelligence and high-performance computing, including natural language processing and computer vision.",
+   "subheading": "",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "The Step 3 rule 'AI products versus AI-driven demand' lists memory as an input that customers use for their own AI, and example 16 makes that Demand. Both candidates went wrong at Step 3: they treated 'memory solutions' as an AI product. Compute-in-memory blurs the line between memory and an AI chip, so Current is close.",
+   "rule_gap": "Hard cases row: Memory the sentence says performs AI computation (compute-in-memory) → AI chip, Current; memory only supplied to customers' AI → Demand."
+  },
+  {
+   "id": "gsit24-7-018",
+   "target": "Similarity search is used in visual search queries for ecommerce, computer vision, drug discovery, cybersecurity and service markets such as NoSQL, Elasticsearch, and OpenSearch.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "The sentence describes the uses of a technology without an owner, so the Step 3 class is 'anything else' (Generic). A gets the same label but went wrong at Step 2 Q1: it set owner to customers, although the target never mentions the firm's customers or its market. Critical rule 1 bars bringing in the APU from prev.",
+   "rule_gap": null
+  },
+  {
+   "id": "gsit24-7-019",
+   "target": "(\"MikaMonu\"), a development-stage, Israel-based company that specialized in in-place associative computing for markets including big data, computer vision and cyber security.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Generic",
+    "Current"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Critical rule 1 says context never adds claims, and the troubleshooting rule for fragments says to label only what the fragment states. A went wrong at Step 2 by bringing the acquisition in from prev. B has the correct label but should set owner to others (MikaMonu), not none. Under the proposal below, this would be Current, like gsit24-1a-020.",
+   "rule_gap": "Troubleshooting row: When the target is the tail of a sentence split at a parenthesis or abbreviation and prev holds its start, label the rejoined sentence."
+  },
+  {
+   "id": "gsit24-1a-020",
+   "target": "In November [YEAR], we acquired all of the outstanding capital stock of privately held MikaMonu Group Ltd., a development-stage, Israel-based company that specializes in in-place associative computing for markets including big data, computer vision and cyber security.",
+   "subheading": "Our acquisition of companies or technologies could prove difficult to integrate, disrupt our business, dilute stockholder value and adversely affect our operating results.",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "opus55-medium",
+   "judge_note": "A finished acquisition of an AI-targeted computing company is Current under the Hard cases row for completed acquisitions, as in example 5. The risk subheading does not decide the label (Hard cases). B went wrong at Step 1 by treating AI as 'only a market'. Under the proposal below, this would become Generic.",
+   "rule_gap": "Step 1 sentence: Technology described as 'for markets including' AI and non-AI fields is AI only if the sentence says it performs AI or is designed for AI workloads."
+  }
+ ]
+}

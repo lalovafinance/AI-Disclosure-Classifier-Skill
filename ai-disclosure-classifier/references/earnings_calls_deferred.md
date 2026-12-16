@@ -35,7 +35,7 @@ combined text a new version number, and add call sentences to the human-labeled 
 - **HasCall** = 1 if at least one transcript is in the window; firms without one get 0 and stay in the sample.
 - **Optional:** AnalystAI = share of analyst questions in the window that mention AI.
 - **Nested tests:** M3 = M2 + call measures and HasCall; M2c = M1 + call measures only.
-- **Code:** `ac.call_sentences` in `pipeline/ai_context.py` and section 6 of `pipeline/10_ai_context_measures.ipynb` already implement this, using `transcripts/turns.csv` (one row per speaker turn).
+- **Code:** in the research project (not part of this skill), `ac.call_sentences` in `pipeline/ai_context.py` and section 6 of `pipeline/10_ai_context_measures.ipynb` already implement this, using `transcripts/turns.csv` (one row per speaker turn).
 
 ## Transcript source (status on 2026-12-16)
 

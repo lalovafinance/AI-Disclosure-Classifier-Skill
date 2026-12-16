@@ -1,6 +1,6 @@
 ---
 name: ai-disclosure-classifier
-description: Classifies sentences from 10-K filings that mention artificial intelligence as Current, Plan, Demand, Risk, Generic or NotAI, with a probability for each class, a concrete flag and a short reason, in a fixed JSON format. Use when the user asks to classify, label, audit or adjudicate AI sentences or AI disclosures in 10-Ks or annual reports, to build the AI context measures (AICur, AIPlan, AIDem, AIRisk) for the Does AI Talk Pay Off project, to write, tune (DSPy or GEPA) or distill the classifier instructions, or asks whether a sentence such as "we use machine learning to price policies" is Current or Risk. Do not use for plain AI keyword counts (pipeline/tenk_parse.py), for earnings call transcripts (rules deferred), or for general questions about AI.
+description: Classifies sentences from 10-K filings that mention artificial intelligence as Current, Plan, Demand, Risk, Generic or NotAI, with a probability for each class, a concrete flag and a short reason, in a fixed JSON format. Use when the user asks to classify, label, audit or adjudicate AI sentences or AI disclosures in 10-Ks or annual reports, to build the AI context measures (AICur, AIPlan, AIDem, AIRisk) for the Does AI Talk Pay Off project, to write, tune (DSPy or GEPA) or distill the classifier instructions, or asks whether a sentence such as "we use machine learning to price policies" is Current or Risk. Also use when the user gives a 10-K file, ticker or CIK and wants its AI sentences labeled. Do not use for plain AI keyword counts (scripts/tenk_parse.py), for earnings call transcripts (rules deferred), or for general questions about AI.
 license: MIT
 compatibility: Labeling needs no tools or packages. The text is sent as the system prompt to Claude through the Messages or Message Batches API and also works in Claude Code and Claude.ai.
 metadata:
@@ -21,6 +21,7 @@ labeling rules gets a new version number, and every label records the version it
 | The request | Mode | Read | Return |
 |---|---|---|---|
 | One or more sentence records (`id`, `target`, `prev`, `next`, `subheading`), from the pipeline or pasted by the user | **Labeling** | this file and `references/examples.md` | one JSON object per sentence and nothing else (Step 5) |
+| A 10-K (a file, a ticker or a CIK) instead of sentence records | **Preparing records**, then Labeling | "Preparing sentence records" below | the records file, then one JSON object per sentence |
 | A person asks how a sentence should be labeled, or two labels for it disagree | **Question** | this file and `references/examples.md` | a short answer in prose, then the JSON (see "Question mode") |
 | Build the firm-year measures (AICur, AICurConc, AIPlan, AIDem, AIRisk, Agg), the established-method benchmark or the nested forecast tests | **Measures** | `references/measures.md` | follow that file; the sentence labels come from labeling mode |
 | Human labeling, quality bars, choosing the model, tuning with DSPy or GEPA, calibration, distillation, hindsight checks, or testing this skill | **Validation** | `references/validation.md` | follow that file |
@@ -60,6 +61,22 @@ sentence as evidence that the company is actually doing AI?*
 The company's name is replaced by `[FIRM]`, people's names by `[PERSON]` and years by `[YEAR]`. Names of third-party
 AI products (ChatGPT, Copilot, Gemini) are kept. The 10-K item (Business, Risk Factors, MD&A) is deliberately not
 shown, so that the label follows what the sentence says rather than where it sits.
+
+## Preparing sentence records
+
+When the user gives a 10-K (a file, a ticker or a CIK) rather than sentence records, build the records with the
+scripts in `scripts/`. They need Python 3.9 or later and no packages.
+
+1. **Download** (skip if the user has the file): `python scripts/fetch_10k.py TICKER --out-dir filings`, adding
+   `--year YYYY` for an earlier filing. SEC requires the requester's name and e-mail address in the
+   `SEC_USER_AGENT` environment variable. Ask the user to set it; never fill it in yourself.
+2. **Build:** `python scripts/build_records.py FILE --company "NAME" --names "NAME, Inc." "NAME" --prefix ID --out records.jsonl`.
+   List every form of the company's name, including product brands that start with it. The script finds Items 1,
+   1A and 7, keeps sentences that match the AI dictionary, adds the previous and next sentence and the subheading,
+   and masks names and years.
+3. **Check the records** for people's names (replace them with `[PERSON]`) and for name variants the masking
+   missed. Then label every record in `records.jsonl`. The item for each record is in `records.meta.jsonl`, for the
+   measures only. Do not show it to the labeler.
 
 ## Instructions
 
@@ -273,3 +290,6 @@ looks sensitive out of context. Solution: count it, label it by hand, and keep i
 | `references/papers.md` | full citations for the papers behind the benchmark measures, the tuning, the point-in-time check and the regression correction, and where each is used | citing a method or answering where a measure comes from (measures and validation modes) |
 | `references/earnings_calls_deferred.md` | the v0.1 earnings-call rules | only when earnings calls are added back; not used now |
 | `assets/output_schema.json` | the JSON schema for the output | writing or checking labeling output (Step 5) |
+| `scripts/fetch_10k.py` | downloads a 10-K from SEC EDGAR by ticker or CIK | the user has no 10-K file yet (preparing records) |
+| `scripts/build_records.py` | turns a 10-K into masked sentence records | preparing records |
+| `scripts/tenk_parse.py`, `scripts/positioned_html.py` | HTML to text, Items 1/1A/7, sentence splitting, the AI dictionary | used by build_records.py; read only to explain or change how sentences are found |

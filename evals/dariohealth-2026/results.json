@@ -1,0 +1,1248 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 1.1612764,
+  "duration_s": 342.9,
+  "input_tokens": 95756,
+  "output_tokens": 41658,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 162,
+   "outputs_expected": 162,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 52,
+   "majority_matches_judge": 48,
+   "mean_run_accuracy_vs_judge": 0.889,
+   "cost_usd_mean": 0.26,
+   "duration_s_mean": 77.8,
+   "output_tokens_mean": 13363,
+   "label_counts_majority": {
+    "Current": 36,
+    "Generic": 9,
+    "Risk": 9
+   }
+  },
+  "opus55-medium": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 162,
+   "outputs_expected": 162,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 53,
+   "majority_matches_judge": 46,
+   "mean_run_accuracy_vs_judge": 0.858,
+   "cost_usd_mean": 0.491,
+   "duration_s_mean": 88.4,
+   "output_tokens_mean": 11815,
+   "label_counts_majority": {
+    "Current": 34,
+    "Generic": 9,
+    "Risk": 10,
+    "Plan": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "drio26-1-001",
+   "target": "Unlike software-only digital health platforms, [FIRM] owns the complete chain of value in chronic care management - connected FDA-cleared hardware devices that generate continuous physiological data, AI built on that proprietary data, and a behavior change and coaching layer validated through over 100 peer-reviewed clinical studies.",
+   "subheading": "",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Current by Step 3 (firm, now; product descriptions count as the company's). Both candidates agree on the label and the concrete flag but differ on Q3. The verb tied to the AI is \"built\", which fits build. B went wrong at Step 2 Q3 by choosing sell, though no rule settles kind here.",
+   "rule_gap": "Step 3: When a sentence names the firm's own AI without an activity verb, take kind from the word tied to the AI: built, trained or developed means build; offered to customers or setting the offering apart means sell; applied to run the business means use."
+  },
+  {
+   "id": "drio26-1-002",
+   "target": "As a digital health consolidation leader, we have acquired companies that have spent over a decade and nearly $525 million, in combination with our own investment, to develop and deliver the most engaging whole-person health platform in the market to empower individuals to achieve their optimal health through data-driven, precision AI personalized care solutions that integrate the management of physical and mental health needs.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, sell; example 4). The $525 million covers the whole platform, not the AI. \"Precision AI personalized care solutions\" names no specific application, so Step 4 makes it not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-003",
+   "target": "Leveraging advanced analytics, data-driven AI precision and personalization, a deep understanding of consumer behavior, user-centric technology, and a holistic approach, we provide tailored interventions that meet the unique needs of each user to deliver the health industry's highest levels of user activation and sustained engagement.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, use). The claim is broad, like \"we leverage AI across our business\" in Step 4, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-004",
+   "target": "By integrating digital therapeutics and well-being solutions with real-time data monitoring and access to professional care teams, we ensure an AI driven adaptive and continuous care experience that combines digital self-care, with virtual coaching, and virtual clinical care.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, sell; the AI is a feature of the service it delivers). No specific application, amount or result is named, so Step 4 makes it not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-005",
+   "target": "This distinction is fundamental: [FIRM]'s AI and clinical evidence base is trained on real-world clinical data that competitors without a decade of hardware deployment and clinical study cannot replicate.",
+   "subheading": "Why We Have Confidence in Our Digital Offerings",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, build: Q3 counts developing AI as build). \"Real-world clinical data\" is not a specific amount or application, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-006",
+   "target": "By collecting billions of data points across these conditions over more than ten years, we have developed and commercialized AI-driven personalization that amplifies our clinical and economic performance.",
+   "subheading": "$500 million invested in technology, we have completed over 100 clinical, real-world evidence studies (\"RWE\"), and outcomes studies across our whole-person health offerings, demonstrating first-in-class clinical and health outcomes driven by sustained user engagement and clinically validated behavior change.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Current by Step 3 (firm, now, sell; example 4). B went wrong at Step 4. \"Billions of data points\" is a loose measure of data collected, not an amount, product or result of the AI work, and \"AI-driven personalization\" names no specific application.",
+   "rule_gap": "Hard cases row: | A data volume or result stated loosely or for a bundle in which AI is one item ('billions of data points', 'ROIs exceed 5:1') | Current (not concrete) | for the flag, an amount must describe the AI activity itself |"
+  },
+  {
+   "id": "drio26-1-007",
+   "target": "AI and Data-Driven Personalization",
+   "subheading": "Integrated Whole-Person Digital Health Platform",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Troubleshooting (fragment): a heading that mentions AI but makes no claim is Generic, and both candidates agree. A went wrong at Step 2 Q1 by setting owner to firm. The heading names no owner, and context never adds claims (Critical rule 1).",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-008",
+   "target": "Our proprietary AI is not a product feature - it is the engine of our platform, trained on 13 billion proprietary data points generated by our own connected hardware devices over more than a decade.",
+   "subheading": "Integrated Whole-Person Digital Health Platform",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, build). The stated figure of 13 billion training data points is tied to the AI itself, so Step 4 makes it concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-009",
+   "target": "Unlike AI built on publicly available or self-reported data, our models are grounded in longitudinal, condition-specific, clinical-grade data that grows more defensible with every new member enrolled and every new device deployed.",
+   "subheading": "Integrated Whole-Person Digital Health Platform",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, build). The sentence says \"our models\", so it asserts the firm's own AI rather than a value statement. The comparison with others adds no amount or application, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-010",
+   "target": "We apply our AI, developed in the D2C market, to our B2B businesses to optimize the B2B businesses to enable us to outperform competitors in each market segment in engaging users and delivering valuable outcomes.",
+   "subheading": "Integrated Whole-Person Digital Health Platform",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, use). The sentence names where the AI is used (the B2B businesses) and where it was built (the D2C market), so Step 4 makes it concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-011",
+   "target": "More Value Per User: Data and associated AI, machine learning and analytics is what drives improved personalized user experience, which drives better outcomes, increased trust, more clients, and more users.",
+   "subheading": "More Users: User come from both our B2B and D2C market strategies, which drives our data driven innovation, and our value to virtual human care services.",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Generic under Step 3 \"anything else\": like example 24, nobody is said to be doing AI. A went wrong at Step 2 Q1. The sentence names no product and has no \"we\" or \"our\", so owner is none. Taking the firm from the surrounding flywheel uses context to add a claim (Critical rule 1).",
+   "rule_gap": "Hard cases row: | A value-chain statement that names no owner ('Data and AI is what drives improved user experience') | Generic | no product, 'we' or 'our'; context does not supply the owner |"
+  },
+  {
+   "id": "drio26-1-012",
+   "target": "[FIRM] AI Creating a Hyper-personalized Digital Health Future",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "The fragment rule and example 26 apply: a slogan states a value, not an action, so it is Generic. The heading names \"[FIRM] AI\", so the Q1 answer is firm. B went wrong at Step 2 Q1 by setting owner to none even though the heading names the owner.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-013",
+   "target": "We are successfully integrating AI to enhance patient care, streamline operations, and drive continuous innovation on our whole-person digital health platform.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, use). The stated purposes (patient care, operations, innovation) are broad, so Step 4 makes it not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-014",
+   "target": "AI has been instrumental in harnessing the power of data to deliver precise, proactive, and personalized care.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Critical rule 1 and \"Do not infer activity\" decide this. The sentence has no \"we\", \"our\" or product, so like example 24 it is Generic. Both candidates went wrong at Step 2 Q1 by taking the firm from the nearby sentences; their own reasons say the sentence only \"implies\" use. This is a close call, so the probabilities are split.",
+   "rule_gap": "Hard cases row: | An AI claim with no owner inside a passage about the firm ('AI has been instrumental in delivering personalized care') | Generic | the owner must be stated in the sentence or come from a word it points to ('this', 'it'); nearby sentences do not supply it |"
+  },
+  {
+   "id": "drio26-1-015",
+   "target": "We employ curated generative AI models trained on our decade of user journey data on millions of users and large content library to derive proprietary insights not otherwise attainable from publicly available data to drive significant competitive advantages in engagement, clinical and financial outcomes.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, use; example 1). The sentence names specific technology (generative AI models) and specific training data (a decade of user journeys, millions of users), so Step 4 makes it concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-016",
+   "target": "Data and AI as a Strategic Asset",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "The fragment rule and example 26 apply: the heading states a value, not an action, so it is Generic. A went wrong at Step 2 Q1 by setting owner to firm. The heading names no owner, and context never adds claims (Critical rule 1).",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-017",
+   "target": "This wealth of information serves as a critical asset, fueling AI-driven insights that enhance decision-making, predict health risks, and optimize patient engagement.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, use). \"This wealth of information\" refers back to the firm's repository, which is a legitimate use of context. The listed purposes are generic, not a specific application, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-018",
+   "target": "Our proprietary datasets span multiple health conditions, providing a unique foundation for developing advanced AI models tailored to real-world patient needs.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "\"Asserted, not presupposed\" and \"Do not infer activity\" decide this. The claim is about what the data is worth; building AI is only a possibility, so like example 26 it is Generic. Both candidates went wrong at Step 2 Q2 and Q3 by reading \"foundation for developing\" as building now; B even calls the evidence weak.",
+   "rule_gap": "Hard cases row: | Firm assets described as a foundation for AI ('our data provides a foundation for developing AI models') | Generic | being able to build AI is not building it; Current needs stated development |"
+  },
+  {
+   "id": "drio26-1-019",
+   "target": "Our AI capabilities are built upon a rich foundation of proprietary data and research, including:",
+   "subheading": "25 Years of Cumulative Experience, With Billions of Proprietary Data Points",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, build): \"our AI capabilities are built\" asserts that the AI exists. The sentence only leads into a list and names nothing specific, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-020",
+   "target": "● Extensive AI research: Over 8 years of AI advancements, including the development of large language models, conversational AI chatbot, and advanced machine learning and deep learning algorithms, delivering over 15 million behavioral health interventions and 25 million digital behavioral health virtual coaching interactions.",
+   "subheading": "● Uniquely matched datasets: Enriched with metadata such as biomedical and behavioral, as well as location, nutrition, and other timely and relevant health information for deeper insights.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 and the hard case for AI engineers and teams (building AI). The sentence names specific products (LLMs, a chatbot) and amounts (8 years, 15 million and 25 million interactions), so Step 4 makes it concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-021",
+   "target": "Core AI",
+   "subheading": "● Uniquely matched datasets: Enriched with metadata such as biomedical and behavioral, as well as location, nutrition, and other timely and relevant health information for deeper insights.",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Troubleshooting (fragment): a heading that mentions AI but makes no claim is Generic. A went wrong at Step 2 Q1 by setting owner to firm. \"Core AI\" names no owner, and context never adds claims (Critical rule 1).",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-022",
+   "target": "We deliver measurable commercial value by leveraging AI-driven personalization, human expertise, and connected devices to engage users and drive sustained behavior change across the conditions that matter most to its customers, including diabetes, hypertension, weight management, behavioral health, and musculoskeletal health.",
+   "subheading": "Capabilities and Applications",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, use). The listed conditions describe the business as a whole, not a specific AI application, so Step 4 makes it not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-023",
+   "target": "We have developed, and made strategic technology acquisitions to enhance, a suite of AI-driven capabilities that leverage years of implementation experience and the Company's native data assets to support personalized digital health solutions.",
+   "subheading": "Capabilities and Applications",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Current by Step 3 and the hard case for completed acquisitions. B went wrong at Step 4. \"A suite of AI-driven capabilities\" names no specific application, product, amount or result, and the acquisitions are unnamed, so the claim is broad, like example 3.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-024",
+   "target": "In the fourth quarter of [YEAR], we enhanced our digital health platform with [FIRM]IQ, a proprietary AI layer that is intended to support more personalized and efficient member experiences across our solutions.",
+   "subheading": "These capabilities are deployed across [FIRM]'s platform and support member engagement, content delivery, clinical insights, and operational efficiency.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, sell; example 4). The AI layer is in place, and \"intended to support\" describes its purpose, not a plan. The product is named and dated, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-025",
+   "target": "The [FIRM]IQ platform incorporates multiple AI-driven components that are designed to deliver member-facing support, maintain engagement, and generate decision-support insights for our customers.",
+   "subheading": "These capabilities are deployed across [FIRM]'s platform and support member engagement, content delivery, clinical insights, and operational efficiency.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Product descriptions count as the company's (Step 3, example 7): firm, now, sell. The product is named and its functions are stated, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-026",
+   "target": "In addition, we have developed [FIRM]SHIFT, an operations initiative focused on using AI agents and tools and agentic AI capabilities to improve the efficiency and scalability of our business operations.",
+   "subheading": "● Strategist - an analytics and decision-support layer that aggregates member-level information to generate insights and value measures for our customers.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, use): a named initiative using AI agents in the firm's own operations already exists. Because the initiative is named, Step 4 makes it concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-027",
+   "target": "[FIRM]SHIFT has already successfully deployed several AI tools and is currently expanding deployment of AI agents across multiple use cases, including sales development representative optimization, member services optimization, developer tools and RFP response support.",
+   "subheading": "● Strategist - an analytics and decision-support layer that aggregates member-level information to generate insights and value measures for our customers.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 and example 2 (deployment); \"is currently expanding\" means the work is already underway. The sentence names specific uses (sales development, member services, RFP support), so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-028",
+   "target": "Early use cases have shown a positive impact on how AI agents take on repeatable, process-driven activities so that our teams can focus on higher value and more complex work.",
+   "subheading": "● Strategist - an analytics and decision-support layer that aggregates member-level information to generate insights and value measures for our customers.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Current by Step 3 (firm via \"our teams\", now, use). Both candidates went wrong at Step 4. \"A positive impact\" is not a specific result, and \"repeatable, process-driven activities\" is not a specific application. The named use cases appear only in the previous sentence, and context never adds claims (Critical rule 1).",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-029",
+   "target": "In addition, we already have several agents in regular use with demonstrative impacts, particularly within software development workflows, such as an AI-enabled scrum master agent that evaluates user stories against defined quality criteria and surfaces recommendations automatically, which we believe will contribute to increased developer velocity and more efficient use of resources over time.",
+   "subheading": "● Strategist - an analytics and decision-support layer that aggregates member-level information to generate insights and value measures for our customers.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 and example 1. A named agent with a specific function is in regular use, so it is concrete. The phrase \"we believe will contribute\" is a forecast about a tool already in use and does not create a Plan. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-030",
+   "target": "To help manage the risks associated with AI deployment, we are developing [FIRM]SHIFT under the oversight of a Center of Excellence intended to promote safe, scalable and compliant implementation of AI capabilities across the organization.",
+   "subheading": "● Strategist - an analytics and decision-support layer that aggregates member-level information to generate insights and value measures for our customers.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "Step 3 says AI governance is Risk \"unless the sentence also states a specific deployment\", and the priority rule applies (example 9). A went wrong at Step 3: it stopped at the governance clause and missed that the sentence also asserts ongoing development of [FIRM]SHIFT, a named initiative. That makes it Current.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-031",
+   "target": "This governance model is designed to align AI-related initiatives with our existing data privacy, security, clinical quality and compliance frameworks, and to provide a structure through which new use cases can be evaluated before broader adoption.",
+   "subheading": "● Strategist - an analytics and decision-support layer that aggregates member-level information to generate insights and value measures for our customers.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "\"AI governance is Risk\" (Step 3, example 22). The sentence states no specific deployment and names no specific process, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-032",
+   "target": "On [FIRM]'s AI Roadmap",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Fragment rule: the heading makes no claim, so it is Generic; a roadmap heading states no intention (vague aspirations are Generic). The heading names \"[FIRM]'s\", so the Q1 answer is firm. A went wrong at Step 2 Q1 by setting owner to none.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-033",
+   "target": "We will also continue to mature [FIRM]SHIFT with the meaningful usage and deployment of AI agents and tools and monitor the impact on operational costs and revenue ratios.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Plan"
+   ],
+   "opus55-medium": "Plan",
+   "opus55-medium_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "Step 3 says \"Plan is for activities not yet underway\", and the hard case \"We continue to invest in AI\" is Current: continuing a named deployment that already exists is underway. B went wrong at Step 2 Q2 by reading \"will\" as planned. Example 11 (expanding use is Plan) pulls the other way, so the probabilities are split.",
+   "rule_gap": "Hard cases row: | 'We will continue to [use/develop] X' for an existing named AI activity | Current | the work is underway; it is Plan only if the sentence extends AI to new products, markets or functions (example 11) |"
+  },
+  {
+   "id": "drio26-1-034",
+   "target": "For this reason, we have leveraged our AI investments, superior user engagement, highly effective user behavior change, and access to virtual digital care and services to deliver the highest ROIs in the industry that generally exceed 5:1.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Current by Step 3 and the hard case for R&D or capital spending on AI. B went wrong at Step 4. The 5:1 ROI comes from AI together with engagement, behavior change and virtual care, not from the AI investment alone, which has no amount or named project.",
+   "rule_gap": "Hard cases row: | A result or amount stated for a bundle in which AI is one item ('leveraged our AI investments, engagement and care to deliver ROIs above 5:1') | Current (not concrete) | for the flag, the number must belong to the AI activity |"
+  },
+  {
+   "id": "drio26-1-035",
+   "target": "As AI capabilities become more broadly available, we believe the primary competitive differentiator will be the quality and proprietary depth of the underlying data - not the software layer itself.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case \"AI is transforming our industry\" and example 24: this is an opinion about how widely AI will be available, with no firm action and no threat asserted, so it is Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-036",
+   "target": "Given this competitive landscape, we differentiate ourselves through our integrated whole-person health approach, AI and data-driven personalization, and commitment to user-centric design to deliver industry leading levels of sustained user engagement.",
+   "subheading": "Traditional Healthcare Systems and Health Plans",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Current: firm, now, and AI personalization is an existing feature of what the firm sells (Q3 sell covers AI products or features). That is more than a focus, unlike the hard case \"Our strategy focuses on ... AI\". A went wrong at Step 2 Q3 by choosing use, since the AI sets the offering apart rather than running internal operations.",
+   "rule_gap": "Step 3: When a sentence names the firm's own AI without an activity verb, take kind from the word tied to the AI: built, trained or developed means build; offered to customers or setting the offering apart means sell; applied to run the business means use."
+  },
+  {
+   "id": "drio26-1-037",
+   "target": "Studies encompass retrospective cohort analyses, pragmatic and quasi-experimental designs, randomized controlled trials, machine-learning-driven analyses, and claims-based economic evaluations conducted across employer, health plan, and life-sciences populations.",
+   "subheading": "Scope and Breadth of the Evidence Base",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Current by Step 3 (firm, now, use); \"Studies\" refers back to the firm's research portfolio. B went wrong at Step 4. \"Machine-learning-driven analyses\" is one unspecified method in a list of study designs, with no named application or result. Compare record 041, where the analysis is specified.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-038",
+   "target": "[FIRM] integrates advanced analytics and machine learning into its research and product development to personalize interventions, predict outcomes, and optimize care pathways at scale.",
+   "subheading": "Advanced Analytics, Personalization, and Data-Driven Insights",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Current by Step 3 (firm, now, use). Both candidates went wrong at Step 4. \"Personalize interventions, predict outcomes, optimize care pathways\" are generic purposes, not a specific application, product, amount or result as in example 1. Record 017 lists the same kind of purposes, and both candidates called it broad.",
+   "rule_gap": "Hard cases row: | A list of generic AI purposes ('personalize interventions, predict outcomes, optimize care pathways') | Current (not concrete) | purposes are not a named application, product, amount or result |"
+  },
+  {
+   "id": "drio26-1-039",
+   "target": "This study described a machine learning-based predictive model integrating digital behavioral data with clinical biomarkers to support personalized diabetes management.",
+   "subheading": "Predictive Modeling Using Clinical Biomarkers (ADA [YEAR]).",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 (firm, now, build); \"This study\" refers back to the firm's listed research. It names a specific model and application (diabetes management), so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-040",
+   "target": "Machine Learning Decision Trees for Glycemic Response Stratification (ADA [YEAR]).",
+   "subheading": "Predictive Modeling Using Clinical Biomarkers (ADA [YEAR]).",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Troubleshooting (fragment): a title that mentions AI but makes no claim is Generic. A went wrong at Step 2 Q1 by setting owner to firm. The title names no owner, and context never adds claims (Critical rule 1).",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-041",
+   "target": "Machine learning decision trees were used to identify glycemic response patterns among individuals with type 2 diabetes.",
+   "subheading": "Predictive Modeling Using Clinical Biomarkers (ADA [YEAR]).",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Current by Step 3 and example 1. The sentence describes the firm's study under its title and names a specific method, task and patient group, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-042",
+   "target": "Machine Learning and Demographic Factors in Blood Glucose Management (ADA [YEAR]).",
+   "subheading": "Predictive Modeling Using Clinical Biomarkers (ADA [YEAR]).",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Troubleshooting (fragment): a title that mentions AI but makes no claim is Generic. B went wrong at Step 2 Q1 by setting owner to firm. The title names no owner, and context never adds claims (Critical rule 1).",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1-043",
+   "target": "US 10,813,584 B2 titled \"ASSESSING ADHERENCE FIDELITY TO BEHAVIORAL INTERVENTIONS USING INTERACTIVITY AND NATURAL LANGUAGE PROCESSING\".",
+   "subheading": "As a result of our acquisition of Twill, we have acquired the following patents:",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Generic"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Troubleshooting (fragment) and \"Do not label by section or subheading\" decide this: the target only names a patent, so it is Generic. Both candidates went wrong at Step 2 Q1 and Q2 by taking ownership and the completed acquisition from the subheading. The hard cases for AI patents and completed acquisitions would apply if the target itself said so.",
+   "rule_gap": "Hard cases row: | A list item whose owner appears only in its lead-in ('we have acquired the following patents:' followed by an AI patent title) | Current | the lead-in and the item form one sentence; read the lead-in as the item's subject (under this row the label changes to Current) |"
+  },
+  {
+   "id": "drio26-7-044",
+   "target": "Our most developed AI tools leverage direct-to-consumer experience from over 150,000 members to drive superior engagement and outcomes.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "opus55-medium",
+   "judge_note": "Current by Step 3, and the 150,000 members make it concrete under Step 4. The claim is that the tools are now driving engagement, which is use; \"most developed\" is an adjective, not a claim about building. B went wrong at Step 2 Q3 by choosing build.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-7-045",
+   "target": "Presently, we have deployed solutions for diabetes, hypertension, pre-diabetes, MSK and behavioral health, which conditions will also be powered by our AI-driven behavior change platform.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Plan",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "Step 3 says \"Plan is for activities not yet underway\", and example 11 treats extending existing AI to new uses as a stated intention. The deployed solutions are not described as AI. Both candidates went wrong at Step 2 Q2 by treating the presupposed platform as the claim. The rule that \"AI revenue to double\" is Current pulls the other way, so the probabilities are split.",
+   "rule_gap": "Hard cases row: | A future-tense extension of an existing AI platform to new products or conditions ('which conditions will also be powered by our AI platform') | Plan | example 11 governs; the 'expect AI revenue to double' rule (Current) covers only forecasts of activity that already exists |"
+  },
+  {
+   "id": "drio26-1a-046",
+   "target": "Our use of AI and machine learning, including in [FIRM]IQ and [FIRM]SHIFT, exposes us to risks related to model accuracy, bias, privacy, intellectual property, cybersecurity, third-party dependencies, evolving regulation, and reputational harm, any of which could materially adversely affect our business, results of operations, or stock price.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "Risk under \"Asserted, not presupposed\" and example 18. Both candidates went wrong at Step 4. The sentence names specific products ([FIRM]IQ, [FIRM]SHIFT) and specific risk types, so it is concrete. Example 18 is not concrete only because it names nothing.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1a-047",
+   "target": "We incorporate AI and machine learning technologies into aspects of our platform, including [FIRM]IQ, [FIRM]SHIFT, our proprietary data assets, and certain decision-support capabilities.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This is the risk-factors trap and the hard case where a risk subheading sits over a deployed tool: the sentence states a deployment, so it is Current even though it appears among risks. It names products, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1a-048",
+   "target": "The development and use of AI technologies present significant operational, legal and reputational risks.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Risk by Step 3 (kind threat, any timing). The sentence is a general present-tense statement (\"present significant ... risks\") with no \"may\" or \"if\", so the Step 2 definitions make Q2 none. B went wrong at Step 2 Q2 by choosing hypothetical; the label is the same either way.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1a-049",
+   "target": "AI models may produce inaccurate, unreliable, incomplete or misleading outputs, including so-called \"hallucinations,\" and their performance may be affected by data quality, training methodologies and real-world deployment conditions.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Risk by Step 3: possible harm from AI errors, stated about AI in general (\"may\"). The sentence names no product, process or amount, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1a-050",
+   "target": "If our AI-enabled tools generate incorrect analyses or recommendations, our products may be less effective, which could adversely affect user outcomes, customer trust and our reputation.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Risk under \"Asserted, not presupposed\" and example 18. The firm's tools are only assumed, and the claim is the conditional harm. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1a-051",
+   "target": "AI systems may also reflect or amplify biases present in training data or algorithms, which could lead to unintended or discriminatory outcomes and expose us to regulatory scrutiny, litigation, or reputational harm.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Risk by Step 3: a hypothetical threat of bias and liability from AI in general. Nothing specific is named, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "drio26-1a-052",
+   "target": "Our AI capabilities rely on large datasets, including proprietary and third-party data, and the use of such data may raise privacy, data protection and intellectual property risks, including allegations that our models improperly use, reproduce or derive value from protected data or content.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "The priority rule and example 9 apply: a standalone clause stating a fact about the firm's own AI (like record 019), followed by a risk clause, is Current. Both candidates went wrong at Step 3 by treating that clause as presupposed, as in example 18, where use appears only as a noun phrase. Where a clause stops being presupposed is unclear, so the probabilities are split.",
+   "rule_gap": "Step 3: A separate clause stating a fact about the firm's own AI (its data, models or training) asserts that the AI exists and counts toward Current under the priority rule; a noun phrase such as 'our use of AI' is only presupposed."
+  },
+  {
+   "id": "drio26-1a-053",
+   "target": "In addition, we may rely on third-party models, tools and infrastructure to develop or operate certain AI capabilities.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Under Step 3, firm plus hypothetical plus use fits neither Current nor Plan. Q3 threat needs a harm, which appears only in the next sentence (Critical rule 1: context never adds claims), so this is Generic. Both candidates went wrong at Step 2 Q3 by bringing in the dependency risk from the following sentence.",
+   "rule_gap": "Hard cases row: | A hedged possible use or dependency with no harm stated ('we may rely on third-party AI models') | Generic | Risk needs a threat stated in the sentence itself; harm in the next sentence is only context |"
+  },
+  {
+   "id": "drio26-1a-054",
+   "target": "The legal and regulatory framework governing AI is rapidly evolving, and new or changing laws, regulations or industry standards may increase our compliance costs, require modifications to our technologies or business practices, or restrict our ability to develop or deploy certain AI capabilities.",
+   "subheading": "Our employees, independent contractors, consultants, manufacturers and suppliers may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case \"AI laws and regulation\" makes this Risk (example 21). No specific law is named, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

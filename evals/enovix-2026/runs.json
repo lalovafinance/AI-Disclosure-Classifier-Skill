@@ -1,0 +1,4209 @@
+[
+ {
+  "run": "opus55-medium-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.38556440000000003,
+  "duration_s": 62.6,
+  "turns": 5,
+  "input_tokens": 69874,
+  "output_tokens": 8046,
+  "outputs": [
+   {
+    "id": "envx26-1-001",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "batteries \"for ... emerging edge-AI applications\": a non-AI input sold into customers' AI devices"
+   },
+   {
+    "id": "envx26-1-002",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging edge-AI applications, increasingly require batteries that can deliver higher energy density\": AI drives battery demand"
+   },
+   {
+    "id": "envx26-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.6
+    },
+    "why": "\"AI-1 battery platform\" is a battery product name; the sentence makes no claim about AI"
+   },
+   {
+    "id": "envx26-1-004",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "\"AI-powered applications that require higher energy density\": customers' AI drives demand for the batteries"
+   },
+   {
+    "id": "envx26-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.6
+    },
+    "why": "\"AI-1 smartphone battery\" is a product name; energy density and fast charging are not AI"
+   },
+   {
+    "id": "envx26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.6
+    },
+    "why": "\"AI-1 battery packs\" is a product name; delivering batteries makes no claim about AI"
+   },
+   {
+    "id": "envx26-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-1-008",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.6
+    },
+    "why": "\"AI-1 smartphone battery\" energy density test result; the product name makes no claim about AI"
+   },
+   {
+    "id": "envx26-1-009",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Energy requirements continue to become more demanding as OEMs seek to launch ... on-device AI\""
+   },
+   {
+    "id": "envx26-1-010",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"constant appetite in this market for power-hungry features such as ... integration of AI and generative AI\""
+   },
+   {
+    "id": "envx26-1-011",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"on-device Gen AI applications require significantly more power\": customers' AI drives demand for batteries"
+   },
+   {
+    "id": "envx26-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Increased energy density is needed for ... the use of Gen AI applications\""
+   },
+   {
+    "id": "envx26-1-013",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.65,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "target applications include \"other AI-enabled devices\": a battery supplier serving the market for AI devices"
+   },
+   {
+    "id": "envx26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.55
+    },
+    "why": "\"launched the AI-1 product platform\": a battery product name, not an AI product"
+   },
+   {
+    "id": "envx26-1-015",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"designed to support AI-enabled smartphones and smart eyewear ... edge-AI devices\": a battery input for customers' AI"
+   },
+   {
+    "id": "envx26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.7
+    },
+    "why": "\"UN38.3 certification for our first AI-1 smartphone battery\": a product name, with nothing about AI"
+   },
+   {
+    "id": "envx26-7-017",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "batteries for space-constrained devices \"such as ... next generation AI-enabled devices\": a non-AI input for customers' AI"
+   },
+   {
+    "id": "envx26-7-018",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-7-019",
+    "owner": "customers",
+    "timing": "planned",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.15,
+     "Demand": 0.65,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"pursuing deployment of our technology across other edge-AI applications\": battery sales into the market for AI devices"
+   },
+   {
+    "id": "envx26-7-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.55
+    },
+    "why": "\"launched the AI-1 product platform, a core battery architecture\": a product name, not AI"
+   },
+   {
+    "id": "envx26-7-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.65
+    },
+    "why": "\"delivered AI-1 battery samples to leading smartphone OEM customers\": a product name, with nothing about AI"
+   },
+   {
+    "id": "envx26-7-022",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "battery packs delivered \"as market adoption of AI-enabled smart eyewear grows\": AI devices drive battery demand"
+   },
+   {
+    "id": "envx26-7-023",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"expansion opportunities ... as AI workloads migrate onto compact, always-on devices\""
+   },
+   {
+    "id": "envx26-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"established a research and development center in India to focus on developing machine learning algorithms\""
+   },
+   {
+    "id": "envx26-1a-025",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.5,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"may face challenges ... scaling up of production for ... the market for AI-powered devices\": a hypothetical risk"
+   },
+   {
+    "id": "envx26-1a-026",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.5,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"could limit our ability to deliver to ... other AI-powered devices\": a hypothetical risk"
+   },
+   {
+    "id": "envx26-1a-027",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.25,
+     "NotAI": 0.5
+    },
+    "why": "\"products from the AI-1 platform\" is a battery product name; the manufacturing risks are not about AI"
+   },
+   {
+    "id": "envx26-1a-028",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated or enhanced by artificial intelligence\" and deep fakes: AI-enabled cyber threats"
+   },
+   {
+    "id": "envx26-1a-029",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive information ... could be leaked ... in connection with the use ... of generative artificial intelligence\""
+   },
+   {
+    "id": "envx26-1a-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"instructed ... not to use unauthorized generative AI\": an AI use policy is governance, so Risk"
+   },
+   {
+    "id": "envx26-1a-031",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"indirect use of generative AI ... may still occur, risking the inadvertent disclosure of personal data\""
+   },
+   {
+    "id": "envx26-1a-032",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"laws regulating generative AI, our use of this technology could result in additional compliance costs\"; the use is presupposed"
+   },
+   {
+    "id": "envx26-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to use generative AI, it could ... result in competitive disadvantages\""
+   },
+   {
+    "id": "envx26-1a-034",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We are exposed to risks related to the use of AI by us and others\"; the use is presupposed"
+   },
+   {
+    "id": "envx26-1a-035",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"working to incorporate AI and GenAI tools into ... research and development, battery design, manufacturing optimization\": a rollout underway"
+   },
+   {
+    "id": "envx26-1a-036",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based technologies ... may not produce the intended benefits\""
+   },
+   {
+    "id": "envx26-1a-037",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"If AI-assisted outputs ... prove to be incorrect, our product performance ... could be adversely affected\""
+   },
+   {
+    "id": "envx26-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 1.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also increase the risk of intellectual property infringement, trade secret exposure\""
+   },
+   {
+    "id": "envx26-1a-039",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 1.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"competitors may more effectively leverage AI technologies, which could impair our competitive position\""
+   },
+   {
+    "id": "envx26-1a-040",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 1.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"evolving regulatory landscape governing AI may impose additional compliance obligations\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.39977640000000003,
+  "duration_s": 67.7,
+  "turns": 5,
+  "input_tokens": 69873,
+  "output_tokens": 8757,
+  "outputs": [
+   {
+    "id": "envx26-1-001",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.77,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "batteries \"for ... emerging edge-AI applications\": the batteries are an input that customers' AI devices need, not an AI product"
+   },
+   {
+    "id": "envx26-1-002",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"edge-AI applications, increasingly require batteries that can deliver higher energy density\": customers' AI drives battery needs"
+   },
+   {
+    "id": "envx26-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.6
+    },
+    "why": "\"AI-1TM battery platform\" is a battery product name; the sentence makes no claim about AI"
+   },
+   {
+    "id": "envx26-1-004",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-powered applications that require higher energy density\": AI devices create demand for the company's batteries"
+   },
+   {
+    "id": "envx26-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.6
+    },
+    "why": "\"AI-1TM smartphone battery\" is only a product name; the OEM partnership concerns battery development, not AI"
+   },
+   {
+    "id": "envx26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.6
+    },
+    "why": "\"AI-1TM battery packs\" is only a product name; delivering batteries is not AI activity"
+   },
+   {
+    "id": "envx26-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher ... power to perform AI functions locally\": customers' AI drives demand"
+   },
+   {
+    "id": "envx26-1-008",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.65
+    },
+    "why": "\"AI-1TM smartphone battery\" energy-density test result; AI appears only in the product name"
+   },
+   {
+    "id": "envx26-1-009",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Energy requirements continue to become more demanding as OEMs seek to launch ... on-device AI\": customers' AI drives battery needs"
+   },
+   {
+    "id": "envx26-1-010",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"constant appetite in this market for power-hungry features such as ... AI and generative AI\": market AI drives power needs"
+   },
+   {
+    "id": "envx26-1-011",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-enabled workloads and on-device Gen AI applications require significantly more power\": AI drives demand for batteries"
+   },
+   {
+    "id": "envx26-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Increased energy density is needed for ... the use of Gen AI applications\": customers' AI creates battery demand"
+   },
+   {
+    "id": "envx26-1-013",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "target applications include \"other AI-enabled devices\": the market for AI devices is the customer base for its batteries"
+   },
+   {
+    "id": "envx26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.55
+    },
+    "why": "\"launched the AI-1™ product platform\": the battery product name is the only mention of AI"
+   },
+   {
+    "id": "envx26-1-015",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"designed to support AI-enabled smartphones and smart eyewear\": a battery input for customers' AI devices"
+   },
+   {
+    "id": "envx26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.75
+    },
+    "why": "\"UN38.3 certification for our first AI-1 smartphone battery\": AI appears only in the product name"
+   },
+   {
+    "id": "envx26-7-017",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"next generation AI-enabled devices\": the company sells a non-AI input to AI device makers"
+   },
+   {
+    "id": "envx26-7-018",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-7-019",
+    "owner": "customers",
+    "timing": "planned",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.1,
+     "Demand": 0.72,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"pursuing deployment of our technology across other edge-AI applications\": batteries aimed at markets driven by customers' AI"
+   },
+   {
+    "id": "envx26-7-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.55
+    },
+    "why": "\"launched the AI-1™ product platform, a core battery architecture\": AI appears only in the product name"
+   },
+   {
+    "id": "envx26-7-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.65
+    },
+    "why": "\"AI-1™ battery samples\" delivered to smartphone OEMs; AI appears only in the product name"
+   },
+   {
+    "id": "envx26-7-022",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.82,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "battery deliveries \"as market adoption of AI-enabled smart eyewear grows\": customers' AI drives demand"
+   },
+   {
+    "id": "envx26-7-023",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.87,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"compelling near-term expansion opportunities ... as AI workloads migrate onto compact, always-on devices\": AI-driven demand"
+   },
+   {
+    "id": "envx26-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"established a research and development center in India to focus on developing machine learning algorithms\": builds AI now"
+   },
+   {
+    "id": "envx26-1a-025",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.52,
+     "Risk": 0.36,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"the market for AI-powered devices\" is a new market for its batteries; the scaling risk does not come from AI"
+   },
+   {
+    "id": "envx26-1a-026",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.4,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"other AI-powered devices\" are a market for its batteries; the delivery risk comes from battery performance, not AI"
+   },
+   {
+    "id": "envx26-1a-027",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.25,
+     "Generic": 0.15,
+     "NotAI": 0.55
+    },
+    "why": "\"products from the AI-1 platform\": AI appears only in the battery product name; the manufacturing risks do not come from AI"
+   },
+   {
+    "id": "envx26-1a-028",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated or enhanced by artificial intelligence\" and deep fakes listed among cyber threats"
+   },
+   {
+    "id": "envx26-1a-029",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive information ... could be leaked ... in connection with the use ... of generative artificial intelligence\""
+   },
+   {
+    "id": "envx26-1a-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"instructed ... not to use unauthorized generative AI\": an AI use policy is governance, so it counts as risk management"
+   },
+   {
+    "id": "envx26-1a-031",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"indirect use of generative AI ... may still occur, risking the inadvertent disclosure of personal data\""
+   },
+   {
+    "id": "envx26-1a-032",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"laws regulating generative AI ... could result in additional compliance costs\"; the company's own use is only presupposed"
+   },
+   {
+    "id": "envx26-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to use generative AI, it could ... result in competitive disadvantages\""
+   },
+   {
+    "id": "envx26-1a-034",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to risks related to the use of AI by us and others\"; the company's own use is only presupposed"
+   },
+   {
+    "id": "envx26-1a-035",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"working to incorporate AI and GenAI tools into ... research and development, battery design, manufacturing optimization\": underway, a boundary with Plan"
+   },
+   {
+    "id": "envx26-1a-036",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based technologies are complex, rapidly evolving and may not produce the intended benefits\""
+   },
+   {
+    "id": "envx26-1a-037",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If AI-assisted outputs ... prove to be incorrect, our product performance ... could be adversely affected\""
+   },
+   {
+    "id": "envx26-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also increase the risk of intellectual property infringement, trade secret exposure\""
+   },
+   {
+    "id": "envx26-1a-039",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"competitors may more effectively leverage AI technologies, which could impair our competitive position\""
+   },
+   {
+    "id": "envx26-1a-040",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"evolving regulatory landscape governing AI may impose additional compliance obligations\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.41085040000000006,
+  "duration_s": 70.2,
+  "turns": 6,
+  "input_tokens": 70545,
+  "output_tokens": 9038,
+  "outputs": [
+   {
+    "id": "envx26-1-001",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.67,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "batteries (non-AI input) sold \"for ... emerging edge-AI applications\"; customers' AI is the target market"
+   },
+   {
+    "id": "envx26-1-002",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.88,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging edge-AI applications, increasingly require batteries that can deliver higher energy density\": AI drives demand for batteries"
+   },
+   {
+    "id": "envx26-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.75
+    },
+    "why": "\"AI-1 battery platform\" is a battery brand name; the sentence makes no claim about artificial intelligence"
+   },
+   {
+    "id": "envx26-1-004",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.03
+    },
+    "why": "\"AI-powered applications that require higher energy density\": customers' AI creates demand for the battery"
+   },
+   {
+    "id": "envx26-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.78
+    },
+    "why": "\"AI-1 smartphone battery\" is a product name; the sentence is about battery development, not AI"
+   },
+   {
+    "id": "envx26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.78
+    },
+    "why": "\"AI-1 battery packs\" is a brand name; delivering batteries is not AI activity"
+   },
+   {
+    "id": "envx26-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-1-008",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.82
+    },
+    "why": "\"AI-1 smartphone battery\" energy-density test result; brand name only, no AI claim"
+   },
+   {
+    "id": "envx26-1-009",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.87,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"Energy requirements continue to become more demanding as OEMs seek to launch ... on-device AI\": customer AI drives battery demand"
+   },
+   {
+    "id": "envx26-1-010",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"appetite in this market for power-hungry features such as ... AI and generative AI\": demand for higher-energy batteries"
+   },
+   {
+    "id": "envx26-1-011",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"on-device Gen AI applications require significantly more power\": customer AI creates need for the company's batteries"
+   },
+   {
+    "id": "envx26-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Increased energy density is needed for ... the use of Gen AI applications\": AI drives battery demand"
+   },
+   {
+    "id": "envx26-1-013",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "battery performance for \"other AI-enabled devices\" as a target market; AI devices drive demand for a non-AI product"
+   },
+   {
+    "id": "envx26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.75
+    },
+    "why": "\"launched the AI-1 product platform\" is a battery launch; AI-1 is a brand name, not AI activity"
+   },
+   {
+    "id": "envx26-1-015",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "battery platform \"designed to support AI-enabled smartphones and smart eyewear ... edge-AI devices\": input to customers' AI"
+   },
+   {
+    "id": "envx26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.87
+    },
+    "why": "\"UN38.3 certification for our first AI-1 smartphone battery\": AI-1 is a battery brand name"
+   },
+   {
+    "id": "envx26-7-017",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"space-constrained devices such as ... next generation AI-enabled devices\": non-AI input to customers' AI"
+   },
+   {
+    "id": "envx26-7-018",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-7-019",
+    "owner": "customers",
+    "timing": "planned",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.15,
+     "Demand": 0.65,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"pursuing deployment of our technology across other edge-AI applications\": batteries aimed at customers' AI markets"
+   },
+   {
+    "id": "envx26-7-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.77
+    },
+    "why": "\"launched the AI-1 product platform, a core battery architecture\": brand name only, no AI claim"
+   },
+   {
+    "id": "envx26-7-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.82
+    },
+    "why": "\"AI-1 battery samples\" delivered to smartphone OEMs; AI-1 is a battery brand name"
+   },
+   {
+    "id": "envx26-7-022",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.05
+    },
+    "why": "battery deliveries rising \"as market adoption of AI-enabled smart eyewear grows\": customer AI drives demand"
+   },
+   {
+    "id": "envx26-7-023",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"expansion opportunities ... as AI workloads migrate onto compact, always-on devices\": AI-driven demand for batteries"
+   },
+   {
+    "id": "envx26-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"established a research and development center in India to focus on developing machine learning algorithms\""
+   },
+   {
+    "id": "envx26-1a-025",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.33,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "scaling challenges for \"the market for AI-powered devices\"; AI is the customer market, the risk is production, not AI"
+   },
+   {
+    "id": "envx26-1a-026",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.45,
+     "Risk": 0.37,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "battery performance \"could limit our ability to deliver to ... other AI-powered devices\"; AI devices are the market, not the threat"
+   },
+   {
+    "id": "envx26-1a-027",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.2,
+     "Generic": 0.05,
+     "NotAI": 0.7
+    },
+    "why": "manufacturing challenges \"as we develop products from the AI-1 platform\"; AI-1 is a battery brand name"
+   },
+   {
+    "id": "envx26-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"deep fakes\" and \"attacks facilitated or enhanced by artificial intelligence\": attackers using AI"
+   },
+   {
+    "id": "envx26-1a-029",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "sensitive information \"could be leaked ... in connection with the use ... of generative artificial intelligence\""
+   },
+   {
+    "id": "envx26-1a-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"instructed ... not to use unauthorized generative AI\": an AI use policy is governance, so Risk"
+   },
+   {
+    "id": "envx26-1a-031",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"indirect use of generative AI ... risking the inadvertent disclosure of personal data\""
+   },
+   {
+    "id": "envx26-1a-032",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"laws regulating generative AI ... could result in additional compliance costs\"; use presupposed"
+   },
+   {
+    "id": "envx26-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to use generative AI ... competitive disadvantages\": hypothetical harm"
+   },
+   {
+    "id": "envx26-1a-034",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to risks related to the use of AI by us and others\"; use presupposed, the claim is risk"
+   },
+   {
+    "id": "envx26-1a-035",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"working to incorporate AI and GenAI tools into ... research and development, battery design, manufacturing optimization\": underway"
+   },
+   {
+    "id": "envx26-1a-036",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based technologies ... may not produce the intended benefits\""
+   },
+   {
+    "id": "envx26-1a-037",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If AI-assisted outputs ... prove to be incorrect, our product performance ... could be adversely affected\""
+   },
+   {
+    "id": "envx26-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also increase the risk of intellectual property infringement, trade secret exposure\""
+   },
+   {
+    "id": "envx26-1a-039",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"competitors may more effectively leverage AI technologies, which could impair our competitive position\""
+   },
+   {
+    "id": "envx26-1a-040",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"evolving regulatory landscape governing AI may impose additional compliance obligations\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.22105750000000002,
+  "duration_s": 65.0,
+  "turns": 5,
+  "input_tokens": 69778,
+  "output_tokens": 10839,
+  "outputs": [
+   {
+    "id": "envx26-1-001",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "batteries \"for smartphones, smart eyewear, defense, industrial and emerging edge-AI applications\" are an input to customers' AI devices"
+   },
+   {
+    "id": "envx26-1-002",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"edge-AI applications increasingly require batteries that can deliver higher energy density\" shows AI-driven demand for a non-AI product"
+   },
+   {
+    "id": "envx26-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.92
+    },
+    "why": "\"AI-1TM battery platform\" is a product name for a battery, not AI"
+   },
+   {
+    "id": "envx26-1-004",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.1
+    },
+    "why": "\"other AI-powered applications that require higher energy density\" ties customers' AI devices to battery demand; AI-1 is a product name"
+   },
+   {
+    "id": "envx26-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.93
+    },
+    "why": "\"AI-1TM smartphone battery\" uses AI only as a product name"
+   },
+   {
+    "id": "envx26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.93
+    },
+    "why": "\"AI-1TM battery packs\" is a product name, not AI"
+   },
+   {
+    "id": "envx26-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-1-008",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.93
+    },
+    "why": "\"AI-1TM smartphone battery\" test result; AI is only a product name"
+   },
+   {
+    "id": "envx26-1-009",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "energy requirements grow as OEMs launch applications such as \"on-device AI\", driving demand for denser batteries"
+   },
+   {
+    "id": "envx26-1-010",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"increasing integration of AI and generative AI capabilities\" creates appetite for power-hungry features in the company's market"
+   },
+   {
+    "id": "envx26-1-011",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"on-device Gen AI applications require significantly more power\", which a denser battery can supply"
+   },
+   {
+    "id": "envx26-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"Increased energy density is needed... the use of Gen AI applications\" ties customers' AI use to battery demand"
+   },
+   {
+    "id": "envx26-1-013",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.1,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "batteries optimized for target applications \"including smartphones, smart eyewear, and other AI-enabled devices\"; AI is only the end market"
+   },
+   {
+    "id": "envx26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.93
+    },
+    "why": "\"AI-1™ product platform\" is a battery product name"
+   },
+   {
+    "id": "envx26-1-015",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.1
+    },
+    "why": "platform \"designed to support AI-enabled smartphones and smart eyewear, as well as other emerging edge-AI devices\""
+   },
+   {
+    "id": "envx26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.95
+    },
+    "why": "\"first AI-1 smartphone battery\" is a product name in a certification sentence"
+   },
+   {
+    "id": "envx26-7-017",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.55,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "batteries for devices \"such as smartphones, smart eyewear and next generation AI-enabled devices\"; AI is only the end market"
+   },
+   {
+    "id": "envx26-7-018",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "batteries for \"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-7-019",
+    "owner": "customers",
+    "timing": "planned",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.15,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"pursuing deployment of our technology across other edge-AI applications\" targets customers' AI devices with a battery, not an AI product"
+   },
+   {
+    "id": "envx26-7-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.93
+    },
+    "why": "\"AI-1™ product platform\" is a battery product name"
+   },
+   {
+    "id": "envx26-7-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.93
+    },
+    "why": "\"AI-1™ battery samples\" is a product name, not AI"
+   },
+   {
+    "id": "envx26-7-022",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.15
+    },
+    "why": "\"market adoption of AI-enabled smart eyewear grows\" drives battery sales to eyewear makers"
+   },
+   {
+    "id": "envx26-7-023",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "\"as AI workloads migrate onto compact, always-on devices\" fits the high-energy-density battery requirements"
+   },
+   {
+    "id": "envx26-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"established a research and development center in India to focus on developing machine learning algorithms\""
+   },
+   {
+    "id": "envx26-1a-025",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.3,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "scaling challenges for \"the market for AI-powered devices\"; the risk is production scale-up, not AI. Boundary case."
+   },
+   {
+    "id": "envx26-1a-026",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.3,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"other AI-powered devices\" is one item in a list of applications the battery might not serve; AI is incidental"
+   },
+   {
+    "id": "envx26-1a-027",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.93
+    },
+    "why": "\"AI-1 platform\" is a battery product name"
+   },
+   {
+    "id": "envx26-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated or enhanced by artificial intelligence\" listed among evolving cyber threats"
+   },
+   {
+    "id": "envx26-1a-029",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive information... could be leaked... in connection with the use by our employees... of generative artificial intelligence\""
+   },
+   {
+    "id": "envx26-1a-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "employees \"instructed... not to use unauthorized generative AI\" is an AI use policy, which counts as risk management"
+   },
+   {
+    "id": "envx26-1a-031",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"indirect use of generative AI... may still occur, risking the inadvertent disclosure of personal data\""
+   },
+   {
+    "id": "envx26-1a-032",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"additional laws regulating generative AI, our use of this technology could result in additional compliance costs\""
+   },
+   {
+    "id": "envx26-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to use generative AI, it could make our business less efficient\"; use is presupposed, risk is asserted"
+   },
+   {
+    "id": "envx26-1a-034",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We are exposed to risks related to the use of AI by us and others\""
+   },
+   {
+    "id": "envx26-1a-035",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"working to incorporate AI and GenAI tools into... research and development, battery design, manufacturing optimization\" is underway; Plan is the alternative"
+   },
+   {
+    "id": "envx26-1a-036",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based technologies are complex, rapidly evolving and may not produce the intended benefits\""
+   },
+   {
+    "id": "envx26-1a-037",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"If AI-assisted outputs are relied upon... and prove to be incorrect... could be adversely affected\"; hypothetical, so Risk"
+   },
+   {
+    "id": "envx26-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also increase the risk of intellectual property infringement, trade secret exposure\""
+   },
+   {
+    "id": "envx26-1a-039",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"suppliers, partners or competitors may more effectively leverage AI technologies, which could impair our competitive position\""
+   },
+   {
+    "id": "envx26-1a-040",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"evolving regulatory landscape governing AI may impose additional compliance obligations or restrict our ability to deploy AI tools\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.2064,
+  "duration_s": 58.7,
+  "turns": 5,
+  "input_tokens": 69756,
+  "output_tokens": 9384,
+  "outputs": [
+   {
+    "id": "envx26-1-001",
+    "owner": "customers",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.1
+    },
+    "why": "Describes batteries \"for ... emerging edge-AI applications\" as a market focus; no stated AI-driven demand or company AI activity."
+   },
+   {
+    "id": "envx26-1-002",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "\"edge-AI applications increasingly require batteries that can deliver higher energy density\" is customer AI driving demand for a non-AI product."
+   },
+   {
+    "id": "envx26-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.96
+    },
+    "why": "\"AI-1\" is a battery product name; nothing in the sentence concerns artificial intelligence."
+   },
+   {
+    "id": "envx26-1-004",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "\"other AI-powered applications that require higher energy density\" ties customers' AI devices to demand for the batteries."
+   },
+   {
+    "id": "envx26-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.96
+    },
+    "why": "\"AI-1 smartphone battery\" is a product name; the sentence has no AI content."
+   },
+   {
+    "id": "envx26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.95
+    },
+    "why": "\"AI-1 battery packs\" is a product name; smart eyewear is not tied to AI in this sentence."
+   },
+   {
+    "id": "envx26-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.08
+    },
+    "why": "\"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\" is AI-driven demand for batteries."
+   },
+   {
+    "id": "envx26-1-008",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.01,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.98
+    },
+    "why": "\"AI-1 smartphone battery\" is a product name; the sentence reports battery test results only."
+   },
+   {
+    "id": "envx26-1-009",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Energy requirements continue to become more demanding as OEMs seek to launch ... on-device AI\" links customer AI to battery demand."
+   },
+   {
+    "id": "envx26-1-010",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"power-hungry features such as ... increasing integration of AI and generative AI\" in devices drives battery needs."
+   },
+   {
+    "id": "envx26-1-011",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-enabled workloads and on-device Gen AI applications require significantly more power\" is AI creating demand for power."
+   },
+   {
+    "id": "envx26-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"Increased energy density is needed ... enabling ... the use of Gen AI applications\" ties customer AI use to battery demand."
+   },
+   {
+    "id": "envx26-1-013",
+    "owner": "customers",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.1
+    },
+    "why": "Lists \"other AI-enabled devices\" among target applications; a market focus, not a stated AI-driven demand or company AI activity."
+   },
+   {
+    "id": "envx26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.01,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.98
+    },
+    "why": "\"AI-1™ product platform\" is a battery product name; no AI content."
+   },
+   {
+    "id": "envx26-1-015",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.55,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.2
+    },
+    "why": "\"designed to support AI-enabled smartphones and smart eyewear, as well as other emerging edge-AI devices\" serves customers' AI devices with a non-AI product."
+   },
+   {
+    "id": "envx26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.01,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.98
+    },
+    "why": "\"AI-1 smartphone battery\" is a product name; the sentence is about a battery certification."
+   },
+   {
+    "id": "envx26-7-017",
+    "owner": "customers",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.1
+    },
+    "why": "\"next generation AI-enabled devices\" appears only in a list of device markets for batteries; no AI activity or demand is asserted."
+   },
+   {
+    "id": "envx26-7-018",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.08
+    },
+    "why": "\"AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally\" is customer AI driving battery demand."
+   },
+   {
+    "id": "envx26-7-019",
+    "owner": "customers",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.1,
+     "Demand": 0.35,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.05
+    },
+    "why": "\"pursuing deployment of our technology across other edge-AI applications\" is a market-pursuit statement about non-AI batteries."
+   },
+   {
+    "id": "envx26-7-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.01,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.98
+    },
+    "why": "\"AI-1™ product platform\" is a battery product name; no AI content."
+   },
+   {
+    "id": "envx26-7-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.01,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.98
+    },
+    "why": "\"AI-1™ battery samples\" is a product name; sentence concerns smartphone OEM qualification."
+   },
+   {
+    "id": "envx26-7-022",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.25
+    },
+    "why": "\"market adoption of AI-enabled smart eyewear grows\" drives launches using the company's batteries; AI-1 is only a product name."
+   },
+   {
+    "id": "envx26-7-023",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.1
+    },
+    "why": "\"as AI workloads migrate onto compact, always-on devices\" creates demand for high energy density batteries."
+   },
+   {
+    "id": "envx26-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"established a research and development center in India to focus on developing machine learning algorithms\" is completed AI build-out."
+   },
+   {
+    "id": "envx26-1a-025",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.55,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"we may face challenges relating to the scaling up of production for ... the market for AI-powered devices\" is a hypothetical challenge."
+   },
+   {
+    "id": "envx26-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.5,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"This could limit our ability to deliver to ... other AI-powered devices\" is a hypothetical harm in a risk factor."
+   },
+   {
+    "id": "envx26-1a-027",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.01,
+     "Risk": 0.01,
+     "Generic": 0.01,
+     "NotAI": 0.97
+    },
+    "why": "\"AI-1 platform\" is a battery product name; sentence concerns manufacturing yield."
+   },
+   {
+    "id": "envx26-1a-028",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated or enhanced by artificial intelligence\" is a cyber threat in a list of risks."
+   },
+   {
+    "id": "envx26-1a-029",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive information ... could be leaked ... in connection with the use by our employees ... of generative artificial intelligence\" asserts a risk."
+   },
+   {
+    "id": "envx26-1a-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"instructed ... not to use unauthorized generative AI\" is an AI use policy, which counts as risk management."
+   },
+   {
+    "id": "envx26-1a-031",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"indirect use of generative AI ... may still occur, risking the inadvertent disclosure of personal data\" is a risk."
+   },
+   {
+    "id": "envx26-1a-032",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"laws regulating generative AI ... could result in additional compliance costs, regulatory investigations\" is regulatory risk."
+   },
+   {
+    "id": "envx26-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to use generative AI, it could make our business less efficient\" is a hypothetical competitive harm."
+   },
+   {
+    "id": "envx26-1a-034",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We are exposed to risks related to the use of AI by us and others\" asserts risk."
+   },
+   {
+    "id": "envx26-1a-035",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.38,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"working to incorporate AI and GenAI tools into ... research and development, battery design, manufacturing optimization\" is underway, though not complete."
+   },
+   {
+    "id": "envx26-1a-036",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based technologies ... may not produce the intended benefits\" is uncertainty from AI."
+   },
+   {
+    "id": "envx26-1a-037",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If AI-assisted outputs ... prove to be incorrect, our product performance ... could be adversely affected\" is a hypothetical harm."
+   },
+   {
+    "id": "envx26-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also increase the risk of intellectual property infringement, trade secret exposure\" asserts risk."
+   },
+   {
+    "id": "envx26-1a-039",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"suppliers, partners or competitors may more effectively leverage AI technologies, which could impair our competitive position\" is a competitive threat."
+   },
+   {
+    "id": "envx26-1a-040",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"evolving regulatory landscape governing AI may impose additional compliance obligations\" is regulatory risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.2169797,
+  "duration_s": 65.0,
+  "turns": 5,
+  "input_tokens": 69773,
+  "output_tokens": 10434,
+  "outputs": [
+   {
+    "id": "envx26-1-001",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.55,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "batteries for \"emerging edge-AI applications\": customers' AI as a market for a non-AI product"
+   },
+   {
+    "id": "envx26-1-002",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.03
+    },
+    "why": "edge-AI applications \"increasingly require batteries that can deliver higher energy density\""
+   },
+   {
+    "id": "envx26-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.85
+    },
+    "why": "\"AI-1\" is only a battery product name; the sentence claims no AI activity"
+   },
+   {
+    "id": "envx26-1-004",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.1,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.1
+    },
+    "why": "\"other AI-powered applications that require higher energy density\" create demand for the battery"
+   },
+   {
+    "id": "envx26-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.92
+    },
+    "why": "\"AI-1\" is a product name for a battery, not AI"
+   },
+   {
+    "id": "envx26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.92
+    },
+    "why": "\"AI-1 battery packs\": AI-1 is only a product name"
+   },
+   {
+    "id": "envx26-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.1
+    },
+    "why": "devices \"that require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-1-008",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.93
+    },
+    "why": "test result for the \"AI-1 smartphone battery\"; the name is not AI"
+   },
+   {
+    "id": "envx26-1-009",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.65,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "OEMs launching \"on-device AI\" make energy requirements \"more demanding\", driving demand for denser batteries"
+   },
+   {
+    "id": "envx26-1-010",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"increasing integration of AI and generative AI\" is a power-hungry feature in the market"
+   },
+   {
+    "id": "envx26-1-011",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"on-device Gen AI applications require significantly more power\""
+   },
+   {
+    "id": "envx26-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.52,
+     "Risk": 0.0,
+     "Generic": 0.48,
+     "NotAI": 0.0
+    },
+    "why": "\"Increased energy density is needed\" to enable \"the use of Gen AI applications\""
+   },
+   {
+    "id": "envx26-1-013",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.55,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "target applications include \"other AI-enabled devices\" as customers for the batteries"
+   },
+   {
+    "id": "envx26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.92
+    },
+    "why": "\"AI-1 product platform\" is a battery product name"
+   },
+   {
+    "id": "envx26-1-015",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.65,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.1
+    },
+    "why": "platform \"designed to support AI-enabled smartphones and smart eyewear, as well as other emerging edge-AI devices\""
+   },
+   {
+    "id": "envx26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.95
+    },
+    "why": "\"AI-1 smartphone battery\" certification; AI-1 is a product name"
+   },
+   {
+    "id": "envx26-7-017",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "batteries for \"next generation AI-enabled devices\" in space-constrained designs"
+   },
+   {
+    "id": "envx26-7-018",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.1
+    },
+    "why": "AI-enabled devices \"require significantly higher total energy storage and power to perform AI functions locally\""
+   },
+   {
+    "id": "envx26-7-019",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.25,
+     "Demand": 0.55,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"pursuing deployment of our technology across other edge-AI applications\"; the battery is an input to customers' AI"
+   },
+   {
+    "id": "envx26-7-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.92
+    },
+    "why": "\"AI-1 product platform\" is a battery product name"
+   },
+   {
+    "id": "envx26-7-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.95
+    },
+    "why": "\"AI-1 battery samples\"; AI-1 is only a product name"
+   },
+   {
+    "id": "envx26-7-022",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.2
+    },
+    "why": "launches expected \"as market adoption of AI-enabled smart eyewear grows\""
+   },
+   {
+    "id": "envx26-7-023",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.1,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"as AI workloads migrate onto compact, always-on devices\" align with the battery's energy density"
+   },
+   {
+    "id": "envx26-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"established a research and development center in India to focus on developing machine learning algorithms\""
+   },
+   {
+    "id": "envx26-1a-025",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.3,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "scaling-up challenge for \"the market for AI-powered devices\"; the risk is production, not harm from AI"
+   },
+   {
+    "id": "envx26-1a-026",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.35,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "could limit delivery to \"other AI-powered devices\"; AI is only a listed end market"
+   },
+   {
+    "id": "envx26-1a-027",
+    "owner": "none",
+    "timing": "none",
+    "kind": "not_ai",
+    "label": "NotAI",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.03,
+     "NotAI": 0.92
+    },
+    "why": "\"AI-1 platform\" is a battery product name"
+   },
+   {
+    "id": "envx26-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated or enhanced by artificial intelligence\" listed among threats"
+   },
+   {
+    "id": "envx26-1a-029",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "sensitive information \"could be leaked\" through employees' use of generative AI"
+   },
+   {
+    "id": "envx26-1a-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "employees \"instructed by [FIRM] IT not to use unauthorized generative AI\": an AI use policy, i.e. governance"
+   },
+   {
+    "id": "envx26-1a-031",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "indirect use of generative AI \"risking the inadvertent disclosure of personal data\""
+   },
+   {
+    "id": "envx26-1a-032",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "laws regulating generative AI \"could result in additional compliance costs, regulatory investigations\""
+   },
+   {
+    "id": "envx26-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to use generative AI, it could make our business less efficient\""
+   },
+   {
+    "id": "envx26-1a-034",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We are exposed to risks related to the use of AI by us and others\""
+   },
+   {
+    "id": "envx26-1a-035",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.28,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"working to incorporate AI and GenAI tools\" into R&D, battery design and manufacturing optimization; underway, not merely intended"
+   },
+   {
+    "id": "envx26-1a-036",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "AI technologies \"may not produce the intended benefits\""
+   },
+   {
+    "id": "envx26-1a-037",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"If AI-assisted outputs ... prove to be incorrect\" product performance, safety or compliance could be adversely affected"
+   },
+   {
+    "id": "envx26-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "use of AI \"may also increase the risk of intellectual property infringement, trade secret exposure\""
+   },
+   {
+    "id": "envx26-1a-039",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "competitors \"may more effectively leverage AI technologies, which could impair our competitive position\""
+   },
+   {
+    "id": "envx26-1a-040",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI regulation \"may impose additional compliance obligations or restrict our ability to deploy AI tools\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

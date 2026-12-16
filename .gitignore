@@ -1,0 +1,14 @@
+# Raw headless Claude Code transcripts and per-run skill copies: they hold local paths and account details.
+# analyze.py saves what the reports need in runs.json, labels.csv, judge.json and results.json.
+evals/*/runs/
+evals/*/judge/.claude/
+evals/*/judge/stream.jsonl
+evals/*/judge/stderr.txt
+evals/*/judge/done.txt
+evals/*/report_stdout.txt
+
+# downloaded filings and scratch output
+filings/
+__pycache__/
+*.pyc
+~$*

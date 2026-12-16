@@ -1,0 +1,943 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.8547726,
+  "duration_s": 235.1,
+  "input_tokens": 85276,
+  "output_tokens": 28349,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 120,
+   "outputs_expected": 120,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 34,
+   "majority_matches_judge": 39,
+   "mean_run_accuracy_vs_judge": 0.925,
+   "cost_usd_mean": 0.215,
+   "duration_s_mean": 62.9,
+   "output_tokens_mean": 10219,
+   "label_counts_majority": {
+    "Demand": 16,
+    "NotAI": 9,
+    "Current": 2,
+    "Generic": 1,
+    "Risk": 12
+   }
+  },
+  "opus55-medium": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 120,
+   "outputs_expected": 120,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 38,
+   "majority_matches_judge": 40,
+   "mean_run_accuracy_vs_judge": 0.983,
+   "cost_usd_mean": 0.399,
+   "duration_s_mean": 66.8,
+   "output_tokens_mean": 8614,
+   "label_counts_majority": {
+    "Demand": 17,
+    "NotAI": 9,
+    "Current": 2,
+    "Risk": 12
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "envx26-1-001",
+   "target": "[FIRM] (the \"Company,\" \"we,\" \"us,\" \"our\" and \"[FIRM]\") is a global high-performance battery company focused on designing, developing, manufacturing, and commercializing advanced Lithium-ion, or Li-ion, batteries, including proprietary silicon-anode architectures, for smartphones, smart eyewear, defense, industrial and emerging edge-AI applications.",
+   "subheading": "Company Overview",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "opus55-medium",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand': the battery is an input to customers' edge-AI devices. Both candidates agree on Demand. The sentence names the product (silicon-anode Li-ion batteries) and the customer group (edge-AI applications), so under Step 4 it is concrete. B went wrong at Step 4.",
+   "rule_gap": "Hard cases row: A supplier lists AI devices among the markets for its non-AI product but states no demand or sales | Demand, concrete if it names its product or customers | the product is an input to customers' AI."
+  },
+  {
+   "id": "envx26-1-002",
+   "target": "Smartphones, smart eyewear, and defense and industrial systems, as well as emerging edge-AI applications, increasingly require batteries that can deliver higher energy density to support compact, always-on devices and advanced functionality - all without compromising safety, reliability, or manufacturability.",
+   "subheading": "Company Overview",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This follows example 15 and the Step 3 rule 'AI products versus AI-driven demand': customers' edge-AI devices need denser batteries, which are a non-AI product. The sentence names the product and the requirement, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-003",
+   "target": "Our current AI-1TM battery platform is architected as a unified silicon-anode platform designed to address the most demanding requirements across high-performance consumer electronics and defense applications.",
+   "subheading": "Company Overview",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 false-match table, copilot row ('a non-AI product name'): AI-1 names a battery and the sentence asserts nothing about AI. Both candidates follow it. But the Troubleshooting rule says a product name with AI and no claim is Generic, so the two rules conflict.",
+   "rule_gap": "Hard cases row: A non-AI product whose brand name contains AI (e.g., a battery line called AI-1), with no other AI claim | NotAI | branding, like the Step 1 copilot row; the Troubleshooting Generic rule covers fragments only."
+  },
+  {
+   "id": "envx26-1-004",
+   "target": "We believe that demonstrated performance in smartphones will thereafter serve as a benchmark for the broader applicability of our AI-1TM battery architecture across other emerging, fast-growing markets, including smart eyewear and other AI-powered applications that require higher energy density in increasingly space-constrained designs.",
+   "subheading": "Company Overview",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand'. For timing, the main claim, 'We believe ... will thereafter serve as a benchmark', is a forecast with no commitment, so Q2 gives hypothetical. B went wrong at Step 2 by timing the relative clause 'require' instead of the main claim. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-005",
+   "target": "Most recently, we partnered with a top-tier mobile original equipment manufacturer (\"OEM\") on the development of our AI-1TM smartphone battery, which demonstrated high volumetric energy density and fast-charge performance verified by an independent testing laboratory.",
+   "subheading": "Company Overview",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-006",
+   "target": "In the smart eyewear market, we also delivered over 1,000 AI-1TM battery packs to our lead customer under a supply agreement and samples to nine additional OEMs and original design manufacturers (\"ODM\") as customer programs progressed toward production readiness.",
+   "subheading": "Company Overview",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. The sentence says nothing about AI devices. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-007",
+   "target": "Throughout [YEAR], we focused on the development and launch of the AI-1TM platform, our Artificial Intelligence ClassTM batteries for the next generation of mobile smartphones, smart eyewear and other AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand': 'Artificial Intelligence Class' batteries do not perform AI, so this is not Current. They are an input to customers' AI devices, like the memory/power supplier hard case. The sentence names the product and the requirement, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-008",
+   "target": "An independent testing laboratory confirmed in December [YEAR] that the AI-1TM smartphone battery delivered a volumetric energy density of 935Wh/L, exceeding the performance of a leading silicon-doped commercially available smartphone battery tested by 12%.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Critical rule 1 applies too: the AI-device claim in prev cannot be added to this sentence. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-009",
+   "target": "Energy requirements continue to become more demanding as OEMs seek to launch heavy workload applications such as 4K and 8K video upload/download, multi-player gaming, enhanced camera capabilities and on-device AI.",
+   "subheading": "Key Markets that Can Benefit From Our Advanced Li-ion Battery",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "opus55-medium",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand'. Under Step 4, the sentence names a customer group (OEMs) and a specific application (on-device AI) that raises energy requirements, so it is concrete. B went wrong at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-010",
+   "target": "There is also a constant appetite in this market for power-hungry features such as sensors, high-speed connectivity, and the increasing integration of AI and generative AI (\"Gen AI\") capabilities.",
+   "subheading": "Key Markets that Can Benefit From Our Advanced Li-ion Battery",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand': AI features in the company's market raise power needs. Under Step 4 it is not concrete, because it is a broad market statement that names no product, customer or result. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-011",
+   "target": "AI-enabled workloads and on-device Gen AI applications require significantly more power to deliver enhanced functionality and user experience.",
+   "subheading": "Key Markets that Can Benefit From Our Advanced Li-ion Battery",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand'. Generic is plausible because the target alone states a trend, and under critical rule 1 the battery link in next cannot be added. Under Step 4 it is not concrete: no product or customer is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-012",
+   "target": "Increased energy density is needed for this task, along with enabling more power-hungry features and the use of Gen AI applications.",
+   "subheading": "Key Markets that Can Benefit From Our Advanced Li-ion Battery",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand': customers' Gen AI use needs the energy density the company sells. Under Step 4 it is not concrete, because no product, customer or result is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-013",
+   "target": "We believe this transition provides the most efficient path to scale while optimizing battery performance for our target applications, including smartphones, smart eyewear, and other AI-enabled devices.",
+   "subheading": "Our Products",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "Both candidates are right on Demand under Step 3, 'AI products versus AI-driven demand'. Under Step 4, though, the sentence names the product (batteries) and the customer groups (smartphones, smart eyewear, AI-enabled devices), so it is concrete, matching both candidates on envx26-7-017. Both candidates went wrong at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-014",
+   "target": "Over the last several years, we have advanced our silicon battery electrochemistry across multiple technology nodes and in [YEAR], we finalized and launched the AI-1™ product platform.",
+   "subheading": "us to introduce higher-performing battery nodes over time, delivering meaningful performance gains for our customers ahead of market trends.",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Under critical rule 1, the AI-device claim in next stays out of this label. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-015",
+   "target": "The AI-1™ platform is designed to support AI-enabled smartphones and smart eyewear, as well as other emerging edge-AI devices, and is adaptable across multiple product variants and end markets.",
+   "subheading": "us to introduce higher-performing battery nodes over time, delivering meaningful performance gains for our customers ahead of market trends.",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand': the battery platform powers customers' AI devices, so this is Demand, not Current. The sentence names the product and the device types, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1-016",
+   "target": "In addition, we completed internal UN38.3 certification for our first AI-1 smartphone battery.",
+   "subheading": "Manufacturing and Supply Chain",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-017",
+   "target": "We design, develop and manufacture advanced lithium-ion batteries, including our proprietary silicon-anode architecture that enables higher energy density and performance relative to conventional battery cells, particularly in space-constrained devices such as smartphones, smart eyewear and next generation AI-enabled devices.",
+   "subheading": "Business Overview",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand': batteries are a non-AI input to customers' AI devices. The sentence names the product and the customer groups, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-018",
+   "target": "Most recently, we launched the AI-1TM product platform, our Artificial Intelligence ClassTM batteries for the next generation of mobile smartphones, smart eyewear and other AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally.",
+   "subheading": "Business Overview",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This is the same as envx26-1-007. Under Step 3, 'AI products versus AI-driven demand', 'Artificial Intelligence Class' batteries do not perform AI, so this is Demand, not Current. The sentence names the product and the requirement, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-019",
+   "target": "In addition to the smartphone, smart eyewear and defense and industrial markets, we are pursuing deployment of our technology across other edge-AI applications, as well as computing and EVs, among others.",
+   "subheading": "Business Overview",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Generic",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Demand allows any timing, and 'pursuing' is not yet underway, so Q2 gives planned. The company's battery technology is not AI, so Plan does not apply. Under Step 4 it is not concrete: 'our technology' and 'other edge-AI applications' are broad. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-020",
+   "target": "•We made meaningful progress in product development and launched the AI-1™ product platform, a core battery architecture adaptable across multiple customers and end markets.",
+   "subheading": "•Revenue increased throughout the year to $31.8 million, representing 38% year-over-year growth, with defense shipments remaining our largest contributor and batteries for naval munitions being our top product in the fourth quarter of [YEAR].",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-021",
+   "target": "We delivered AI-1™ battery samples to leading smartphone OEM customers to support formal product qualification and expanded sampling to additional OEMs.",
+   "subheading": "•Revenue increased throughout the year to $31.8 million, representing 38% year-over-year growth, with defense shipments remaining our largest contributor and batteries for naval munitions being our top product in the fourth quarter of [YEAR].",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. Both candidates follow it.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-022",
+   "target": "•We also increased customer engagement in smart eyewear, delivering over 1,000 AI-1™ battery packs to our lead customer and samples to nine additional OEMs and ODMs, some of which are expected to launch products in [YEAR] as market adoption of AI-enabled smart eyewear grows.",
+   "subheading": "•Revenue increased throughout the year to $31.8 million, representing 38% year-over-year growth, with defense shipments remaining our largest contributor and batteries for naval munitions being our top product in the fourth quarter of [YEAR].",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This follows example 15 and the Step 3 rule 'AI products versus AI-driven demand': growing adoption of AI eyewear drives sales of a non-AI battery. The sentence names an amount, a customer and the product, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-023",
+   "target": "We believe this market represents compelling near-term expansion opportunities for the AI-1™ platform, where our high energy density architecture is well aligned with product requirements as AI workloads migrate onto compact, always-on devices.",
+   "subheading": "•Revenue increased throughout the year to $31.8 million, representing 38% year-over-year growth, with defense shipments remaining our largest contributor and batteries for naval munitions being our top product in the fourth quarter of [YEAR].",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The class comes from Step 3, 'AI products versus AI-driven demand': AI moving onto devices creates demand for dense batteries. The sentence names the product (AI-1 platform) and the market (smart eyewear, from prev), so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-7-024",
+   "target": "We established a research and development center in India to focus on developing machine learning algorithms, battery modeling, material screening and electrolyte optimization.",
+   "subheading": "Research and Development Expenses",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This is decided by the hard case 'AI engineers, AI teams ...' (Current): the company built an R&D center that develops ML algorithms. It names a team and a place, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-025",
+   "target": "In addition, even if we are able to achieve volume production for the existing uses of our batteries, we may face challenges relating to the scaling up of production for new uses of our batteries, including in the EV market and the market for AI-powered devices.",
+   "subheading": "We use numerous vendors for subcomponents of the battery; changes in materials or vendor selection, or the failure of our solutions to improve yield, could negatively impact our ability to meet our throughput and yield metric goals.",
+   "sonnet55-high": "Demand",
+   "sonnet55-high_runs": [
+    "Demand",
+    "Risk",
+    "Generic"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Risk",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "In Q3, 'threat' means harm from AI, but this harm is production scale-up, so it is not Risk. Step 3, 'AI products versus AI-driven demand', gives Demand. Under Step 4, the sentence names the product (batteries) and the customer group (the AI-powered device market), so it is concrete. A went wrong at Step 4.",
+   "rule_gap": "Hard cases row: A risk to supplying a non-AI product into an AI-device market (scale-up, reliability) | Demand | the harm does not come from AI, so kind is not threat."
+  },
+  {
+   "id": "envx26-1a-026",
+   "target": "This could limit our ability to deliver to certain applications, including, but not limited to smartphones, IoT, smart eyewear, action cameras, portable gaming and smartwatches, and other AI-powered devices.",
+   "subheading": "If our batteries fail to perform as expected, our ability to develop, market and sell our batteries could be harmed.",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Risk",
+    "Generic"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Risk",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Demand",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "This has the same structure as envx26-1a-025 (see its rule_gap): the risk comes from battery performance, not AI. B went wrong at Step 3: the battery is an input to customers' AI devices ('AI products versus AI-driven demand'), not commentary. A went wrong at Step 4: delivering to named applications and customer groups is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-027",
+   "target": "We may encounter yield, material cost, performance and manufacturing process challenges as we develop products from the AI-1 platform and ramp to volume commercial production.",
+   "subheading": "If we are unable to develop our business and effectively commercialize our products as anticipated, we may not be able to generate revenue or achieve profitability.",
+   "sonnet55-high": "NotAI",
+   "sonnet55-high_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "opus55-medium": "NotAI",
+   "opus55-medium_runs": [
+    "NotAI",
+    "NotAI",
+    "NotAI"
+   ],
+   "judge": "NotAI",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 1 copilot row (a non-AI product name), as in envx26-1-003. The yield and cost risks are not from AI, so it is not Risk. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-028",
+   "target": "We and the third parties upon which we rely are subject to a variety of evolving threats, including but not limited to social-engineering attacks (including through deep fakes, which may be increasingly more difficult to identify as fake, and phishing attacks), malicious code (such as viruses and worms), malware (including as a result of advanced persistent threat intrusions), denial-of-service attacks, credential stuffing attacks, credential harvesting, personnel misconduct or error, ransomware attacks, supply-chain attacks, software bugs, server malfunctions, software or hardware failures, attacks facilitated or enhanced by artificial intelligence, loss of data or other information technology assets, adware, telecommunications failures, earthquakes, fires, floods, and other similar threats.",
+   "subheading": "Global conflicts could adversely impact our business, costs, supply chain, sales, financial condition or results of operations.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "opus55-medium",
+   "judge_note": "This is decided by the hard case 'Attackers using AI in cyberattacks' (Risk) and example 20 (concrete). The sentence says 'are subject to', which is present, and names deep-fake social engineering as a specific application. A went wrong at Step 2 (Q2: hypothetical) and at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-029",
+   "target": "Additionally, sensitive information of the Company or our customers could be leaked, disclosed, or revealed as a result of or in connection with the use by our employees, personnel, or vendors of generative artificial intelligence (\"AI\") technologies.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This follows example 18 and the Step 3 rule 'Asserted, not presupposed': employee use of GenAI is assumed, and the claim is the leak risk. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-030",
+   "target": "Our employees are instructed by [FIRM] IT not to use unauthorized generative AI and machine learning (\"ML\") technologies to perform their work.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "This is decided by the hard case 'Responsible-AI policies and AI governance' (Risk), since no deployment is stated, and by example 22, where a governance statement is not concrete. A went wrong at Step 4 by treating the use policy as a concrete application.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-031",
+   "target": "However, employees' indirect use of generative AI in unapproved third-party software and services may still occur, risking the inadvertent disclosure of personal data and sensitive company information to third parties.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This follows example 18: possible unapproved employee use of GenAI and the resulting data-leak risk. The claim is the risk, not a deployment. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-032",
+   "target": "As Governments have passed and are likely to pass additional laws regulating generative AI, our use of this technology could result in additional compliance costs, regulatory investigations and actions, and lawsuits.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "This is decided by the hard case 'AI laws and regulation' (Risk). Q1 asks whose AI, and here it is 'our use of this technology', so owner is firm. A went wrong at Step 2: being presupposed affects the class, not the owner. The label is unaffected. Q1 lists regulators as others, which leaves the owner ambiguous.",
+   "rule_gap": "Hard cases row: AI regulation that could raise the cost of the company's own AI use | Risk, owner firm | Q1 asks whose AI is regulated, not who regulates."
+  },
+  {
+   "id": "envx26-1a-033",
+   "target": "If we are unable to use generative AI, it could make our business less efficient and result in competitive disadvantages.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the Step 3 rule 'Asserted, not presupposed' and example 18: the sentence asserts only a hypothetical harm to the company's AI use. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-034",
+   "target": "We are exposed to risks related to the use of AI by us and others in our industry.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This follows example 18 and the Step 3 rule 'Asserted, not presupposed': use is assumed and risk is the claim. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-035",
+   "target": "We are working to incorporate AI and GenAI tools into various aspects of our business operations, including research and development, battery design, manufacturing optimization and other testing applications.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium": "Current",
+   "opus55-medium_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Q2 counts work 'being built' as now, so the rollout is underway and this is Current. Naming R&D, battery design and manufacturing makes it concrete. Step 5 calls 'we are rolling out' a real Current/Plan boundary without deciding it, so the probabilities are split. Both candidates follow the rules.",
+   "rule_gap": "Hard cases row: 'We are working to incorporate' or 'rolling out' AI tools in named functions | Current | the deployment is underway; Plan only if the sentence says nothing is in use yet."
+  },
+  {
+   "id": "envx26-1a-036",
+   "target": "AI-based technologies are complex, rapidly evolving and may not produce the intended benefits.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "Under critical rule 1, prev resolves 'the intended benefits' to the company's own AI tools ('We are working to incorporate AI'), so Q1 is firm. The risk is to that use, as in example 18. B went wrong at Step 2 (Q1: others). The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-037",
+   "target": "If AI-assisted outputs are relied upon in product development, performance modeling, safety analysis or manufacturing processes and prove to be incorrect, our product performance, reliability, safety profile or regulatory compliance could be adversely affected, potentially resulting in delays, increased costs, product liability exposure or reputational harm.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This follows example 18, not example 9: 'If ... relied upon' presupposes use and asserts only the risk ('Asserted, not presupposed'). It names specific processes, so it is concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-038",
+   "target": "The use of AI may also increase the risk of intellectual property infringement, trade secret exposure or unauthorized disclosure of confidential information, including proprietary battery designs and manufacturing processes.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This follows example 18: a generic risk from AI use, with no application named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-039",
+   "target": "In addition, our suppliers, partners or competitors may more effectively leverage AI technologies, which could impair our competitive position.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by example 19 and the hard case 'Competitors using AI, described as a threat' (Risk). Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "envx26-1a-040",
+   "target": "The evolving regulatory landscape governing AI may impose additional compliance obligations or restrict our ability to deploy AI tools.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium": "Risk",
+   "opus55-medium_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is decided by the hard case 'AI laws and regulation, even described neutrally' (Risk). The subject is regulation of AI in general, so owner is others; contrast envx26-1a-032, where the subject is 'our use'. No specific law is named, so it is not concrete. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

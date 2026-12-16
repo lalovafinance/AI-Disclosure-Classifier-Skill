@@ -1,0 +1,258 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.3300894,
+ "duration_s": 66.3,
+ "turns": 5,
+ "input_tokens": 59960,
+ "output_tokens": 7438,
+ "outputs": [
+  {
+   "id": "extr18-1-001",
+   "owner": "others",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.05,
+    "Risk": 0.03,
+    "Generic": 0.92,
+    "NotAI": 0.0
+   },
+   "why": "\"Accelerators such as ... artificial intelligence ... add complexity\" is an industry trend; no company activity or stated demand",
+   "verdict": "both",
+   "explanation": "Hard case \"AI is transforming our industry\" (Generic) and example 24: an industry trend with no action by the company. The sentence states no demand for the company's products, so it is not Demand (example 15). Both candidates answer Q1 to Q3 correctly.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-002",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 1.0,
+    "NotAI": 0.0
+   },
+   "why": "Definition: \"AI is a set of technologies that enable computers to simulate\" human cognition",
+   "verdict": "both",
+   "explanation": "Step 2 Q2 and Q3 treat definitions as timing none and kind general, so Step 3 gives Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-003",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 1.0,
+    "NotAI": 0.0
+   },
+   "why": "\"the objective of most work in AI is to augment the capabilities of humans\" is general commentary",
+   "verdict": "both",
+   "explanation": "Step 2 Q3 treats general commentary as kind general, so Step 3 gives Generic. Like example 24, nobody in particular is doing anything. Both candidates agree and follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-004",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 1.0,
+    "NotAI": 0.0
+   },
+   "why": "\"AI-based solutions can deal with often large ... volumes\" of data describes the technology in general",
+   "verdict": "both",
+   "explanation": "The sentence describes what AI can do in general and names no owner or activity. Step 2 Q2 (general statements) gives timing none, and Q3 gives kind general, so the label is Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-005",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.95,
+    "NotAI": 0.0
+   },
+   "why": "\"AI can be applied to\" Wi-Fi radio settings states a general capability, not a company product or use",
+   "verdict": "A",
+   "explanation": "Both labels are Generic. B went wrong at Step 2 Q2: \"can be applied\" describes what the technology can do, which is a general statement (timing none). It is not a possible activity of any actor, so it is not hypothetical. The rules do not separate \"can\" from \"may\" or \"could\", hence the proposed rule.",
+   "rule_gap": "Hard cases row: \"What AI can do or achieve, with no actor ('AI can be applied to', 'when AI is used, administrators can')\" | Generic | timing none: a general statement about the technology, not a hypothetical about anyone's activity."
+  },
+  {
+   "id": "extr18-1-006",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 1.0,
+    "NotAI": 0.0
+   },
+   "why": "Definition: \"Machine Learning (\"ML\") is a set of technologies ... that enables computers to simulate human learning\"",
+   "verdict": "both",
+   "explanation": "Step 2 Q2 and Q3 treat definitions as timing none and kind general, so Step 3 gives Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-007",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 1.0,
+    "NotAI": 0.0
+   },
+   "why": "Definition continued: \"ML enables AI-based processes to 'learn' from past behaviors\"",
+   "verdict": "both",
+   "explanation": "This continues the definition in the previous sentence. Under Step 2, definitions are timing none and kind general, so Step 3 gives Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-008",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.0,
+    "Generic": 0.97,
+    "NotAI": 0.0
+   },
+   "why": "\"have the potential to vastly improve the network experience\" is an opinion about the technology",
+   "verdict": "B",
+   "explanation": "Step 2 Q2 explicitly puts opinions under timing none. A went wrong at Q2: its own reason calls the sentence an opinion, yet it chose hypothetical. \"Potential\" here is a judgment about AI, not a possible activity of any actor. Both labels are Generic.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-009",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.1,
+    "Risk": 0.0,
+    "Generic": 0.9,
+    "NotAI": 0.0
+   },
+   "why": "\"When AI and ML are used ... administrators can make significant advances\" is conditional general commentary; no customer or company activity",
+   "verdict": "A",
+   "explanation": "B went wrong at Step 2 Q1. \"Administrators\" are administrators across the industry; the sentence never says they are the company's customers, and B's own reason admits that. The \"when\" condition reads like \"if\" (Q2 hypothetical). Under the proposed rule, timing would become none; the label stays Generic either way.",
+   "rule_gap": "Hard cases row: \"What AI can do or achieve, with no actor ('AI can be applied to', 'when AI is used, administrators can')\" | Generic | timing none: a general statement about the technology, not a hypothetical about anyone's activity."
+  },
+  {
+   "id": "extr18-1-010",
+   "owner": "others",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.2,
+    "Risk": 0.0,
+    "Generic": 0.8,
+    "NotAI": 0.0
+   },
+   "why": "\"have increased the relevance and importance of the network\" is a trend; no stated demand for the company's products",
+   "verdict": "A",
+   "explanation": "Hard case \"AI is transforming our industry\" applies, and \"What not to do\" bars inferring unstated activity. B went wrong at Step 2 Q1 and Q3. It inferred (\"implies\") that customers demand the company's products, but the sentence says only that networks matter more. It does not state increased demand for what the company sells, as example 15 does.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-011",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.12,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.08,
+    "Generic": 0.8,
+    "NotAI": 0.0
+   },
+   "why": "Fragment: \"expertise in machine learning and artificial intelligence;\" is a list item with no stated owner or activity",
+   "verdict": "both",
+   "explanation": "The troubleshooting rule for fragments says to label only what the item states. It names no owner and no activity, and the \"Intellectual Property\" subheading cannot supply one (\"What not to do\": the sentence decides, not the subheading). Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-7-012",
+   "owner": "others",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.05,
+    "Risk": 0.03,
+    "Generic": 0.92,
+    "NotAI": 0.0
+   },
+   "why": "\"Accelerators such as ... artificial intelligence ... add complexity\" is an industry trend; no company activity or stated demand",
+   "verdict": "both",
+   "explanation": "This sentence is nearly identical to extr18-1-001. Hard case \"AI is transforming our industry\" and example 24 apply: an industry trend with no company action and no stated demand. Both candidates answer Q1 to Q3 correctly.",
+   "rule_gap": null
+  }
+ ]
+}

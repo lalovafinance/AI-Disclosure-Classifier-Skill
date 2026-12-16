@@ -1,0 +1,320 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.3300894,
+  "duration_s": 66.3,
+  "input_tokens": 59960,
+  "output_tokens": 7438,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 12,
+   "majority_matches_judge": 12,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.109,
+   "duration_s_mean": 20.0,
+   "output_tokens_mean": 2618,
+   "label_counts_majority": {
+    "Generic": 12
+   }
+  },
+  "opus55-medium": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 11,
+   "majority_matches_judge": 11,
+   "mean_run_accuracy_vs_judge": 0.944,
+   "cost_usd_mean": 0.22,
+   "duration_s_mean": 26.0,
+   "output_tokens_mean": 2764,
+   "label_counts_majority": {
+    "Generic": 11,
+    "Demand": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "extr18-1-001",
+   "target": "Accelerators such as Internet of Things (\"IoT\"), artificial intelligence (\"AI\"), bring your own device (\"BYOD\"), machine learning (\"ML\"), cognitive computing, and robotics add complexity to challenge the capabilities of traditional networks.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case \"AI is transforming our industry\" (Generic) and example 24: an industry trend with no action by the company. The sentence states no demand for the company's products, so it is not Demand (example 15). Both candidates answer Q1 to Q3 correctly.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-002",
+   "target": "Artificial Intelligence: Artificial Intelligence (\"AI\") is a set of technologies that enable computers to simulate the cognitive knowledge-processing capabilities of humans.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 2 Q2 and Q3 treat definitions as timing none and kind general, so Step 3 gives Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-003",
+   "target": "Because it is artificial, the objective of most work in AI is to augment the capabilities of humans, not to replace them.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 2 Q3 treats general commentary as kind general, so Step 3 gives Generic. Like example 24, nobody in particular is doing anything. Both candidates agree and follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-004",
+   "target": "Just as computers in general are applied to the tedious and repetitive tasks that humans find tedious, AI-based solutions can deal with often large (\"Big Data\") volumes of digitally-encoded information dispassionately, unemotionally, rapidly, and, depending upon the parameters of a specific application and implementation, accurately.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The sentence describes what AI can do in general and names no owner or activity. Step 2 Q2 (general statements) gives timing none, and Q3 gives kind general, so the label is Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-005",
+   "target": "In network administration, AI can be applied to dealing with the \"more-variables-than-equations nature\" of radio frequency settings in even very- large-scale Wi-Fi installations.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Both labels are Generic. B went wrong at Step 2 Q2: \"can be applied\" describes what the technology can do, which is a general statement (timing none). It is not a possible activity of any actor, so it is not hypothetical. The rules do not separate \"can\" from \"may\" or \"could\", hence the proposed rule.",
+   "rule_gap": "Hard cases row: \"What AI can do or achieve, with no actor ('AI can be applied to', 'when AI is used, administrators can')\" | Generic | timing none: a general statement about the technology, not a hypothetical about anyone's activity."
+  },
+  {
+   "id": "extr18-1-006",
+   "target": "Machine Learning: Machine Learning (\"ML\") is a set of technologies, and itself a branch of AI, that enables computers to simulate human learning, with learning defined here as the ability to change behavior and/or essential capabilities (again, simulated as a digital process on a computer) in response to new information suitably encoded for consumption by the algorithms implementing ML.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 2 Q2 and Q3 treat definitions as timing none and kind general, so Step 3 gives Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-007",
+   "target": "In other words, ML enables AI-based processes to \"learn\" from past behaviors and consequently to improve future results, in much the same way as experiential education benefits humans.",
+   "subheading": "",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This continues the definition in the previous sentence. Under Step 2, definitions are timing none and kind general, so Step 3 gives Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-008",
+   "target": "AI and ML technologies have the potential to vastly improve the network experience.",
+   "subheading": "Industry Background",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Step 2 Q2 explicitly puts opinions under timing none. A went wrong at Q2: its own reason calls the sentence an opinion, yet it chose hypothetical. \"Potential\" here is a judgment about AI, not a possible activity of any actor. Both labels are Generic.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-009",
+   "target": "When AI and ML are used in conjunction with an NA technology, administrators can make significant advances in productivity, availability, accessibility, manageability, security and speed of their network infrastructure.",
+   "subheading": "Industry Background",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium",
+   "judge_note": "B went wrong at Step 2 Q1. \"Administrators\" are administrators across the industry; the sentence never says they are the company's customers, and B's own reason admits that. The \"when\" condition reads like \"if\" (Q2 hypothetical). Under the proposed rule, timing would become none; the label stays Generic either way.",
+   "rule_gap": "Hard cases row: \"What AI can do or achieve, with no actor ('AI can be applied to', 'when AI is used, administrators can')\" | Generic | timing none: a general statement about the technology, not a hypothetical about anyone's activity."
+  },
+  {
+   "id": "extr18-1-010",
+   "target": "AI, ML and NA have increased the relevance and importance of the network in the enterprise.",
+   "subheading": "Industry Background",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Demand",
+   "opus55-medium_runs": [
+    "Demand",
+    "Demand",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Hard case \"AI is transforming our industry\" applies, and \"What not to do\" bars inferring unstated activity. B went wrong at Step 2 Q1 and Q3. It inferred (\"implies\") that customers demand the company's products, but the sentence says only that networks matter more. It does not state increased demand for what the company sells, as example 15 does.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-1-011",
+   "target": "expertise in machine learning and artificial intelligence;",
+   "subheading": "Intellectual Property",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The troubleshooting rule for fragments says to label only what the item states. It names no owner and no activity, and the \"Intellectual Property\" subheading cannot supply one (\"What not to do\": the sentence decides, not the subheading). Generic. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "extr18-7-012",
+   "target": "Accelerators such as Internet of Things (\"IoT\"), artificial intelligence (\"AI\"), bring your own device (\"BYOD\"), machine learning, cognitive computing, and robotics add complexity to challenge the capabilities of traditional networks.",
+   "subheading": "The following discussion should be read with the Consolidated Financial Statements and the related notes in Item 8 of Part II of this Report.",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium": "Generic",
+   "opus55-medium_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This sentence is nearly identical to extr18-1-001. Hard case \"AI is transforming our industry\" and example 24 apply: an industry trend with no company action and no stated demand. Both candidates answer Q1 to Q3 correctly.",
+   "rule_gap": null
+  }
+ ]
+}

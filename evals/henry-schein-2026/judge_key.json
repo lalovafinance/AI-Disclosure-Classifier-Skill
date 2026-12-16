@@ -1,0 +1,78 @@
+{
+ "hsic26-1-001": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "hsic26-1-002": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1-003": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "hsic26-1-004": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1-005": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1-006": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "hsic26-1-007": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1-008": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "hsic26-1-009": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "hsic26-1a-010": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1a-011": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1a-012": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1a-013": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1a-014": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "hsic26-1a-015": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1a-016": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1a-017": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ },
+ "hsic26-1a-018": {
+  "A": "sonnet55-high",
+  "B": "opus55-medium"
+ },
+ "hsic26-1a-019": {
+  "A": "opus55-medium",
+  "B": "sonnet55-high"
+ }
+}
