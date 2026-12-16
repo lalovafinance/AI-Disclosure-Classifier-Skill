@@ -2,8 +2,7 @@
 
 This file turns classifier output into the variables used in the forecasting model. It matches Part 8 of
 `AI_Disclosure_Classifier_Skill_10K_v0.4.docx`. The equations of the forecasting model are in the research
-project's `Model_Specification_RD_and_Productivity_v2.docx`, which is not part of this skill. Earnings-call
-measures are in `earnings_calls_deferred.md`.
+project's `Model_Specification_RD_and_Productivity_v2.docx`, which is not part of this skill.
 
 ## 1. Timing
 
