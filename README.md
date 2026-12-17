@@ -84,20 +84,6 @@ not on your PATH.
 
 The skill is for 10-K filings only. It does not count keywords or handle earnings call transcripts.
 
-## Maintaining
-
-- Any change to the labeling rules gets a new version number in `metadata.version` in `SKILL.md` and in the
-  instruction version line below the title. Every label records the version it was made under.
-- When a rule changes, update `references/examples.md` and the hard-case table in `SKILL.md` together.
-- Part 4 of the specification in `docs/` is the body of `SKILL.md`, and Part 5 is `references/examples.md`. Regenerate
-  the document after rule changes so they stay identical.
-- Keep the frontmatter within the limits in Anthropic's *The Complete Guide to Building Skills for Claude*: a
-  description under 1,024 characters, no angle brackets in the frontmatter (by this repo's convention, none in
-  SKILL.md, `references/` or `assets/` either; the Python scripts need them), and no README inside the skill
-  folder.
-- `scripts/tenk_parse.py` is also the research pipeline's parser. Change it here and copy it to the pipeline, so
-  the two stay identical.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
