@@ -6,6 +6,7 @@ the later steps need in runs.json, labels.csv, judge.json and results.json.
   python analyze.py summarize EVAL_DIR            parse runs/*/stream.jsonl -> runs.json, labels.csv
   python analyze.py judge-input EVAL_DIR A B      blinded judge file from configs A and B (majority labels)
   python analyze.py report EVAL_DIR A B           merge judge verdicts -> results.json, prints the tables
+  python analyze.py pool OUT A B[,C] DIR...       pool filings; C, D... are scored against the same judge labels
 """
 import csv
 import json
@@ -231,9 +232,11 @@ def report(ev_dir, a, b):
         print(f"{s['id']:15} {s[a]:8} {s[b]:8} judge={s['judge']!s:8} correct={s['correct']!s:14} {s['target'][:90]}")
 
 
-def pool(out_path, a, b, dirs):
-    """Pool several evaluated filings: python analyze.py pool OUT.json A B DIR [DIR ...]"""
-    cfgs = (a, b)
+def pool(out_path, a, b, dirs, extra=()):
+    """Pool several evaluated filings: python analyze.py pool OUT.json A B[,C...] DIR [DIR ...]
+    A and B are the pair the judge saw. Configs after B (comma-separated) are scored against the same judge labels;
+    the judge never saw them, so 'judge_says_fields_right' is not defined for them."""
+    cfgs = (a, b) + tuple(extra)
     sent = []                                            # one row per sentence
     cost = {c: 0.0 for c in cfgs + ("judge",)}
     runs_all = {c: [] for c in cfgs}
@@ -284,7 +287,7 @@ def pool(out_path, a, b, dirs):
             "unanimous_3_runs": sum(len(set(s[c]["labels"])) == 1 for s in sent),
             "concrete_matches_judge": sum(str(s[c]["concrete"]).lower() == str(s["judge_fields"]["concrete"]).lower() for s in ok),
             "owner_timing_kind_match_judge": sum(all(s[c][k] == s["judge_fields"][k] for k in ("owner", "timing", "kind")) for s in ok),
-            "judge_says_fields_right": sum(c in s["fields_right"] for s in ok),
+            "judge_says_fields_right": sum(c in s["fields_right"] for s in ok) if c in (a, b) else None,
             "cost_usd_total": round(cost[c], 2),
             "cost_usd_per_100_sentences": round(100 * cost[c] / max(1, len(sent) * 3), 3),   # 3 runs each
         }
@@ -297,6 +300,10 @@ def pool(out_path, a, b, dirs):
     res["both_wrong"] = [{"filing": s["filing"], "id": s["id"], "target": s["target"], "judge": s["judge"],
                           a: s[a]["label"], b: s[b]["label"], "note": s["note"]}
                          for s in sent if s[a]["label"] != s["judge"] and s[b]["label"] != s["judge"]]
+    for c in extra:
+        res[f"{c}_differs_from_judge"] = [{"filing": s["filing"], "id": s["id"], "target": s["target"],
+                                           "judge": s["judge"], c: s[c]["labels"], a: s[a]["label"], b: s[b]["label"]}
+                                          for s in sent if s[c]["label"] != s["judge"]]
     res["rule_gaps"] = [{"filing": s["filing"], "id": s["id"], "gap": s["rule_gap"]} for s in sent if s["rule_gap"]]
     Path(out_path).write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({k: v for k, v in res.items() if k not in ("rule_gaps",)}, indent=1, ensure_ascii=False))
@@ -305,7 +312,8 @@ def pool(out_path, a, b, dirs):
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "pool":
-        pool(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5:])
+        b, *extra = sys.argv[4].split(",")
+        pool(sys.argv[2], sys.argv[3], b, sys.argv[5:], extra)
         sys.exit()
     ev = Path(sys.argv[2])
     {"summarize": lambda: summarize(ev), "judge-input": lambda: judge_input(ev, *sys.argv[3:5]),

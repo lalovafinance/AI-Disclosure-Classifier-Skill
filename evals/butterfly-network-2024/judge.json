@@ -1,0 +1,398 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.4193438,
+ "duration_s": 93.0,
+ "turns": 5,
+ "input_tokens": 60821,
+ "output_tokens": 10836,
+ "outputs": [
+  {
+   "id": "bfly24-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"allowing providers to access ... a suite of Artificial Intelligence ... tools via [FIRM]'s simple mobile application\" describes AI features the product sells",
+   "verdict": "both",
+   "explanation": "Both candidates are right. This is the company's own product with AI tools sold through its app, so it is Current (Example 4, and Step 3's product-description rule). The app is a specific product, so concrete is true.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-002",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.95,
+    "NotAI": 0.0
+   },
+   "why": "\"We believe AI integration will be one key to accelerating the transition\" is an opinion about AI, not an action",
+   "verdict": "B",
+   "explanation": "The sentence is Generic because it is an opinion with no action by anyone in particular (Hard case \"AI is transforming our industry\"). A went wrong at Step 2 Q1. \"We believe\" makes the opinion the firm's, but the sentence does not say the AI integration is the firm's, so owner is none.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"we launched an AI partnership ecosystem, [FIRM] Garden™, that opened our software development kit\" is a completed launch still in place",
+   "verdict": "both",
+   "explanation": "Both candidates are right. A partnership launch that is finished and still in place is Current (Step 2 Q2: completed and still in place; Q3: partner means invest). The named ecosystem makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"ScanLab™, our AI-powered educational application for ultrasound scanning practice\" names an AI product the company offers",
+   "verdict": "both",
+   "explanation": "Both candidates are right. A named AI product the company offers is Current and concrete (Example 4).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-005",
+   "owner": "others",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.95,
+    "NotAI": 0.0
+   },
+   "why": "\"recent industry trends, including ... harnessing of AI and deep learning\" is trend commentary with no company action",
+   "verdict": "A",
+   "explanation": "This is trend commentary, so it is Generic (Example 24). The AI belongs to the industry, which Step 2 Q1 lists under others. B went wrong at Step 2 Q1 by answering none.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-006",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"We launched new revenue streams including through our [FIRM] Garden™ AI marketplace\" asserts a launched AI offering",
+   "verdict": "both",
+   "explanation": "Both candidates are right. A launched AI marketplace that brings in revenue is the company selling AI now, so it is Current (Example 4). The named marketplace makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-007",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "sell",
+   "label": "Plan",
+   "concrete": true,
+   "probs": {
+    "Current": 0.35,
+    "Plan": 0.6,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"identified a key opportunity to leverage our current AI tools on more lucrative animal groups, including production cattle\" is an extension not yet underway",
+   "verdict": "B",
+   "explanation": "The claim the sentence makes is an identified opportunity to bring existing AI tools to cattle. That is exploring, so it is Plan (Hard case \"Evaluating or exploring AI\", Example 11). The current AI tools are only assumed, not claimed. A went wrong at Step 3 by labeling the assumption as Current. Kind should be sell, not use.",
+   "rule_gap": "Add to Step 3: Applying an existing AI tool to a new market, application or customer group that is not yet underway is Plan; growth of an existing AI activity is Current."
+  },
+  {
+   "id": "bfly24-1-008",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"our proprietary software harnesses AI designed to drive ease-of-use for image acquisition\" describes the company's AI product",
+   "verdict": "both",
+   "explanation": "Both candidates are right. This describes AI features in the company's own product, so it is Current (Step 3's product-description rule, Example 7). Image acquisition and quality control are named uses, so it is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-009",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"over 20 ready-to-use anatomical presets generated in part with AI\" describes AI-built features of the company's devices",
+   "verdict": "both",
+   "explanation": "Both candidates are right. The presets are AI-built features of the company's devices, so this is Current (Step 3's product-description rule, Example 7). The presets are a specific feature, so it is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-010",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.99,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.01,
+    "NotAI": 0.0
+   },
+   "why": "\"received FDA 510(k) clearance and launched our AI-enabled Auto B-line Counter\" is a named, launched AI product",
+   "verdict": "both",
+   "explanation": "Both candidates are right. The company launched a named, FDA-cleared AI product, so this is Current and concrete (Example 4).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-011",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.98,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"Our AI-powered, educational ScanLab™ app\" with \"AI image quality indicators\" and \"interactive AI labeling\" describes live AI features",
+   "verdict": "both",
+   "explanation": "Both candidates are right. These are named AI features of a live company app, so this is Current and concrete (Example 4).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-012",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "build",
+   "label": "Plan",
+   "concrete": false,
+   "probs": {
+    "Current": 0.08,
+    "Plan": 0.8,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.12,
+    "NotAI": 0.0
+   },
+   "why": "\"We plan to develop future applications ... commitment to improving our software using AI\" states an intention not yet underway",
+   "verdict": "both",
+   "explanation": "Both candidates are right. \"We plan to develop\" is a stated intention tied to AI, so it is Plan (Step 3: Plan is for activities not yet underway; Example 13). The sentence names no application, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-013",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.1,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.85,
+    "NotAI": 0.0
+   },
+   "why": "\"a continued focus on ... an intuitive interface and AI to unlock the power of point-of-care information\" is a focus, not an action",
+   "verdict": "both",
+   "explanation": "Both candidates are right. A stated focus on AI is Generic (Hard case \"Our strategy focuses on cloud, AI and IoT\", and Step 3's vague-aspirations rule). The sentence states no AI activity or intention.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-014",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"patents owned and in-licensed by us are ... directed to ... machine learning for ultrasound applications\" shows AI patents held now",
+   "verdict": "both",
+   "explanation": "Both candidates are right. Owning AI patents is building AI capability now, so it is Current (Hard case \"AI engineers, AI teams, AI patents\"). Machine learning for ultrasound is a specific application, so it is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-015",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"regulators ... are evaluating how best to regulate development and use of data as well as AI technologies\" is regulatory uncertainty",
+   "verdict": "neither",
+   "explanation": "The label is Risk under Hard case \"AI laws and regulation, even described neutrally\" (Example 21). Both candidates went wrong at Step 2 Q2. Q2 treats evaluating as not yet underway, which rules out A's now, and possible future rules are hypothetical, not B's none. Q2 does not say how to time rules not yet adopted.",
+   "rule_gap": "Hard cases row: Regulators studying or considering AI rules not yet adopted | Risk | owner others, timing hypothetical: the rule is a possibility, not yet in force."
+  },
+  {
+   "id": "bfly24-1a-016",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.98,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"the increased adoption of AI technologies, may further heighten the risk of cyber-attacks\" is a cyber threat from others' AI",
+   "verdict": "both",
+   "explanation": "Both candidates are right. Wider AI adoption raising cyberattack risk is Risk (Hard case \"Attackers using AI in cyberattacks\", Example 20). No specific attack type is named, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-017",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"leveraging AI capabilities to potentially improve internal functions and operations presents further risks and challenges\" asserts a risk; use is only potential",
+   "verdict": "both",
+   "explanation": "Both candidates are right. The sentence claims a risk. The firm's AI use is only potential and assumed, not claimed, so it is Risk (Step 3's asserted-not-presupposed rule, Example 18).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-018",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.08,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.92,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"The use of AI to support business operations carries inherent risks related to data privacy, IP, and security\" asserts risk",
+   "verdict": "both",
+   "explanation": "Both candidates are right. The claim is the risk. AI use in operations is assumed, not stated as a deployment, so it is Risk (Step 3's asserted-not-presupposed rule, Example 18). No specific tool is named, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-019",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"If we fail to implement adequate safeguards, the use of AI may introduce additional operational vulnerabilities\" is a conditional risk",
+   "verdict": "both",
+   "explanation": "Both candidates are right. This is a conditional harm from the firm's own AI, with the use only assumed, so it is Risk (Example 18). Timing is hypothetical (\"if\", \"may\").",
+   "rule_gap": null
+  }
+ ]
+}

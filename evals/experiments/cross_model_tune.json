@@ -1,0 +1,459 @@
+{
+ "filings": [
+  "henry-schein-2026",
+  "enovix-2026",
+  "gsi-technology-2024",
+  "dariohealth-2026",
+  "extreme-networks-2018"
+ ],
+ "runs_used": [
+  "r1",
+  "r2",
+  "r3"
+ ],
+ "versions": {
+  "v04": {
+   "configs": [
+    "sonnet55-high",
+    "opus55-medium",
+    "haiku55-high"
+   ],
+   "sentences": 145,
+   "model_majorities_all_agree": 115,
+   "all_9_runs_same_label": 95,
+   "cross_model_run_pair_agreement": 0.862,
+   "fleiss_kappa_model_majorities": 0.823,
+   "fleiss_kappa_all_runs": 0.841,
+   "per_model": {
+    "sonnet55-high": {
+     "majority_vs_judge": 134,
+     "single_run_accuracy": 0.915,
+     "same_label_3_runs": 132,
+     "labels_missing": 0
+    },
+    "opus55-medium": {
+     "majority_vs_judge": 133,
+     "single_run_accuracy": 0.915,
+     "same_label_3_runs": 138,
+     "labels_missing": 0
+    },
+    "haiku55-high": {
+     "majority_vs_judge": 116,
+     "single_run_accuracy": 0.775,
+     "same_label_3_runs": 116,
+     "labels_missing": 19
+    }
+   },
+   "pairs": {
+    "sonnet55-high vs opus55-medium": 137,
+    "sonnet55-high vs haiku55-high": 116,
+    "opus55-medium vs haiku55-high": 119
+   },
+   "disagreements": [
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-001",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "[FIRM] (the \"Company,\" \"we,\" \"us,\" \"our\" and \"[FIRM]\") is a global high-performance battery company focused on designing, developing, manufacturing, and commerc"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-003",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "Our current AI-1TM battery platform is architected as a unified silicon-anode platform designed to address the most demanding requirements across high-performan"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-004",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "We believe that demonstrated performance in smartphones will thereafter serve as a benchmark for the broader applicability of our AI-1TM battery architecture ac"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-005",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "Most recently, we partnered with a top-tier mobile original equipment manufacturer (\"OEM\") on the development of our AI-1TM smartphone battery, which demonstrat"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-006",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "In the smart eyewear market, we also delivered over 1,000 AI-1TM battery packs to our lead customer under a supply agreement and samples to nine additional OEMs"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-007",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "Throughout [YEAR], we focused on the development and launch of the AI-1TM platform, our Artificial Intelligence ClassTM batteries for the next generation of mob"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-008",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "An independent testing laboratory confirmed in December [YEAR] that the AI-1TM smartphone battery delivered a volumetric energy density of 935Wh/L, exceeding th"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-013",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "We believe this transition provides the most efficient path to scale while optimizing battery performance for our target applications, including smartphones, sm"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-014",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "Over the last several years, we have advanced our silicon battery electrochemistry across multiple technology nodes and in [YEAR], we finalized and launched the"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-015",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "The AI-1™ platform is designed to support AI-enabled smartphones and smart eyewear, as well as other emerging edge-AI devices, and is adaptable across multiple "
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-016",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "In addition, we completed internal UN38.3 certification for our first AI-1 smartphone battery."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-017",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "We design, develop and manufacture advanced lithium-ion batteries, including our proprietary silicon-anode architecture that enables higher energy density and p"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-018",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "tie:Demand/Generic"
+     },
+     "target": "Most recently, we launched the AI-1TM product platform, our Artificial Intelligence ClassTM batteries for the next generation of mobile smartphones, smart eyewe"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-019",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "tie:Generic/Plan"
+     },
+     "target": "In addition to the smartphone, smart eyewear and defense and industrial markets, we are pursuing deployment of our technology across other edge-AI applications,"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-020",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "•We made meaningful progress in product development and launched the AI-1™ product platform, a core battery architecture adaptable across multiple customers and"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-021",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "We delivered AI-1™ battery samples to leading smartphone OEM customers to support formal product qualification and expanded sampling to additional OEMs."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-022",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Demand",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "•We also increased customer engagement in smart eyewear, delivering over 1,000 AI-1™ battery packs to our lead customer and samples to nine additional OEMs and "
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-025",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "tie:Demand/Generic/Risk",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Risk"
+     },
+     "target": "In addition, even if we are able to achieve volume production for the existing uses of our batteries, we may face challenges relating to the scaling up of produ"
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-026",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "Generic",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Risk"
+     },
+     "target": "This could limit our ability to deliver to certain applications, including, but not limited to smartphones, IoT, smart eyewear, action cameras, portable gaming "
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-027",
+     "judge": "NotAI",
+     "majorities": {
+      "sonnet55-high": "NotAI",
+      "opus55-medium": "NotAI",
+      "haiku55-high": "Generic"
+     },
+     "target": "We may encounter yield, material cost, performance and manufacturing process challenges as we develop products from the AI-1 platform and ramp to volume commerc"
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-012",
+     "judge": "Demand",
+     "majorities": {
+      "sonnet55-high": "tie:Demand/Generic/Plan",
+      "opus55-medium": "Generic",
+      "haiku55-high": "Demand"
+     },
+     "target": "Furthermore, [FIRM]'s expertise in developing radiation-tolerant components creates new opportunities in the growing market for AI products that can be used in "
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-014",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high": "Current",
+      "opus55-medium": "Current",
+      "haiku55-high": "Generic"
+     },
+     "target": "Applications using ChatGPT for natural language processing can directly apply the [FIRM] APU technology to reduce hallucinations through the use of the technolo"
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-7-019",
+     "judge": "Generic",
+     "majorities": {
+      "sonnet55-high": "Generic",
+      "opus55-medium": "Current",
+      "haiku55-high": "Current"
+     },
+     "target": "(\"MikaMonu\"), a development-stage, Israel-based company that specialized in in-place associative computing for markets including big data, computer vision and c"
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1a-020",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high": "Generic",
+      "opus55-medium": "Current",
+      "haiku55-high": "Current"
+     },
+     "target": "In November [YEAR], we acquired all of the outstanding capital stock of privately held MikaMonu Group Ltd., a development-stage, Israel-based company that speci"
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-014",
+     "judge": "Generic",
+     "majorities": {
+      "sonnet55-high": "Current",
+      "opus55-medium": "Current",
+      "haiku55-high": "Generic"
+     },
+     "target": "AI has been instrumental in harnessing the power of data to deliver precise, proactive, and personalized care."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-030",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high": "Current",
+      "opus55-medium": "Risk",
+      "haiku55-high": "Risk"
+     },
+     "target": "To help manage the risks associated with AI deployment, we are developing [FIRM]SHIFT under the oversight of a Center of Excellence intended to promote safe, sc"
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-033",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high": "Current",
+      "opus55-medium": "Plan",
+      "haiku55-high": "Plan"
+     },
+     "target": "We will also continue to mature [FIRM]SHIFT with the meaningful usage and deployment of AI agents and tools and monitor the impact on operational costs and reve"
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-7-045",
+     "judge": "Plan",
+     "majorities": {
+      "sonnet55-high": "Current",
+      "opus55-medium": "Current",
+      "haiku55-high": "tie:Current/Plan"
+     },
+     "target": "Presently, we have deployed solutions for diabetes, hypertension, pre-diabetes, MSK and behavioral health, which conditions will also be powered by our AI-drive"
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1a-052",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high": "Risk",
+      "opus55-medium": "Risk",
+      "haiku55-high": "Current"
+     },
+     "target": "Our AI capabilities rely on large datasets, including proprietary and third-party data, and the use of such data may raise privacy, data protection and intellec"
+    },
+    {
+     "filing": "extreme-networks-2018",
+     "id": "extr18-1-010",
+     "judge": "Generic",
+     "majorities": {
+      "sonnet55-high": "Generic",
+      "opus55-medium": "Demand",
+      "haiku55-high": "Generic"
+     },
+     "target": "AI, ML and NA have increased the relevance and importance of the network in the enterprise."
+    }
+   ]
+  },
+  "v06": {
+   "configs": [
+    "sonnet55-high-v06",
+    "opus55-medium-v06",
+    "haiku55-high-v06"
+   ],
+   "sentences": 145,
+   "model_majorities_all_agree": 142,
+   "all_9_runs_same_label": 120,
+   "cross_model_run_pair_agreement": 0.973,
+   "fleiss_kappa_model_majorities": 0.982,
+   "fleiss_kappa_all_runs": 0.965,
+   "per_model": {
+    "sonnet55-high-v06": {
+     "majority_vs_judge": 138,
+     "single_run_accuracy": 0.922,
+     "same_label_3_runs": 131,
+     "labels_missing": 13
+    },
+    "opus55-medium-v06": {
+     "majority_vs_judge": 138,
+     "single_run_accuracy": 0.949,
+     "same_label_3_runs": 142,
+     "labels_missing": 0
+    },
+    "haiku55-high-v06": {
+     "majority_vs_judge": 139,
+     "single_run_accuracy": 0.938,
+     "same_label_3_runs": 134,
+     "labels_missing": 1
+    }
+   },
+   "pairs": {
+    "sonnet55-high-v06 vs opus55-medium-v06": 145,
+    "sonnet55-high-v06 vs haiku55-high-v06": 142,
+    "opus55-medium-v06 vs haiku55-high-v06": 142
+   },
+   "disagreements": [
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-017",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high-v06": "Current",
+      "opus55-medium-v06": "Current",
+      "haiku55-high-v06": "Generic"
+     },
+     "target": "This wealth of information serves as a critical asset, fueling AI-driven insights that enhance decision-making, predict health risks, and optimize patient engag"
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-040",
+     "judge": "Generic",
+     "majorities": {
+      "sonnet55-high-v06": "Current",
+      "opus55-medium-v06": "Current",
+      "haiku55-high-v06": "Generic"
+     },
+     "target": "Machine Learning Decision Trees for Glycemic Response Stratification (ADA [YEAR])."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-042",
+     "judge": "Generic",
+     "majorities": {
+      "sonnet55-high-v06": "Current",
+      "opus55-medium-v06": "Current",
+      "haiku55-high-v06": "Generic"
+     },
+     "target": "Machine Learning and Demographic Factors in Blood Glucose Management (ADA [YEAR])."
+    }
+   ]
+  }
+ }
+}

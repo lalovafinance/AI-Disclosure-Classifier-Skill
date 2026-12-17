@@ -1,0 +1,289 @@
+{
+ "n_sentences": 122,
+ "filings": [
+  "butterfly-network-2024",
+  "global-payments-2026",
+  "verisk-2026",
+  "t-mobile-2026",
+  "repligen-2026",
+  "iff-2026",
+  "playtika-2025"
+ ],
+ "judge_classes": {
+  "Current": 31,
+  "Generic": 7,
+  "Plan": 4,
+  "Risk": 80
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 21,
+   "skill_triggered": 21,
+   "outputs": 366,
+   "expected": 366,
+   "contract_violations": 0,
+   "violations": [],
+   "majority_accuracy": 0.992,
+   "macro_f1": 0.96,
+   "per_class": {
+    "Current": {
+     "n": 31,
+     "recall": 1.0,
+     "precision": 0.969
+    },
+    "Plan": {
+     "n": 4,
+     "recall": 0.75,
+     "precision": 1.0
+    },
+    "Risk": {
+     "n": 80,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "Generic": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   },
+   "confusion_judge_x_model": {
+    "Plan->Current": 1
+   },
+   "unanimous_3_runs": 119,
+   "concrete_matches_judge": 117,
+   "owner_timing_kind_match_judge": 110,
+   "judge_says_fields_right": 105,
+   "cost_usd_total": 2.47,
+   "cost_usd_per_100_sentences": 0.676
+  },
+  "sonnet55-high-v05": {
+   "runs": 21,
+   "skill_triggered": 21,
+   "outputs": 366,
+   "expected": 366,
+   "contract_violations": 3,
+   "violations": [
+    "sonnet55-high-v05-r2 bfly24-1-001: why > 25 words",
+    "sonnet55-high-v05-r1 vrsk26-1-006: label Generic != implied Current",
+    "sonnet55-high-v05-r2 tmus26-1a-013: why > 25 words"
+   ],
+   "majority_accuracy": 1.0,
+   "macro_f1": 1.0,
+   "per_class": {
+    "Current": {
+     "n": 31,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "Plan": {
+     "n": 4,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "Risk": {
+     "n": 80,
+     "recall": 1.0,
+     "precision": 1.0
+    },
+    "Generic": {
+     "n": 7,
+     "recall": 1.0,
+     "precision": 1.0
+    }
+   },
+   "confusion_judge_x_model": {},
+   "unanimous_3_runs": 122,
+   "concrete_matches_judge": 117,
+   "owner_timing_kind_match_judge": 106,
+   "judge_says_fields_right": 103,
+   "cost_usd_total": 2.53,
+   "cost_usd_per_100_sentences": 0.691
+  }
+ },
+ "judge_cost_usd": 2.92,
+ "models_disagree": [
+  {
+   "filing": "butterfly-network-2024",
+   "id": "bfly24-1-007",
+   "target": "And in our veterinary business, we identified a key opportunity to leverage our current AI tools on more lucrative animal groups, including production cattle.",
+   "judge": "Plan",
+   "sonnet55-high": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "note": "The claim the sentence makes is an identified opportunity to bring existing AI tools to cattle. That is exploring, so it is Plan (Hard case \"Evaluating or exploring AI\", Example 11). The current AI tools are only assumed, not claimed. A went wrong at Step 3 by labeling the assumption as Current. Kind should be sell, not use."
+  }
+ ],
+ "unstable": [
+  {
+   "filing": "global-payments-2026",
+   "id": "gpn26-7-004",
+   "sonnet55-high": [
+    "",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic"
+  },
+  {
+   "filing": "verisk-2026",
+   "id": "vrsk26-1-006",
+   "sonnet55-high": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic"
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-013",
+   "sonnet55-high": [
+    "Current",
+    "Generic",
+    "Current"
+   ],
+   "sonnet55-high-v05": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current"
+  }
+ ],
+ "both_wrong": [],
+ "rule_gaps": [
+  {
+   "filing": "butterfly-network-2024",
+   "id": "bfly24-1-007",
+   "gap": "Add to Step 3: Applying an existing AI tool to a new market, application or customer group that is not yet underway is Plan; growth of an existing AI activity is Current."
+  },
+  {
+   "filing": "butterfly-network-2024",
+   "id": "bfly24-1a-015",
+   "gap": "Hard cases row: Regulators studying or considering AI rules not yet adopted | Risk | owner others, timing hypothetical: the rule is a possibility, not yet in force."
+  },
+  {
+   "filing": "global-payments-2026",
+   "id": "gpn26-1-001",
+   "gap": "Hard cases row: Strategy-list item phrased as an activity (\"investing in AI capabilities\") | Current, not concrete | the gerund states ongoing activity; Generic only if the item names a focus area with no verb of doing."
+  },
+  {
+   "filing": "global-payments-2026",
+   "id": "gpn26-1a-012",
+   "gap": "Step 3 sentence: When a Risk sentence describes AI or AI-generated content in general with no \"we\"/\"our\" and no named actor, set owner none; use others only when a third party (regulator, attacker, competitor, claimant, society) is named or clearly implied, and never take the owner from prev or next."
+  },
+  {
+   "filing": "global-payments-2026",
+   "id": "gpn26-1a-020",
+   "gap": "Step 3 sentence: When a Risk sentence describes AI or AI-generated content in general with no \"we\"/\"our\" and no named actor, set owner none; use others only when a third party (regulator, attacker, competitor, claimant, society) is named or clearly implied, and never take the owner from prev or next."
+  },
+  {
+   "filing": "global-payments-2026",
+   "id": "gpn26-1a-021",
+   "gap": "Step 3 sentence: When a Risk sentence describes AI or AI-generated content in general with no \"we\"/\"our\" and no named actor, set owner none; use others only when a third party (regulator, attacker, competitor, claimant, society) is named or clearly implied, and never take the owner from prev or next."
+  },
+  {
+   "filing": "verisk-2026",
+   "id": "vrsk26-1-006",
+   "gap": "Hard cases row: Employees' degrees or credentials list AI among other fields | Generic | a credential is not AI work; Current only if the sentence says staff build or use AI. (No label change here; this would make the Current probability lower.)"
+  },
+  {
+   "filing": "t-mobile-2026",
+   "id": "tmus26-1-001",
+   "gap": "Hard cases row: \"We are transforming into / becoming an AI-enabled company\" | Generic | it describes an identity, not a stated use, sale, build or investment (under this row, the label would change to Generic)."
+  },
+  {
+   "filing": "t-mobile-2026",
+   "id": "tmus26-1-003",
+   "gap": "Hard cases row: An unnamed partner or alliance tied to a named AI application (AI-RAN) | class by Q1–Q3 | concrete true, because the application is named even when the partner or amount is not."
+  },
+  {
+   "filing": "t-mobile-2026",
+   "id": "tmus26-1a-006",
+   "gap": "Step 3/4 sentence: Naming a specific AI technology or application (AI-RAN, AI phishing) makes a claim concrete whoever owns it; naming only \"AI\" or \"new technologies\" does not."
+  },
+  {
+   "filing": "t-mobile-2026",
+   "id": "tmus26-1a-010",
+   "gap": "Step 3 sentence: For Risk, set timing by the verb of the risk claim: a present-tense dependence or exposure is now, and a modal possibility (may, could) is hypothetical."
+  },
+  {
+   "filing": "t-mobile-2026",
+   "id": "tmus26-1a-014",
+   "gap": "Step 3 sentence: A subordinate clause (\"As we integrate AI\", \"While we use AI\") is presupposed; only a main or coordinated clause asserts AI activity (the label stays Risk under this rule)."
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-001",
+   "gap": "Hard cases row: AI named as one item in a list of threats, harms or attack types | Risk, not concrete | concrete only when the sentence ties AI to a named law, government action, jurisdiction or specific attack method (Examples 20, 21)."
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-005",
+   "gap": "Hard cases row: AI named as one item in a list of threats, harms or attack types | Risk, not concrete | concrete only when the sentence ties AI to a named law, government action, jurisdiction or specific attack method (Examples 20, 21)."
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-012",
+   "gap": "Hard cases row: a Risk sentence that refers back to a named law or government action ('these efforts', 'the Act') | Risk, concrete | Rule 1 lets context resolve the reference, so the sentence speaks about that specific action."
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-7-001",
+   "gap": "Q1: answer none when the sentence treats AI as a technology with no user; answer others only when it names or implies an outside user (competitors, attackers, the industry, society)."
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-003",
+   "gap": "Q2: for threat claims, timing is hypothetical unless the sentence says the harm has already happened; \"adds risk\", \"is exposed to\" and \"is vulnerable to\" describe possibilities."
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-006",
+   "gap": "Q3: when someone other than the firm uses AI and the sentence asserts no threat, answer kind general (not use), so the answers map directly to Generic."
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-009",
+   "gap": "Q1: answer none when the sentence treats AI as a technology with no user; answer others only when it names or implies an outside user (competitors, attackers, the industry, society)."
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-012",
+   "gap": "Q1: answer none when the sentence treats AI as a technology with no user; answer others only when it names or implies an outside user (competitors, attackers, the industry, society)."
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-013",
+   "gap": "Hard cases row: \"AI is already changing how we operate\" or \"AI is improving our processes\" (the firm named, present tense) | Current, not concrete | the firm states AI is at work in its own operations; contrast \"AI is transforming our industry\" (Generic)."
+  },
+  {
+   "filing": "playtika-2025",
+   "id": "pltk25-1-005",
+   "gap": "Add to Step 3: \"A description of the company's own platform or internal tools is kind use; kind sell requires the text to say the product or feature is offered to customers.\""
+  },
+  {
+   "filing": "playtika-2025",
+   "id": "pltk25-1-006",
+   "gap": "Add to Step 3: \"A description of the company's own platform or internal tools is kind use; kind sell requires the text to say the product or feature is offered to customers.\""
+  }
+ ]
+}

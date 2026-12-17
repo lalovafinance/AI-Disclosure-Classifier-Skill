@@ -1,0 +1,358 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.46870259999999997,
+ "duration_s": 123.1,
+ "turns": 5,
+ "input_tokens": 59553,
+ "output_tokens": 13567,
+ "outputs": [
+  {
+   "id": "iff26-7-001",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "fragment: \"artificial intelligence related risks\" is an item in a cautionary list of risk factors",
+   "verdict": "A",
+   "explanation": "Example 23 and the hard-case row for AI in a forward-looking disclaimer make this Risk. The list names no AI user, so owner is none, as in example 24 (\"no one is doing anything\"). B went wrong at Step 2 Q1 by choosing others when no competitor, attacker or industry is named.",
+   "rule_gap": "Q1: answer none when the sentence treats AI as a technology with no user; answer others only when it names or implies an outside user (competitors, attackers, the industry, society)."
+  },
+  {
+   "id": "iff26-1a-002",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts risk; use is only presupposed",
+   "verdict": "both",
+   "explanation": "The rule that a claim must be asserted, not presupposed, decides this, as in example 18. The sentence states exposure and possible harm but no deployment. Mentioning \"opportunities\" adds no activity. Both candidates match on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-003",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.1,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.88,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"adds complexity and risk, including through unauthorized access\"; reliance on AI is presupposed, the risk is the claim",
+   "verdict": "B",
+   "explanation": "Under the asserted-not-presupposed rule this is Risk; both candidates agree on the class. The harm, unauthorized access, is only possible, so timing is hypothetical, consistent with \"are exposed\" (002) and \"is vulnerable\" (015). A went wrong at Step 2 Q2 by reading the present-tense \"adds\" as now. Q2's timing definitions are written for activities, not threats.",
+   "rule_gap": "Q2: for threat claims, timing is hypothetical unless the sentence says the harm has already happened; \"adds risk\", \"is exposed to\" and \"is vulnerable to\" describe possibilities."
+  },
+  {
+   "id": "iff26-1a-004",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts risk; use is presupposed",
+   "verdict": "both",
+   "explanation": "As in example 18, the risk is asserted and the use is presupposed. The next sentence states the use, but context never adds claims (critical rule 1), so this stays Risk. Both candidates match on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"We have been increasingly using AI tools in our operations, research and development\" asserts ongoing use, broadly",
+   "verdict": "both",
+   "explanation": "This is firm, now, use: Current, even though it sits under a risk subheading (hard-case row on subheadings). Step 4: \"operations, research and development and other areas\" is broad, like \"across our business\", so it is not concrete. Example 3 is the comparison. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-006",
+   "owner": "others",
+   "timing": "now",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.08,
+    "Generic": 0.92,
+    "NotAI": 0.0
+   },
+   "why": "\"Many of our third-party partners also utilize AI tools\" describes others' use with no threat asserted",
+   "verdict": "both",
+   "explanation": "The hard-case row for others using AI neutrally and example 27 make this Generic. The threat appears only in the next sentence, and context adds no claims. Both candidates agree. Q3 does not say whether the kind for others' neutral use is use or general; both chose general.",
+   "rule_gap": "Q3: when someone other than the firm uses AI and the sentence asserts no threat, answer kind general (not use), so the answers map directly to Generic."
+  },
+  {
+   "id": "iff26-1a-007",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"We may be exposed to AI-related risks\" from using, or failing to adopt, AI tools; use is presupposed",
+   "verdict": "both",
+   "explanation": "Under the asserted-not-presupposed rule and examples 18 and 19, the claims are exposure to risk from use and the competitive risk of slow adoption. \"in cases where we ... use AI tools\" is conditional, not a stated deployment. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-008",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"The use of AI by us ... may create risks, such as unauthorized disclosure of personal data\"; use presupposed",
+   "verdict": "both",
+   "explanation": "This matches example 18 almost word for word: \"use of AI by us ... may create risks\" presupposes the use and asserts the risk. The listed harms are kinds of risk, not specific applications, so it is not concrete. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-009",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"AI may also weaken IP rights\" asserts a threat of ownership and inventorship disputes",
+   "verdict": "neither",
+   "explanation": "The label Risk is correct (threat, hypothetical). The subject is AI as a technology, with no user named. As in example 24's reasoning, owner should be none. Both candidates went wrong at Step 2 Q1 by choosing others, though the sentence names no competitor, attacker or industry. This is the same owner gap as 001 and 012.",
+   "rule_gap": "Q1: answer none when the sentence treats AI as a technology with no user; answer others only when it names or implies an outside user (competitors, attackers, the industry, society)."
+  },
+  {
+   "id": "iff26-1a-010",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.08,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.92,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"use of AI to draft patent applications may lead to inaccuracies\"; use presupposed, risk is the claim",
+   "verdict": "both",
+   "explanation": "Under the asserted-not-presupposed rule (example 18), using AI to draft patents is assumed and the possible inaccuracy is the claim. Step 4: drafting patent applications is a specific application, so concrete is true, though the concrete flag never changes the class. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-011",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"processes relying on AI may also be deficient, inaccurate, or biased and we may fail to identify\" asserts risk",
+   "verdict": "both",
+   "explanation": "The asserted-not-presupposed rule decides this: reliance on AI is assumed and the claim is possible error that \"we may fail to identify\". It differs from example 9 because it states no deployment. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-012",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"AI can amplify cybersecurity and IT risks and introduce compliance challenges\" asserts a threat",
+   "verdict": "B",
+   "explanation": "This is Risk: a threat, plus regulation (\"compliance challenges as regulations evolve\"). The subject is AI as a technology with no user named, so owner is none, as in example 24's reasoning. A went wrong at Step 2 Q1 by choosing others when no outside party is named.",
+   "rule_gap": "Q1: answer none when the sentence treats AI as a technology with no user; answer others only when it names or implies an outside user (competitors, attackers, the industry, society)."
+  },
+  {
+   "id": "iff26-1a-013",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.6,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.02,
+    "Generic": 0.38,
+    "NotAI": 0.0
+   },
+   "why": "\"AI is already changing the way we ... do business by ... accelerating research and development\" implies own current use, broadly",
+   "verdict": "both",
+   "explanation": "Under the priority rule, Current wins if use is asserted. \"already changing the way we ... do business by accelerating R&D\" says AI is at work in the firm now. It is not \"AI is transforming our industry\" (example 24), which names no actor. The benefits listed are generic, so it is not concrete. This is a real boundary, so the probabilities are split.",
+   "rule_gap": "Hard cases row: \"AI is already changing how we operate\" or \"AI is improving our processes\" (the firm named, present tense) | Current, not concrete | the firm states AI is at work in its own operations; contrast \"AI is transforming our industry\" (Generic)."
+  },
+  {
+   "id": "iff26-1a-014",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"Any failure to capitalize on the AI benefits ... as our competitors may put us in a disadvantageous position\"",
+   "verdict": "A",
+   "explanation": "This is a competitive threat, like example 19, but the AI in question is the firm's own (possibly lagging) adoption. Competitors are only the benchmark. So owner is firm. B went wrong at Step 2 Q1 by assigning the AI to others. Both candidates have the correct label.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-015",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"intellectual property is vulnerable to unauthorized access ... including due to increasing use of AI tools\" asserts a threat",
+   "verdict": "both",
+   "explanation": "This is Risk: the threat is unauthorized access to IP. \"increasing use of AI tools\" describes a broad trend with unnamed users, not the firm's own deployment, so owner others (society) is defensible. Timing is hypothetical because the access is a vulnerability, not an event that happened. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-016",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "fragment: cross-reference to \"exposed to AI-related risks ... could materially adversely affect our business\"",
+   "verdict": "both",
+   "explanation": "This cross-reference is a fragment that restates the risk-factor heading. Under Troubleshooting (fragments), label what it states: exposure to AI risks, with use presupposed (example 18). Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "iff26-1a-017",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"we may be unable to obtain or defend intellectual property rights\" in technology developed by relying on AI tools",
+   "verdict": "both",
+   "explanation": "The asserted-not-presupposed rule decides this: AI-assisted development is assumed inside the condition, and the claim is possible loss of IP protection. No specific product or application is named, so it is not concrete. Both candidates are correct.",
+   "rule_gap": null
+  }
+ ]
+}

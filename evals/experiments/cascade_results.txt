@@ -1,0 +1,5 @@
+haiku55-high                             accuracy 77.5%   cost per 145-sentence pass $0.08
+sonnet55-high                            accuracy 91.5%   cost per 145-sentence pass $0.90
+cascade: Generic/NotAI, unsure (<0.7) or bad id accuracy 91.3%   sent to Sonnet 47%   cost $0.50 (proportional)
+cascade: Generic/NotAI or bad id          accuracy 91.3%   sent to Sonnet 36%   cost $0.40 (proportional)
+cascade: unsure (<0.7) or bad id          accuracy 88.7%   sent to Sonnet 26%   cost $0.31 (proportional)

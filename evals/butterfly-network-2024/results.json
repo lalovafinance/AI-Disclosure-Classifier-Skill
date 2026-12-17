@@ -1,0 +1,481 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.4193438,
+  "duration_s": 93.0,
+  "input_tokens": 60821,
+  "output_tokens": 10836,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 57,
+   "outputs_expected": 57,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 19,
+   "majority_matches_judge": 18,
+   "mean_run_accuracy_vs_judge": 0.947,
+   "cost_usd_mean": 0.123,
+   "duration_s_mean": 32.3,
+   "output_tokens_mean": 4550,
+   "label_counts_majority": {
+    "Current": 10,
+    "Generic": 3,
+    "Plan": 1,
+    "Risk": 5
+   }
+  },
+  "sonnet55-high-v05": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 57,
+   "outputs_expected": 57,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v05-r2 bfly24-1-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 19,
+   "majority_matches_judge": 19,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.122,
+   "duration_s_mean": 31.8,
+   "output_tokens_mean": 4455,
+   "label_counts_majority": {
+    "Current": 9,
+    "Generic": 3,
+    "Plan": 2,
+    "Risk": 5
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "bfly24-1-001",
+   "target": "Both of our devices are incredibly versatile, allowing providers to access over 20 anatomical presets, 6 imaging modes, and a suite of Artificial Intelligence (\"AI\")1 and other calculation tools via [FIRM]'s simple mobile application interface.",
+   "subheading": "",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. This is the company's own product with AI tools sold through its app, so it is Current (Example 4, and Step 3's product-description rule). The app is a specific product, so concrete is true.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-002",
+   "target": "We believe AI integration will be one key to accelerating the transition to handheld ultrasound, as it enables ease of use and automation, thereby removing barriers to adoption.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": "Generic",
+   "sonnet55-high-v05_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v05",
+   "judge_note": "The sentence is Generic because it is an opinion with no action by anyone in particular (Hard case \"AI is transforming our industry\"). A went wrong at Step 2 Q1. \"We believe\" makes the opinion the firm's, but the sentence does not say the AI integration is the firm's, so owner is none.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-003",
+   "target": "To accelerate this process, in [YEAR] we launched an AI partnership ecosystem, [FIRM] Garden™, that opened our software development kit (\"SDK\") so third-party companies and developers can build and deploy new AI applications on our imaging platform, reaching our large installed base.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. A partnership launch that is finished and still in place is Current (Step 2 Q2: completed and still in place; Q3: partner means invest). The named ecosystem makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-004",
+   "target": "This includes [FIRM] Academy™ modules; in-app on-demand training videos; as well as [FIRM] Certified™ hands-on, expert-led training packages; and ScanLab™, our AI-powered educational application for ultrasound scanning practice.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. A named AI product the company offers is Current and concrete (Example 4).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-005",
+   "target": "The advantages of our technology align with recent industry trends, including the shift to in-home medical care, affordability, harnessing of AI and deep learning, collaboration through the cloud, disruptive medical innovation, and increasing access to care.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": "Generic",
+   "sonnet55-high-v05_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "This is trend commentary, so it is Generic (Example 24). The AI belongs to the industry, which Step 2 Q1 lists under others. B went wrong at Step 2 Q1 by answering none.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-006",
+   "target": "2) We launched new revenue streams including through our [FIRM] Garden™ AI marketplace that can help accelerate use and adoption of ultrasound.",
+   "subheading": "We have executed against these strategic focus areas as we delivered against our roadmap, including:",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. A launched AI marketplace that brings in revenue is the company selling AI now, so it is Current (Example 4). The named marketplace makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-007",
+   "target": "And in our veterinary business, we identified a key opportunity to leverage our current AI tools on more lucrative animal groups, including production cattle.",
+   "subheading": "4) All the while, we removed $170 million of annualized expenses from the business over the past year - extending our cash runway into [YEAR].",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Plan",
+   "sonnet55-high-v05_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": true,
+   "correct": "sonnet55-high-v05",
+   "judge_note": "The claim the sentence makes is an identified opportunity to bring existing AI tools to cattle. That is exploring, so it is Plan (Hard case \"Evaluating or exploring AI\", Example 11). The current AI tools are only assumed, not claimed. A went wrong at Step 3 by labeling the assumption as Current. Kind should be sell, not use.",
+   "rule_gap": "Add to Step 3: Applying an existing AI tool to a new market, application or customer group that is not yet underway is Plan; growth of an existing AI activity is Current."
+  },
+  {
+   "id": "bfly24-1-008",
+   "target": "In select countries, our proprietary software harnesses AI designed to drive ease-of-use for image acquisition and improved analysis used to guide and educate practitioners, as well as provide quality control.",
+   "subheading": "[FIRM] iQ, iQ+ and iQ3",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. This describes AI features in the company's own product, so it is Current (Step 3's product-description rule, Example 7). Image acquisition and quality control are named uses, so it is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-009",
+   "target": "The [FIRM] devices have over 20 ready-to-use anatomical presets generated in part with AI that are designed to optimize images obtained from scanning different areas of the body.",
+   "subheading": "[FIRM] iQ, iQ+ and iQ3",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. The presets are AI-built features of the company's devices, so this is Current (Step 3's product-description rule, Example 7). The presets are a specific feature, so it is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-010",
+   "target": "In the second quarter of [YEAR], we received FDA 510(k) clearance and launched our AI-enabled Auto B-line Counter that empowers providers to assess lung conditions faster and with more confidence, leveraging deep learning technology to produce a B-line count (an indicator of wetness in the lungs) from just a six second ultrasound clip.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. The company launched a named, FDA-cleared AI product, so this is Current and concrete (Example 4).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-011",
+   "target": "Our AI-powered, educational ScanLab™ app provides written walkthroughs and reference imagery to guide real-time educational scanning, enhancing the learning process are AI image quality indicators that provide real-time feedback for image adjustment and interactive AI labeling to help learners locate key anatomy.",
+   "subheading": "Educational Tools",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. These are named AI features of a live company app, so this is Current and concrete (Example 4).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-012",
+   "target": "We plan to develop future applications, subject to appropriate marketing authorization, to leverage our unique hardware foundation and commitment to improving our software using AI.",
+   "subheading": "Research and Development",
+   "sonnet55-high": "Plan",
+   "sonnet55-high_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "sonnet55-high-v05": "Plan",
+   "sonnet55-high-v05_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. \"We plan to develop\" is a stated intention tied to AI, so it is Plan (Step 3: Plan is for activities not yet underway; Example 13). The sentence names no application, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-013",
+   "target": "Through this product development, we believe we will be positioned to remain on the forefront of medical imaging with a continued focus on enabling access to more information at low cost and reduced effort and with education, an intuitive interface and AI to unlock the power of point-of-care information quickly and confidently, allowing us to enable healthcare practitioners to transform care with [FIRM].",
+   "subheading": "Research and Development",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": "Generic",
+   "sonnet55-high-v05_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. A stated focus on AI is Generic (Hard case \"Our strategy focuses on cloud, AI and IoT\", and Step 3's vague-aspirations rule). The sentence states no AI activity or intention.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1-014",
+   "target": "The patents owned and in-licensed by us are generally directed to the architecture of our ultrasonic imaging devices, our microfabricated ultrasonic transducers and machine learning for ultrasound applications.",
+   "subheading": "Intellectual Property",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. Owning AI patents is building AI capability now, so it is Current (Hard case \"AI engineers, AI teams, AI patents\"). Machine learning for ultrasound is a specific application, so it is concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-015",
+   "target": "Additionally, regulators within the United States and around the world are evaluating how best to regulate development and use of data as well as AI technologies.",
+   "subheading": "We are subject to stringent privacy laws and information security policies and regulations.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "The label is Risk under Hard case \"AI laws and regulation, even described neutrally\" (Example 21). Both candidates went wrong at Step 2 Q2. Q2 treats evaluating as not yet underway, which rules out A's now, and possible future rules are hypothetical, not B's none. Q2 does not say how to time rules not yet adopted.",
+   "rule_gap": "Hard cases row: Regulators studying or considering AI rules not yet adopted | Risk | owner others, timing hypothetical: the rule is a possibility, not yet in force."
+  },
+  {
+   "id": "bfly24-1a-016",
+   "target": "Geopolitical tensions or conflicts, such as the conflict between Russia and Ukraine, and the increased adoption of AI technologies, may further heighten the risk of cyber-attacks.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. Wider AI adoption raising cyberattack risk is Risk (Hard case \"Attackers using AI in cyberattacks\", Example 20). No specific attack type is named, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-017",
+   "target": "Additionally, leveraging AI capabilities to potentially improve internal functions and operations presents further risks and challenges, including the possibility of creating new attack methods for adversaries.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. The sentence claims a risk. The firm's AI use is only potential and assumed, not claimed, so it is Risk (Step 3's asserted-not-presupposed rule, Example 18).",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-018",
+   "target": "The use of AI to support business operations carries inherent risks related to data privacy, IP, and security, such as intended, unintended, or inadvertent transmission of proprietary, confidential, or sensitive information, as well as challenges related to implementing and maintaining AI tools, such as developing and maintaining appropriate datasets for such support.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. The claim is the risk. AI use in operations is assumed, not stated as a deployment, so it is Risk (Step 3's asserted-not-presupposed rule, Example 18). No specific tool is named, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "bfly24-1a-019",
+   "target": "If we fail to implement adequate safeguards, the use of AI may introduce additional operational vulnerabilities by producing inaccurate outcomes based on flaws in the underlying data or methodologies, or unintended results.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. This is a conditional harm from the firm's own AI, with the use only assumed, so it is Risk (Example 18). Timing is hypothetical (\"if\", \"may\").",
+   "rule_gap": null
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.5029186000000001,
+ "duration_s": 130.1,
+ "turns": 5,
+ "input_tokens": 59908,
+ "output_tokens": 15206,
+ "outputs": [
+  {
+   "id": "tmus26-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.6,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.35,
+    "NotAI": 0.0
+   },
+   "why": "\"we are transforming into an AI-enabled... organization\" asserts an ongoing change by the firm, but only in broad terms",
+   "verdict": "both",
+   "explanation": "Both candidates follow Step 4's broad-claim reading (\"we leverage AI across our business\") and the \"We continue to invest in AI\" hard case: an ongoing action by the firm that is not concrete. The case is close, though. It sits near the Generic slogan rows (\"Our strategy focuses on cloud, AI and IoT\", example 26).",
+   "rule_gap": "Hard cases row: \"We are transforming into / becoming an AI-enabled company\" | Generic | it describes an identity, not a stated use, sale, build or investment (under this row, the label would change to Generic)."
+  },
+  {
+   "id": "tmus26-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.04,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Leveraging the latest AI technology... we are pioneering\" a platform that anticipates issues, offers personalized self-service and takes authorized actions",
+   "verdict": "both",
+   "explanation": "Step 3 Current: firm, now, use. The sentence names the applications: anticipating and solving issues, personalized self-service, and taking authorized actions for customers. Under Step 4 that makes it concrete (compare example 1). Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.08,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"We are also part of an alliance working to bring Radio Access Network (\\\"RAN\\\") and AI innovation closer together\" is a partnership already in place",
+   "verdict": "neither",
+   "explanation": "The label is Current under the partnership hard cases: the firm is already in the alliance, so the announced-but-unfinished Plan row does not apply. \"In the future\" describes the payoff, not the membership. Both candidates went wrong at Step 4. AI in the radio access network is a named application, and both called the same thing concrete in record 007.",
+   "rule_gap": "Hard cases row: An unnamed partner or alliance tied to a named AI application (AI-RAN) | class by Q1–Q3 | concrete true, because the application is named even when the partner or amount is not."
+  },
+  {
+   "id": "tmus26-1a-004",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"threat actors... in the use of tools and techniques (such as AI)... designed to circumvent security controls, evade detection\" is an attacker threat",
+   "verdict": "both",
+   "explanation": "The \"Attackers using AI in cyberattacks\" hard case makes this Risk, as in example 20. It names what the attackers do with AI (getting around security controls, evading detection, hiding forensic evidence), so it is concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-005",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.07,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"is expected to pose new, additional, and unknown cybersecurity risks\"; the AI integration is the presupposed subject, not the claim",
+   "verdict": "both",
+   "explanation": "Step 3's asserted-not-presupposed rule applies, as in example 18. \"The continued development and integration of AI in our... operations\" is the subject noun phrase, so it is only assumed. The claim is that it \"is expected to pose... cybersecurity risks.\" Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-006",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.8,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "\"AI-driven Radio Access Networks... may redefine network standards and increase customer expectations\" against the firm's 5G leadership is a competitive threat",
+   "verdict": "neither",
+   "explanation": "This is Risk: the sentence sets the industry's AI-RAN against \"our leadership position\", a competitive threat (example 19) rather than a neutral trend (example 27). Both candidates went wrong at Step 4. Naming AI-RAN and its effect on network standards is specific, as in examples 20–21.",
+   "rule_gap": "Step 3/4 sentence: Naming a specific AI technology or application (AI-RAN, AI phishing) makes a claim concrete whoever owns it; naming only \"AI\" or \"new technologies\" does not."
+  },
+  {
+   "id": "tmus26-1a-007",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.92,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing partnership investment",
+   "verdict": "both",
+   "explanation": "\"Are investing in... AI-RAN partnerships\" asserts ongoing spending and partnership, which the \"We continue to invest in AI\" and partnership hard cases make Current. \"Intended to advance\" states the goal, not a plan. AI-RAN names the application, so it is concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-008",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.8,
+    "Plan": 0.08,
+    "Demand": 0.0,
+    "Risk": 0.07,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"These initiatives involve... implementing advanced data analytics and AI-driven tools\" states AI deployment underway, without a specific application",
+   "verdict": "both",
+   "explanation": "\"Implementing... AI-driven tools, including those developed through our partnerships\" states a deployment that is underway. The risk-factor subheading does not change that: the hard case says the sentence decides. The previous sentence only tells us what \"these initiatives\" means. No specific tool or use is named, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-009",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"ensure our AI-driven solutions comply... and mitigate potential issues such as algorithmic bias\" is risk management; the solutions are presupposed",
+   "verdict": "both",
+   "explanation": "Two Step 3 rules decide it: AI governance is Risk, and the AI must be asserted, not presupposed. \"Ensure our AI-driven solutions comply... mitigate... algorithmic bias\" is risk management. The solutions are assumed, and no deployment is stated (example 22). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-010",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.15,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.75,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"increasingly dependent on being able to hire and retain... expertise in AI and machine learning\" is a talent-dependence risk, not a hire",
+   "verdict": "A",
+   "explanation": "This is Risk under the asserted-not-presupposed rule. The claim is that the firm depends on hiring AI talent, not that it has AI staff, so the AI-staff Current hard case does not apply. B went wrong at Step 2 Q2. The sentence has no may, could or if, and \"we are increasingly dependent\" is a present state, so the timing is now.",
+   "rule_gap": "Step 3 sentence: For Risk, set timing by the verb of the risk claim: a present-tense dependence or exposure is now, and a modal possibility (may, could) is hypothetical."
+  },
+  {
+   "id": "tmus26-1a-011",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\" is AI regulatory risk",
+   "verdict": "A",
+   "explanation": "The \"AI laws and regulation\" hard case makes this Risk (example 21). The AI here belongs to lawmakers: Q1 lists regulators under others, and the sentence names no AI of the firm's own. B went wrong at Step 2 Q1 by taking the owner from who bears the cost. The label is the same either way.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-012",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"AI-related laws and regulations continue to remain uncertain and may vary\" is regulatory uncertainty",
+   "verdict": "both",
+   "explanation": "The \"AI laws and regulation, even described neutrally\" hard case makes this Risk. It describes uncertainty about laws it does not name, so it is not concrete. The owner is others (regulators, under Q1). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-013",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is regulatory risk",
+   "verdict": "both",
+   "explanation": "The AI regulation hard case and example 21 decide it: compliance \"may require us to incur... costs or limit our ability to incorporate certain AI capabilities.\" The firm's own AI is what would be limited, so the owner is firm. The sentence asserts no AI already in use. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-014",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.22,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.75,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"we must navigate varying regulations that could impact our operations\" is the claim; \"As we integrate AI\" only sets the scene",
+   "verdict": "both",
+   "explanation": "Under the asserted-not-presupposed rule, the main claim is \"we must navigate varying regulations\". \"As we integrate AI technologies\" is a subordinate clause that sets the scene. That differs from example 9, where \"We use AI tools... and\" asserts use in a joined main clause. Both candidates match, but the rules do not say how subordinate clauses count.",
+   "rule_gap": "Step 3 sentence: A subordinate clause (\"As we integrate AI\", \"While we use AI\") is presupposed; only a main or coordinated clause asserts AI activity (the label stays Risk under this rule)."
+  },
+  {
+   "id": "tmus26-1a-015",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.92,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"the use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\"",
+   "verdict": "both",
+   "explanation": "\"The use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\" claims a risk (example 18). \"Focused on developing and implementing AI responsibly\" is responsible-AI governance, which the Hard cases row also makes Risk. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-016",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"could result in fines, penalties, or restrictions on our use of AI\" is regulatory and compliance risk",
+   "verdict": "both",
+   "explanation": "The AI regulation hard case applies: failing to comply \"could result in fines, penalties, or restrictions on our use of AI\". The use is presupposed (example 18). Kind regulation fits the fines and restrictions, and threat would give the same class. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "tmus26-1a-017",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.04,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"potential litigation arising from our use of AI\" claims a litigation risk; the use is presupposed",
+   "verdict": "both",
+   "explanation": "Example 18 and the asserted-not-presupposed rule decide it: \"potential litigation arising from our use of AI\" claims a litigation threat. The use is assumed, not stated as a deployment. Both candidates match.",
+   "rule_gap": null
+  }
+ ]
+}

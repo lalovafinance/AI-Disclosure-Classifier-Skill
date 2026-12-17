@@ -1,0 +1,391 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.3286916,
+  "duration_s": 60.5,
+  "input_tokens": 57164,
+  "output_tokens": 7056,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 45,
+   "outputs_expected": 45,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 14,
+   "majority_matches_judge": 15,
+   "mean_run_accuracy_vs_judge": 0.978,
+   "cost_usd_mean": 0.108,
+   "duration_s_mean": 26.7,
+   "output_tokens_mean": 3447,
+   "label_counts_majority": {
+    "Current": 6,
+    "Generic": 1,
+    "Risk": 8
+   }
+  },
+  "sonnet55-high-v05": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 45,
+   "outputs_expected": 45,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v05-r1 vrsk26-1-006: label Generic != implied Current"
+   ],
+   "unanimous_across_runs": 15,
+   "majority_matches_judge": 15,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.113,
+   "duration_s_mean": 29.1,
+   "output_tokens_mean": 3923,
+   "label_counts_majority": {
+    "Current": 6,
+    "Generic": 1,
+    "Risk": 8
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "vrsk26-1-001",
+   "target": "We are modernizing and advancing the capabilities of our core solutions using cloud technology and advanced analytical methods including machine learning and artificial intelligence (\"AI\") while also augmenting our solutions through the addition of new data assets and sources.",
+   "subheading": "Our Business Strategy",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Current: the company itself is now building AI into its solutions. Hard case \"We continue to invest in AI\" and example 3 show that ongoing, broadly stated activity is Current but not concrete. No application is named, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-002",
+   "target": "We have developed a suite of solutions that apply advanced analytics, automation, and machine learning to existing and emerging data sources.",
+   "subheading": "Life Insurance Solutions",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v05",
+   "judge_note": "Current under Step 3, like example 4. On Step 4, \"a suite of solutions\" applied to \"existing and emerging data sources\" names no specific product or application. The life-insurance uses appear only in the context lines, and Critical rule 1 says context adds no claims. A went wrong at Step 4. B's flag is right, but its \"one item in a bundle\" reason is not the rule.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-003",
+   "target": "These cloud-based and on-premise solutions include real-time video collaboration, remote measuring tools, generative AI-powered damage assessment, and image analytics fraud warnings, among other features.",
+   "subheading": "To help our customers estimate repair costs, we provide a solution that assists contractors and insurance adjusters in estimating repairs using a patented plan-sketching program that automatically calculates material and labor quantities for all desired construction or repairs to a structure based on user inputs.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 rule \"Product descriptions count as the company's\" (example 7) applies, and \"These\" refers back to the company's solutions. \"Generative AI-powered damage assessment\" is a named feature, so concrete is true under Step 4. Both candidates agree and follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-004",
+   "target": "We have solutions that leverage AI and generative AI to automatically extract unstructured data from and summarize medical records for efficient review and analysis during claim processing and demand packages review to improve injury evaluations and settlement negotiations.",
+   "subheading": "Our comprehensive workers' compensation state reporting helps customers meet the very complex compliance requirements for reporting to states and other government related agencies and entities through an automated process, driving efficiency and productivity for the P&C insurance industry.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 Current, kind sell, like example 4. The company sells solutions that use generative AI to extract and summarize medical records during claims, which is a specific application, so concrete is true under Step 4. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-005",
+   "target": "Sixth, we collect data, or license or purchase from third parties, on geographic and spatially referenced information relating to residential and commercial structures by using the latest remote sensing and machine learning technologies.",
+   "subheading": "Sources of Our Data",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 Current, kind use, like example 1. The company now uses machine learning in a named process: collecting geospatial data on residential and commercial structures. That makes concrete true. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-006",
+   "target": "Many of our highly credentialed team hold advanced degrees and professional certifications specializing in actuarial science, chemistry and physics, commercial banking and finance, commodity analytics, data science and artificial intelligence, economics, engineering, GIS mapping, meteorology, natural resources, predictive analytics, supply chain, and other fields.",
+   "subheading": "Human Capital",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Current",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": "Generic",
+   "sonnet55-high-v05_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Staff credentials state no AI activity. This follows \"Do not infer activity\" and is close to example 29 (biography → Generic). A answered now/build but then labeled Generic, which breaks the Step 3 table, since firm/now/build maps to Current. A went wrong at Step 2 (timing and kind). The hard case \"AI engineers, AI teams → Current\" pulls the other way, which is why Current gets 0.20.",
+   "rule_gap": "Hard cases row: Employees' degrees or credentials list AI among other fields | Generic | a credential is not AI work; Current only if the sentence says staff build or use AI. (No label change here; this would make the Current probability lower.)"
+  },
+  {
+   "id": "vrsk26-1a-007",
+   "target": "AI use by our customers or other third parties could result in the replacement of our existing products and/or solutions or the reduction of their relevance.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Risk: kind is threat, and any owner can carry a threat. It is a competitive threat like example 19 and the hard case \"Competitors using AI, described as a threat\". Concrete is false because no specific product or application is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-008",
+   "target": "Many of our products rely on proprietary or copyrighted material which could be fed into AI models without our knowledge.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Risk. Third parties' AI models could take in the company's proprietary material, which is a hypothetical harm (kind threat). The company's reliance on proprietary material is not AI activity. Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-009",
+   "target": "Evolved AI-based ecosystems and workflow automation developed by our customers or generic datasets enhanced by AI could compete more effectively with our products or solutions.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Risk. Customer-built AI ecosystems \"could compete more effectively\", which is a competitive threat like example 19. Customers' AI here is described as competition, not as demand for the company's products, so Demand does not apply. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-010",
+   "target": "This could result in duplication of our products or solutions by AI tools and reduce the relevance or value proposition of such products or solutions.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Risk. \"This\" refers back to the threat in the previous sentence, and the sentence itself asserts that AI tools could duplicate the company's products, a hypothetical competitive harm (example 19). Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-011",
+   "target": "Our own use of AI to enhance our products could lead to unanticipated consequences such as ethical, compliance, privacy-observing, bias-reducing, and/or intellectual property issues.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The Step 3 rule \"Asserted, not presupposed\" decides this, with example 18 (\"Our use of AI may expose us...\") as the closest match. The company's own use is assumed, and the claim the sentence makes is the risk. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-012",
+   "target": "Increasing use of AI, including but not limited to generative AI models and agentic AI processes, in our internal systems may create new attack methods for adversaries and raise ethical, technological, legal, regulatory, and other challenges, which may negatively impact our brands and demand for our products and services.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The Step 3 rule \"Asserted, not presupposed\" decides this, as in example 18. \"Increasing use of AI ... in our internal systems\" is a noun phrase serving as the subject, so the use is assumed rather than claimed. The sentence asserts that it \"may create new attack methods\". Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-013",
+   "target": "Additionally, we are actively adding new AI features to our services.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Current: \"actively adding\" means the work is underway, not just intended, so Plan does not apply. The Risk Factors setting does not change this, per the hard case \"The sentence decides\". No feature is named, so concrete is false. The candidates differ only on kind (build or sell), and both map to Current.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-014",
+   "target": "Because the AI landscape is developing and inherently risky, no assurance can be given that such strategies and offerings will be successful or will not harm our reputation, financial condition, and operating results.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Risk. The sentence asserts uncertainty and possible harm from the company's AI strategies and offerings. The offerings are presupposed, not asserted (example 18). Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-015",
+   "target": "Product features that rely on AI may be susceptible to unanticipated security threats from sophisticated adversaries.",
+   "subheading": "A technology vendor that provides critical services, such as cloud-based infrastructure, creates a single point of failure resulting in pricing or contract lock-in risk.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The Step 3 rule \"Asserted, not presupposed\" decides this, as in example 18. The AI product features are assumed, and what the sentence claims is a possible security threat. Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 # Usage: run_judge.sh EVAL_DIR MODEL EFFORT   (expects EVAL_DIR/judge/candidates.jsonl from analyze.py judge-input)
 set -u
 CLAUDE="${CLAUDE_BIN:-claude}"   # set CLAUDE_BIN if claude is not on PATH
-SKILL="$(cd "$(dirname "$0")/../../ai-disclosure-classifier" && pwd)"
+SKILL="${SKILL_DIR:-$(cd "$(dirname "$0")/../../ai-disclosure-classifier" && pwd)}"   # SKILL_DIR: judge with another copy of the skill
 J="$(cd "$1" && pwd)/judge"; MODEL="$2"; EFFORT="$3"
 rm -rf "$J/.claude"; mkdir -p "$J/.claude/skills"; cp -r "$SKILL" "$J/.claude/skills/"
 
@@ -12,6 +12,6 @@ PROMPT='candidates.jsonl holds AI sentence records from a 10-K (id, target, prev
 cd "$J"
 start=$(date +%s)
 "$CLAUDE" -p "$PROMPT" --model "$MODEL" --effort "$EFFORT" \
-  --setting-sources project --tools "Skill,Read" --no-session-persistence \
+  --setting-sources project --tools "Skill,Read" --no-session-persistence --strict-mcp-config \
   --output-format stream-json --verbose > stream.jsonl 2> stderr.txt
 echo "exit=$? seconds=$(( $(date +%s) - start ))" | tee done.txt

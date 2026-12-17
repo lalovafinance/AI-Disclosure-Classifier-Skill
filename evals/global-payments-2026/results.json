@@ -1,0 +1,589 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.474136,
+  "duration_s": 107.8,
+  "input_tokens": 63248,
+  "output_tokens": 13081,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 72,
+   "outputs_expected": 72,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 23,
+   "majority_matches_judge": 24,
+   "mean_run_accuracy_vs_judge": 0.986,
+   "cost_usd_mean": 0.135,
+   "duration_s_mean": 36.5,
+   "output_tokens_mean": 5661,
+   "label_counts_majority": {
+    "Current": 2,
+    "Risk": 19,
+    "Generic": 2,
+    "Plan": 1
+   }
+  },
+  "sonnet55-high-v05": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 72,
+   "outputs_expected": 72,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 24,
+   "majority_matches_judge": 24,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.141,
+   "duration_s_mean": 41.4,
+   "output_tokens_mean": 6168,
+   "label_counts_majority": {
+    "Current": 2,
+    "Risk": 19,
+    "Generic": 2,
+    "Plan": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "gpn26-1-001",
+   "target": "•Delivering innovative commerce enablement solutions globally to expand our position as a client-centric, product -led company, including investing in AI capabilities and strategic partnerships to position our platforms to support agent-driven commerce; and",
+   "subheading": "•Leveraging our core payments channels globally to build on our broad capabilities, providing further growth opportunities;",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Under the Hard cases row \"We continue to invest in AI\" (Example 3) this is Current, not concrete, and both candidates follow it. It is a real boundary with the row \"Our strategy focuses on cloud, AI and IoT\" (Generic), because this is a gerund inside a strategy bullet. Hence the probability split.",
+   "rule_gap": "Hard cases row: Strategy-list item phrased as an activity (\"investing in AI capabilities\") | Current, not concrete | the gerund states ongoing activity; Generic only if the item names a focus area with no verb of doing."
+  },
+  {
+   "id": "gpn26-1-002",
+   "target": "New regulations (including the EU Artificial Intelligence Regulation, new state laws in the United States or a possible federal privacy law) and new interpretations of existing regulations, such as the Federal Trade Commission (\"FTC\") Act, GLBA, the GDPR, the California Invasion of Privacy Act and the Federal Wiretap Act, could create new privacy rights for individuals and new obligations for companies handling personal information.",
+   "subheading": "We also rely upon third parties (such as suppliers and other partners) to facilitate or enable our business activities, and we require that they are similarly in compliance with applicable regulations.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"AI laws and regulation\" (Risk) and by Example 21, where naming EU rules makes the sentence concrete. Both candidates match on all fields.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1-003",
+   "target": "innovations in machine learning and artificial intelligence (\"AI\") are expected to continue to drive regulation targeted to the specific risks anticipated from these technologies.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"AI laws and regulation, even described neutrally\" (Risk). The sentence names no law or regulator, so concrete is false under Step 4. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-7-004",
+   "target": "Furthermore, due to its benefits and growth potential, we anticipate the increased use of AI in the payments industry.",
+   "subheading": "Continuing and Emerging Trends",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": "Generic",
+   "sonnet55-high-v05_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"AI is transforming our industry\" (Generic) and Example 24. Anticipating that the industry will use AI is not company activity. It also does not say customers' AI drives demand for the company's products, so it is not Demand. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-005",
+   "target": "•Our business may be affected by current and future laws and regulations governing the development, use and deployment of AI technologies, as well as potentially related private litigation.",
+   "subheading": "•Our inability to complete certain dispositions or the effects of disposing a business could have a material adverse effect on our business, financial condition and results of operations.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is a risk-factor summary bullet about AI laws and litigation. It is decided by the Hard cases row \"AI laws and regulation\" (Risk). No law is named, so concrete is false. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-006",
+   "target": "These threats may be facilitated and exacerbated by the use of AI technologies, which may increase system complexity, expand data usage, and introduce new attack surfaces or modes of exploitation.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"Attackers using AI in cyberattacks\" (Risk) and Example 20. The sentence describes no particular tool, so concrete is false. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-007",
+   "target": "Our business may be affected by current and future laws and regulations governing the development, use and deployment of AI technologies, as well as potentially related private litigation.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This heading repeats gpn26-1a-005. It is decided by the Hard cases row \"AI laws and regulation\" (Risk). No specific law is named, so concrete is false. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-008",
+   "target": "Our development and use of AI technology is ongoing.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The sentence asserts that AI work is ongoing, which is analogous to Example 3 and the Hard cases row \"We continue to invest in AI\" (Current, not concrete). It is Current even though it sits in risk factors (traps table: \"the sentence decides\"). Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-009",
+   "target": "While we intend to develop and use AI responsibly and attempt to mitigate ethical and legal issues presented by its use, we may ultimately be unsuccessful in identifying or resolving these issues before they arise.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The sentence claims a risk and only presupposes the use (Step 3 \"Asserted, not presupposed\"; Example 18). \"Intend to develop and use AI responsibly\" falls under Step 3 \"AI governance is Risk\" (Example 22). It is not Plan, because the intention is about how to act, not about a new AI activity. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-010",
+   "target": "AI technologies are complex and rapidly evolving, and the technologies that we develop or use may ultimately be flawed.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by Step 3 \"Asserted, not presupposed\" and Example 18. \"That we develop or use\" only presupposes activity, and the claim is that the AI may be flawed. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-011",
+   "target": "For example, any direct or indirect use of AI and machine learning is subject to risks that algorithms and datasets are flawed or may be insufficient or contain biased information.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The sentence states a risk from AI errors and bias (Step 2 Q3 threat; Example 18), and it states no deployment. The owner is the firm because \"direct or indirect use\" means use by the company. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-012",
+   "target": "In addition, the models and processes relating to AI and machine learning are not always transparent, which could increase the risk of unintended deficiencies.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v05",
+   "judge_note": "Both give Risk under Example 18. A went wrong at Step 2 Q1: it set owner firm, but the target has no \"we\" or \"our\" and describes AI models in general. Critical rule 1 says context resolves references but never adds claims, so firm ownership cannot be taken from the previous sentence. The owner does not change the label.",
+   "rule_gap": "Step 3 sentence: When a Risk sentence describes AI or AI-generated content in general with no \"we\"/\"our\" and no named actor, set owner none; use others only when a third party (regulator, attacker, competitor, claimant, society) is named or clearly implied, and never take the owner from prev or next."
+  },
+  {
+   "id": "gpn26-1a-013",
+   "target": "Moreover, AI technology is subject to rapidly evolving domestic and international laws and regulations, which could impose significant costs and obligations on us.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Both give Risk under the Hard cases row \"AI laws and regulation\". B went wrong at Step 2 Q1: it chose firm because costs fall \"on us\". But Q1 asks whose AI it is. The subject is AI technology in general, and the actors are lawmakers, whom Q1 lists under others. The owner does not change the label.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-014",
+   "target": "Any new implementation of or changes made to laws, regulations or other industry standards affecting our business in any of the geographic regions in which we operate may require significant development and compliance efforts or have an unfavorable effect on our ability to continue to offer certain services, which could adversely affect our business, financial condition, results of operations and cash flows\" for further information about the government regulation and oversight of AI technologies.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "This is a cross-reference fragment (Troubleshooting: fragments), labeled Risk under the Hard cases row \"AI laws and regulation\". A went wrong at Step 2 Q1: the claim concerns government regulation and oversight of AI technologies, and regulators are others. It is the same case as gpn26-1a-013. The owner does not change the label.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-015",
+   "target": "As a result, our ability to leverage AI could be restricted by significant costs and costly legal requirements, which could adversely affect our business, financial condition and results of operations.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by Step 3 \"Asserted, not presupposed\" (Example 18) together with the Hard cases row \"AI laws and regulation\". \"Our ability to leverage AI\" makes the firm the owner, and it presupposes use rather than asserting it. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-016",
+   "target": "The rise in the use of generative AI has dramatically altered the corporate landscape.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Generic",
+   "sonnet55-high_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "sonnet55-high-v05": "Generic",
+   "sonnet55-high-v05_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"AI is transforming our industry\" (Generic) and Example 24. No one in particular acts, and no threat is asserted. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-017",
+   "target": "Incorporating AI, including machine learning technologies, into our businesses presents numerous risks and uncertainties.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by Step 3 \"Asserted, not presupposed\" and Example 18. The gerund subject presupposes that AI is being incorporated, and the claim is the risk. That differs from Example 9, where use is stated outright. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-018",
+   "target": "Furthermore, the global regulatory framework has not kept pace with the rapid developments in generative AI technology which has created uncertainties regarding compliance with applicable laws, rules and regulations.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"AI laws and regulation\" (Risk: regulation is a source of uncertainty). No law is named, so concrete is false. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-019",
+   "target": "Aside from legal considerations regarding the development and deployment of AI technology, ethical considerations also exist given the potential risk of generating misleading or harmful content.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This states a harm from AI output (Step 2 Q3 threat; Example 18). Owner others fits because legal and ethical considerations are society's (Q1). The sentence states no deployment. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-020",
+   "target": "The unpredictable nature of AI-generated content further amplifies the risk of unintended consequences and biases.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v05",
+   "judge_note": "Both give Risk (Step 2 Q3 threat; Example 18). B went wrong at Step 2 Q1: it chose others, but no third party appears. The risk lies in the technology itself, so the owner is none, as in gpn26-1a-012. The owner does not change the label.",
+   "rule_gap": "Step 3 sentence: When a Risk sentence describes AI or AI-generated content in general with no \"we\"/\"our\" and no named actor, set owner none; use others only when a third party (regulator, attacker, competitor, claimant, society) is named or clearly implied, and never take the owner from prev or next."
+  },
+  {
+   "id": "gpn26-1a-021",
+   "target": "Additionally, without clear requirements to explain AI-generated content and/or the data used to train AI models, there is a risk of intellectual property disputes, including those involving the protection or infringement of AI-generated content.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Both give Risk (Step 2 Q3 threat). B went wrong at Step 2 Q1: it chose none, but the sentence implies third parties. The missing rules come from regulators, and IP disputes need outside claimants, so the owner is others under Q1. The owner does not change the label, and no current rule settles this line clearly.",
+   "rule_gap": "Step 3 sentence: When a Risk sentence describes AI or AI-generated content in general with no \"we\"/\"our\" and no named actor, set owner none; use others only when a third party (regulator, attacker, competitor, claimant, society) is named or clearly implied, and never take the owner from prev or next."
+  },
+  {
+   "id": "gpn26-1a-022",
+   "target": "We are exploring opportunities to expand our portfolio with AI capabilities to strengthen our market position, expand our teams' technological capabilities, and enhance our customers' experiences.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Plan",
+   "sonnet55-high_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "sonnet55-high-v05": "Plan",
+   "sonnet55-high-v05_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"Evaluating or exploring AI\" (Plan: no deployment yet) and Example 12. The stated goals (market position, team capabilities, customer experience) are broad, so concrete is false. Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-023",
+   "target": "future laws and regulations governing the development, use and deployment of AI technologies, as well as potentially related private litigation\" for further information about the risks of the use and deployment of AI technologies.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is a cross-reference fragment (Troubleshooting: fragments). It names an AI-regulation risk factor, so it is Risk under the Hard cases rows \"AI laws and regulation\" and \"AI in a risk list\" (Example 23). Both candidates agree.",
+   "rule_gap": null
+  },
+  {
+   "id": "gpn26-1a-024",
+   "target": "A failure to comply with laws, rules and regulations, even if inadvertent, and social expectations of corporate fairness relating to AI, could damage our business or our reputation.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the Hard cases row \"AI laws and regulation\" (Risk). The possible failure to comply is the firm's own, so the owner is firm. No law is named, so concrete is false. Both candidates agree.",
+   "rule_gap": null
+  }
+ ]
+}

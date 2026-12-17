@@ -1,4 +1,4 @@
-# Skill test, 5 filings: Sonnet 5.5 (high) vs Opus 5.5 (medium)
+# Skill test, 5 filings: Sonnet 5.5 (high) vs Opus 5.5 (medium), plus Haiku 5.5 (high)
 
 Run 2026-12-16 with skill v0.4.0 and Claude Code 2.1.330 in headless mode. The setup is the same as in
 `henry-schein-2026/REPORT.md`:
@@ -9,7 +9,9 @@ Run 2026-12-16 with skill v0.4.0 and Claude Code 2.1.330 in headless mode. The s
 - One blinded `claude-opus-5-5 --effort high` judge per filing settles the reference label in question mode.
 
 Records come from the skill's `scripts/build_records.py`, with the fixed parser. Pooled numbers are in
-`pooled_results.json`.
+`pooled_results.json` and use runs 1 to 3. Runs 4 and 5 were added later for the consistency test in
+`CONSISTENCY_REPORT.md`; `labels.csv` and `runs.json` now hold all 5 runs, so rerunning `analyze.py pool` on them
+gives 5-run majorities.
 
 ## Filings
 
@@ -72,7 +74,46 @@ effort, for about half the cost. Opus is somewhat more consistent across runs. T
 cheapest model that meets the bars", and on this evidence that is Sonnet. That conclusion should be confirmed on the
 human-labeled select set before it is final.
 
+## Adding Haiku 5.5 (high)
+
+Haiku 5.5 at high effort was run later the same day on the same records, with the same skill version (commit
+b24c3f7) and setup: 3 runs per filing. It was not judged separately: its labels are scored against the judge's
+existing labels. The judge saw Sonnet's and Opus's labels but not Haiku's, which may favor the first two slightly.
+
+| | Sonnet 5.5 high | Opus 5.5 medium | Haiku 5.5 high |
+|---|---|---|---|
+| Skill triggered | 15 of 15 | 15 of 15 | 15 of 15 |
+| Labels lost to wrong ids | 0 | 0 | 19 (2 runs changed ids such as `envx26-7-017` to `envx26-1-017`) |
+| Majority label = judge, all 145 | **136 (93.8%)** | 133 (91.7%) | 118 (81.4%) |
+| Majority label = judge, without Enovix (105) | **97 (92.4%)** | 93 (88.6%) | **97 (92.4%)** |
+| Enovix (40) | 39 | 40 | 21 |
+| Current precision / recall | 0.90 / 0.96 | 0.88 / 0.94 | 0.92 / 0.94 |
+| Demand precision / recall | 1.00 / 0.90 | 0.95 / 0.90 | 1.00 / **0.48** |
+| Generic precision / recall | 0.93 / 0.88 | 0.96 / 0.81 | **0.61** / 0.88 |
+| NotAI precision / recall | 1.00 / 1.00 | 1.00 / 1.00 | **0 / 0** |
+| Same label in all 3 runs | 132 | 138 | 116 |
+| Owner, timing and kind all match the judge | 118 | 122 | 89 |
+| Cost per 100 sentences, per run | $0.62 | $1.17 | **$0.05** |
+
+- **Enovix is where Haiku fails.** It labeled all 9 "AI-1" brand-name sentences Generic instead of NotAI, and 8
+  sentences about demand from AI phones and glasses Generic instead of Demand. Both are things Sonnet and Opus got
+  right. The parser fix now drops the brand-name sentences before labeling, but the Demand misses would remain.
+- **Elsewhere Haiku matches Sonnet:** 97 of 105, and it got Current precision slightly higher than both.
+- **Against the quality bars:** Haiku passes Current, but Demand (F1 0.65) misses the 0.70 bar, so it doesn't meet
+  them on this sample.
+- **Other weaknesses:** less stable across runs, much weaker owner/timing/kind fields, and 2 of 15 runs returned
+  changed ids, so a pipeline using it must check ids.
+- **Cost:** about 12 times cheaper than Sonnet per sentence.
+- **Setup note:** one Haiku run tried to call a claude.ai connector (Claude Docs) that the headless runs could see.
+  The call was refused for lack of permission and changed nothing. The run scripts now pass `--strict-mcp-config`
+  so the user's connectors are not loaded.
+
+**Bottom line for Haiku:** not good enough as the only labeler on this evidence, mainly because it misses Demand.
+It could still be worth testing as a first pass, with Sonnet relabeling what Haiku calls Generic.
+
 ## Rule gaps the judge proposed (34, for v0.5)
+
+A v0.5 candidate built from these themes was tested on the same records: see `experiments/README.md`.
 
 The judge proposed a rule fix on 34 of the 145 sentences (23%). They group into nine themes, below. Each needs
 human review, a new version number and updated examples before it is adopted.
@@ -157,5 +198,5 @@ python scripts/analyze.py summarize DIR
 python scripts/analyze.py judge-input DIR sonnet55-high opus55-medium
 bash scripts/run_judge.sh DIR claude-opus-5-5 high
 python scripts/analyze.py report DIR sonnet55-high opus55-medium
-python scripts/analyze.py pool pooled_results.json sonnet55-high opus55-medium DIR...
+python scripts/analyze.py pool pooled_results.json sonnet55-high opus55-medium,haiku55-high DIR...
 ```

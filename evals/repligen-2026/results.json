@@ -1,0 +1,453 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.41416980000000003,
+  "duration_s": 90.9,
+  "input_tokens": 59508,
+  "output_tokens": 10849,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 54,
+   "outputs_expected": 54,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 18,
+   "majority_matches_judge": 18,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.117,
+   "duration_s_mean": 28.2,
+   "output_tokens_mean": 3955,
+   "label_counts_majority": {
+    "Risk": 17,
+    "Plan": 1
+   }
+  },
+  "sonnet55-high-v05": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 54,
+   "outputs_expected": 54,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 18,
+   "majority_matches_judge": 18,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.116,
+   "duration_s_mean": 28.0,
+   "output_tokens_mean": 3965,
+   "label_counts_majority": {
+    "Risk": 17,
+    "Plan": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "rgen26-1a-001",
+   "target": "platform service providers, and other contractors are vulnerable to damage from unauthorized access and from cyber-attacks, such as computer viruses, malware, ransomware, phishing, denial-of-service attacks, wrongful conduct by employees or other insiders, attacks facilitated by use of artificial intelligence, social engineering and other means to affect service reliability and threaten the confidentiality, integrity and availability of information.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Hard case 'Attackers using AI in cyberattacks' makes this Risk, and both candidates agree on that. A went wrong at Step 2 Q2: 'are vulnerable to' describes possible harm, so timing is hypothetical. B went wrong at Step 4: AI attacks appear only as a general list item, with no named method like phishing in Example 20.",
+   "rule_gap": "Hard cases row: AI named as one item in a list of threats, harms or attack types | Risk, not concrete | concrete only when the sentence ties AI to a named law, government action, jurisdiction or specific attack method (Examples 20, 21)."
+  },
+  {
+   "id": "rgen26-1a-002",
+   "target": "Moreover, the risks posed by widespread adoption of artificial intelligence have impacted the attack surfaces targeted by threat actors.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case 'Attackers using AI in cyberattacks': threat actors are targeting surfaces that AI adoption has changed. 'Have impacted' is a present condition, so timing is now. No specific attack, system or result is named, so the claim is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-003",
+   "target": "The use of new and evolving technologies, such as artificial intelligence (\"AI\"), in our offerings may present risks and challenges that can impact our business including by posing security risks to our confidential information, proprietary information, and personal data.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 'Asserted, not presupposed' and Example 18 decide this. The sentence assumes AI is in the company's offerings but asserts only that it 'may present risks'. The security risks to confidential information are kinds of harm, not a named application. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-004",
+   "target": "We plan to build and integrate AI into our business practices, and the evolving nature of AI technologies and the surrounding legal and regulatory environment presents risks and uncertainties that could affect our business.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Plan",
+   "sonnet55-high_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "sonnet55-high-v05": "Plan",
+   "sonnet55-high-v05_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "'We plan to' is a stated intention to act, so it is Plan, as in Examples 11 and 13. It is not a vague aspiration. The priority rule puts Plan ahead of the risk clause. 'Business practices' names no application, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-005",
+   "target": "The use of AI technology can give rise to intellectual property risks, including the disclosure or compromise of our confidential information or other proprietary intellectual property through the use of generative artificial intelligence tools.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v05",
+   "judge_note": "Example 18 applies: use is presupposed, and 'can give rise to' states a possible harm. A went wrong at Step 4. Leaking confidential information through generative AI tools is a type of harm, not a named application, product, process or result. Step 4 does not say clearly when a Risk sentence is concrete.",
+   "rule_gap": "Hard cases row: AI named as one item in a list of threats, harms or attack types | Risk, not concrete | concrete only when the sentence ties AI to a named law, government action, jurisdiction or specific attack method (Examples 20, 21)."
+  },
+  {
+   "id": "rgen26-1a-006",
+   "target": "AI could also pose cybersecurity, data privacy, IT, regulatory, legal, operational, competitive, reputational, and other risks and challenges that could affect our business.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Example 23 applies: AI appears in a list of risks, and 'could' makes timing hypothetical. Context ties the AI to the company's own business. The list of risk categories names no application, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-007",
+   "target": "Specifically, risks related to bias, AI hallucinations, discrimination, harmful content, misinformation, fraud, scams, targeted attacks such as model poisoning or data poisoning, surveillance, data leakage, loss of consensus reality, inequality, environmental harms, and other harms may flow from our development, use, or deployment of AI technologies.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 'Asserted, not presupposed' and Example 18 decide this. The development, use or deployment is assumed. What the sentence asserts is that the listed harms 'may flow' from it. A long list of harm types is not a named application or result, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-008",
+   "target": "Additionally, we expect to see increasing government regulation related to artificial intelligence use and ethics, which may also significantly increase the burden and cost of research, development and compliance in this area.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "Hard case 'AI laws and regulation' makes this Risk. A went wrong at Step 2 Q1: Q1 lists regulators under 'others', and the regulation covers AI in general, not the company's own AI. The cost falling on the company does not change whose AI it is. No law or jurisdiction is named, so it is not concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-009",
+   "target": "For example, in the U.S., a number of states have proposed or passed dozens of laws over the past year regulating various uses and applications of AI and AI governance, including addressing deployment of AI in healthcare settings.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation' and Example 21 apply. 'Have proposed or passed' means the laws already exist, so timing is now. It names a jurisdiction (U.S. states), a count and a setting (healthcare), so it is concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-010",
+   "target": "At the federal level, the Trump Administration has endorsed a federal moratorium on enforcement of certain state-level AI regulation,",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation' and Example 21 apply. The Troubleshooting rule says to label a fragment by what it states. It names a specific government actor and action, the federal moratorium, so it is concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-011",
+   "target": "including through a December 11, [YEAR] Executive Order on \"Ensuring a National Policy Framework for Artificial Intelligence.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation' applies, and the Troubleshooting rule says to label a fragment by what it states. The executive order is named and dated, so it is concrete, as in Example 21. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-012",
+   "target": "So far, these efforts have not been successful at curtailing state action on AI regulation, contributing to a complicated legislative patchwork that may be litigated in state and federal courts.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "Hard case 'AI laws and regulation' makes this Risk. Critical rule 1 lets context resolve 'these efforts' to the named moratorium and executive order. The sentence then states a specific result of those actions, so it is concrete. B went wrong at Step 4 by treating the sentence as general uncertainty. No rule says whether a reference resolved from context counts.",
+   "rule_gap": "Hard cases row: a Risk sentence that refers back to a named law or government action ('these efforts', 'the Act') | Risk, concrete | Rule 1 lets context resolve the reference, so the sentence speaks about that specific action."
+  },
+  {
+   "id": "rgen26-1a-013",
+   "target": "In Europe, the EU's Artificial Intelligence Act (\"AI Act\") began its implementation August 1, [YEAR] with a large portion scheduled to come into effect in August [YEAR].",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation, even described neutrally' and Example 21 apply. A named law that is being implemented makes timing now and the claim concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-014",
+   "target": "As currently enacted, the AI Act, which may now be amended as part of the EU's Digital Omnibus imposes significant obligations on providers and deployers of high-risk artificial intelligence systems, and encourages providers and deployers of artificial intelligence systems to account for EU ethical principles in their development and use of these systems.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation' and Example 21 apply. The sentence names the AI Act and the obligations it places on providers and deployers of high-risk systems, so it is concrete. The possible amendment does not change the class. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-015",
+   "target": "If we develop or deploy AI systems that are governed by these laws and regulations, we may be required to implement higher standards of data quality, transparency, and human oversight, and adhere to specific and potentially burdensome and costly ethical, accountability, and administrative requirements.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation' applies. Q2 treats 'if' as hypothetical, so the sentence does not assert development or deployment and Current is ruled out. It names no specific system or application, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-016",
+   "target": "Even in the absence of dedicated AI laws and regulations, we may be subject to novel legal and business risks relating to our adoption of these new technologies.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 'Asserted, not presupposed' and Example 18 decide this. 'Our adoption' is assumed, and the claim is the possible risk. The risks are general, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-017",
+   "target": "Our vendors may in turn incorporate AI tools into their own offerings, and the providers of these AI tools may not meet existing or rapidly evolving regulatory or industry standards, including with respect to privacy and data security.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Q1 puts suppliers under 'others', and 'may' makes timing hypothetical. The vendors' AI is described as a possible compliance and data-security threat, so it is Risk. No vendor or tool is named, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "rgen26-1a-018",
+   "target": "Further, bad actors around the world use increasingly sophisticated methods, including the use of AI, to engage in illegal activities involving the unauthorized access, theft and misuse of personal information, confidential information, and intellectual property.",
+   "subheading": "Table of Contents",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case 'Attackers using AI in cyberattacks' and Example 20 apply, and timing is now. Unlike Example 20, which names phishing, this sentence names only broad crime categories (unauthorized access, theft, misuse). No specific attack method is named, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  }
+ ]
+}

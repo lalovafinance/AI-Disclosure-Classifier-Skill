@@ -1,0 +1,318 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.3286916,
+ "duration_s": 60.5,
+ "turns": 5,
+ "input_tokens": 57164,
+ "output_tokens": 7056,
+ "outputs": [
+  {
+   "id": "vrsk26-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.88,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"We are modernizing and advancing the capabilities of our core solutions using ... machine learning and artificial intelligence\" asserts ongoing build, stated broadly",
+   "verdict": "both",
+   "explanation": "Step 3 Current: the company itself is now building AI into its solutions. Hard case \"We continue to invest in AI\" and example 3 show that ongoing, broadly stated activity is Current but not concrete. No application is named, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"We have developed a suite of solutions that apply ... machine learning to existing and emerging data sources\" asserts built products, no named application",
+   "verdict": "B",
+   "explanation": "Current under Step 3, like example 4. On Step 4, \"a suite of solutions\" applied to \"existing and emerging data sources\" names no specific product or application. The life-insurance uses appear only in the context lines, and Critical rule 1 says context adds no claims. A went wrong at Step 4. B's flag is right, but its \"one item in a bundle\" reason is not the rule.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"These ... solutions include ... generative AI-powered damage assessment\" names an AI feature of the company's product",
+   "verdict": "both",
+   "explanation": "Step 3 rule \"Product descriptions count as the company's\" (example 7) applies, and \"These\" refers back to the company's solutions. \"Generative AI-powered damage assessment\" is a named feature, so concrete is true under Step 4. Both candidates agree and follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.98,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"We have solutions that leverage AI and generative AI to ... summarize medical records\" names a sold AI application",
+   "verdict": "both",
+   "explanation": "Step 3 Current, kind sell, like example 4. The company sells solutions that use generative AI to extract and summarize medical records during claims, which is a specific application, so concrete is true under Step 4. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"we collect data ... on ... structures by using the latest remote sensing and machine learning technologies\" asserts operational use",
+   "verdict": "both",
+   "explanation": "Step 3 Current, kind use, like example 1. The company now uses machine learning in a named process: collecting geospatial data on residential and commercial structures. That makes concrete true. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1-006",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.2,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.8,
+    "NotAI": 0.0
+   },
+   "why": "\"hold advanced degrees ... specializing in ... data science and artificial intelligence\" lists credentials; no AI work stated",
+   "verdict": "B",
+   "explanation": "Staff credentials state no AI activity. This follows \"Do not infer activity\" and is close to example 29 (biography → Generic). A answered now/build but then labeled Generic, which breaks the Step 3 table, since firm/now/build maps to Current. A went wrong at Step 2 (timing and kind). The hard case \"AI engineers, AI teams → Current\" pulls the other way, which is why Current gets 0.20.",
+   "rule_gap": "Hard cases row: Employees' degrees or credentials list AI among other fields | Generic | a credential is not AI work; Current only if the sentence says staff build or use AI. (No label change here; this would make the Current probability lower.)"
+  },
+  {
+   "id": "vrsk26-1a-007",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.98,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"AI use by our customers or other third parties could result in the replacement of our existing products\" is a competitive threat",
+   "verdict": "both",
+   "explanation": "Step 3 Risk: kind is threat, and any owner can carry a threat. It is a competitive threat like example 19 and the hard case \"Competitors using AI, described as a threat\". Concrete is false because no specific product or application is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-008",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"proprietary or copyrighted material which could be fed into AI models without our knowledge\" is an IP threat from others' AI",
+   "verdict": "both",
+   "explanation": "Step 3 Risk. Third parties' AI models could take in the company's proprietary material, which is a hypothetical harm (kind threat). The company's reliance on proprietary material is not AI activity. Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-009",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.98,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"AI-based ecosystems ... developed by our customers ... could compete more effectively with our products\" is a competitive threat",
+   "verdict": "both",
+   "explanation": "Step 3 Risk. Customer-built AI ecosystems \"could compete more effectively\", which is a competitive threat like example 19. Customers' AI here is described as competition, not as demand for the company's products, so Demand does not apply. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-010",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.98,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"could result in duplication of our products or solutions by AI tools\" is a competitive threat",
+   "verdict": "both",
+   "explanation": "Step 3 Risk. \"This\" refers back to the threat in the previous sentence, and the sentence itself asserts that AI tools could duplicate the company's products, a hypothetical competitive harm (example 19). Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-011",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.04,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"Our own use of AI to enhance our products could lead to unanticipated consequences\"; use presupposed, risk asserted",
+   "verdict": "both",
+   "explanation": "The Step 3 rule \"Asserted, not presupposed\" decides this, with example 18 (\"Our use of AI may expose us...\") as the closest match. The company's own use is assumed, and the claim the sentence makes is the risk. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-012",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.1,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"Increasing use of AI ... in our internal systems may create new attack methods for adversaries\" asserts risk; use presupposed",
+   "verdict": "both",
+   "explanation": "The Step 3 rule \"Asserted, not presupposed\" decides this, as in example 18. \"Increasing use of AI ... in our internal systems\" is a noun phrase serving as the subject, so the use is assumed rather than claimed. The sentence asserts that it \"may create new attack methods\". Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-013",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.87,
+    "Plan": 0.13,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"we are actively adding new AI features to our services\" asserts ongoing development; no feature named",
+   "verdict": "both",
+   "explanation": "Step 3 Current: \"actively adding\" means the work is underway, not just intended, so Plan does not apply. The Risk Factors setting does not change this, per the hard case \"The sentence decides\". No feature is named, so concrete is false. The candidates differ only on kind (build or sell), and both map to Current.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-014",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"AI landscape is developing and inherently risky, no assurance ... will not harm our reputation, financial condition\" asserts risk",
+   "verdict": "both",
+   "explanation": "Step 3 Risk. The sentence asserts uncertainty and possible harm from the company's AI strategies and offerings. The offerings are presupposed, not asserted (example 18). Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "vrsk26-1a-015",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"Product features that rely on AI may be susceptible to unanticipated security threats\" asserts a security risk",
+   "verdict": "both",
+   "explanation": "The Step 3 rule \"Asserted, not presupposed\" decides this, as in example 18. The AI product features are assumed, and what the sentence claims is a possible security threat. Concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

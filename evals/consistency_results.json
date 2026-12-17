@@ -1,0 +1,639 @@
+{
+ "filings": [
+  "henry-schein-2026",
+  "enovix-2026",
+  "gsi-technology-2024",
+  "dariohealth-2026",
+  "extreme-networks-2018"
+ ],
+ "configs": {
+  "sonnet55-high": {
+   "runs_per_filing": 5,
+   "sentences": 145,
+   "same_label_all_runs": 130,
+   "two_labels": 13,
+   "three_or_more_labels": 2,
+   "labels_missing": 0,
+   "pairwise_label_agreement": 0.948,
+   "fleiss_kappa_runs": 0.931,
+   "owner_timing_kind_label_concrete_identical": 62,
+   "probabilities_identical": 0,
+   "full_output_identical": 0,
+   "mean_prob_sd": 0.0149,
+   "accuracy_by_run": {
+    "1": 0.931,
+    "2": 0.89,
+    "3": 0.924,
+    "4": 0.931,
+    "5": 0.91
+   },
+   "accuracy_range": [
+    0.89,
+    0.931
+   ],
+   "majority_of_3_vs_judge": 136,
+   "majority_of_all_vs_judge": 135,
+   "majority_changed_3_to_all": 1,
+   "unstable": [
+    {
+     "filing": "henry-schein-2026",
+     "id": "hsic26-1a-010",
+     "judge": "Risk",
+     "labels": [
+      "Generic",
+      "Risk",
+      "Risk",
+      "Risk",
+      "Risk"
+     ],
+     "target": "Our future success depends on our ability to timely develop (or obtain the right to sell) competitive and innovative (particularly for our Global Technology and Global Specialty Products segments) products and services and utilize new technologies, such as artificial intelligence (“AI”) (among other emerging technologies) and to market them and/or utilize them quickly and cost-effectively."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-001",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Generic",
+      "Demand",
+      "Demand",
+      "Demand"
+     ],
+     "target": "[FIRM] (the \"Company,\" \"we,\" \"us,\" \"our\" and \"[FIRM]\") is a global high-performance battery company focused on designing, developing, manufacturing, and commercializing advanced Lithium-ion, or Li-ion, batteries, including proprietary silicon-anode architectures, for smartphones, smart eyewear, defense, industrial and emerging edge-AI applications."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-013",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Generic",
+      "Demand",
+      "Demand",
+      "Demand"
+     ],
+     "target": "We believe this transition provides the most efficient path to scale while optimizing battery performance for our target applications, including smartphones, smart eyewear, and other AI-enabled devices."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-017",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Generic",
+      "Demand",
+      "Demand",
+      "Demand"
+     ],
+     "target": "We design, develop and manufacture advanced lithium-ion batteries, including our proprietary silicon-anode architecture that enables higher energy density and performance relative to conventional battery cells, particularly in space-constrained devices such as smartphones, smart eyewear and next generation AI-enabled devices."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-019",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Generic",
+      "Demand",
+      "Demand",
+      "Demand"
+     ],
+     "target": "In addition to the smartphone, smart eyewear and defense and industrial markets, we are pursuing deployment of our technology across other edge-AI applications, as well as computing and EVs, among others."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-025",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Risk",
+      "Generic",
+      "Generic",
+      "Risk"
+     ],
+     "target": "In addition, even if we are able to achieve volume production for the existing uses of our batteries, we may face challenges relating to the scaling up of production for new uses of our batteries, including in the EV market and the market for AI-powered devices."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-026",
+     "judge": "Demand",
+     "labels": [
+      "Generic",
+      "Risk",
+      "Generic",
+      "Generic",
+      "Risk"
+     ],
+     "target": "This could limit our ability to deliver to certain applications, including, but not limited to smartphones, IoT, smart eyewear, action cameras, portable gaming and smartwatches, and other AI-powered devices."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-012",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Generic",
+      "Plan",
+      "Demand",
+      "Demand"
+     ],
+     "target": "Furthermore, [FIRM]'s expertise in developing radiation-tolerant components creates new opportunities in the growing market for AI products that can be used in low earth orbit and space applications, where other AI products are not able to survive the harsh environment."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-015",
+     "judge": "Generic",
+     "labels": [
+      "Generic",
+      "Current",
+      "Generic",
+      "Generic",
+      "Generic"
+     ],
+     "target": "Our initial focus is in the markets for artificial intelligence and high-performance computing, including natural language processing, computer vision and cyber security with a focus in this area being for similarity search applications including facial recognition, drug discovery and drug toxicity, signal and object detection and cryptography."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-7-019",
+     "judge": "Generic",
+     "labels": [
+      "Current",
+      "Generic",
+      "Generic",
+      "Generic",
+      "Generic"
+     ],
+     "target": "(\"MikaMonu\"), a development-stage, Israel-based company that specialized in in-place associative computing for markets including big data, computer vision and cyber security."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1a-020",
+     "judge": "Current",
+     "labels": [
+      "Current",
+      "Generic",
+      "Generic",
+      "Generic",
+      "Generic"
+     ],
+     "target": "In November [YEAR], we acquired all of the outstanding capital stock of privately held MikaMonu Group Ltd., a development-stage, Israel-based company that specializes in in-place associative computing for markets including big data, computer vision and cyber security."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-011",
+     "judge": "Generic",
+     "labels": [
+      "Generic",
+      "Generic",
+      "Generic",
+      "Current",
+      "Current"
+     ],
+     "target": "More Value Per User: Data and associated AI, machine learning and analytics is what drives improved personalized user experience, which drives better outcomes, increased trust, more clients, and more users."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-033",
+     "judge": "Current",
+     "labels": [
+      "Current",
+      "Current",
+      "Plan",
+      "Current",
+      "Plan"
+     ],
+     "target": "We will also continue to mature [FIRM]SHIFT with the meaningful usage and deployment of AI agents and tools and monitor the impact on operational costs and revenue ratios."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-036",
+     "judge": "Current",
+     "labels": [
+      "Current",
+      "Current",
+      "Current",
+      "Current",
+      "Generic"
+     ],
+     "target": "Given this competitive landscape, we differentiate ourselves through our integrated whole-person health approach, AI and data-driven personalization, and commitment to user-centric design to deliver industry leading levels of sustained user engagement."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-043",
+     "judge": "Generic",
+     "labels": [
+      "Current",
+      "Current",
+      "Generic",
+      "Generic",
+      "Current"
+     ],
+     "target": "US 10,813,584 B2 titled \"ASSESSING ADHERENCE FIDELITY TO BEHAVIORAL INTERVENTIONS USING INTERACTIVITY AND NATURAL LANGUAGE PROCESSING\"."
+    }
+   ]
+  },
+  "opus55-medium": {
+   "runs_per_filing": 5,
+   "sentences": 145,
+   "same_label_all_runs": 137,
+   "two_labels": 8,
+   "three_or_more_labels": 0,
+   "labels_missing": 0,
+   "pairwise_label_agreement": 0.972,
+   "fleiss_kappa_runs": 0.963,
+   "owner_timing_kind_label_concrete_identical": 78,
+   "probabilities_identical": 10,
+   "full_output_identical": 0,
+   "mean_prob_sd": 0.0124,
+   "accuracy_by_run": {
+    "1": 0.903,
+    "2": 0.917,
+    "3": 0.924,
+    "4": 0.917,
+    "5": 0.931
+   },
+   "accuracy_range": [
+    0.903,
+    0.931
+   ],
+   "majority_of_3_vs_judge": 133,
+   "majority_of_all_vs_judge": 134,
+   "majority_changed_3_to_all": 1,
+   "unstable": [
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-025",
+     "judge": "Demand",
+     "labels": [
+      "Risk",
+      "Demand",
+      "Demand",
+      "Demand",
+      "Demand"
+     ],
+     "target": "In addition, even if we are able to achieve volume production for the existing uses of our batteries, we may face challenges relating to the scaling up of production for new uses of our batteries, including in the EV market and the market for AI-powered devices."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-026",
+     "judge": "Demand",
+     "labels": [
+      "Risk",
+      "Demand",
+      "Demand",
+      "Demand",
+      "Demand"
+     ],
+     "target": "This could limit our ability to deliver to certain applications, including, but not limited to smartphones, IoT, smart eyewear, action cameras, portable gaming and smartwatches, and other AI-powered devices."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-010",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Demand",
+      "Current",
+      "Current",
+      "Demand"
+     ],
+     "target": "As a result, we see demand for the APU in artificial intelligence applications, including approximate nearest neighbor searches, natural language processing, cryptography, and synthetic aperture radar as well as other fields whose processing in the datacenter can benefit from the APU's smaller footprint, superior productivity, and low system power consumption."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-011",
+     "judge": "Generic",
+     "labels": [
+      "Generic",
+      "Current",
+      "Generic",
+      "Current",
+      "Generic"
+     ],
+     "target": "This combination of sensor processing, image processing, and computer vision at high performance has the potential to bring application processing that normally requires several resources in a data center to real-time edge applications."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-7-019",
+     "judge": "Generic",
+     "labels": [
+      "Current",
+      "Generic",
+      "Current",
+      "Generic",
+      "Current"
+     ],
+     "target": "(\"MikaMonu\"), a development-stage, Israel-based company that specialized in in-place associative computing for markets including big data, computer vision and cyber security."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-7-045",
+     "judge": "Plan",
+     "labels": [
+      "Current",
+      "Current",
+      "Current",
+      "Current",
+      "Plan"
+     ],
+     "target": "Presently, we have deployed solutions for diabetes, hypertension, pre-diabetes, MSK and behavioral health, which conditions will also be powered by our AI-driven behavior change platform."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1a-053",
+     "judge": "Generic",
+     "labels": [
+      "Risk",
+      "Risk",
+      "Generic",
+      "Risk",
+      "Risk"
+     ],
+     "target": "In addition, we may rely on third-party models, tools and infrastructure to develop or operate certain AI capabilities."
+    },
+    {
+     "filing": "extreme-networks-2018",
+     "id": "extr18-1-010",
+     "judge": "Generic",
+     "labels": [
+      "Demand",
+      "Demand",
+      "Generic",
+      "Generic",
+      "Generic"
+     ],
+     "target": "AI, ML and NA have increased the relevance and importance of the network in the enterprise."
+    }
+   ]
+  },
+  "haiku55-high": {
+   "runs_per_filing": 5,
+   "sentences": 145,
+   "same_label_all_runs": 127,
+   "two_labels": 16,
+   "three_or_more_labels": 2,
+   "labels_missing": 43,
+   "pairwise_label_agreement": 0.943,
+   "fleiss_kappa_runs": 0.903,
+   "owner_timing_kind_label_concrete_identical": 42,
+   "probabilities_identical": 1,
+   "full_output_identical": 0,
+   "mean_prob_sd": 0.0207,
+   "accuracy_by_run": {
+    "1": 0.807,
+    "2": 0.793,
+    "3": 0.724,
+    "4": 0.697,
+    "5": 0.772
+   },
+   "accuracy_range": [
+    0.697,
+    0.807
+   ],
+   "majority_of_3_vs_judge": 118,
+   "majority_of_all_vs_judge": 117,
+   "majority_changed_3_to_all": 2,
+   "unstable": [
+    {
+     "filing": "henry-schein-2026",
+     "id": "hsic26-1a-010",
+     "judge": "Risk",
+     "labels": [
+      "Risk",
+      "Risk",
+      "Generic",
+      "Generic",
+      "Generic"
+     ],
+     "target": "Our future success depends on our ability to timely develop (or obtain the right to sell) competitive and innovative (particularly for our Global Technology and Global Specialty Products segments) products and services and utilize new technologies, such as artificial intelligence (“AI”) (among other emerging technologies) and to market them and/or utilize them quickly and cost-effectively."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-004",
+     "judge": "Demand",
+     "labels": [
+      "Generic",
+      "Generic",
+      "Generic",
+      "Generic",
+      "Plan"
+     ],
+     "target": "We believe that demonstrated performance in smartphones will thereafter serve as a benchmark for the broader applicability of our AI-1TM battery architecture across other emerging, fast-growing markets, including smart eyewear and other AI-powered applications that require higher energy density in increasingly space-constrained designs."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1-007",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Generic",
+      "Generic",
+      "Generic",
+      "Current"
+     ],
+     "target": "Throughout [YEAR], we focused on the development and launch of the AI-1TM platform, our Artificial Intelligence ClassTM batteries for the next generation of mobile smartphones, smart eyewear and other AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-018",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Generic",
+      "",
+      "",
+      "Current"
+     ],
+     "target": "Most recently, we launched the AI-1TM product platform, our Artificial Intelligence ClassTM batteries for the next generation of mobile smartphones, smart eyewear and other AI-enabled devices that require significantly higher total energy storage and power to perform AI functions locally."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-019",
+     "judge": "Demand",
+     "labels": [
+      "Generic",
+      "Plan",
+      "",
+      "",
+      "Plan"
+     ],
+     "target": "In addition to the smartphone, smart eyewear and defense and industrial markets, we are pursuing deployment of our technology across other edge-AI applications, as well as computing and EVs, among others."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-7-022",
+     "judge": "Demand",
+     "labels": [
+      "Generic",
+      "Generic",
+      "",
+      "",
+      "Demand"
+     ],
+     "target": "•We also increased customer engagement in smart eyewear, delivering over 1,000 AI-1™ battery packs to our lead customer and samples to nine additional OEMs and ODMs, some of which are expected to launch products in [YEAR] as market adoption of AI-enabled smart eyewear grows."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-025",
+     "judge": "Demand",
+     "labels": [
+      "Risk",
+      "Generic",
+      "Risk",
+      "",
+      "Risk"
+     ],
+     "target": "In addition, even if we are able to achieve volume production for the existing uses of our batteries, we may face challenges relating to the scaling up of production for new uses of our batteries, including in the EV market and the market for AI-powered devices."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-026",
+     "judge": "Demand",
+     "labels": [
+      "Risk",
+      "Generic",
+      "Risk",
+      "",
+      "Risk"
+     ],
+     "target": "This could limit our ability to deliver to certain applications, including, but not limited to smartphones, IoT, smart eyewear, action cameras, portable gaming and smartwatches, and other AI-powered devices."
+    },
+    {
+     "filing": "enovix-2026",
+     "id": "envx26-1a-027",
+     "judge": "NotAI",
+     "labels": [
+      "Generic",
+      "Generic",
+      "Generic",
+      "",
+      "Risk"
+     ],
+     "target": "We may encounter yield, material cost, performance and manufacturing process challenges as we develop products from the AI-1 platform and ramp to volume commercial production."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-006",
+     "judge": "Current",
+     "labels": [
+      "Current",
+      "Generic",
+      "Current",
+      "Current",
+      "Current"
+     ],
+     "target": "The review is being administered by a special committee of the Board of Directors to bring focus on strategic alternatives while our management focuses on the development of our family of compute in memory solutions for high performance computing and Artificial Intelligence."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-1-012",
+     "judge": "Demand",
+     "labels": [
+      "Demand",
+      "Demand",
+      "Demand",
+      "Demand",
+      "Generic"
+     ],
+     "target": "Furthermore, [FIRM]'s expertise in developing radiation-tolerant components creates new opportunities in the growing market for AI products that can be used in low earth orbit and space applications, where other AI products are not able to survive the harsh environment."
+    },
+    {
+     "filing": "gsi-technology-2024",
+     "id": "gsit24-7-019",
+     "judge": "Generic",
+     "labels": [
+      "Generic",
+      "Current",
+      "Current",
+      "Current",
+      "Current"
+     ],
+     "target": "(\"MikaMonu\"), a development-stage, Israel-based company that specialized in in-place associative computing for markets including big data, computer vision and cyber security."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-030",
+     "judge": "Current",
+     "labels": [
+      "Risk",
+      "Risk",
+      "Current",
+      "Risk",
+      "Risk"
+     ],
+     "target": "To help manage the risks associated with AI deployment, we are developing [FIRM]SHIFT under the oversight of a Center of Excellence intended to promote safe, scalable and compliant implementation of AI capabilities across the organization."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-039",
+     "judge": "Current",
+     "labels": [
+      "Generic",
+      "Current",
+      "Current",
+      "Current",
+      "Generic"
+     ],
+     "target": "This study described a machine learning-based predictive model integrating digital behavioral data with clinical biomarkers to support personalized diabetes management."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1-041",
+     "judge": "Current",
+     "labels": [
+      "Generic",
+      "Current",
+      "Current",
+      "Current",
+      "Generic"
+     ],
+     "target": "Machine learning decision trees were used to identify glycemic response patterns among individuals with type 2 diabetes."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-7-045",
+     "judge": "Plan",
+     "labels": [
+      "Plan",
+      "Current",
+      "",
+      "Plan",
+      "Plan"
+     ],
+     "target": "Presently, we have deployed solutions for diabetes, hypertension, pre-diabetes, MSK and behavioral health, which conditions will also be powered by our AI-driven behavior change platform."
+    },
+    {
+     "filing": "dariohealth-2026",
+     "id": "drio26-1a-052",
+     "judge": "Current",
+     "labels": [
+      "Current",
+      "Current",
+      "",
+      "Current",
+      "Risk"
+     ],
+     "target": "Our AI capabilities rely on large datasets, including proprietary and third-party data, and the use of such data may raise privacy, data protection and intellectual property risks, including allegations that our models improperly use, reproduce or derive value from protected data or content."
+    },
+    {
+     "filing": "extreme-networks-2018",
+     "id": "extr18-1-011",
+     "judge": "Generic",
+     "labels": [
+      "Current",
+      "Generic",
+      "Generic",
+      "Generic",
+      "Current"
+     ],
+     "target": "expertise in machine learning and artificial intelligence;"
+    }
+   ]
+  }
+ },
+ "unstable_in_every_model": [
+  "enovix-2026 envx26-1a-025",
+  "enovix-2026 envx26-1a-026",
+  "gsi-technology-2024 gsit24-7-019"
+ ]
+}

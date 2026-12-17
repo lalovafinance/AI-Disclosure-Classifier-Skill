@@ -1,0 +1,321 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.31225060000000004,
+  "duration_s": 60.4,
+  "input_tokens": 54670,
+  "output_tokens": 6746,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 12,
+   "majority_matches_judge": 12,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.097,
+   "duration_s_mean": 23.3,
+   "output_tokens_mean": 2853,
+   "label_counts_majority": {
+    "Current": 7,
+    "Risk": 5
+   }
+  },
+  "sonnet55-high-v05": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 12,
+   "majority_matches_judge": 12,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.101,
+   "duration_s_mean": 22.9,
+   "output_tokens_mean": 3024,
+   "label_counts_majority": {
+    "Current": 7,
+    "Risk": 5
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "pltk25-1-001",
+   "target": "Our platform is powered by Machine Learning Platform and artificial intelligence (\"AI\") engines for various use-cases in marketing, games operations and monetization.",
+   "subheading": "Our Live Operations Services",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates match. The Step 3 rule that product descriptions count as the company's, and Example 7, make this firm/now/use, so it is Current. It is concrete because it names application areas (marketing, game operations, monetization).",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-002",
+   "target": "•Digital Studio suite, which is being developed to use digital and AI technologies to optimize marketing, game operations and monetization, including generative AI models for efficient art processes and for our customer support and VIP processes;",
+   "subheading": "Our technology platform includes:",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates match. Under Step 2 Q2, something being built counts as now, so \"is being developed\" is firm/now/build, which is Current rather than Plan. It is concrete because it names generative AI for art, customer support and VIP processes.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-003",
+   "target": "Our efforts have involved automating the process of generating creative content for features and promos using state-of-the-art generative AI models.",
+   "subheading": "•Customer service, monitoring, disaster recovery, alerts, and security.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates match. This is firm/now/use, so it is Current, as in Example 1. It is concrete because it names the application: generating creative content for features and promos.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-004",
+   "target": "We also utilize generative AI on VIP and Customer Support domains, where our agents will receive suggestions and recommendations based on Large Language Models integrated into their work platform.",
+   "subheading": "•Customer service, monitoring, disaster recovery, alerts, and security.",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates match. \"Utilize\" states current use. The words \"will receive\" describe how the deployed tool works, not a plan. This is firm/now/use, so it is Current, as in Example 2. It is concrete because it names customer support and VIP with LLM suggestions.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-005",
+   "target": "•Marketing Suite: Enhanced data-driven tools for managing user acquisition and retargeting campaigns, based on Lifetime Value predictions and budget allocation recommendations models driven by AI, reducing operation time and increasing efficiency; operates ad-monetization activities by managing automatic and manual auctions and bids;",
+   "subheading": "•Campaign Manager: Suite of tools and systems enabling outbound communication with players (push notifications, email, SMS, social networks, etc.);",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "Both candidates get Current right but go wrong at Step 2 Q3. Nothing in the text says the Marketing Suite is sold. It is an internal tool listed under \"Our technology platform includes\" and it reduces operation time, so the kind is use (Example 7). The Step 3 rule on product descriptions does not separate internal tools from products sold to customers.",
+   "rule_gap": "Add to Step 3: \"A description of the company's own platform or internal tools is kind use; kind sell requires the text to say the product or feature is offered to customers.\""
+  },
+  {
+   "id": "pltk25-1-006",
+   "target": "•AB Boost: An end-to-end system for planning, executing, an analyzing experiments for AB testing, offers automation and optimization using statistical calculations and AI recommendations;",
+   "subheading": "•Campaign Manager: Suite of tools and systems enabling outbound communication with players (push notifications, email, SMS, social networks, etc.);",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "sonnet55-high-v05",
+   "judge_note": "The label is Current either way. AB Boost is an internal platform tool for the company's own experiments, and nothing says it is sold, so the kind is use (Example 7). B went wrong at Step 2 Q3 by reading the product description as kind sell.",
+   "rule_gap": "Add to Step 3: \"A description of the company's own platform or internal tools is kind use; kind sell requires the text to say the product or feature is offered to customers.\""
+  },
+  {
+   "id": "pltk25-1-007",
+   "target": "•Artificial Intelligence / Machine Learning: Software and algorithms to support artificial intelligence and machine learning models to enhance and supplement traditional data analytics;",
+   "subheading": "•Campaign Manager: Suite of tools and systems enabling outbound communication with players (push notifications, email, SMS, social networks, etc.);",
+   "sonnet55-high": "Current",
+   "sonnet55-high_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "sonnet55-high-v05": "Current",
+   "sonnet55-high-v05_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "sonnet55-high",
+   "judge_note": "AI infrastructure in the company's platform is firm/now/build, so it is Current. Under Step 4, \"to enhance and supplement traditional data analytics\" names no specific application, product or result. It is a broad claim like Example 3, so concrete is false. B went wrong at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-008",
+   "target": "Online Safety Act, competition laws such as the EU Digital Markets Act, consumer protection laws such as the EU's New Deal for Consumers, whistleblowing laws, such as the EU Whistleblower Directive, and artificial intelligence regulations such as the EU Artificial Intelligence Act and the U.S.",
+   "subheading": "Data Privacy and Security",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates match. Under the Hard cases row \"AI laws and regulation, even described neutrally,\" this is Risk. It is concrete because it names the EU AI Act. The sentence was split after \"U.S.\"; it states no modal, so the timing is none.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-009",
+   "target": "Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence.",
+   "subheading": "Data Privacy and Security",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates match. Under the Hard cases row that makes AI laws Risk even when described neutrally, this is Risk. It is concrete because it names a specific executive order. Following the Troubleshooting entry for fragments, it is labeled on what it states.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1a-010",
+   "target": "artificial intelligence regulations such as the EU Artificial Intelligence Act and the U.S.",
+   "subheading": "We cannot predict the likelihood, timing or scope of any of these concerns reaching a level that will impact our business, or whether we would suffer any adverse impacts to our results of operations, cash flows and financial condition.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "Both candidates get Risk right but go wrong at Step 2 Q2. \"Could result in monetary penalties\" is in the next sentence, and Critical rule 1 says context never adds claims. The target itself only lists AI laws, so the timing is none, as in record 008. The Troubleshooting entry for fragments says to label what the fragment states.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1a-011",
+   "target": "Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence, which could result in monetary penalties and create a range of new compliance obligations.",
+   "subheading": "We cannot predict the likelihood, timing or scope of any of these concerns reaching a level that will impact our business, or whether we would suffer any adverse impacts to our results of operations, cash flows and financial condition.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates match. The target itself says \"could result in monetary penalties,\" so it is others/hypothetical/regulation, which is Risk, as in Example 21. It is concrete because it names a specific executive order and its consequences.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1a-012",
+   "target": "Cyberattacks are expected to accelerate on a global basis in frequency and magnitude as threat actors are becoming increasingly sophisticated in using techniques and tools - including artificial intelligence - that circumvent security controls, evade detection and remove forensic evidence.",
+   "subheading": "If we sustain cyber-attacks or other privacy or data security incidents that result in security breaches, we could suffer a loss of sales and increased costs, exposure to significant liability, reputational harm and other negative consequences.",
+   "sonnet55-high": "Risk",
+   "sonnet55-high_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "sonnet55-high-v05": "Risk",
+   "sonnet55-high-v05_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "sonnet55-high",
+   "judge_note": "The Hard cases row for attackers using AI in cyberattacks makes this Risk. Example 20 marks attacker AI as concrete when the attack technique is named. Here the sentence names circumventing security controls, evading detection and removing forensic evidence. B went wrong at Step 4 by setting concrete to false.",
+   "rule_gap": null
+  }
+ ]
+}

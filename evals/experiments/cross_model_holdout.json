@@ -1,0 +1,164 @@
+{
+ "filings": [
+  "butterfly-network-2024",
+  "global-payments-2026",
+  "verisk-2026",
+  "t-mobile-2026",
+  "repligen-2026",
+  "iff-2026",
+  "playtika-2025"
+ ],
+ "runs_used": [
+  "r1",
+  "r2",
+  "r3"
+ ],
+ "versions": {
+  "v04": {
+   "configs": [
+    "sonnet55-high",
+    "opus55-medium",
+    "haiku55-high"
+   ],
+   "sentences": 122,
+   "model_majorities_all_agree": 119,
+   "all_9_runs_same_label": 114,
+   "cross_model_run_pair_agreement": 0.979,
+   "fleiss_kappa_model_majorities": 0.967,
+   "fleiss_kappa_all_runs": 0.964,
+   "per_model": {
+    "sonnet55-high": {
+     "majority_vs_judge": 121,
+     "single_run_accuracy": 0.984,
+     "same_label_3_runs": 119,
+     "labels_missing": 1
+    },
+    "opus55-medium": {
+     "majority_vs_judge": 121,
+     "single_run_accuracy": 0.989,
+     "same_label_3_runs": 121,
+     "labels_missing": 0
+    },
+    "haiku55-high": {
+     "majority_vs_judge": 120,
+     "single_run_accuracy": 0.975,
+     "same_label_3_runs": 119,
+     "labels_missing": 1
+    }
+   },
+   "pairs": {
+    "sonnet55-high vs opus55-medium": 120,
+    "sonnet55-high vs haiku55-high": 119,
+    "opus55-medium vs haiku55-high": 121
+   },
+   "disagreements": [
+    {
+     "filing": "butterfly-network-2024",
+     "id": "bfly24-1-007",
+     "judge": "Plan",
+     "majorities": {
+      "sonnet55-high": "Current",
+      "opus55-medium": "Plan",
+      "haiku55-high": "Plan"
+     },
+     "target": "And in our veterinary business, we identified a key opportunity to leverage our current AI tools on more lucrative animal groups, including production cattle."
+    },
+    {
+     "filing": "verisk-2026",
+     "id": "vrsk26-1-006",
+     "judge": "Generic",
+     "majorities": {
+      "sonnet55-high": "Generic",
+      "opus55-medium": "Current",
+      "haiku55-high": "Current"
+     },
+     "target": "Many of our highly credentialed team hold advanced degrees and professional certifications specializing in actuarial science, chemistry and physics, commercial "
+    },
+    {
+     "filing": "t-mobile-2026",
+     "id": "tmus26-1-001",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high": "Current",
+      "opus55-medium": "Current",
+      "haiku55-high": "Generic"
+     },
+     "target": "As part of our relentless, customer-first focus, we are transforming into an AI-enabled, data-informed, digital-first organization to continue delivering differ"
+    }
+   ]
+  },
+  "v06": {
+   "configs": [
+    "sonnet55-high-v06",
+    "opus55-medium-v06",
+    "haiku55-high-v06"
+   ],
+   "sentences": 122,
+   "model_majorities_all_agree": 119,
+   "all_9_runs_same_label": 113,
+   "cross_model_run_pair_agreement": 0.985,
+   "fleiss_kappa_model_majorities": 0.968,
+   "fleiss_kappa_all_runs": 0.973,
+   "per_model": {
+    "sonnet55-high-v06": {
+     "majority_vs_judge": 121,
+     "single_run_accuracy": 0.995,
+     "same_label_3_runs": 121,
+     "labels_missing": 0
+    },
+    "opus55-medium-v06": {
+     "majority_vs_judge": 122,
+     "single_run_accuracy": 0.997,
+     "same_label_3_runs": 121,
+     "labels_missing": 0
+    },
+    "haiku55-high-v06": {
+     "majority_vs_judge": 120,
+     "single_run_accuracy": 0.967,
+     "same_label_3_runs": 114,
+     "labels_missing": 5
+    }
+   },
+   "pairs": {
+    "sonnet55-high-v06 vs opus55-medium-v06": 121,
+    "sonnet55-high-v06 vs haiku55-high-v06": 119,
+    "opus55-medium-v06 vs haiku55-high-v06": 120
+   },
+   "disagreements": [
+    {
+     "filing": "global-payments-2026",
+     "id": "gpn26-1a-009",
+     "judge": "Risk",
+     "majorities": {
+      "sonnet55-high-v06": "Risk",
+      "opus55-medium-v06": "Risk",
+      "haiku55-high-v06": "Plan"
+     },
+     "target": "While we intend to develop and use AI responsibly and attempt to mitigate ethical and legal issues presented by its use, we may ultimately be unsuccessful in id"
+    },
+    {
+     "filing": "t-mobile-2026",
+     "id": "tmus26-1-001",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high-v06": "Current",
+      "opus55-medium-v06": "Current",
+      "haiku55-high-v06": "Generic"
+     },
+     "target": "As part of our relentless, customer-first focus, we are transforming into an AI-enabled, data-informed, digital-first organization to continue delivering differ"
+    },
+    {
+     "filing": "iff-2026",
+     "id": "iff26-1a-013",
+     "judge": "Current",
+     "majorities": {
+      "sonnet55-high-v06": "Generic",
+      "opus55-medium-v06": "Current",
+      "haiku55-high-v06": "Current"
+     },
+     "target": "At the same time, AI is already changing the way we and our competitors do business by, among other things, accelerating research and development, creating effi"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.31225060000000004,
+ "duration_s": 60.4,
+ "turns": 5,
+ "input_tokens": 54670,
+ "output_tokens": 6746,
+ "outputs": [
+  {
+   "id": "pltk25-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"Our platform is powered by Machine Learning Platform and artificial intelligence engines for ... marketing, games operations and monetization\" asserts current use",
+   "verdict": "both",
+   "explanation": "Both candidates match. The Step 3 rule that product descriptions count as the company's, and Example 7, make this firm/now/use, so it is Current. It is concrete because it names application areas (marketing, game operations, monetization).",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.88,
+    "Plan": 0.1,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"is being developed to use digital and AI technologies ... including generative AI models for efficient art processes\" is a build underway",
+   "verdict": "both",
+   "explanation": "Both candidates match. Under Step 2 Q2, something being built counts as now, so \"is being developed\" is firm/now/build, which is Current rather than Plan. It is concrete because it names generative AI for art, customer support and VIP processes.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"automating the process of generating creative content for features and promos using state-of-the-art generative AI models\"",
+   "verdict": "both",
+   "explanation": "Both candidates match. This is firm/now/use, so it is Current, as in Example 1. It is concrete because it names the application: generating creative content for features and promos.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.02,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"We also utilize generative AI on VIP and Customer Support domains\" with LLMs integrated into agents' work platform",
+   "verdict": "both",
+   "explanation": "Both candidates match. \"Utilize\" states current use. The words \"will receive\" describe how the deployed tool works, not a plan. This is firm/now/use, so it is Current, as in Example 2. It is concrete because it names customer support and VIP with LLM suggestions.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"budget allocation recommendations models driven by AI\" in the Marketing Suite for the company's own user acquisition campaigns",
+   "verdict": "neither",
+   "explanation": "Both candidates get Current right but go wrong at Step 2 Q3. Nothing in the text says the Marketing Suite is sold. It is an internal tool listed under \"Our technology platform includes\" and it reduces operation time, so the kind is use (Example 7). The Step 3 rule on product descriptions does not separate internal tools from products sold to customers.",
+   "rule_gap": "Add to Step 3: \"A description of the company's own platform or internal tools is kind use; kind sell requires the text to say the product or feature is offered to customers.\""
+  },
+  {
+   "id": "pltk25-1-006",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "AB testing system \"offers automation and optimization using statistical calculations and AI recommendations\"",
+   "verdict": "A",
+   "explanation": "The label is Current either way. AB Boost is an internal platform tool for the company's own experiments, and nothing says it is sold, so the kind is use (Example 7). B went wrong at Step 2 Q3 by reading the product description as kind sell.",
+   "rule_gap": "Add to Step 3: \"A description of the company's own platform or internal tools is kind use; kind sell requires the text to say the product or feature is offered to customers.\""
+  },
+  {
+   "id": "pltk25-1-007",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "\"Software and algorithms to support artificial intelligence and machine learning models\" is a platform component, stated broadly",
+   "verdict": "A",
+   "explanation": "AI infrastructure in the company's platform is firm/now/build, so it is Current. Under Step 4, \"to enhance and supplement traditional data analytics\" names no specific application, product or result. It is a broad claim like Example 3, so concrete is false. B went wrong at Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-008",
+   "owner": "others",
+   "timing": "none",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"artificial intelligence regulations such as the EU Artificial Intelligence Act\"; neutral AI law listing; fragment split at \"U.S.\"",
+   "verdict": "both",
+   "explanation": "Both candidates match. Under the Hard cases row \"AI laws and regulation, even described neutrally,\" this is Risk. It is concrete because it names the EU AI Act. The sentence was split after \"U.S.\"; it states no modal, so the timing is none.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1-009",
+   "owner": "others",
+   "timing": "none",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence\"; named AI regulation; fragment",
+   "verdict": "both",
+   "explanation": "Both candidates match. Under the Hard cases row that makes AI laws Risk even when described neutrally, this is Risk. It is concrete because it names a specific executive order. Following the Troubleshooting entry for fragments, it is labeled on what it states.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1a-010",
+   "owner": "others",
+   "timing": "none",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"artificial intelligence regulations such as the EU Artificial Intelligence Act\"; fragment split at \"U.S.\"",
+   "verdict": "neither",
+   "explanation": "Both candidates get Risk right but go wrong at Step 2 Q2. \"Could result in monetary penalties\" is in the next sentence, and Critical rule 1 says context never adds claims. The target itself only lists AI laws, so the timing is none, as in record 008. The Troubleshooting entry for fragments says to label what the fragment states.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1a-011",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "AI Executive Order \"could result in monetary penalties and create a range of new compliance obligations\"",
+   "verdict": "both",
+   "explanation": "Both candidates match. The target itself says \"could result in monetary penalties,\" so it is others/hypothetical/regulation, which is Risk, as in Example 21. It is concrete because it names a specific executive order and its consequences.",
+   "rule_gap": null
+  },
+  {
+   "id": "pltk25-1a-012",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"threat actors ... using techniques and tools - including artificial intelligence - that circumvent security controls, evade detection\"",
+   "verdict": "A",
+   "explanation": "The Hard cases row for attackers using AI in cyberattacks makes this Risk. Example 20 marks attacker AI as concrete when the attack technique is named. Here the sentence names circumventing security controls, evading detection and removing forensic evidence. B went wrong at Step 4 by setting concrete to false.",
+   "rule_gap": null
+  }
+ ]
+}

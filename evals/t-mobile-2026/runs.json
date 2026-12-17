@@ -1,0 +1,6533 @@
+[
+ {
+  "run": "haiku55-high-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00862307,
+  "duration_s": 66.8,
+  "turns": 6,
+  "input_tokens": 56723,
+  "output_tokens": 11232,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "'transforming into an AI-enabled, data-informed, digital-first organization' is a strategy statement with no specific deployment"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'we are pioneering' a platform that anticipates issues and 'taking authorized actions on their behalf' describes AI use now"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'We are also part of an alliance working to bring RAN and AI innovation closer' is a current partnership; 'in the future' is aspirational"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "threat actors using 'tools and techniques (such as AI)' to circumvent security controls and evade detection is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'is expected to pose new, additional, and unknown cybersecurity risks' from AI integration; the claim is risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'AI-driven Radio Access Networks' and 6G 'may redefine network standards and increase customer expectations' is a hypothetical technology-change risk"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'are investing in strategic collaborations with third parties, such as AI-RAN partnerships' asserts current AI investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'implementing advanced data analytics and AI-driven tools, including those developed through our partnerships' asserts AI in use"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'ensure our AI-driven solutions comply with evolving regulatory standards' and 'mitigate ... algorithmic bias' state obligations and risks"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'increasingly dependent on being able to hire and retain ... expertise in AI and machine learning' is a talent risk, not stated AI staffing"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Laws and regulations relating to ... AI may result in increased costs, legal claims, fines' is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'AI-related laws and regulations continue to remain uncertain' is regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities' is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'As we integrate AI technologies' is a clause; the asserted claim is that 'we must navigate varying regulations' (borderline with Current)"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'the use of AI may also raise certain ethical issues ... we may be unable to identify or resolve those issues' is risk"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'could result in fines, penalties, or restrictions on our use of AI' is a hypothetical regulatory consequence"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'potential litigation arising from our use of AI' is a hypothetical legal risk; prior IP suits are not stated as AI-related"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00821757,
+  "duration_s": 63.4,
+  "turns": 6,
+  "input_tokens": 56663,
+  "output_tokens": 10433,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.62,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" is a vague strategic aim"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology\" and a platform that anticipates issues and takes authorized actions describes current capability"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.4,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance\" on AI is existing investment, but the stated aim is \"in the future\""
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "threat actors using tools \"such as AI\" to \"circumvent security controls, evade detection\" is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"continued development and integration of AI\" \"is expected to pose\" unknown cybersecurity risks; the claim is the risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-driven Radio Access Networks\" \"may redefine network standards and increase customer expectations\" is a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools\" describes initiatives in progress; no specific application named"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards\" and mitigate bias; the claim is compliance risk"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain ... expertise in AI and machine learning\" is a talent risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to ... AI may result in increased costs, legal claims, fines\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "compliance obligations \"may require us to ... limit our ability to incorporate certain AI capabilities\" is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI technologies\" frames the claim; \"we must navigate varying regulations that could impact\" is the risk"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may also raise certain ethical issues\" and \"we may be unable to identify or resolve those issues\""
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" is a litigation risk; the claim is the threat, not activity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.008218199999999998,
+  "duration_s": 59.4,
+  "turns": 5,
+  "input_tokens": 56407,
+  "output_tokens": 10532,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.78,
+     "NotAI": 0.02
+    },
+    "why": "\"transforming into an AI-enabled, data-informed, digital-first organization\" is a slogan, not a stated action"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "\"platform\" that anticipates issues and takes \"authorized actions on their behalf\" describes the firm's current capabilities"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "invest",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.33,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "\"part of an alliance working to bring\" RAN and AI closer; the experiences are delivered \"in the future\""
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "threat actors' use of AI to \"circumvent security controls, evade detection, and obfuscate forensic evidence\" is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "AI integration \"is expected to pose new, additional, and unknown cybersecurity risks\""
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.2,
+     "NotAI": 0.02
+    },
+    "why": "AI-RAN and 6G \"may redefine network standards and increase customer expectations\" is a competitive uncertainty"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.06,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools\" developed with third-party partners describes current activity"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "must \"ensure our AI-driven solutions comply with evolving regulatory standards\" and mitigate bias; an obligation and risk"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "\"increasingly dependent on being able to hire and retain\" staff with AI expertise is a talent risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "AI-related laws \"may result in increased costs, legal claims, fines, or reputational damage\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "compliance obligations \"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "\"we must navigate varying regulations that could impact our operations\" states a regulatory risk; integration is a clause"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "AI use \"may also raise certain ethical issues\" and \"we may be unable to identify or resolve those issues\" is a risk; responsible-AI focus is governance"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.02
+    },
+    "why": "failure to comply \"could result in fines, penalties, or restrictions on our use of AI\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.01,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "\"potential litigation arising from our use of AI\" is a liability threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "tmus26-1a-015": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.009309245,
+  "duration_s": 88.5,
+  "turns": 6,
+  "input_tokens": 61508,
+  "output_tokens": 11371,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "'transforming into an AI-enabled, data-informed, digital-first organization' states a direction, not a stated action"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'we are pioneering new approaches' with a platform 'taking authorized actions on their behalf' describes AI in operation"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'We are also part of an alliance working to bring RAN and AI innovation closer together' asserts an existing AI partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'threat actors will continue to gain sophistication including in the use of tools... such as AI' states an external cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'continued development and integration of AI in our... operations' is 'expected to pose new... cybersecurity risks'; the claim is risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'emerging technologies, such as AI-driven Radio Access Networks... may redefine network standards' states a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'are investing in strategic collaborations with third parties, such as AI-RAN partnerships' states current AI investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'implementing advanced data analytics and AI-driven tools' describes present implementation, though the list is broad"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'ensure our AI-driven solutions comply... mitigate potential issues such as algorithmic bias' asserts obligations and risk; use is presupposed"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'increasingly dependent on being able to hire and retain... employees with expertise in AI' states a dependence risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Laws and regulations relating to... AI may result in increased costs, legal claims, fines' is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'AI-related laws and regulations continue to remain uncertain' states regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities' is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.17,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'As we integrate AI technologies... we must navigate varying regulations that could impact' – main clause is risk; integration is only a time frame"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'we may be unable to identify or resolve those issues' is the main claim; the responsible-AI focus is a concessive clause"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'could result in fines, penalties, or restrictions on our use of AI' states a hypothetical regulatory harm"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'we have faced and will continue to face... litigation... including potential litigation arising from our use of AI' states litigation risk"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00948508,
+  "duration_s": 82.8,
+  "turns": 6,
+  "input_tokens": 61212,
+  "output_tokens": 12248,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" is a vague aspiration with no specific deployment"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology ... we are pioneering\" a platform that anticipates issues and takes authorized actions, so AI is in use"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring RAN and AI innovation closer\" is an existing partnership; the outcome is future"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "threat actors' use of AI \"to circumvent security controls, evade detection\" is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"continued development and integration of AI in our ... operations\" is expected to pose cybersecurity risks; the AI is presupposed"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven Radio Access Networks ... may redefine network standards\" is a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we ... are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" is ongoing AI investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" asserts AI in use"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply ... mitigate ... algorithmic bias\" states compliance and bias obligations; a risk claim"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain technically skilled employees, including those with expertise in AI\" is a dependence"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to ... AI may result in increased costs, legal claims, fines\" is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is a regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is a regulatory threat"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI technologies ... we must navigate varying regulations that could impact our operations\" asserts regulatory risk; integration is presupposed"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may also raise certain ethical issues ... we may be unable to identify or resolve those issues\" is a risk"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" is a regulatory consequence"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"litigations alleging ... infringe patents ... including potential litigation arising from our use of AI\" is a legal risk"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.009001295,
+  "duration_s": 71.7,
+  "turns": 6,
+  "input_tokens": 61263,
+  "output_tokens": 11289,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "\"transforming into an AI-enabled, data-informed, digital-first organization\" is a strategic slogan, not a stated action"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering... a platform... offering personalized self-service options\" asserts AI in use"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring RAN and AI innovation closer together\" describes a partnership underway; the payoff is future"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors will continue to gain sophistication including in the use of tools... (such as AI)\" states a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI in our and our third-party providers' operations... is expected to pose new... cybersecurity risks\" presupposes AI use and asserts risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven Radio Access Networks... may redefine network standards and increase customer expectations\" is a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we continue to drive improvements... and are investing in strategic collaborations... such as AI-RAN partnerships\" asserts current AI investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"initiatives involve... implementing advanced data analytics and AI-driven tools\" asserts AI tools being implemented now"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate potential issues such as algorithmic bias\" asserts exposure"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"we are increasingly dependent on being able to hire and retain... employees with expertise in AI\" states dependence, which is Risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\" states regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" states regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI technologies... we must navigate varying regulations that could impact our operations\" presupposes AI use; the claim is regulatory exposure"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\" is risk; the focus clause is governance"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" states regulatory and liability risk"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" presupposes AI use; the claim is litigation exposure"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "tmus26-1a-015": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "opus55-medium-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.24309619999999998,
+  "duration_s": 42.6,
+  "turns": 5,
+  "input_tokens": 53144,
+  "output_tokens": 4323,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled... organization\" asserts ongoing firm activity, but broadly and close to a strategy slogan"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... a platform to better anticipate and proactively solve their issues\" describes AI customer service in use"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"part of an alliance working to bring RAN and AI innovation closer together\" is a current AI partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... use of tools and techniques (such as AI)\" to circumvent security controls is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "integration of AI \"is expected to pose new, additional, and unknown cybersecurity risks\"; the use itself is presupposed"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-driven Radio Access Networks... may redefine network standards and increase customer expectations\" is a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current AI investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "the initiatives involve \"implementing advanced data analytics and AI-driven tools... developed through our partnerships\", which is ongoing use"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate... algorithmic bias\" is compliance and risk"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... expertise in AI and machine learning\" states a talent dependency risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" counts as regulation"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "compliance \"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations\" is the main claim; \"As we integrate AI technologies\" is mostly presupposed"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues\"; \"implementing AI responsibly\" is responsible-AI governance"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" is a liability risk; the use itself is presupposed"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.23120020000000002,
+  "duration_s": 43.4,
+  "turns": 5,
+  "input_tokens": 53162,
+  "output_tokens": 4228,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled... organization\" asserts ongoing transformation, but broad and slogan-like"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... pioneering... a platform to... proactively solve their issues\" asserts AI use in customer service"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.18,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"we are also part of an alliance working to bring... RAN and AI innovation closer together\" asserts an existing AI partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors will continue to gain sophistication... (such as AI)\" describes attackers using AI"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI... is expected to pose new... cybersecurity risks\"; AI integration is presupposed, the claim is risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-RAN... may redefine network standards and increase customer expectations\" is a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current AI investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.08,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"initiatives involve... implementing... AI-driven tools, including those developed through our partnerships\" asserts ongoing implementation"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate... algorithmic bias\" is a compliance risk"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... employees... with expertise in AI\" asserts a talent dependency risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\" is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulation"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.28,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations\" is the claim; \"As we integrate AI technologies\" is subordinate framing"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues\"; \"implementing AI responsibly\" is governance, so Risk"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" is liability risk; use is presupposed"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.2296058,
+  "duration_s": 39.9,
+  "turns": 5,
+  "input_tokens": 53109,
+  "output_tokens": 4157,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled... organization\" asserts an ongoing transformation, but broadly; close to a strategic slogan"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... a platform to better anticipate and proactively solve their issues\" names a customer-service application"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring... RAN and AI innovation closer together\" is a current partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors will continue to gain sophistication including in the use of... AI\" is an attacker threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI... is expected to pose new... cybersecurity risks\"; the use is presupposed and the claim is the risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven Radio Access Networks... may redefine network standards\" is a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.87,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.13,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" describes ongoing initiatives"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.86,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate... algorithmic bias\" is a compliance and risk claim"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... expertise in AI\" frames AI talent as a dependency risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs\" is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulation"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.73,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations\" is the main claim; \"As we integrate AI technologies\" is presupposed"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues\"; the mention of responsible AI is governance, so Risk"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" is a liability threat; the use is presupposed"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.207064,
+  "duration_s": 49.1,
+  "turns": 5,
+  "input_tokens": 57543,
+  "output_tokens": 3852,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled ... organization\" asserts ongoing activity, stated broadly"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology ... we are pioneering\" a customer platform with personalized self-service"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring RAN and AI innovation\" is a current partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors ... in the use of tools and techniques (such as AI)\" is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "C5: integration of AI presupposed; \"is expected to pose new ... cybersecurity risks\""
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-RAN ... may redefine network standards\" threatens competitive position"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations ... such as AI-RAN partnerships\" asserts current investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing ... AI-driven tools, including those developed through our partnerships\" asserts current implementation"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "C5: \"ensure our AI-driven solutions comply with evolving regulatory standards ... algorithmic bias\""
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire ... expertise in AI\" states dependence"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to ... AI may result in increased costs\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulation"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate ... AI\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "C5: \"As we integrate AI\" presupposed; \"must navigate varying regulations\" is the claim"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may also raise certain ethical issues ... we may be unable to identify\""
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 1.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "C5: \"potential litigation arising from our use of AI\" asserts exposure"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.25235660000000004,
+  "duration_s": 42.0,
+  "turns": 5,
+  "input_tokens": 57564,
+  "output_tokens": 4220,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled ... organization\" asserts ongoing transformation, but stated broadly"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology ... we are pioneering\" a customer service platform with self-service and authorized actions"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"we are also part of an alliance working to bring RAN and AI innovation closer together\" is an existing partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors ... use of tools and techniques (such as AI) ... to circumvent security controls\" is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "the integration of AI in \"our ... operations\" is presupposed; the claim is that it will \"pose new ... cybersecurity risks\" (C5)"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "emerging technologies \"such as AI-RAN ... may redefine network standards and increase customer expectations\", a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "the initiatives \"involve ... implementing ... AI-driven tools, including those developed through our partnerships\", stated broadly"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards ... mitigate ... algorithmic bias\" presupposes the AI and asserts exposure (C5)"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain ... expertise in AI\"; dependence on AI is Risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to ... AI may result in increased costs, legal claims, fines\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\"; regulation is Risk"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "compliance \"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI\" is presupposed; the main clause asserts \"we must navigate varying regulations\" (C5)"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may also raise certain ethical issues\"; responsible-AI focus is governance, so Risk"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\"; use is presupposed, the claim is the IP threat (C5)"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.245611,
+  "duration_s": 38.3,
+  "turns": 5,
+  "input_tokens": 57563,
+  "output_tokens": 3880,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled ... organization\" asserts ongoing AI adoption, stated broadly"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology ... a platform to better anticipate and proactively solve their issues\" asserts current customer-service use"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"we are also part of an alliance working to bring RAN and AI innovation closer together\" is an existing partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "threat actors using \"tools and techniques (such as AI)\" to circumvent security controls is a cyber threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C5: integration of AI presupposed; \"expected to pose new, additional, and unknown cybersecurity risks\" asserts risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "emerging AI-RAN \"may redefine network standards and increase customer expectations\" is a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.12,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "ongoing initiatives \"implementing advanced data analytics and AI-driven tools\" developed through partnerships assert current use"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C5: \"ensure our AI-driven solutions comply with evolving regulatory standards\" and mitigate algorithmic bias asserts exposure"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain\" AI talent states dependence, a risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "AI laws \"may result in increased costs, legal claims, fines\" is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is AI regulation"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "compliance \"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.83,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "integration presupposed in \"As we integrate AI\"; main claim \"must navigate varying regulations\" is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues\"; responsible-AI focus is governance, a risk"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" asserts risk"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C5: \"potential litigation arising from our use of AI\" asserts liability exposure"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1307718,
+  "duration_s": 37.2,
+  "turns": 5,
+  "input_tokens": 52835,
+  "output_tokens": 5243,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" asserts an ongoing change, but states no specific application."
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering new approaches\" with a platform for proactive issue resolution and self-service."
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring RAN and AI innovation closer together\" is a partnership already underway."
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... tools and techniques (such as AI)... circumvent security controls\" describes attackers using AI."
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.17,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"is expected to pose new, additional, and unknown cybersecurity risks\" claims a risk; the integration is presupposed."
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.02,
+     "Risk": 0.65,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-driven Radio Access Networks... may redefine network standards and increase customer expectations\" frames the technology as a competitive risk."
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing investment."
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" states initiatives that are underway."
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply... mitigate potential issues such as algorithmic bias\" is risk management; the deployment is presupposed."
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... expertise in AI and machine learning\" is a talent-dependence risk, not a stated hire."
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\" is regulatory risk."
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulatory uncertainty, which counts as Risk."
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is regulatory risk."
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.27,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations that could impact our operations and product development\" is the claim; \"As we integrate AI\" is presupposed."
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.17,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\" is risk."
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" describes regulatory and compliance consequences."
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" claims a litigation risk; the use is presupposed."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1255108,
+  "duration_s": 32.7,
+  "turns": 5,
+  "input_tokens": 52872,
+  "output_tokens": 4706,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" states an ongoing change, but without a specific application."
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering new approaches\" with self-service options and actions taken on customers' behalf."
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"part of an alliance working to bring RAN and AI innovation closer together\" is a partnership already underway, with vague aims."
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... use of tools and techniques (such as AI)... circumvent security controls\" describes attackers using AI."
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI... is expected to pose new, additional, and unknown cybersecurity risks\"; the integration is presupposed and the risk is the claim."
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.27,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven Radio Access Networks... may redefine network standards and increase customer expectations\" is a competitive-pressure risk."
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we... are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing investment."
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" describes the transformation underway, with no specific tool named."
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate... algorithmic bias\" is about compliance and bias risk; the solutions are presupposed."
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... employees, including those with expertise in AI\" is a talent-dependency risk."
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\" is a regulatory risk."
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulatory uncertainty, which counts as Risk even when worded neutrally."
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is a compliance risk."
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.72,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI technologies... we must navigate varying regulations that could impact our operations\"; the claim is regulatory burden and the integration is presupposed."
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.17,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\" is an ethical risk."
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"Failure to comply... could result in fines, penalties, or restrictions on our use of AI\" is a compliance risk."
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" is an infringement-litigation risk; the use is presupposed."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1204365,
+  "duration_s": 31.8,
+  "turns": 5,
+  "input_tokens": 52800,
+  "output_tokens": 4702,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.32,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" states an ongoing change but stays vague"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering new approaches\" with a platform for self-service and authorized actions"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"part of an alliance working to bring RAN and AI innovation closer together\" is a current partnership, though the outcome is future"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... tools and techniques (such as AI)... circumvent security controls\" is a cyberattack threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"is expected to pose new, additional, and unknown cybersecurity risks\"; the integration is presupposed, the risk is the claim"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.37,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-RAN... may redefine network standards and increase customer expectations\" is a competitive uncertainty"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts current investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" asserts ongoing use"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate... algorithmic bias\" is risk management"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.45,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... employees, including those with expertise in AI\" is a talent risk"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations that could impact our operations\"; the integration is background to the regulatory claim"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\""
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI, which could adversely affect our business\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\"; use is presupposed, litigation exposure is the claim"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v05-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1244497,
+  "duration_s": 35.5,
+  "turns": 5,
+  "input_tokens": 54408,
+  "output_tokens": 4769,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" asserts an ongoing change, but only in broad terms"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering new approaches\" with a platform and self-service options in operation"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance\" bringing RAN and AI together is a partnership already in place, but no specifics"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... tools and techniques (such as AI)... circumvent security controls, evade detection\" is an attacker threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"is expected to pose new, additional, and unknown cybersecurity risks\"; AI integration is presupposed and the claim is the risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.6,
+     "Generic": 0.37,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-RAN... may redefine network standards and increase customer expectations\" frames emerging AI technology as a competitive threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing partnership investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" describes initiatives under way"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply... mitigate potential issues such as algorithmic bias\"; the solutions are presupposed and the claim is compliance and bias risk"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... expertise in AI and machine learning\" states a talent dependence, not a hiring act"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain and may vary\" is regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.66,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations that could impact our operations\"; \"As we integrate\" is presupposed, the claim is regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\""
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" is a litigation threat; the use itself is presupposed"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v05-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1273283,
+  "duration_s": 34.8,
+  "turns": 5,
+  "input_tokens": 54416,
+  "output_tokens": 5056,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" asserts an ongoing change, but states no specific application."
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering new approaches\" with a platform that anticipates issues and takes actions for customers."
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring RAN and AI innovation closer together\" is a current partnership, with no specific deliverable."
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... use of tools and techniques (such as AI)... to circumvent security controls, evade detection\" is an attacker threat."
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI in our... operations... is expected to pose new, additional, and unknown cybersecurity risks\" presupposes use and claims a risk."
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.6,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven Radio Access Networks... may redefine network standards and increase customer expectations\" is a competitive and uncertainty threat."
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing investment in a named AI partnership type."
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" describes ongoing initiatives, stated broadly."
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.72,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate... algorithmic bias\" presupposes the solutions; the claim is compliance and bias risk."
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... employees, including those with expertise in AI\" is a dependence risk, not a stated hire."
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\" is regulatory risk."
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulatory uncertainty."
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is regulation raising the cost of the firm's AI."
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI technologies... we must navigate varying regulations that could impact our operations\" claims a regulatory burden; the integration is only assumed."
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\" is an ethics risk."
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" is a compliance and regulatory risk."
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" presupposes use; the asserted claim is infringement litigation risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "tmus26-1a-013": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v05-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.13098869999999999,
+  "duration_s": 36.0,
+  "turns": 5,
+  "input_tokens": 54408,
+  "output_tokens": 5419,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled ... organization\" asserts ongoing change, but is stated broadly."
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology ... we are pioneering new approaches\" with a platform and self-service actions asserts present use."
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"part of an alliance working to bring RAN and AI innovation closer together\" is a partnership already in place."
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors ... use of tools (such as AI) ... to circumvent security controls\" is an attacker threat."
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"is expected to pose new, additional, and unknown cybersecurity risks\" claims a risk; integration is presupposed."
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.55,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-RAN ... may redefine network standards and increase customer expectations\" is competitive uncertainty."
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing investment."
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" asserts implementation underway."
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply ... and mitigate potential issues such as algorithmic bias\" is compliance and bias risk."
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain ... employees, including those with expertise in AI\" states a talent dependence."
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to ... AI may result in increased costs, legal claims, fines\" is regulatory risk."
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulatory uncertainty."
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is regulation cost."
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI technologies ... we must navigate varying regulations that could impact our operations\" frames the claim as regulatory risk."
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues ... we may be unable to identify or resolve those issues\" is ethical risk and governance."
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\" is regulatory and compliance risk."
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" claims litigation risk; use is presupposed."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1223842,
+  "duration_s": 73.7,
+  "turns": 5,
+  "input_tokens": 57500,
+  "output_tokens": 5706,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" asserts an ongoing change, but states it broadly"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology ... we are pioneering new approaches ... with a platform\" describes a customer-service platform in use"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"part of an alliance working to bring [RAN] and AI innovation closer together\" is a partnership already underway"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors ... tools and techniques (such as AI) ... designed to circumvent security controls, evade detection\" is an attacker threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI in our ... operations is expected to pose new, additional, and unknown cybersecurity risks\" presupposes use and asserts a risk"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.62,
+     "Generic": 0.33,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven [RAN] ... may redefine network standards and increase customer expectations\" is a competitive-position risk"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"initiatives involve ... implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" states ongoing implementation"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply ... mitigate potential issues such as algorithmic bias\" presupposes the AI and asserts exposure (C5)"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.45,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain ... employees, including those with expertise in AI\" asserts a dependence, not a stated AI project"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to ... AI may result in increased costs, legal claims, fines\" is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain and may vary from jurisdiction to jurisdiction\" is regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\" is a regulatory cost risk"
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"As we integrate AI technologies ... we must navigate varying regulations that could impact our operations\" main clause is a regulatory risk"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues ... we may be unable to identify or resolve those issues\" is an AI governance and ethics risk"
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Failure to comply ... could result in fines, penalties, or restrictions on our use of AI\" is a compliance risk"
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" presupposes use and asserts an IP litigation risk (C5)"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "tmus26-1a-015": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1127214,
+  "duration_s": 65.7,
+  "turns": 5,
+  "input_tokens": 57549,
+  "output_tokens": 5230,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" asserts ongoing change, but vaguely"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.87,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering new approaches\" to anticipate and solve customer issues"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring RAN and AI innovation closer together\" is a current partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... tools and techniques (such as AI)... circumvent security controls, evade detection\" is an attacker threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI... is expected to pose new, additional, and unknown cybersecurity risks\" asserts a threat"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven Radio Access Networks... may redefine network standards and increase customer expectations\""
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we... are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" asserts implementation underway"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply with evolving regulatory standards, and mitigate... algorithmic bias\" presupposes AI and asserts exposure"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... employees, including those with expertise in AI\" states dependence"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" describes regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations that could impact our operations\"; \"As we integrate AI\" is a vague, presupposed clause"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\""
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI, which could adversely affect our business\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\" presupposes use and asserts a legal exposure"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1128006,
+  "duration_s": 60.8,
+  "turns": 5,
+  "input_tokens": 57475,
+  "output_tokens": 5259,
+  "outputs": [
+   {
+    "id": "tmus26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"we are transforming into an AI-enabled, data-informed, digital-first organization\" asserts underway change, stated broadly"
+   },
+   {
+    "id": "tmus26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.86,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging the latest AI technology... we are pioneering new approaches\" with a platform for proactive issue resolution and self-service"
+   },
+   {
+    "id": "tmus26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also part of an alliance working to bring RAN and AI innovation closer together\" is an existing partnership"
+   },
+   {
+    "id": "tmus26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors... use of tools and techniques (such as AI)... circumvent security controls\" is an attacker threat"
+   },
+   {
+    "id": "tmus26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"integration of AI in our... operations... is expected to pose new, additional, and unknown cybersecurity risks\"; use presupposed, risk asserted"
+   },
+   {
+    "id": "tmus26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.6,
+     "Generic": 0.22,
+     "NotAI": 0.0
+    },
+    "why": "\"emerging technologies, such as AI-driven... AI-RAN... may redefine network standards and increase customer expectations\" is a competitive-position threat"
+   },
+   {
+    "id": "tmus26-1a-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"are investing in strategic collaborations with third parties, such as AI-RAN partnerships\" asserts ongoing investment"
+   },
+   {
+    "id": "tmus26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"implementing advanced data analytics and AI-driven tools, including those developed through our partnerships\" describes underway initiatives"
+   },
+   {
+    "id": "tmus26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"ensure our AI-driven solutions comply... mitigate potential issues such as algorithmic bias\" presupposes AI and asserts compliance and bias exposure"
+   },
+   {
+    "id": "tmus26-1a-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"increasingly dependent on being able to hire and retain... employees, including those with expertise in AI\" states talent dependence, no AI work stated"
+   },
+   {
+    "id": "tmus26-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations relating to... AI may result in increased costs, legal claims, fines\""
+   },
+   {
+    "id": "tmus26-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-related laws and regulations continue to remain uncertain\" is regulatory uncertainty"
+   },
+   {
+    "id": "tmus26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"compliance... may require us to incur significant additional costs or limit our ability to incorporate certain AI capabilities\""
+   },
+   {
+    "id": "tmus26-1a-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.22,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we must navigate varying regulations that could impact our operations\"; integration is the subordinate clause, regulatory burden the main claim"
+   },
+   {
+    "id": "tmus26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI may also raise certain ethical issues... we may be unable to identify or resolve those issues\""
+   },
+   {
+    "id": "tmus26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"could result in fines, penalties, or restrictions on our use of AI\""
+   },
+   {
+    "id": "tmus26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"potential litigation arising from our use of AI\"; use presupposed, litigation exposure asserted"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]
