@@ -15,8 +15,10 @@ For each sentence it returns one JSON object: the class, a probability for each 
 a short reason. The labels separate evidence of actual AI activity from AI talk. They were built for the research
 project *Does AI Talk Pay Off? Forecasting R&D Investment and Labor Productivity from 10-K Text*.
 
-**Status:** version 0.4.0. The labeling rules are drafted but not yet validated against human labels. The triggering,
-functional and baseline tests in `references/validation.md` have not been run yet.
+**Status:** version 0.4.0. The labeling rules are not yet validated against human labels. The tests in `evals/` score
+them against a blinded Claude judge instead. The triggering tests and the TF-IDF baseline in
+`references/validation.md` have not been run yet. A candidate version 0.6, which makes the models agree more often, is
+in `evals/experiments/` and has not been adopted.
 
 ## Contents
 
@@ -37,7 +39,7 @@ ai-disclosure-classifier/        the skill (this folder is what you install)
     positioned_html.py           paragraphs and headings for page-layout filings
 docs/
   AI_Disclosure_Classifier_Skill_10K_v0.4.docx   full specification
-evals/                           model comparison on five 10-Ks (not part of the skill)
+evals/                           tests on 50 10-Ks (not part of the skill)
 ```
 
 ## Install
@@ -77,10 +79,17 @@ which the measures need but the model must not see. Check the records for people
 
 ## Evaluations
 
-`evals/` compares Sonnet 5.5 at high effort with Opus 5.5 at medium effort on 145 sentences from five 10-Ks, using
-headless Claude Code with this skill and a blinded judge. Read `evals/POOLED_REPORT.md` for the results. The scripts
-in `evals/scripts/` rerun the comparison. They need Python 3.9+ and Claude Code; set `CLAUDE_BIN` if `claude` is
-not on your PATH.
+`evals/` runs the skill in headless Claude Code with Sonnet 5.5 (high effort), Opus 5.5 (medium) and Haiku 5.5
+(high), usually three runs per filing. A blinded Opus 5.5 judge sets the reference labels.
+
+- `evals/POOLED_REPORT.md`: version 0.4 on 145 sentences from five 10-Ks, comparing the three models.
+- `evals/CONSISTENCY_REPORT.md`: whether version 0.4 gives the same labels when run five times.
+- `evals/experiments/README.md`: candidate rule versions 0.5 and 0.6, a bare-prompt baseline, a Haiku-then-Sonnet
+  cascade, and version 0.6 on 488 sentences from 50 10-Ks. There, each model's majority label matches the judge on
+  96.7% to 97.5% of sentences.
+
+The scripts in `evals/scripts/` rerun the tests. They need Python 3.9+ and Claude Code; set `CLAUDE_BIN` if `claude`
+is not on your PATH. The runs are billed to the Claude account that runs them.
 
 The skill is for 10-K filings only. It does not count keywords or handle earnings call transcripts.
 
