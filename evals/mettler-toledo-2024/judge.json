@@ -1,0 +1,138 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2373708,
+ "duration_s": 46.8,
+ "turns": 5,
+ "input_tokens": 49655,
+ "output_tokens": 4829,
+ "outputs": [
+  {
+   "id": "mett24-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"we offer ... AI-driven image recognition solutions for fresh goods\" asserts selling a named AI product",
+   "verdict": "both",
+   "explanation": "Step 3 says selling an AI product is Current, as in example 4 (AI-enabled imaging software sold). The phrase \"image recognition for fresh goods\" names a specific application, so concrete is true. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-002",
+   "owner": "others",
+   "timing": "now",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.92,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "\"adoption of artificial intelligence technologies amplify these concerns\" ties others' AI to cyber threats",
+   "verdict": "B",
+   "explanation": "This is the hard case \"Attackers using AI in cyberattacks\", which is Risk (example 20). It is not concrete because no specific attack is named. The verb \"amplify\" states a present effect, and the sentence has no may, could or if. A went wrong at Q2 by setting timing to hypothetical. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-003",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"laws and regulations around the use of AI and machine learning tools will increase\" is expected AI regulation",
+   "verdict": "both",
+   "explanation": "This is the hard case \"AI laws and regulation, even described neutrally\", which is Risk. Unlike example 21, the sentence names no specific law, so concrete is false. Timing is hypothetical because the change is expected, not committed. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.55,
+    "Plan": 0.1,
+    "Demand": 0.0,
+    "Risk": 0.3,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "fragment; \"As we introduce AI and machine learning into our technology platform\" states ongoing introduction; main clause cut off",
+   "verdict": "B",
+   "explanation": "Troubleshooting says to label what a fragment states, and only the firm's introduction of AI survives. A went wrong at Q3 by inferring a threat from the missing clause and the risk-factor setting. That breaks critical rule 1 and \"Do not label by section\". The asserted-versus-presupposed rule does not decide a fragment with nothing asserted.",
+   "rule_gap": "Hard cases row: A fragment whose only surviving content is a lead-in clause such as \"As we introduce AI into our platform\" with the main clause cut off | Current (not concrete) | the presupposed activity is the only claim left; do not guess the missing clause. The label stays Current under this row."
+  },
+  {
+   "id": "mett24-1a-005",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"we may face price pressure from competitors using lower-cost AI systems\" is a competitive threat",
+   "verdict": "both",
+   "explanation": "This is the hard case \"Competitors using AI, described as a threat\", which is Risk, as in example 19. \"If we fail to adopt\" asserts no firm AI activity, so Current does not apply. The threat is broad, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-006",
+   "owner": "customers",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.1,
+    "Risk": 0.15,
+    "Generic": 0.75,
+    "NotAI": 0.0
+   },
+   "why": "fragment; \"customers, including the use of artificial intelligence and machine learning solutions\" describes customers' AI use, no threat or demand stated",
+   "verdict": "B",
+   "explanation": "The fragment describes customers' AI use but states no demand and no threat. In the Step 3 table that is \"anything else about AI\", so it is Generic, by analogy with example 27. A went wrong at Q3 by borrowing the threat from the next sentence. That breaks critical rule 1 (context never adds claims).",
+   "rule_gap": null
+  }
+ ]
+}

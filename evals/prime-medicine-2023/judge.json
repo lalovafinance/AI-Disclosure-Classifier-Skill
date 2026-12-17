@@ -1,0 +1,178 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2793232,
+ "duration_s": 60.5,
+ "turns": 5,
+ "input_tokens": 52256,
+ "output_tokens": 6394,
+ "outputs": [
+  {
+   "id": "prim23-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.02,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"leveraging ... machine learning ... to build a data-driven model for designing optimized Prime Editing systems\" asserts current building of AI",
+   "verdict": "A",
+   "explanation": "Step 3 Current, concrete: the firm builds an ML model now for a named application, like record 4 and hard case 'AI engineers, AI teams'. B gets the same label but goes wrong at Step 2 Q3: the object being made is an ML model, so kind is build, not use. The label does not change.",
+   "rule_gap": "Q3: when the firm develops or trains its own AI model, kind is build, even if the model is used only internally."
+  },
+  {
+   "id": "prim23-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.7,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.25,
+    "NotAI": 0.0
+   },
+   "why": "screening \"provides data that can be used to develop proprietary machine learning algorithms for pegRNA and ngRNA activity prediction\"",
+   "verdict": "both",
+   "explanation": "Step 3 Current, kind build, same as record 4 and hard case 'AI engineers, AI teams'. Both candidates agree. Q2 is a close call: 'can be used to develop' could read as hypothetical, which would make it Generic. But 'proprietary' and 'as described below' present the algorithms as the firm's own existing work.",
+   "rule_gap": "Hard cases row: 'can' describing what the firm's existing process or product does ('data that can be used to develop our proprietary ML algorithms') | Current | 'can' states a present capability in use; 'may', 'could' and 'might' remain hypothetical."
+  },
+  {
+   "id": "prim23-1-003",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.97,
+    "NotAI": 0.0
+   },
+   "why": "fragment: the heading \"Machine Learning\" names a topic and makes no claim",
+   "verdict": "both",
+   "explanation": "Troubleshooting rule 'the target is a fragment or a heading': an AI name with no claim is Generic and not concrete. The subheading and the next sentences cannot add claims (critical rule 1). Both candidates apply this correctly.",
+   "rule_gap": null
+  },
+  {
+   "id": "prim23-1-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.03,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"use those data to train machine learning algorithms that can accurately predict highly active pegRNA molecules\" asserts building AI now",
+   "verdict": "both",
+   "explanation": "Step 3 Current: the firm trains its own ML algorithms now for a named application, so kind is build (hard case 'AI engineers, AI teams'; compare example 1 for concreteness). 'One arm of our approach' describes ongoing work, not a plan. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "prim23-1-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.02,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"machine learning ... are being used to develop Prime Editors that are both more efficient and more precise\"",
+   "verdict": "both",
+   "explanation": "Step 3 Current, matching example 1: 'are being used' states use now for a named application, developing Prime Editors. The firm's growing AI expertise is also build, but it gives the same class. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "prim23-1-006",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.87,
+    "Plan": 0.1,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"We are integrating ... data knowledge management tools such as machine learning to develop correlative analyses\" for LNP discovery",
+   "verdict": "both",
+   "explanation": "Q2 'now' includes work being built. 'We are integrating' is underway, not a stated intention, so the class is Current, not Plan (Step 3 'Plan is for activities not yet underway'). 'We believe can expedite' only describes the benefit. The application, LNP discovery, makes it concrete. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "prim23-1-007",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.04,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"We are also employing automation, data management, and machine learning\" to optimize and control manufacturing processes",
+   "verdict": "both",
+   "explanation": "Step 3 Current, matching example 1: 'are employing' states use now. 'Will be important' is about the expected benefit, not the timing of the use. Manufacturing process control and regulatory specifications are named applications, so it is concrete. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "prim23-1a-008",
+   "owner": "others",
+   "timing": "now",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.15,
+    "Generic": 0.85,
+    "NotAI": 0.0
+   },
+   "why": "competitor Metagenomi \"states it is using ... machine learning to discover novel genome editing systems\"; described neutrally, no threat asserted",
+   "verdict": "B",
+   "explanation": "Hard case 'Competitors using AI, described neutrally' gives Generic, and the risk-factor subheading does not decide the label. Example 27 makes a named competitor's application concrete. A goes wrong at Step 4: it names a specific company and application, so concrete is true.",
+   "rule_gap": null
+  }
+ ]
+}

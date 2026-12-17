@@ -1,0 +1,1018 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.8090170000000001,
+ "duration_s": 214.1,
+ "turns": 5,
+ "input_tokens": 86995,
+ "output_tokens": 25757,
+ "outputs": [
+  {
+   "id": "ccci25-1-001",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.95,
+    "NotAI": 0.0
+   },
+   "why": "\"A trusted leader in AI\" is a slogan-style self-description; no AI activity is stated",
+   "verdict": "both",
+   "explanation": "Step 3 says vague aspirations are Generic. Like example 26 and the hard case \"Our strategy focuses on cloud, AI and IoT\", this self-description states a value, not an action. Both candidates match on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-002",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.25,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.75,
+    "NotAI": 0.0
+   },
+   "why": "\"We believe we are uniquely positioned to provide\" claims positioning, not delivery of AI-enhanced workflows",
+   "verdict": "A",
+   "explanation": "Critical rule 3: Current needs a stated activity, and \"uniquely positioned to provide\" states capability, not delivery. The AI solutions in the next sentence cannot add claims (critical rule 1). B went wrong at Step 2 Q2 by reading timing now from a positioning belief. Its own why concedes the belief framing.",
+   "rule_gap": "Hard cases row: \"We are (or believe we are) positioned to provide AI ...\" | Generic | a claim of capability or positioning does not state that the company provides AI; \"enabling us to provide\" or \"we provide\" does."
+  },
+  {
+   "id": "ccci25-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Our AI solutions streamline ... vehicle damage detection, claim triage\" describes AI products with named applications",
+   "verdict": "both",
+   "explanation": "Step 3 counts product descriptions as the company's, so selling AI products is Current (examples 4 and 7). Named applications such as damage detection and claim triage make it concrete under Step 4. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"more than 100 U.S. auto insurers ... actively using AI-powered solutions in production\" shows AI products sold and in use",
+   "verdict": "both",
+   "explanation": "This sells AI products to a counted customer base, like example 4 (AI imaging software sold in more than 40 countries). The customer groups and counts make it concrete under Step 4. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.75,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.25,
+    "NotAI": 0.0
+   },
+   "why": "\"enabling us to provide insights, analytics, and AI-driven workflows\" asserts present AI offerings, stated broadly",
+   "verdict": "both",
+   "explanation": "\"Enabling us to provide\" states present provision of AI offerings, so this is Current. It is broad, so not concrete (example 3 pattern). It sits near the positioning boundary in record 002, so the probability is split with Generic. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-006",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"we have released several new solutions incorporating AI\" asserts AI products sold; no product named",
+   "verdict": "neither",
+   "explanation": "The main claim is released AI solutions, which is Step 2 Q3 sell (example 4). \"Several\" names no product, application or amount, so concrete is false under Step 4. A went wrong at Step 4 (concrete true). B went wrong at Step 2 Q3 by taking build from the R&D clause instead of the main claim.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-007",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.9,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"We deploy real-world AI solutions at enterprise scale\" asserts current deployment, stated broadly",
+   "verdict": "both",
+   "explanation": "This asserts present deployment of the firm's AI solutions, so it is Current. Like example 3, it names no application or amount, so it is not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-008",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Our AI solutions combine our data assets with proprietary frameworks\" describes existing AI products, broadly",
+   "verdict": "A",
+   "explanation": "A product description of \"Our AI solutions\" is Current under Step 3. Step 4: no application, product or amount is named, and \"reduced processing costs and leakage\" is an unmeasured, generic benefit. B went wrong at Step 4 by treating a generic benefit as a specific result.",
+   "rule_gap": "Step 4 sentence: \"A result makes a claim concrete only if it is measured or tied to a named product, process or customer group; a generic benefit such as reduced costs does not.\""
+  },
+  {
+   "id": "ccci25-1-009",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.98,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"has developed more than 300 AI models, some of which are in use across more than 100 insurers\"",
+   "verdict": "both",
+   "explanation": "The hard case on building AI capability now applies: the firm developed its own AI models. The model count and customer counts make it concrete under Step 4. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-010",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.98,
+    "Plan": 0.01,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.01,
+    "NotAI": 0.0
+   },
+   "why": "\"we completed the acquisition ... of EvolutionIQ ... the leading AI guidance platform\" is a completed AI investment",
+   "verdict": "both",
+   "explanation": "The hard case for a completed acquisition of an AI company applies (example 5): the investment is already made and still held. The named target makes it concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-011",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"Our workflow solutions leverage ... AI to automate ... routing, review, and approval processes\"",
+   "verdict": "both",
+   "explanation": "Under Step 3 this product description is the company's (example 7). Naming the routing, review and approval processes makes it concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-012",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.98,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"Intelligent Reinspection, launched in [YEAR] ... leveraging AI to identify priority claims\" is a named launched AI product",
+   "verdict": "both",
+   "explanation": "This is a named, launched AI product with a specific application, so it is Current and concrete (examples 4 and 7). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-013",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Estimates are further automated by AI that combines machine learning ... to predict repair requirements\"",
+   "verdict": "both",
+   "explanation": "Step 3 says product descriptions count as the company's even without \"we\" (example 7). The specific functions, predicting repairs and suggesting estimate lines, make it concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-014",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Our Estimate - STP solution ... combining AI ... to automatically initiate and populate detailed estimates\"",
+   "verdict": "both",
+   "explanation": "A named product that uses AI for a stated application is Current and concrete (examples 4 and 7). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-015",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"outbound subrogation solutions ... applying AI and Natural Language Processing (\\\"NLP\\\") to claims data\"",
+   "verdict": "both",
+   "explanation": "This product description applies NLP to a named process, subrogation identification, so it is Current and concrete (example 7). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-016",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"[FIRM] Inbound Subrogation applies AI and NLP ... to incoming subrogation demands\"",
+   "verdict": "both",
+   "explanation": "A named product that applies AI to a specific process is Current and concrete (examples 4 and 7). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-017",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"AI is applied to validate photos and inform routing ... determining total loss\" describes the product's AI functions",
+   "verdict": "both",
+   "explanation": "Step 3 says product descriptions count as the company's even without \"we\" (example 7). The previous sentence only resolves which product is meant, which critical rule 1 allows. Photo validation and total-loss decisions make it concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-018",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"EvolutionIQ's claims guidance solutions leverage AI ... guide claims professionals to next best actions\"",
+   "verdict": "both",
+   "explanation": "Under Step 2 Q1, subsidiaries count as the firm. The acquired unit's AI product with named outcomes, such as return-to-work rates, is Current and concrete (example 7). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-019",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"EvolutionIQ offers a medical summarization solution, Medhub ... with AI-driven insights\" names an AI product",
+   "verdict": "both",
+   "explanation": "A named AI product offered by a subsidiary is Current (example 4), and the named product makes it concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-020",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.98,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"Estimating-IQ enhancement incorporates AI ... applying machine learning to prepopulate estimates\"",
+   "verdict": "both",
+   "explanation": "A named AI feature with a specific application is Current and concrete (examples 4 and 7). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-021",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "\"[FIRM] applications power ... AI ... capabilities across the markets we serve\" asserts AI in products, broadly",
+   "verdict": "both",
+   "explanation": "This product description asserts that the firm's applications deliver AI capabilities, so it is Current under Step 3. AI is one item in a broad list, so it is not concrete (example 3 pattern). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1-022",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "\"Our AI approach is based on automated deep learning\" describes how the firm builds AI; no application named",
+   "verdict": "B",
+   "explanation": "Under Step 2 Q3 this is build: it describes how the firm develops AI now. Step 4: a general technique (automated deep learning, parallel processing) names no application, product, amount, team or result, so concrete is false. A went wrong at Step 4 by treating a method description as a specific application.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-7-023",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.98,
+    "Plan": 0.01,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.01,
+    "NotAI": 0.0
+   },
+   "why": "\"the Company completed its acquisition of EvolutionIQ ... AI-powered guidance\" is a completed AI investment",
+   "verdict": "both",
+   "explanation": "The completed-acquisition hard case applies (example 5), and the named target makes it concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-7-024",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.9,
+    "Plan": 0.08,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "the completed acquisition \"will broaden the Company's portfolio of AI-based solutions\"; the investment is already made",
+   "verdict": "both",
+   "explanation": "\"The acquisition\" refers to the completed deal in the previous sentence, which only resolves the reference. Step 3 says Plan is for activities not yet underway, and \"will broaden\" presupposes an existing AI portfolio, like \"expect AI revenue to double\". With the completed-acquisition hard case, that makes it Current. EvolutionIQ is named, so concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-7-025",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.35,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.6,
+    "NotAI": 0.0
+   },
+   "why": "\"We remain committed to delivering ... AI solutions\" states a commitment, not an asserted delivery",
+   "verdict": "neither",
+   "explanation": "\"Remain committed to\" states a value, like \"AI is a strategic priority\" (example 26; vague aspirations are Generic). It does not assert spending or delivery, as \"We continue to invest\" does. Both candidates went wrong at Step 2 Q2 by reading a commitment as timing now. The case is close, so probabilities are split.",
+   "rule_gap": "Hard cases row: \"We remain committed to delivering AI solutions\" | Generic | a commitment states a value; Current only if the sentence states the delivery or spending itself."
+  },
+  {
+   "id": "ccci25-1a-026",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"including new AI tools, may not be successful\" asserts a risk of failure; AI tools are presupposed",
+   "verdict": "both",
+   "explanation": "Step 3 \"asserted, not presupposed\" applies: the new AI tools are assumed, and the claim is that they may fail (example 18). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-027",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "industry \"adoption of new technologies, such as AI ... may significantly impact our results\"",
+   "verdict": "both",
+   "explanation": "Industry adoption of AI (owner others) that may hurt results is uncertainty from AI, so it is Risk (Step 2 Q3 threat; example 19 pattern). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-028",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.88,
+    "Generic": 0.12,
+    "NotAI": 0.0
+   },
+   "why": "automotive industry \"adoption of AI solutions ... may potentially impact the future market\" for the firm's industries",
+   "verdict": "both",
+   "explanation": "AI adoption by the industry (owner others) may change the firm's markets. That is uncertainty from AI, so Step 2 Q3 threat and Risk. There is some Generic weight because the target says \"impact\", not harm. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-029",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "off-the-shelf AI \"may increase the ability of existing and new competitors to develop technology ... which may compete\"",
+   "verdict": "both",
+   "explanation": "The hard case for competitors using AI described as a threat applies (example 19). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-030",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"new competitors, or new offerings from existing competitors, that utilize AI-based tools\" as a competitive threat",
+   "verdict": "both",
+   "explanation": "The previous sentence resolves \"This\" to competition that reduces demand, so the hard case for competitors using AI as a threat applies (example 19). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-031",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.8,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "AI \"may offer certain firms, including insurance carriers, the opportunity to make rapid advancements ... which may impact the industry\"",
+   "verdict": "both",
+   "explanation": "Possible rapid AI advances by other firms that \"may impact the industry\" are uncertainty from AI, so Step 2 Q3 threat. This borders the hard case for competitors described neutrally (Generic), so the probability is split. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-032",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.88,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.02,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"New solutions utilize and will continue to be based on AI technologies\" asserts present AI in products",
+   "verdict": "both",
+   "explanation": "\"Utilize\" asserts present use. The priority rule ranks Current over Plan, and \"Plan is for activities not yet underway\" keeps \"will continue\" Current. The risk-factor location does not decide the label (hard case). It is broad, so not concrete. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-033",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.85,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "\"market acceptance of AI-based solutions is critical to our continued success\" states a dependence on uncertain acceptance",
+   "verdict": "B",
+   "explanation": "Dependence on market acceptance is uncertainty from AI (Step 2 Q3 threat), so Risk. Step 2 Q2: the sentence has no \"may\", \"could\" or \"if\", and \"is critical\" is a general statement, so timing is none. A went wrong at Step 2 Q2 (hypothetical). The label is unaffected because Risk allows any timing.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-034",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.75,
+    "Generic": 0.25,
+    "NotAI": 0.0
+   },
+   "why": "\"organizations must overcome any concerns\" for cloud-based AI to be \"widely accepted\" states an adoption barrier",
+   "verdict": "both",
+   "explanation": "A condition on market acceptance of cloud AI (\"in order for ... to be widely accepted\") is an adoption barrier, so Step 2 Q3 threat and owner customers (the market). Phrased generally, it borders Generic commentary, so the probability is split. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-035",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.92,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "\"our ability to ... sell AI-based solutions ... is partly dependent upon ... acceptance of the use of AI\"",
+   "verdict": "A",
+   "explanation": "Step 2 Q1: the AI is the firm's own AI-based solutions, and the subject is \"our ability to market and sell\", so owner is firm. Step 2 Q2: \"is partly dependent\" has no modal, so timing is none. B went wrong at Step 2 Q1 and Q2. The label is unaffected.",
+   "rule_gap": "Step 2 Q1 sentence: \"In risk sentences about acceptance of the company's AI products, owner is firm when the subject is the company's sales or products, and customers when the subject is customers' acceptance or restrictions.\""
+  },
+  {
+   "id": "ccci25-1a-036",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "customers' acceptance \"may be impacted by ... concerns relating to its reliability, bias\"",
+   "verdict": "both",
+   "explanation": "Customers' acceptance (the subject) may be hurt by concerns about AI reliability and bias. Under Step 2 Q3 that is uncertainty from AI, so threat and Risk. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-037",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"If our customers do not accept the use of AI ... material and adverse impact\" states a conditional harm",
+   "verdict": "both",
+   "explanation": "This is a conditional harm driven by customers' rejection of AI, so Risk (example 18 pattern). Customers are the subject, so owner is customers. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-038",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"governments may implement data privacy and AI regulations ... additional costs and expenses\"",
+   "verdict": "neither",
+   "explanation": "The AI-regulation hard case and example 21 make this Risk. Step 2 Q1 lists regulators under others, and the asserted actor is \"governments may implement\" rules on AI in technology generally, not the firm's AI. Both candidates went wrong at Step 2 Q1 (firm). The label is unaffected.",
+   "rule_gap": "Step 3 sentence: \"For regulation, owner is others when a government or regulator is the actor, and firm when the sentence is about the company's own compliance or its own AI.\""
+  },
+  {
+   "id": "ccci25-1a-039",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"If we are unable ... to achieve more widespread market acceptance of enterprise AI solutions ... materially and adversely affected\"",
+   "verdict": "both",
+   "explanation": "This is a conditional harm tied to acceptance of the firm's AI platform. Step 3's \"asserted, not presupposed\" rule applies (example 18). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-040",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "list item of international risks: \"compliance with ... AI laws and regulations\"",
+   "verdict": "both",
+   "explanation": "The AI-laws hard case applies, and the item sits in a risk list (example 23). The subject is the company's own compliance, so owner is firm; record 038 differs because governments are the actor there. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-041",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"use or adoption of third-party AI technologies ... may result in exposure to claims of copyright infringement\"",
+   "verdict": "both",
+   "explanation": "Under Step 3's \"asserted, not presupposed\" rule, use of third-party AI is assumed and the claim is exposure to IP liability (example 18). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-042",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Issues in the development and use of AI ... may result in reputational harm, liability\"",
+   "verdict": "both",
+   "explanation": "A possible harm to the firm's operations from AI issues is a Step 2 Q3 threat, so Risk (example 18). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-043",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.92,
+    "Plan": 0.02,
+    "Demand": 0.0,
+    "Risk": 0.03,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"We use machine learning and AI technologies in our solutions and business\" asserts present use and investment",
+   "verdict": "both",
+   "explanation": "Use is asserted, not presupposed. The hard case says a deployment stated under a risk subheading is still Current. It is broad, so not concrete (example 3). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-044",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"introduction of AI technologies into new or existing solutions may result in ... regulatory scrutiny ... litigation\"",
+   "verdict": "both",
+   "explanation": "The firm's AI introduction is presupposed, and the asserted claim is possible scrutiny and liability (example 18). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-045",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Compliance with new or changing laws ... relating to AI may impose significant operational costs\"",
+   "verdict": "both",
+   "explanation": "The AI-regulation hard case applies (example 21). The sentence concerns the firm's own compliance and its ability to use AI, so owner is firm. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-046",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"failure ... to permit compliance ... may result in unforeseen costs or delays deploying ... features using AI\"",
+   "verdict": "both",
+   "explanation": "Possible costs and delays to AI features from the firm's own compliance failure are a Step 2 Q3 threat, so Risk. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-047",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "responsible-AI aim plus \"may ultimately be unsuccessful in identifying or resolving issues\" is governance risk",
+   "verdict": "both",
+   "explanation": "Step 3 says AI governance is Risk, and the responsible-AI hard case and example 22 agree. \"We aim to develop and use AI responsibly\" presupposes use and states no deployment. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-048",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "fragment: \"Uncertainty around new and emerging AI technologies may require additional investment\"",
+   "verdict": "both",
+   "explanation": "The fragment troubleshooting rule says to label what the fragment states: uncertainty from AI that may force spending is a Step 2 Q3 threat. Both candidates have the right fields. B's why cites \"costly\", which is not in this record's context, though its label is right.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-049",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "AI in our solutions \"may use algorithms, datasets, or training methodologies that may be flawed\"",
+   "verdict": "both",
+   "explanation": "Under Step 3's \"asserted, not presupposed\" rule, AI in the solutions is assumed and the claim is possible flaws and bias (example 18). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "ccci25-1a-050",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"third parties may deploy AI technologies in a manner that reduces customer demand for our solutions\"",
+   "verdict": "both",
+   "explanation": "Third parties' AI described as a threat is Risk under the competitors hard case (example 19). Both candidates match.",
+   "rule_gap": null
+  }
+ ]
+}

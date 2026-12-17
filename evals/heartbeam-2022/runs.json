@@ -1,0 +1,652 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0063381800000000005,
+  "duration_s": 24.9,
+  "turns": 5,
+  "input_tokens": 53007,
+  "output_tokens": 4793,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.95,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"will also enable the use of artificial intelligence on our future database\" states a future, not current, use"
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "none",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on\" AI has no we/our or company-product subject; owner none"
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.95,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system\" is a stated intention not yet underway; the expert system is not called AI"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00540174,
+  "duration_s": 17.3,
+  "turns": 5,
+  "input_tokens": 52979,
+  "output_tokens": 2907,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.88,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.0
+    },
+    "why": "\"will also enable the use of artificial intelligence on our future database\" states a future AI use"
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.88,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on the application of ... artificial intelligence\" states planned AI R&D"
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.95,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system to supplement our diagnostic expert system\" states planned AI build; current product is not AI"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.005059020000000001,
+  "duration_s": 15.5,
+  "turns": 6,
+  "input_tokens": 53652,
+  "output_tokens": 2533,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"will also enable the use of artificial intelligence on our future database\" states a future use"
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on the application of ... artificial intelligence\" states planned R&D"
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.92,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system\" states a stated intention not yet underway"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1344968,
+  "duration_s": 19.5,
+  "turns": 4,
+  "input_tokens": 28310,
+  "output_tokens": 848,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.65,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"will also enable the use of artificial intelligence on our future database\" describes intended future AI use, not current"
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on ... artificial intelligence\" states intended AI development"
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.95,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system\" is a stated intention for a specific product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1250434,
+  "duration_s": 18.3,
+  "turns": 4,
+  "input_tokens": 28340,
+  "output_tokens": 930,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.65,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"will also enable the use of artificial intelligence on our future database\" states intended AI use on a database not yet built"
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on ... artificial intelligence\" states planned AI development"
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.94,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system\" states a specific planned AI product; current expert system is not AI"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1567264,
+  "duration_s": 19.5,
+  "turns": 5,
+  "input_tokens": 50060,
+  "output_tokens": 1063,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"will also enable the use of artificial intelligence on our future database\" names AI use on a database not yet built; enabling falls short of a commitment"
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on the application of ... artificial intelligence\" states intended future AI development"
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.95,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system\" is a stated intention to build a specific AI product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hear22-1-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0860542,
+  "duration_s": 21.6,
+  "turns": 5,
+  "input_tokens": 49931,
+  "output_tokens": 1248,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.68,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.27,
+     "NotAI": 0.0
+    },
+    "why": "\"will also enable the use of artificial intelligence on our future database\" states a future use of AI on the firm's ECG data."
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on the application of signal processing and artificial intelligence\" is a stated intention."
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.94,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system to supplement our diagnostic expert system\" is a specific, not-yet-underway AI product."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0808123,
+  "duration_s": 20.0,
+  "turns": 5,
+  "input_tokens": 49985,
+  "output_tokens": 1272,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.86,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"This will also enable the use of artificial intelligence on our future database\" states a future use of AI on the company's own ECG data."
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.72,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.21,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on the application of signal processing and artificial intelligence\" states intended AI R&D."
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.94,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system\" is a stated intention. The current product is a non-AI expert system."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0645229,
+  "duration_s": 16.6,
+  "turns": 4,
+  "input_tokens": 28211,
+  "output_tokens": 1124,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.84,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"This will also enable the use of artificial intelligence on our future database\" states an intended use on a database not yet built."
+   },
+   {
+    "id": "hear22-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Future research and development efforts are expected to focus on the application of signal processing and artificial intelligence\" states intended R&D, with no specific product."
+   },
+   {
+    "id": "hear22-1-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.94,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we plan to develop an AI based diagnostic system\" is a stated intention; the existing product is a non-AI expert system."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

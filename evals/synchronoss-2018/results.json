@@ -1,0 +1,99 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1927514,
+  "duration_s": 35.6,
+  "input_tokens": 46874,
+  "output_tokens": 3150,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.075,
+   "duration_s_mean": 16.1,
+   "output_tokens_mean": 1006,
+   "label_counts_majority": {
+    "Current": 2
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.126,
+   "duration_s_mean": 12.5,
+   "output_tokens_mean": 641,
+   "label_counts_majority": {
+    "Current": 2
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "sync18-1-001",
+   "target": "[FIRM] Advanced Analytics is a patent pending insight generation system, applying machine learning and artificial intelligence to the uniquely valuable data sets from network, devices and applications to deliver measurable, business-specific",
+   "subheading": "Advanced Analytics",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow the rules. Under the Step 3 rule that product descriptions count as the company's, and Example 7, a named product \"applying machine learning and artificial intelligence\" is firm, now, sell, so Current. The named product and data sets make it concrete (Step 4). Both candidates give concrete as the string \"True\"; the schema needs boolean true.",
+   "rule_gap": null
+  },
+  {
+   "id": "sync18-1-002",
+   "target": "A2P Messaging Commerce: Our A2P solutions are an end-to-end set of capabilities to help Operators, TMT companies and third party brands establish an AI-driven dialogue with subscribers and consumers.",
+   "subheading": "Advanced Messaging",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow the rules. Under the Step 3 rule on AI products versus AI-driven demand, an \"end-to-end set of capabilities\" to \"establish an AI-driven dialogue\" means the product does the AI work. That makes it firm, now, sell, so Current, as in Example 4. It is not Demand, which needs a non-AI input. Both candidates give concrete as the string \"True\", not a boolean.",
+   "rule_gap": "Hard cases row: A platform sold to help customers run AI applications (chatbots, AI-driven messaging) | Current if the sentence says the product supplies the AI capability; Demand if it only carries or hosts customers' own AI | separates AI software from network infrastructure (label here stays Current under the proposal)."
+  }
+ ]
+}

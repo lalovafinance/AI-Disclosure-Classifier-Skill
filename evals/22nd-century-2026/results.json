@@ -1,0 +1,106 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1702294,
+  "duration_s": 27.0,
+  "input_tokens": 47357,
+  "output_tokens": 1936,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 4,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 22nd26-1a-002: why > 25 words",
+    "sonnet55-high-v06-r2 22nd26-1a-002: why > 25 words",
+    "sonnet55-high-v06-r3 22nd26-1a-001: why > 25 words",
+    "sonnet55-high-v06-r3 22nd26-1a-002: why > 25 words"
+   ],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.064,
+   "duration_s_mean": 73.0,
+   "output_tokens_mean": 802,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.139,
+   "duration_s_mean": 16.8,
+   "output_tokens_mean": 687,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "22nd26-1a-001",
+   "target": "In addition, we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative and other functions.",
+   "subheading": "The failure of our information systems to function as intended or their penetration by outside parties with the intent to corrupt them could result in business disruption, litigation and regulatory action, and loss of revenue, assets, or personal or confidential data (cybersecurity).",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Current (firm, now, use). The cybersecurity risk subheading doesn't change it (Hard cases: the sentence decides). Not concrete: \"some AI solutions\" for broad functions names no specific application, unlike Example 1. Both candidates match. Their concrete value is the string \"False\", but the schema needs a boolean.",
+   "rule_gap": "Step 4: Naming broad business functions (sales, back office, administrative) without a specific application, tool or number is not concrete."
+  },
+  {
+   "id": "22nd26-1a-002",
+   "target": "The use of AI by us and/or our business partners creates the additional risk for the potential loss or misuse of personal data or the dissemination of confidential information, either of which may result in significantly increased business and security costs, a damaged reputation, administrative penalties, or costs related to defending legal claims.",
+   "subheading": "The failure of our information systems to function as intended or their penetration by outside parties with the intent to corrupt them could result in business disruption, litigation and regulatory action, and loss of revenue, assets, or personal or confidential data (cybersecurity).",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 'Asserted, not presupposed' and Example 18: the use is only assumed, and the claim is the risk. The use stated in prev doesn't carry over (Critical rule 1). The harms listed are generic, so not concrete. Both candidates are right. B's citation \"C5\" doesn't match any rule or example; it should be Example 18.",
+   "rule_gap": null
+  }
+ ]
+}

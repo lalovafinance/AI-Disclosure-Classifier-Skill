@@ -1,0 +1,258 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.30367520000000003,
+ "duration_s": 62.0,
+ "turns": 5,
+ "input_tokens": 56349,
+ "output_tokens": 6770,
+ "outputs": [
+  {
+   "id": "janu25-1a-001",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"issues related to the development and use of artificial intelligence could give rise to legal or regulatory action\" asserts a threat; no actor named",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: kind threat goes to Risk at any timing. The sentence names no actor; it speaks of AI development and use in general, so owner is none. Nothing about the company's own AI is stated. Close to example 18, but without \"our\".",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.88,
+    "Plan": 0.1,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"We have begun implementing the use of certain artificial intelligence tools within our business\" asserts use now; tools unspecified",
+   "verdict": "both",
+   "explanation": "Both are right. \"Begun implementing\" means the use is underway, like the piloting hard case (example 6). \"Continuing to explore\" on its own would be Plan, but the Step 3 priority rule puts Current first. Concrete is false (Step 4) because \"certain AI tools\" names no application.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-003",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.04,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.94,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"Our use of artificial intelligence technologies may not be successful and may present ... risks\" presupposes use; asserts risk",
+   "verdict": "both",
+   "explanation": "Both apply the Step 3 rule \"Asserted, not presupposed\". \"Our use\" is only assumed, and the claim the sentence makes is the risk. This matches example 18.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-004",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.88,
+    "Generic": 0.12,
+    "NotAI": 0.0
+   },
+   "why": "\"presents opportunities as well as risks that could negatively impact the business\" asserts a threat from AI use in general",
+   "verdict": "both",
+   "explanation": "Both are right. \"The use of artificial intelligence\" is generic and has no owner; the \"our use\" in prev is context and cannot add a claim (critical rule 1). The harm to \"the business\" is asserted, so kind is threat and the label is Risk, not a Generic trend statement.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-005",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"flawed, or biased algorithms ... could result in competitive harm, regulatory penalties, legal liability\" asserts a threat; no developer named",
+   "verdict": "B",
+   "explanation": "Both labels are Risk. A went wrong at Step 2 Q1: the passive \"may be developed\" names no developer, and next refers to \"technologies that we develop or use\". Setting owner to others infers a third-party actor the sentence does not state (\"What not to do\"). Owner none fits.",
+   "rule_gap": "Hard cases row: AI harm stated in the passive or about \"AI technologies\" with no actor named | Risk | owner none; use others or firm only when the sentence names who develops or uses the AI."
+  },
+  {
+   "id": "janu25-1a-006",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.03,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"a failure to timely and effectively use or deploy artificial intelligence ... could negatively impact our competitiveness\" asserts a competitive threat",
+   "verdict": "both",
+   "explanation": "Both are right. The Q3 definition of threat includes competition from AI. A possible failure to adopt AI states no intention and no deployment, so it is neither Plan nor Current. Integrating AI into offerings is mentioned only as something that might fail.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-007",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.08,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.9,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"we aim to develop and use artificial intelligence responsibly\" is governance; \"may ultimately be flawed\" asserts a threat",
+   "verdict": "both",
+   "explanation": "Both are right. \"Aim to develop and use AI responsibly\" is responsible-AI governance, which the hard case and example 22 make Risk. \"Technologies that we develop or use\" presupposes activity without asserting a specific deployment (Step 3, \"Asserted, not presupposed\"). The main claim is the possible failure.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-008",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"outputs that appear correct but are factually inaccurate ... could harm our reputation and business\" asserts a threat",
+   "verdict": "both",
+   "explanation": "Both are right. \"The use of artificial intelligence technologies\" is generic and has no owner. The Q3 definition of threat names errors from AI, and the harm to the company is asserted. Naming hallucinated outputs describes a failure mode, not a specific application, so concrete stays false.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-009",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"subject to rapidly evolving ... laws and regulations, which could impose significant costs and obligations on us\" is AI regulation",
+   "verdict": "both",
+   "explanation": "Both follow the hard case that AI laws and regulation are Risk, as in example 21. Owner firm is defensible because the sentence says the obligations fall \"on us\". Concrete is false because no law or jurisdiction is named; example 21 names the EU.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-010",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"Emerging regulations may also pertain to ... the ethical use of artificial intelligence\" is AI regulation",
+   "verdict": "B",
+   "explanation": "Both labels are Risk under the hard case that AI regulation is Risk even when described neutrally. A went wrong at Step 2 Q1: the only actor is regulators, whom Q1 lists under others, and nothing ties the rule to the company. Record 009 differs because it says \"on us\".",
+   "rule_gap": "Hard cases row: AI regulation with no stated effect on the company | Risk | owner others (regulators); use owner firm only when the sentence says the rules bind or cost the company."
+  },
+  {
+   "id": "janu25-1a-011",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.04,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.94,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"Our use of artificial intelligence could give rise to legal or regulatory action\" presupposes use; asserts threat",
+   "verdict": "both",
+   "explanation": "Both are right. This is nearly identical to example 18 and falls under the Step 3 rule \"Asserted, not presupposed\": \"our use\" is assumed, and the claim is the possible legal or reputational harm.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-012",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.12,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.86,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"if our products and services that include ... artificial intelligence ... do not work as intended or are compromised\" asserts a threat",
+   "verdict": "both",
+   "explanation": "Both are right. AI-enabled products appear only inside an \"if\" clause, so they are presupposed, not asserted (Step 3, \"Asserted, not presupposed\"). The asserted development of \"product software designs\" is not tied to AI (Step 1). The claim is the possible harm, which makes it Risk, as in example 18. Some probability goes to Current for the product presupposition.",
+   "rule_gap": null
+  }
+ ]
+}

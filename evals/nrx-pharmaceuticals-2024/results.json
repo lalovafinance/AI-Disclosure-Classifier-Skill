@@ -1,0 +1,121 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.21921639999999998,
+  "duration_s": 45.3,
+  "input_tokens": 47965,
+  "output_tokens": 4265,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.083,
+   "duration_s_mean": 18.5,
+   "output_tokens_mean": 1156,
+   "label_counts_majority": {
+    "Current": 3
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.13,
+   "duration_s_mean": 17.4,
+   "output_tokens_mean": 891,
+   "label_counts_majority": {
+    "Current": 3
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "nrxp24-1-001",
+   "target": "Replacement of the Company's traditional study site-based approaches to clinical trial recruitment with an internet/AI-based nationally-focused clinical trial recruitment strategy, in partnership with 1-N-Nealth, Inc., a digital marketing organization.",
+   "subheading": "Company Overview and History",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both reach Current/use/concrete (Step 3: firm, now, use; like example 1). The list item has no tense but still states an adopted replacement with a named partner. B's why relies on the 300% result in the next sentence, which Critical rule 1 bars as evidence. The target alone supports concrete, so B's fields stand but its reasoning does not.",
+   "rule_gap": "Hard cases row: A tenseless list item or fragment naming a company AI action (\"Replacement of X with AI-based Y\") | Current | read it as done unless the item states intent; context may not supply the timing."
+  },
+  {
+   "id": "nrxp24-1-002",
+   "target": "We implemented an artificial intelligence (\"AI\") based national recruitment strategy designed to identify and recruit participants who are sincerely looking for the potential benefit offered by [FIRM]-101.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both match example 1. \"We implemented an artificial intelligence based national recruitment strategy\" is firm, now, use, so Step 3 gives Current. Naming the application, recruiting trial participants, makes it concrete under Step 4. Neither candidate erred.",
+   "rule_gap": null
+  },
+  {
+   "id": "nrxp24-1-003",
+   "target": "However, recruitment using traditional study site-based recruitment methods was inadequate to enroll study participants and in early [YEAR] the Company charged Zachary Javitt with designing and implementing an internet/AI-based national recruitment strategy.",
+   "subheading": "Phase 2b/3 Clinical Trial - A Randomized, Double-Blind Controlled Comparison of [FIRM]-101 to Lurasidone for Adults with Bipolar Depression and Subacute Suicidal Ideation or Behavior",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Both reach Current. Assigning a person to design and implement the strategy is work underway, so Q2 is now. Like the Hard cases row on AI teams, Q3 is build. A went wrong at Q3: it coded the recruitment use, which the sentence does not yet say is running. A person's name escaped masking; neither why uses it.",
+   "rule_gap": "Step 3: When a sentence says only that staff were assigned to design or implement an AI system, and not that the system is running, kind is build."
+  }
+ ]
+}

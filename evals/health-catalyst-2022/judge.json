@@ -1,0 +1,258 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.341008,
+ "duration_s": 85.6,
+ "turns": 5,
+ "input_tokens": 53831,
+ "output_tokens": 9154,
+ "outputs": [
+  {
+   "id": "heal22-1-001",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.08,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.92,
+    "NotAI": 0.0
+   },
+   "why": "fragment: list heading \"Machine learning.\" names a feature but states no claim; the next sentence carries the description",
+   "verdict": "B",
+   "explanation": "Troubleshooting 'target is a fragment or a heading': an AI feature name with no claim is Generic. Both labels say Generic, but A went wrong at Step 2. It answered timing now and kind sell, and firm/now/sell maps to Current in the Step 3 table. That fails the Step 5 consistency check. B's firm/none/general maps to Generic.",
+   "rule_gap": "Hard cases row: | A fragment or heading that names an AI product or feature with no claim | Generic (not concrete) | owner as named, timing none, kind general; the next sentence carries the claim |"
+  },
+  {
+   "id": "heal22-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Embedded within DOS are machine learning algorithms that our customers can leverage for predictive analytics\" describes the firm's AI product",
+   "verdict": "both",
+   "explanation": "Step 3 rule 'Product descriptions count as the company's' and Example 7: the product contains ML algorithms that customers use now, so it is Current. It is concrete because it names the product (DOS) and the application (predictive analytics). Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.88,
+    "Plan": 0.0,
+    "Demand": 0.07,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"build their own machine learning data pipelines within DOS\" is an ML capability of the firm's product",
+   "verdict": "both",
+   "explanation": "Step 3 rule 'AI products versus AI-driven demand': DOS itself provides the ML pipeline capability, so selling it is Current, not Demand. Example 7 also applies: a product description counts as the company's. It is concrete because it names DOS. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-004",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.1,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.9,
+    "NotAI": 0.0
+   },
+   "why": "fragment: list heading \"AI (Healthcare.AI).\" is a product name with no claim; the next sentence describes it",
+   "verdict": "A",
+   "explanation": "Troubleshooting 'target is a fragment or a heading': an AI product name with no claim is Generic. B went wrong at Step 2. It answered timing now and kind sell, and firm/now/sell maps to Current in the Step 3 table. Its Generic label therefore fails the Step 5 consistency check. A's firm/none/general is consistent.",
+   "rule_gap": "Hard cases row: | A fragment or heading that names an AI product or feature with no claim | Generic (not concrete) | owner as named, timing none, kind general; the next sentence carries the claim |"
+  },
+  {
+   "id": "heal22-1-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"suite of healthcare-specific, self-service AI products\" with predictive modeling and prescriptive optimization describes the firm's AI products",
+   "verdict": "both",
+   "explanation": "Step 3 rule 'Product descriptions count as the company's' and Examples 4 and 7. Unlike the bare heading before it, this fragment states capabilities of an AI product suite, so it is Current. It is concrete because it names specific capabilities. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-006",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Uses artificial intelligence to proactively identify where a customer is performing relative to benchmark sets\" describes the firm's product",
+   "verdict": "both",
+   "explanation": "Step 3 rule 'Product descriptions count as the company's' and Example 7: the product (Touchstone, from the prev heading) uses AI for benchmarking now. It is concrete because it names a specific application. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-007",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"This application ... applies machine learning algorithms to help clinicians predict whether a patient is currently at risk for a safety event\"",
+   "verdict": "both",
+   "explanation": "Step 3 rule 'Product descriptions count as the company's' and Example 7: the application applies ML to predict patient safety events. It is concrete because it names a specific clinical application. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-008",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"The FDA regulates medical or health-related software, including machine learning functionality\" under the FDCA: AI regulation",
+   "verdict": "both",
+   "explanation": "Hard case 'AI laws and regulation, even described neutrally' is Risk, as in Example 21. The regulator is others, and the regulation is in force now. It is concrete because it names the regulator (FDA) and the law (FDCA). Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-009",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.92,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "affinity group \"contributes to the marketing and design of our AI driven Health Equity Assessment and Guidance Solution\", a named firm product",
+   "verdict": "both",
+   "explanation": "Step 3 Current row: employees market and design a named AI product the firm offers now. Marketing points to sell, and design points to build. Both kinds map to Current, so A (sell) and B (build) both follow the rules. The human-capital location does not change the class.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1a-010",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.94,
+    "Generic": 0.06,
+    "NotAI": 0.0
+   },
+   "why": "broad patents \"may be interpreted as covering ... machine learning and predictive modeling methods\": third-party infringement threat",
+   "verdict": "both",
+   "explanation": "Step 3 Risk row, kind threat (liability). Third-party patents that may cover ML methods are a possible source of claims, as in Example 19 for a third-party threat. It is not concrete because no specific patent or claim is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1a-011",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.55,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.35,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"to enable us to continue to develop machine learning algorithms that enhance our Solution\" states ongoing ML development",
+   "verdict": "A",
+   "explanation": "'Continue to develop' works like the hard case 'We continue to invest in AI', which is Current and not concrete. B went wrong at Step 2, Q3. The sentence states no harm, so kind threat borrows the harm from the next sentence (critical rule 1). Two Step 3 rules conflict: presupposed activity is Current (Plan rule) but not Current (Asserted rule).",
+   "rule_gap": "Step 3 sentence: A statement that the company needs data, staff or rights in order to continue an AI activity asserts that the activity is underway (Current); it is Risk only if the sentence itself states harm or uncertainty. Under the alternative reading, where any presupposed activity yields to the main clause, this row would be Generic, or Risk if the data need counts as a threat."
+  },
+  {
+   "id": "heal22-1a-012",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"The FDA may regulate ... software, including machine learning functionality\" under the FDCA: possible AI regulation",
+   "verdict": "A",
+   "explanation": "Hard case 'AI laws and regulation' is Risk, as in Example 21. It is concrete because the FDA and the FDCA are named. B went wrong at Step 2, Q1. The regulator is a regulator, and Q1 lists regulators under others, so the owner is not firm. B's label is still Risk, because the Risk row accepts any owner.",
+   "rule_gap": null
+  }
+ ]
+}

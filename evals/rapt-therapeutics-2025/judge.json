@@ -1,0 +1,98 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2213016,
+ "duration_s": 40.5,
+ "turns": 5,
+ "input_tokens": 49179,
+ "output_tokens": 4120,
+ "outputs": [
+  {
+   "id": "rapt25-1-001",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"eliminating a prior executive order that directed HHS to establish an artificial intelligence (\\\"AI\\\") task force\" is government action on AI",
+   "verdict": "both",
+   "explanation": "The Hard cases row 'AI laws and regulation, even described neutrally → Risk' and example 21 decide it. Rescinding the HHS AI task-force order is government action on AI, so Q3 is regulation. Concrete is true because the sentence names a specific order. A and B agree on every field and both follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "rapt25-1a-002",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"eliminating a prior executive order that directed HHS to establish an AI task force\" is government action on AI",
+   "verdict": "both",
+   "explanation": "The Hard cases row 'AI laws and regulation, even described neutrally → Risk' and example 21 decide it. Removing the HHS AI task-force order is government action on AI, so Q3 is regulation. Concrete is true because a specific order is named. A and B agree on every field and both follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "rapt25-1a-003",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"attacks enhanced or facilitated by AI\" is one cyber threat in a long list of threats",
+   "verdict": "both",
+   "explanation": "The Hard cases row 'Attackers using AI in cyberattacks → Risk' decides it. Example 23 also applies: AI is one item in a risk list, so concrete is false. Owner is others and kind is threat. A and B agree on every field and both follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "rapt25-1a-004",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.94,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "sensitive data \"could be leaked\" through \"use of generative AI technologies by our personnel or our vendors\"; the use is presupposed and the leak is the claim",
+   "verdict": "neither",
+   "explanation": "Both labels are correctly Risk under example 18: the use is presupposed and the claim is the leak. Both went wrong at Step 2 Q1. Q1 counts employees as the firm, and the Hard cases row on vendor AI deployed to employees makes that use the company's. So owner is firm, not others.",
+   "rule_gap": "Hard cases row: AI risk from use by both the company's personnel and its vendors or other third parties | Risk | owner firm, because employees count as the firm; the label does not change."
+  }
+ ]
+}

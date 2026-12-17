@@ -1,0 +1,344 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00501219,
+  "duration_s": 11.6,
+  "turns": 6,
+  "input_tokens": 53015,
+  "output_tokens": 1952,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"may ... include\" government directives, incl. eliminating the executive order that set up an HHS AI task force: regulation uncertainty"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.005392890000000001,
+  "duration_s": 14.9,
+  "turns": 5,
+  "input_tokens": 53810,
+  "output_tokens": 2517,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "may include eliminating the executive order directing HHS to establish an AI task force: government action on AI, named and specific"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00494583,
+  "duration_s": 13.0,
+  "turns": 6,
+  "input_tokens": 54059,
+  "output_tokens": 2091,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"may ... include ... eliminating the Biden administration's executive order that directed HHS\" is government action on AI, a source of uncertainty"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1248324,
+  "duration_s": 16.3,
+  "turns": 4,
+  "input_tokens": 28110,
+  "output_tokens": 444,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is government action on AI creating uncertainty"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1134472,
+  "duration_s": 13.4,
+  "turns": 4,
+  "input_tokens": 28112,
+  "output_tokens": 441,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is government action on AI"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.11329439999999999,
+  "duration_s": 11.8,
+  "turns": 4,
+  "input_tokens": 28104,
+  "output_tokens": 435,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is government action on AI"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0658277,
+  "duration_s": 17.6,
+  "turns": 4,
+  "input_tokens": 28019,
+  "output_tokens": 765,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is government action on AI, framed as policy uncertainty."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.059676700000000006,
+  "duration_s": 15.4,
+  "turns": 4,
+  "input_tokens": 28010,
+  "output_tokens": 719,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.62,
+     "Generic": 0.37,
+     "NotAI": 0.01
+    },
+    "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is government action on AI, treated as regulatory uncertainty"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.05974890000000001,
+  "duration_s": 16.2,
+  "turns": 4,
+  "input_tokens": 28020,
+  "output_tokens": 723,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.72,
+     "Generic": 0.28,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is government action on AI, listed among changes that may add uncertainty"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "inst25-1-001": [
+    "why > 25 words"
+   ]
+  }
+ }
+]

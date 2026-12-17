@@ -1,0 +1,78 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.184859,
+ "duration_s": 33.1,
+ "turns": 5,
+ "input_tokens": 47625,
+ "output_tokens": 2618,
+ "outputs": [
+  {
+   "id": "airw21-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.75,
+    "Plan": 0.2,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" asserts a partnership already in place",
+   "verdict": "both",
+   "explanation": "Q2 'now' covers deals that are completed and still in place, like the Hard cases row for a completed acquisition. A signed exclusive agreement is a finished partnership, not an 'announced but unfinished' one. kind is invest (partner), concrete because it names the partner and the application. Both candidates are correct; the 'next' sentence's 'intends' adds no claims (Critical rule 1).",
+   "rule_gap": "Hard cases row: A signed, in-force partnership or development agreement for AI whose product has not launched | Current | the partnership is in place now; only announced deals not yet signed or closed are Plan."
+  },
+  {
+   "id": "airw21-1-002",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "sell",
+   "label": "Plan",
+   "concrete": true,
+   "probs": {
+    "Current": 0.1,
+    "Plan": 0.85,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"This app will provide ... a full suite of AI analytics\" states a future AI product feature not yet offered",
+   "verdict": "both",
+   "explanation": "Step 3's rule that Plan is for activities not yet underway, and example 13 (planned AI-powered app features), decide it. 'Will provide' describes a feature not yet sold, and the sentence does not say the app is being built. Concrete because it names the app and its AI analytics. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "airw21-7-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.8,
+    "Plan": 0.17,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"increase is mainly driven by our investment in a new platform and app that will integrate artificial intelligence\" asserts AI R&D spending already incurred",
+   "verdict": "both",
+   "explanation": "The Hard cases row 'R&D or capital spending on AI' makes this Current. The spending is already made, so Step 3's rule that Plan is for activities not yet underway does not apply, even though the AI integration is still to come ('will integrate'). Concrete because it names a specific platform and app. Both candidates are correct.",
+   "rule_gap": null
+  }
+ ]
+}

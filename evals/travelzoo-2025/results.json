@@ -1,0 +1,123 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1754606,
+  "duration_s": 25.2,
+  "input_tokens": 48011,
+  "output_tokens": 2067,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v06-r2 trav25-1a-002: why > 25 words"
+   ],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.076,
+   "duration_s_mean": 15.7,
+   "output_tokens_mean": 1073,
+   "label_counts_majority": {
+    "Risk": 3
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.137,
+   "duration_s_mean": 14.6,
+   "output_tokens_mean": 841,
+   "label_counts_majority": {
+    "Risk": 3
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "trav25-1a-001",
+   "target": "We may not succeed in developing features, functions, products, or services that travel and entertainment companies and Internet users find attractive, including in unsettled and untested areas like generative artificial intelligence (AI) and the Metaverse.",
+   "subheading": "We may not be able to attract travel and entertainment companies or Internet users if we do not continually enhance and develop the content and features of our products and services.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates follow the rules. Step 3 Risk row: kind is threat (competition and uncertainty from AI). The timing is hypothetical because of \"may not succeed\". No AI development is stated as underway, so Current and Plan do not apply. It names no specific application, so concrete is false. Close to example 19.",
+   "rule_gap": null
+  },
+  {
+   "id": "trav25-1a-002",
+   "target": "They may be able to research, develop and deploy new products and technologies (including in the area of generative AI) faster than us.",
+   "subheading": "Intense competition may adversely affect our ability to achieve or maintain market share and operate profitably.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates follow the rules. This matches the Hard cases row \"Competitors using AI, described as a threat\" → Risk, and is almost the same as example 19, which is not concrete. The owner is others (competitors named in prev) and the timing is hypothetical because of \"may\".",
+   "rule_gap": null
+  },
+  {
+   "id": "trav25-1a-003",
+   "target": "The implementation of new information technology, payment, enterprise resource planning, or other systems (including generative AI) could be disruptive and/or costly or we may experience difficulty successfully integrating new systems into existing systems or migrating to new systems from existing systems, any of which could adversely affect our business and results of operations.",
+   "subheading": "We may not be able to access third-party technology upon which we depend.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates follow the rules. Under Step 3 \"Asserted, not presupposed\", implementing generative AI is only assumed and the claim is the possible harm (\"could be disruptive\"), as in example 18. No deployment or stated plan, so not Current or Plan. Concrete is false.",
+   "rule_gap": null
+  }
+ ]
+}

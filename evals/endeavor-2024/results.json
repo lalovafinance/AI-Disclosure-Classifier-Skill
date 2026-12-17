@@ -1,0 +1,121 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.19291580000000003,
+  "duration_s": 35.4,
+  "input_tokens": 48199,
+  "output_tokens": 2902,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 1,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.073,
+   "duration_s_mean": 54.9,
+   "output_tokens_mean": 1086,
+   "label_counts_majority": {
+    "Risk": 3
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.13,
+   "duration_s_mean": 15.3,
+   "output_tokens_mean": 834,
+   "label_counts_majority": {
+    "Risk": 3
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "ende24-1a-001",
+   "target": "We must successfully adapt to and manage technological advances in our industry, including the emergence of alternative distribution platforms and artificial intelligence.",
+   "subheading": "technologies.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Q1 asks whose AI: the AI is emerging in the industry, so the owner is others. A went wrong at Step 2 Q1 by giving the owner as firm because the sentence says \"we must adapt\". Both reach Risk. Under Step 3, competitors' AI described as a threat is Risk. Only context states the harm, so Generic gets some probability.",
+   "rule_gap": "Hard cases row: \"The company must adapt to or keep up with AI developments in its industry\" | Risk | owner others, kind threat; a stated need to keep up with others' AI asserts competitive pressure even when no harm is named."
+  },
+  {
+   "id": "ende24-1a-002",
+   "target": "If we fail to adapt our distribution methods and content to emerging technologies and new distribution platforms, while also effectively preventing digital piracy and the dilution of the value of our content resulting from the creation of similar or fake content on artificial intelligence applications, our ability to generate revenue from our targeted audiences may decline and could result in an adverse effect on our business, financial condition, and results of operations.",
+   "subheading": "technologies.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "Both candidates get owner others, timing hypothetical, kind threat and Risk right (Step 3; Example 19). Both went wrong at Step 4. Fake or look-alike content made with AI that dilutes the firm's content is a specific application and result, like the phishing in Example 20, so concrete is true. The concrete flag does not change the class.",
+   "rule_gap": null
+  },
+  {
+   "id": "ende24-1a-003",
+   "target": "Cyberattacks are expected to accelerate on a global basis in frequency and magnitude, and the techniques and tools (including artificial intelligence) used to breach security safeguards, circumvent security controls, evade detection and remove forensic evidence of a cyberattack are evolving rapidly.",
+   "subheading": "Failure to protect our IT Systems and Confidential Information against breakdowns, security breaches, and other cybersecurity risks could result in financial penalties, legal liability, and/or reputational harm, which would adversely affect our business, results of operations, and financial condition.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "neither",
+   "judge_note": "The hard case \"Attackers using AI in cyberattacks\" makes it Risk. Both candidates get owner, timing, kind and label right. Both went wrong at Step 4. The sentence names specific attacker uses of AI (breaching safeguards, evading detection, removing forensic evidence), the same kind of claim as Example 20, which is concrete. So concrete is true, not false.",
+   "rule_gap": null
+  }
+ ]
+}

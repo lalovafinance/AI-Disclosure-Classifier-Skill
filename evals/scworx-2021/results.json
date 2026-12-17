@@ -1,0 +1,79 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.14506020000000003,
+  "duration_s": 16.9,
+  "input_tokens": 46362,
+  "output_tokens": 886,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 scwo21-1-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.077,
+   "duration_s_mean": 15.2,
+   "output_tokens_mean": 760,
+   "label_counts_majority": {
+    "Current": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.118,
+   "duration_s_mean": 11.7,
+   "output_tokens_mean": 472,
+   "label_counts_majority": {
+    "Current": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "scwo21-1-001",
+   "target": "Customers use our software to achieve multiple operational benefits, such as supply chain cost reductions, decreased accounts receivables aging, accelerated and completed patient billing in less than 72 hours, contract optimization, increased supply chain management and total cost visibility via dynamic AI connections that automatically structures, repairs, synchronizes and maintains purchasing (\"MMIS\"), Clinical (\"EMR\") and finance (\"CDM\") systems.",
+   "subheading": "[FIRM] is a leading provider of data content and services related to the repair, normalization and interoperability of information for healthcare providers, as well as big data analytics for the healthcare industry.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 rules 'Product descriptions count as the company's' and 'AI products versus AI-driven demand' decide it: the company's software performs AI (examples 4 and 7), so it is Current. Naming MMIS, EMR and CDM makes it concrete. Both candidates follow the rules. Both store concrete as the string \"True\" instead of the boolean true.",
+   "rule_gap": null
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.22948040000000003,
+ "duration_s": 40.8,
+ "turns": 5,
+ "input_tokens": 50548,
+ "output_tokens": 4252,
+ "outputs": [
+  {
+   "id": "park26-1a-001",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "use",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.06,
+    "Demand": 0.0,
+    "Risk": 0.03,
+    "Generic": 0.86,
+    "NotAI": 0.0
+   },
+   "why": "\"We may be incorporating AI technologies\" is a possibility, not use or a stated intention, and the sentence asserts no threat",
+   "verdict": "A",
+   "explanation": "Under Step 3, firm/hypothetical/use matches no Current, Plan or Risk row, so it falls through to Generic. Both labels say Generic. B went wrong at Step 2 Q3: kind general covers only commentary, opinions, definitions, trends, negations and ended activity. Possibly incorporating AI into products and processes is use. Rule 1: the risk is in the next sentence, not this one.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-002",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.02,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.01,
+    "NotAI": 0.0
+   },
+   "why": "introducing AI \"may result in new or expanded risks and liabilities\"; the use is presupposed, the risk is asserted",
+   "verdict": "both",
+   "explanation": "Decided by the \"asserted, not presupposed\" rule (Step 3) and example 18: introducing AI is assumed, and the claim is the risk and liability. Both candidates correctly give firm, hypothetical, threat, Risk and not concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-003",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"our personnel could... improperly utilize AI\" asserts an employee-misuse threat",
+   "verdict": "neither",
+   "explanation": "Both labels say Risk, which is correct (Step 3: any owner plus threat). But both went wrong at Step 2 Q1: owner \"firm\" explicitly includes employees, so \"our personnel\" is firm, not others. \"Unbeknownst to us\" makes the use unauthorized, but it is still the company's employees.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-004",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.02,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "use of AI \"could also cause loss of intellectual property\" and infringement, privacy and cybersecurity risks; use is presupposed",
+   "verdict": "both",
+   "explanation": "Decided by the \"asserted, not presupposed\" rule and example 18: AI use in \"the development of our products\" is assumed, and only the IP, privacy and cybersecurity risk is claimed. Both candidates correctly give firm, hypothetical, threat, Risk and not concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-005",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"use of AI can lead to unintended consequences\" such as inaccurate or biased output that \"could harm our reputation and business\"",
+   "verdict": "both",
+   "explanation": "Step 3: Risk takes any owner when the kind is threat. The sentence asserts harm from inaccurate or biased AI output (like example 18). It does not say whose AI, so owner none is acceptable, and Rule 1 stops prev from supplying firm. Both candidates match. The target has no final period, but it is a complete claim.",
+   "rule_gap": null
+  }
+ ]
+}

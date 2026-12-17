@@ -1,0 +1,629 @@
+{
+ "skill": "v0.6 candidate (skill_v06_candidate)",
+ "judge": "claude-opus-5-5 high, v0.4 rules (commit b24c3f7), blinded A/B of Sonnet and Opus majorities",
+ "all_50": {
+  "filings": [
+   "henry-schein-2026",
+   "enovix-2026",
+   "gsi-technology-2024",
+   "dariohealth-2026",
+   "extreme-networks-2018",
+   "butterfly-network-2024",
+   "global-payments-2026",
+   "verisk-2026",
+   "t-mobile-2026",
+   "repligen-2026",
+   "iff-2026",
+   "playtika-2025",
+   "22nd-century-2026",
+   "a10-networks-2019",
+   "aerwins-2022",
+   "airwa-2021",
+   "alaska-air-2025",
+   "aptargroup-2024",
+   "ardelyx-2026",
+   "axe-compute-2023",
+   "ccc-intelligent-solutions-2025",
+   "cross-country-healthcare-2026",
+   "davita-2020",
+   "endeavor-2024",
+   "fti-consulting-2020",
+   "general-dynamics-2024",
+   "godaddy-2020",
+   "haverty-furniture-2026",
+   "health-catalyst-2022",
+   "heartbeam-2022",
+   "hirequest-2020",
+   "instil-bio-2025",
+   "janus-2025",
+   "kalaris-therapeutics-2025",
+   "mettler-toledo-2024",
+   "miller-industries-2024",
+   "nrx-pharmaceuticals-2024",
+   "oculus-2021",
+   "park-ohio-2026",
+   "perspecta-2020",
+   "prime-medicine-2023",
+   "rapt-therapeutics-2025",
+   "scworx-2021",
+   "synchronoss-2018",
+   "torrid-2026",
+   "travelzoo-2025",
+   "trisalus-life-sciences-2026",
+   "x4-pharmaceuticals-2023",
+   "xcel-brands-2025",
+   "yarrow-bioscience-2024"
+  ],
+  "runs_used": [
+   "r1",
+   "r2",
+   "r3"
+  ],
+  "versions": {
+   "v06": {
+    "configs": [
+     "sonnet55-high-v06",
+     "opus55-medium-v06",
+     "haiku55-high-v06"
+    ],
+    "sentences": 488,
+    "model_majorities_all_agree": 466,
+    "all_9_runs_same_label": 431,
+    "cross_model_run_pair_agreement": 0.967,
+    "fleiss_kappa_model_majorities": 0.955,
+    "fleiss_kappa_all_runs": 0.955,
+    "per_model": {
+     "sonnet55-high-v06": {
+      "majority_vs_judge": 476,
+      "single_run_accuracy": 0.967,
+      "same_label_3_runs": 467,
+      "labels_missing": 13
+     },
+     "opus55-medium-v06": {
+      "majority_vs_judge": 473,
+      "single_run_accuracy": 0.969,
+      "same_label_3_runs": 475,
+      "labels_missing": 0
+     },
+     "haiku55-high-v06": {
+      "majority_vs_judge": 472,
+      "single_run_accuracy": 0.957,
+      "same_label_3_runs": 457,
+      "labels_missing": 7
+     }
+    },
+    "pairs": {
+     "sonnet55-high-v06 vs opus55-medium-v06": 477,
+     "sonnet55-high-v06 vs haiku55-high-v06": 474,
+     "opus55-medium-v06 vs haiku55-high-v06": 469
+    },
+    "disagreements": [
+     {
+      "filing": "dariohealth-2026",
+      "id": "drio26-1-017",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "This wealth of information serves as a critical asset, fueling AI-driven insights that enhance decision-making, predict health risks, and optimize patient engag"
+     },
+     {
+      "filing": "dariohealth-2026",
+      "id": "drio26-1-040",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "Machine Learning Decision Trees for Glycemic Response Stratification (ADA [YEAR])."
+     },
+     {
+      "filing": "dariohealth-2026",
+      "id": "drio26-1-042",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "Machine Learning and Demographic Factors in Blood Glucose Management (ADA [YEAR])."
+     },
+     {
+      "filing": "global-payments-2026",
+      "id": "gpn26-1a-009",
+      "judge": "Risk",
+      "majorities": {
+       "sonnet55-high-v06": "Risk",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Plan"
+      },
+      "target": "While we intend to develop and use AI responsibly and attempt to mitigate ethical and legal issues presented by its use, we may ultimately be unsuccessful in id"
+     },
+     {
+      "filing": "t-mobile-2026",
+      "id": "tmus26-1-001",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "As part of our relentless, customer-first focus, we are transforming into an AI-enabled, data-informed, digital-first organization to continue delivering differ"
+     },
+     {
+      "filing": "iff-2026",
+      "id": "iff26-1a-013",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "At the same time, AI is already changing the way we and our competitors do business by, among other things, accelerating research and development, creating effi"
+     },
+     {
+      "filing": "aerwins-2022",
+      "id": "aerw22-1-001",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Plan",
+       "opus55-medium-v06": "Generic",
+       "haiku55-high-v06": "Plan"
+      },
+      "target": "We will seek to capitalize on the significant relationships of [PERSON], [PERSON] and [PERSON], along with other members of our management team, to identify, ev"
+     },
+     {
+      "filing": "axe-compute-2023",
+      "id": "axec23-1-005",
+      "judge": "Plan",
+      "majorities": {
+       "sonnet55-high-v06": "Plan",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Plan"
+      },
+      "target": "Going forward, we have determined that we will focus our resources on applying AI to support the development of optimal cancer therapies, partnering with biopha"
+     },
+     {
+      "filing": "axe-compute-2023",
+      "id": "axec23-1-017",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Demand",
+       "haiku55-high-v06": "Demand"
+      },
+      "target": "The growing demand for the discovery and development of novel drug therapies are driving the demand for AI empowered solutions in the drug discovery processes."
+     },
+     {
+      "filing": "ccc-intelligent-solutions-2025",
+      "id": "ccci25-1-002",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "We believe we are uniquely positioned to provide data-driven insights, analytics, and AI-enhanced workflows that strengthen our solutions and improve business o"
+     },
+     {
+      "filing": "ccc-intelligent-solutions-2025",
+      "id": "ccci25-7-024",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Plan"
+      },
+      "target": "Leveraging EvolutionIQ's platform, the acquisition will broaden the Company's portfolio of AI-based solutions available to its insurance customers."
+     },
+     {
+      "filing": "ccc-intelligent-solutions-2025",
+      "id": "ccci25-7-025",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "We remain committed to delivering market-leading technology including AI solutions for the P&C insurance economy."
+     },
+     {
+      "filing": "cross-country-healthcare-2026",
+      "id": "cros26-1a-011",
+      "judge": "Risk",
+      "majorities": {
+       "sonnet55-high-v06": "Risk",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "The development of new service lines and business models using advanced technology solutions, including but not limited to AI, requires significant ongoing inve"
+     },
+     {
+      "filing": "general-dynamics-2024",
+      "id": "gene24-1-003",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Generic",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "These cloud capabilities advance security and accelerate access to cutting-edge technologies such as high-performance computing and AI."
+     },
+     {
+      "filing": "health-catalyst-2022",
+      "id": "heal22-1a-011",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "We will also require large sets of de-identified information to enable us to continue to develop machine learning algorithms that enhance our Solution."
+     },
+     {
+      "filing": "kalaris-therapeutics-2025",
+      "id": "kala25-1a-009",
+      "judge": "Risk",
+      "majorities": {
+       "sonnet55-high-v06": "Risk",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "The rapid evolution of artificial intelligence will require the application of significant resources to design, develop, test and maintain such systems to help "
+     },
+     {
+      "filing": "mettler-toledo-2024",
+      "id": "mett24-1a-004",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Risk",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "As we introduce AI and machine learning into our technology platform (as well as those"
+     },
+     {
+      "filing": "mettler-toledo-2024",
+      "id": "mett24-1a-006",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "customers, including the use of artificial intelligence and machine learning solutions, to interact with suppliers, sell their products and services, and suppor"
+     },
+     {
+      "filing": "oculus-2021",
+      "id": "ocul21-1-001",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Generic",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "MSB Docs > Founded in [YEAR] with estimated FY20 revenues of $7M, signed a partnership with AuthBridge in December [YEAR] to provide an AI-driven OCR digital do"
+     },
+     {
+      "filing": "oculus-2021",
+      "id": "ocul21-1-002",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "Cloud-native AI-driven bulk ingress/egress data processing services engine"
+     },
+     {
+      "filing": "oculus-2021",
+      "id": "ocul21-1-003",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "Cloud-native multi-cloud services alerting/logging AI-driven engine"
+     },
+     {
+      "filing": "prime-medicine-2023",
+      "id": "prim23-1-002",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "This process enables identification of optimized Prime Editing systems for a desired target edit, and it provides data that can be used to develop proprietary m"
+     }
+    ]
+   }
+  }
+ },
+ "new_38": {
+  "filings": [
+   "22nd-century-2026",
+   "a10-networks-2019",
+   "aerwins-2022",
+   "airwa-2021",
+   "alaska-air-2025",
+   "aptargroup-2024",
+   "ardelyx-2026",
+   "axe-compute-2023",
+   "ccc-intelligent-solutions-2025",
+   "cross-country-healthcare-2026",
+   "davita-2020",
+   "endeavor-2024",
+   "fti-consulting-2020",
+   "general-dynamics-2024",
+   "godaddy-2020",
+   "haverty-furniture-2026",
+   "health-catalyst-2022",
+   "heartbeam-2022",
+   "hirequest-2020",
+   "instil-bio-2025",
+   "janus-2025",
+   "kalaris-therapeutics-2025",
+   "mettler-toledo-2024",
+   "miller-industries-2024",
+   "nrx-pharmaceuticals-2024",
+   "oculus-2021",
+   "park-ohio-2026",
+   "perspecta-2020",
+   "prime-medicine-2023",
+   "rapt-therapeutics-2025",
+   "scworx-2021",
+   "synchronoss-2018",
+   "torrid-2026",
+   "travelzoo-2025",
+   "trisalus-life-sciences-2026",
+   "x4-pharmaceuticals-2023",
+   "xcel-brands-2025",
+   "yarrow-bioscience-2024"
+  ],
+  "runs_used": [
+   "r1",
+   "r2",
+   "r3"
+  ],
+  "versions": {
+   "v06": {
+    "configs": [
+     "sonnet55-high-v06",
+     "opus55-medium-v06",
+     "haiku55-high-v06"
+    ],
+    "sentences": 221,
+    "model_majorities_all_agree": 205,
+    "all_9_runs_same_label": 198,
+    "cross_model_run_pair_agreement": 0.955,
+    "fleiss_kappa_model_majorities": 0.921,
+    "fleiss_kappa_all_runs": 0.934,
+    "per_model": {
+     "sonnet55-high-v06": {
+      "majority_vs_judge": 217,
+      "single_run_accuracy": 0.982,
+      "same_label_3_runs": 215,
+      "labels_missing": 0
+     },
+     "opus55-medium-v06": {
+      "majority_vs_judge": 213,
+      "single_run_accuracy": 0.965,
+      "same_label_3_runs": 212,
+      "labels_missing": 0
+     },
+     "haiku55-high-v06": {
+      "majority_vs_judge": 213,
+      "single_run_accuracy": 0.964,
+      "same_label_3_runs": 209,
+      "labels_missing": 1
+     }
+    },
+    "pairs": {
+     "sonnet55-high-v06 vs opus55-medium-v06": 211,
+     "sonnet55-high-v06 vs haiku55-high-v06": 213,
+     "opus55-medium-v06 vs haiku55-high-v06": 207
+    },
+    "disagreements": [
+     {
+      "filing": "aerwins-2022",
+      "id": "aerw22-1-001",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Plan",
+       "opus55-medium-v06": "Generic",
+       "haiku55-high-v06": "Plan"
+      },
+      "target": "We will seek to capitalize on the significant relationships of [PERSON], [PERSON] and [PERSON], along with other members of our management team, to identify, ev"
+     },
+     {
+      "filing": "axe-compute-2023",
+      "id": "axec23-1-005",
+      "judge": "Plan",
+      "majorities": {
+       "sonnet55-high-v06": "Plan",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Plan"
+      },
+      "target": "Going forward, we have determined that we will focus our resources on applying AI to support the development of optimal cancer therapies, partnering with biopha"
+     },
+     {
+      "filing": "axe-compute-2023",
+      "id": "axec23-1-017",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Demand",
+       "haiku55-high-v06": "Demand"
+      },
+      "target": "The growing demand for the discovery and development of novel drug therapies are driving the demand for AI empowered solutions in the drug discovery processes."
+     },
+     {
+      "filing": "ccc-intelligent-solutions-2025",
+      "id": "ccci25-1-002",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "We believe we are uniquely positioned to provide data-driven insights, analytics, and AI-enhanced workflows that strengthen our solutions and improve business o"
+     },
+     {
+      "filing": "ccc-intelligent-solutions-2025",
+      "id": "ccci25-7-024",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Plan"
+      },
+      "target": "Leveraging EvolutionIQ's platform, the acquisition will broaden the Company's portfolio of AI-based solutions available to its insurance customers."
+     },
+     {
+      "filing": "ccc-intelligent-solutions-2025",
+      "id": "ccci25-7-025",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "We remain committed to delivering market-leading technology including AI solutions for the P&C insurance economy."
+     },
+     {
+      "filing": "cross-country-healthcare-2026",
+      "id": "cros26-1a-011",
+      "judge": "Risk",
+      "majorities": {
+       "sonnet55-high-v06": "Risk",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "The development of new service lines and business models using advanced technology solutions, including but not limited to AI, requires significant ongoing inve"
+     },
+     {
+      "filing": "general-dynamics-2024",
+      "id": "gene24-1-003",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Generic",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "These cloud capabilities advance security and accelerate access to cutting-edge technologies such as high-performance computing and AI."
+     },
+     {
+      "filing": "health-catalyst-2022",
+      "id": "heal22-1a-011",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "We will also require large sets of de-identified information to enable us to continue to develop machine learning algorithms that enhance our Solution."
+     },
+     {
+      "filing": "kalaris-therapeutics-2025",
+      "id": "kala25-1a-009",
+      "judge": "Risk",
+      "majorities": {
+       "sonnet55-high-v06": "Risk",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "The rapid evolution of artificial intelligence will require the application of significant resources to design, develop, test and maintain such systems to help "
+     },
+     {
+      "filing": "mettler-toledo-2024",
+      "id": "mett24-1a-004",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Risk",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "As we introduce AI and machine learning into our technology platform (as well as those"
+     },
+     {
+      "filing": "mettler-toledo-2024",
+      "id": "mett24-1a-006",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Risk",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "customers, including the use of artificial intelligence and machine learning solutions, to interact with suppliers, sell their products and services, and suppor"
+     },
+     {
+      "filing": "oculus-2021",
+      "id": "ocul21-1-001",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Generic",
+       "haiku55-high-v06": "Current"
+      },
+      "target": "MSB Docs > Founded in [YEAR] with estimated FY20 revenues of $7M, signed a partnership with AuthBridge in December [YEAR] to provide an AI-driven OCR digital do"
+     },
+     {
+      "filing": "oculus-2021",
+      "id": "ocul21-1-002",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "Cloud-native AI-driven bulk ingress/egress data processing services engine"
+     },
+     {
+      "filing": "oculus-2021",
+      "id": "ocul21-1-003",
+      "judge": "Generic",
+      "majorities": {
+       "sonnet55-high-v06": "Generic",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "Cloud-native multi-cloud services alerting/logging AI-driven engine"
+     },
+     {
+      "filing": "prime-medicine-2023",
+      "id": "prim23-1-002",
+      "judge": "Current",
+      "majorities": {
+       "sonnet55-high-v06": "Current",
+       "opus55-medium-v06": "Current",
+       "haiku55-high-v06": "Generic"
+      },
+      "target": "This process enables identification of optimized Prime Editing systems for a desired target edit, and it provides data that can be used to develop proprietary m"
+     }
+    ]
+   }
+  }
+ },
+ "new_38_extra": {
+  "all_three_agree_and_match_judge": 205,
+  "three_model_vote_matches_judge": 217,
+  "judge_class_counts": {
+   "Risk": 100,
+   "Current": 89,
+   "Generic": 27,
+   "Plan": 5
+  },
+  "judge_rule_gaps": 46,
+  "cost_usd": {
+   "sonnet55-high-v06": 9.95,
+   "opus55-medium-v06": 17.92,
+   "haiku55-high-v06": 0.75,
+   "judge": 9.17
+  }
+ }
+}

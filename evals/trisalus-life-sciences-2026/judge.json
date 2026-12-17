@@ -1,0 +1,78 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2128606,
+ "duration_s": 42.5,
+ "turns": 5,
+ "input_tokens": 48438,
+ "output_tokens": 3852,
+ "outputs": [
+  {
+   "id": "tris26-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.12,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"product enhancement underway ... includes incorporation of sensing and machine learning into our technology\" asserts AI being built now; product and function unnamed",
+   "verdict": "A",
+   "explanation": "Step 3 Current: firm, now (\"underway\"), build. Step 4: \"our technology\" is not a named product, and \"improve patient outcomes\" is a broad goal, not an application. That matches Example 3 (\"across our platform\"), which is not concrete. B erred at Step 4 by using the TriNav subheading to make the claim specific. Context never adds claims (Critical rule 1).",
+   "rule_gap": "Hard cases row: Building AI into the company's own product without naming the product or what the AI does (\"incorporating machine learning into our technology to improve outcomes\") | Current (not concrete) | a broad goal is not a specific application."
+  },
+  {
+   "id": "tris26-1-002",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is government action on AI",
+   "verdict": "B",
+   "explanation": "Hard case: AI laws and regulation are Risk even when described neutrally. Example 21. The prev sentence says \"these actions\" are \"presently directed by executive orders\", so the government action exists now. \"May include, for example\" hedges the list, not whether the actions happen. A erred at Q2: timing none is for definitions, general statements and the firm's ended activity, not an in-force rescission.",
+   "rule_gap": "Hard cases row: Government rescinds or repeals an AI order or law | Risk, timing now | the repeal is a government action in force, not ended activity; a proposed repeal is planned, a possible one hypothetical."
+  },
+  {
+   "id": "tris26-1a-003",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"may be subject to ... attacks enhanced or facilitated by AI\" lists attackers' AI as a possible cyber threat",
+   "verdict": "both",
+   "explanation": "Hard case: attackers using AI in cyberattacks is Risk. Q2 is hypothetical because of \"may be subject to\". The AI item is a generic entry in a long threat list with no specific attack named, so concrete is false, as in Example 23. Example 20 is concrete only because it names phishing. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

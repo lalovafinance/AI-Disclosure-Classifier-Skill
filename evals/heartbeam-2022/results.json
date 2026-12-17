@@ -1,0 +1,123 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1801564,
+  "duration_s": 31.4,
+  "input_tokens": 47229,
+  "output_tokens": 2466,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.077,
+   "duration_s_mean": 19.4,
+   "output_tokens_mean": 1215,
+   "label_counts_majority": {
+    "Plan": 3
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 1,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 1,
+   "violation_examples": [
+    "opus55-medium-v06-r3 hear22-1-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.139,
+   "duration_s_mean": 19.1,
+   "output_tokens_mean": 947,
+   "label_counts_majority": {
+    "Plan": 3
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "hear22-1-001",
+   "target": "This will also enable the use of artificial intelligence on our future database that will have a unique set of longitudinal 12-lead ECGs for patients.",
+   "subheading": "Market Opportunity",
+   "sonnet55-high-v06": "Plan",
+   "sonnet55-high-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "opus55-medium-v06": "Plan",
+   "opus55-medium-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": true,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Under Step 3 Plan, firm AI use not yet underway, \"will\" read as a commitment. Step 4: the sentence names a specific application, AI on a database of longitudinal 12-lead ECGs, so concrete is true (like Example 11). A went wrong at Step 4 by setting concrete false. Both share an open question: Plan versus Generic for enablement wording.",
+   "rule_gap": "Hard cases row: 'A firm product or dataset that \"will enable\" AI use, with no stated intention to use AI' → Generic (enablement is not intention); under this row the label becomes Generic, concrete true."
+  },
+  {
+   "id": "hear22-1-002",
+   "target": "Future research and development efforts are expected to focus on the application of signal processing and artificial intelligence to address a range of cardiac conditions.",
+   "subheading": "Research and Development",
+   "sonnet55-high-v06": "Plan",
+   "sonnet55-high-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "opus55-medium-v06": "Plan",
+   "opus55-medium-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Under Step 3 Plan, \"future\" R&D that is \"expected to focus on\" AI is a stated intention not yet underway. It is not the Current R&D hard case, which covers spending happening now. Step 4: \"a range of cardiac conditions\" is broad, with no named product, amount or result, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "hear22-1-003",
+   "target": "While our initial telehealth Product is powered by a software expert system that serves as a diagnostic aid to a physician, we plan to develop an AI based diagnostic system to supplement our diagnostic expert system.",
+   "subheading": "Future Products",
+   "sonnet55-high-v06": "Plan",
+   "sonnet55-high-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "opus55-medium-v06": "Plan",
+   "opus55-medium-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Matches Example 13 (\"we plan to introduce AI-powered features\"): Step 3 Plan. Under Step 1, the existing \"software expert system\" is not tied to AI, so it does not make this Current. Step 4: names a specific product, an AI diagnostic system, so concrete is true. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

@@ -1,0 +1,599 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md",
+  "Read:candidates.jsonl"
+ ],
+ "is_error": false,
+ "cost_usd": 0.6331354,
+ "duration_s": 178.9,
+ "turns": 6,
+ "input_tokens": 68572,
+ "output_tokens": 20624,
+ "outputs": [
+  {
+   "id": "axec23-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "\"focused on applying artificial intelligence ... to support the development of optimal cancer therapies\" describes the company's present AI activity",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: firm, now, use, so Current. The named application (cancer therapy development) makes it concrete. The hard case \"a focus, not an action\" does not apply, because here the focus is an activity: applying AI. The company name is unmasked; log the row for the masking fix (Troubleshooting).",
+   "rule_gap": "Hard cases row: A company describing itself as focused on applying AI to a named application | Current | the focus is an activity the company performs, unlike \"Our strategy focuses on cloud, AI and IoT\"."
+  },
+  {
+   "id": "axec23-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Through AI, [FIRM] uses a biobank of 150,000+ cancer tumor samples ... against drug compounds\" states a specific current use",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: firm, now, use, so Current. A named application with a sample count makes it concrete, like example 1. The company name is unmasked. Troubleshooting says to label normally and keep the name out of why, but both candidates quote it.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"four primary business areas: first, the application of AI for optimized, high-confidence drug-response predictions\" is a business line the company offers",
+   "verdict": "A",
+   "explanation": "Both labels are Current and concrete (Step 3, example 4). They differ on kind at Step 2 Q3. The AI is one of four business areas, listed next to contract services and product sales, so the company sells AI-driven predictions. B's 'use' would mean internal operations. The kind does not change the label.",
+   "rule_gap": "Step 3: When the company offers its AI to clients as a product, service or business line, kind is sell; use is AI applied in the company's own operations."
+  },
+  {
+   "id": "axec23-1-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"The Helomics segment provides services that include the application of AI\" is an AI service the company sells",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: firm, now, sell, so Current. The company offers an AI service, as in example 4. Naming the Helomics segment makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-005",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "invest",
+   "label": "Plan",
+   "concrete": true,
+   "probs": {
+    "Current": 0.25,
+    "Plan": 0.75,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"Going forward, we have determined that we will focus our resources on applying AI\" states a future shift of resources",
+   "verdict": "A",
+   "explanation": "A follows the rules. \"Going forward ... we will focus our resources\" asserts a future intention. Example 11 (\"intend to expand our use\") is Plan even though use is presupposed. B went wrong at Step 2 Q2 and cites \"C7\", which is not a v0.4 rule. The \"continue to invest\" hard case needs ongoing spending stated in the present.",
+   "rule_gap": "Hard cases row: Intention to expand, refocus or shift resources toward AI the company already uses | Plan | the asserted claim is the future change (example 11); \"we continue to invest\" stays Current."
+  },
+  {
+   "id": "axec23-1-006",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.92,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "\"Our proprietary AI-driven platform, conducted in our Helomics division\" is the company's own AI product for drug-response predictions",
+   "verdict": "both",
+   "explanation": "Both follow the Step 3 rule that product descriptions count as the company's (example 7), so Current, sell. Naming the platform, the division and the drug-response application makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-007",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "Fragment; states the company is \"Using ... the power of AI to build predictive models of tumor drug response\"",
+   "verdict": "both",
+   "explanation": "Both follow the Troubleshooting rule for fragments: label what the fragment states. It states the company uses AI \"to build predictive models\", so Step 3 gives Current, build. Critical rule 1 bars A's 'joined to prev' from bringing in claims from context, but the fragment alone decides the label.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-008",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Our ... asset (PEDAL) ... combines ... AI technology and historical drug response data\" describes the company's own AI product",
+   "verdict": "both",
+   "explanation": "Both follow the Step 3 product-description rule (example 7), so Current, sell. The named product, PEDAL, makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-009",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.7,
+    "Plan": 0.1,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "\"leveraging our unique, historical database ... to build AI and data-driven multi-omic predictive models\" presents model building as the company's approach",
+   "verdict": "both",
+   "explanation": "Both reach Current, build, concrete. The sentence asserts a belief about outcomes and presupposes the model building. The Plan rule's \"expect AI revenue to double\" example keeps presupposed company activity Current outside Risk claims. No rule says whether a presupposed gerund ('leveraging ... to build') is underway, so Plan or Generic gets some weight.",
+   "rule_gap": "Step 3: When the only assertion is an opinion or expectation about the company's own AI activity, label Current if the sentence presents the activity as existing, Plan if as proposed."
+  },
+  {
+   "id": "axec23-1-010",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.92,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "\"together with proven AI, has created a unique capability\" for screening drug responses from thousands of tumor samples",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: firm, now, use, so Current. \"has created\" states AI already in operation. A named application, screening drug responses from tumor samples, makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-011",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"provides AI-driven predictive models of tumor drug response\" means the company sells AI products",
+   "verdict": "both",
+   "explanation": "Both follow Step 3's AI-products rule, so Current, sell, as in example 4. The company sells models that perform AI.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-012",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.8,
+    "Plan": 0.0,
+    "Demand": 0.1,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"our AI-driven models of tumor drug response serve a key unmet need\" of pharma, diagnostic and biotech customers",
+   "verdict": "both",
+   "explanation": "Both follow Step 3's rule on AI products versus AI-driven demand. The need is for the company's own AI models, so the label is Current, sell, not Demand. The commercialization-strategy framing does not make it a slogan, because the sentence names the product and the customer industries.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-013",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"PEDAL, which incorporates CORE™, our active machine learning program\" describes the company's own AI product",
+   "verdict": "B",
+   "explanation": "Both labels are Current and concrete under the product-description rule (example 7). PEDAL is a product the company offers, so kind is sell. Both labelers chose sell for PEDAL in axec23-1-008. A went wrong at Step 2 Q3: its why calls PEDAL an 'ML product' but sets kind to build.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-014",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"AI-driven predictions are tested against samples from this expansive and diverse biobank\" describes the company's process",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: firm, now, use, so Current. \"This\" resolves to PEDAL through prev, which critical rule 1 allows. The named testing step against the biobank makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-015",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"Our AI-driven platform is powered by a biobank of tumor samples\" describes the company's AI product",
+   "verdict": "both",
+   "explanation": "Both follow the Step 3 product-description rule (example 7), so Current, sell. The biobank and the stated purpose make it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-016",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"analyzed by a proprietary AI predictive algorithm to identify the optimal combination(s) of buffers, pH, and excipients\"",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: Current, use, like example 1. A \"proprietary AI predictive algorithm\" analyzes screen data for a named purpose. Step 1 is met because the sentence calls the algorithm AI.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-017",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.25,
+    "Risk": 0.0,
+    "Generic": 0.75,
+    "NotAI": 0.0
+   },
+   "why": "\"driving the demand for AI empowered solutions in the drug discovery processes\" is market commentary with no company product named",
+   "verdict": "B",
+   "explanation": "Demand needs customers' AI driving demand for the company's non-AI product. Here the demand is for AI itself (AI-products rule), and no company product is named. That makes it market commentary, like \"AI is transforming our industry\", so Generic. A went wrong at Step 2 Q3. B's owner should be none, not customers.",
+   "rule_gap": "Hard cases row: Market-wide demand for AI solutions, with no company product named | Generic | trend commentary; Demand needs customers' AI driving the company's non-AI sales or features it does not yet offer."
+  },
+  {
+   "id": "axec23-1-018",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.0,
+    "Generic": 0.97,
+    "NotAI": 0.0
+   },
+   "why": "\"expected to fuel global market for AI in drug discovery\" is a market trend with no company action",
+   "verdict": "A",
+   "explanation": "Both labels are Generic, as in example 24: no company subject. They differ on timing. \"expected to fuel global market\" is a general trend forecast, which Q2 puts under none; hypothetical is for 'may' or 'could' possibilities. B went wrong at Step 2 Q2. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-019",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.0,
+    "Generic": 0.97,
+    "NotAI": 0.0
+   },
+   "why": "\"The adoption of AI solutions in the drug development process eliminates possible obstacles\" states general benefits with no actor",
+   "verdict": "both",
+   "explanation": "Both follow the hard case \"AI is transforming our industry\" (example 24): general benefits of AI adoption, with no one in particular acting. A cites \"C9\", which is not a v0.4 rule, but its label is right.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-020",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.0,
+    "Generic": 0.97,
+    "NotAI": 0.0
+   },
+   "why": "\"the importance of AI in drug discovery and development are expected to drive the global market\" is industry commentary",
+   "verdict": "B",
+   "explanation": "Both labels are Generic, as in example 24. \"expected to drive the global market\" is a general trend statement, so Q2 timing is none, as in axec23-1-018. A went wrong at Step 2 Q2 by marking it hypothetical. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-021",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.0,
+    "Generic": 0.97,
+    "NotAI": 0.0
+   },
+   "why": "\"AI powered drug discovery market is an emerging approach\" is a definition with no company subject",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: Generic. It defines the AI drug discovery market and names no actor. Q2 none covers definitions (example 24).",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-022",
+   "owner": "others",
+   "timing": "now",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.1,
+    "Risk": 0.0,
+    "Generic": 0.9,
+    "NotAI": 0.0
+   },
+   "why": "\"Biopharmaceutical companies, contract research organizations, academia ... began integrating AI-based solutions\" is others' activity described neutrally",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: Generic. Third parties adopting AI is stated neutrally, like the hard case 'competitors using AI, described neutrally' (example 27). The sentence does not call them the company's customers or assert demand for its products, so it is not Demand.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-023",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.97,
+    "NotAI": 0.0
+   },
+   "why": "\"Through the implementation of AI solutions, the screening processes can be accelerated\" states what AI can do, with no company actor",
+   "verdict": "both",
+   "explanation": "Both follow Step 3: Generic. It says what AI can do in general, with no company actor (example 24). Critical rule 1 bars bringing in the company claim from next. A cites \"C9\", which is not a v0.4 rule.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-024",
+   "owner": "others",
+   "timing": "now",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.15,
+    "Generic": 0.85,
+    "NotAI": 0.0
+   },
+   "why": "\"AI companies addressing the needs in the drug discovery market are looking at the challenges from different angles\" describes competitors neutrally",
+   "verdict": "B",
+   "explanation": "Both labels follow the hard case 'competitors using AI, described neutrally': Generic (example 27). No threat is asserted, so it is not Risk. They differ on timing. Competitors' present activity (\"are looking at\") is now, as in axec23-1-022. A went wrong at Step 2 Q2 by choosing none.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-025",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.8,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.2,
+    "NotAI": 0.0
+   },
+   "why": "\"The ability to pair AI with [FIRM]'s biobank provides us with a competitive advantage\" presents the AI pairing as existing",
+   "verdict": "both",
+   "explanation": "Both reach Current, use, concrete. The competitive-advantage claim presupposes an AI capability the company has now, which the Plan rule's presupposition example treats as Current. The opinion framing leaves some weight on Generic. The company name is unmasked; log it for the masking fix (Troubleshooting).",
+   "rule_gap": "Step 3: When the only assertion is an opinion or expectation about the company's own AI activity, label Current if the sentence presents the activity as existing, Plan if as proposed."
+  },
+  {
+   "id": "axec23-1-026",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.9,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"The information embodied in the AI-driven predictive model provides insights into each tumor's response\" describes the company's AI product",
+   "verdict": "both",
+   "explanation": "Both follow the Step 3 product-description rule (example 7): the company's AI model delivers named insights, so Current, sell, concrete. B's quote leaves out \"The information embodied in\" and so is not verbatim, but the label is right.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-7-027",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "\"focused on applying AI to support the development of optimal cancer therapies\" describes what the company does now",
+   "verdict": "both",
+   "explanation": "This is the same sentence as axec23-1-001. Both follow Step 3: Current, use, concrete. The subheading \"Other specific risks\" does not matter, because the sentence decides (What not to do). The 'a focus, not an action' hard case does not apply, because the focus is applying AI. The company name is unmasked; log the row.",
+   "rule_gap": "Hard cases row: A company describing itself as focused on applying AI to a named application | Current | the focus is an activity the company performs, unlike \"Our strategy focuses on cloud, AI and IoT\"."
+  },
+  {
+   "id": "axec23-7-028",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"four primary business areas: first, the application of AI for optimized, high-confidence drug-response predictions\" is a business line the company offers",
+   "verdict": "B",
+   "explanation": "This is the same sentence as axec23-1-003, with the candidates swapped. Both labels are Current and concrete (example 4). The AI is one of four business areas, listed next to contract services and product sales, so kind is sell. A went wrong at Step 2 Q3 by choosing use. The label is unaffected.",
+   "rule_gap": "Step 3: When the company offers its AI to clients as a product, service or business line, kind is sell; use is AI applied in the company's own operations."
+  },
+  {
+   "id": "axec23-7-029",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.9,
+    "Plan": 0.1,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.0,
+    "NotAI": 0.0
+   },
+   "why": "\"We have committed significant capital and management resources to develop our AI business\" asserts investment already made, no amount",
+   "verdict": "both",
+   "explanation": "Both follow the hard case 'R&D or capital spending on AI, with or without amounts': Current. The capital is already committed. No amount is given, so it is not concrete (example 3). \"intend to continue\" continues existing spending, so it is not Plan.",
+   "rule_gap": null
+  }
+ ]
+}

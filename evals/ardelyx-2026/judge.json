@@ -1,0 +1,158 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2381568,
+ "duration_s": 47.1,
+ "turns": 5,
+ "input_tokens": 51357,
+ "output_tokens": 4519,
+ "outputs": [
+  {
+   "id": "arde26-1a-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.03,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"we use AI Technologies in our business\" asserts the company's own use now, stated broadly",
+   "verdict": "both",
+   "explanation": "Step 3 Current (firm, now, use). The sentence states the use outright, so the hard case 'the sentence decides, not where it appears' keeps it Current even inside risk-factor text. It names no application, so concrete is false, as in example 3. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "arde26-1a-002",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"regulatory framework for AI Technologies is rapidly evolving\" is AI regulation; no specific law or jurisdiction named",
+   "verdict": "both",
+   "explanation": "Hard case 'AI laws and regulation, even described neutrally' gives Risk. Unlike example 21, it names no law or jurisdiction, so concrete is false. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "arde26-1a-003",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"existing laws and regulations may be interpreted in ways that would affect the operation of AI Technologies\"",
+   "verdict": "A",
+   "explanation": "Risk under the AI-regulation hard case. The target never says whose AI is meant. B set owner to firm by borrowing 'we use' from the previous sentence, which breaks critical rule 1 (context never adds claims). B went wrong at Step 2 Q1. The label is the same.",
+   "rule_gap": "Hard cases row: AI regulation that does not say whose AI it governs | Risk | owner others; 'our' from a neighboring sentence does not make it firm."
+  },
+  {
+   "id": "arde26-1a-004",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "laws \"may be interpreted in ways that would limit our ability to use AI Technologies\"; use presupposed, regulation risk asserted",
+   "verdict": "both",
+   "explanation": "Step 3 'Asserted, not presupposed' (example 18): 'our ability to use' and 'the way we use' take the use for granted. The claim is the regulatory threat, under the AI-regulation hard case. The laws are hypothetical and unspecified, so concrete is false. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "arde26-1a-005",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "compliance cost \"could be significant\", including \"reporting obligations regarding our use of AI Technologies\"; regulation risk",
+   "verdict": "both",
+   "explanation": "AI-regulation hard case plus Step 3 'Asserted, not presupposed' (example 18): 'our use of AI Technologies' is assumed, and the claim is a possible compliance cost. Example 21 is the closest match, but this sentence names no law, so concrete is false. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "arde26-1a-006",
+   "owner": "others",
+   "timing": "now",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"attackers increasingly using tools and techniques, including artificial intelligence\" to circumvent controls and avoid detection",
+   "verdict": "A",
+   "explanation": "Hard case 'Attackers using AI in cyberattacks' gives Risk. This matches example 20, which is concrete because it names the attack use (phishing). Here the sentence names circumventing controls, avoiding detection and obfuscating forensic evidence. B went wrong at Step 4 by setting concrete to false.",
+   "rule_gap": null
+  },
+  {
+   "id": "arde26-1a-007",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.02,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"any integration of artificial intelligence in our or any third party's operations ... is expected to pose new or unknown cybersecurity risks\"",
+   "verdict": "both",
+   "explanation": "Step 3 'Asserted, not presupposed' (example 18): 'any integration' asserts no deployment, only the cybersecurity threat. The sentence names no specific application or system, so concrete is false. Both candidates match.",
+   "rule_gap": null
+  }
+ ]
+}

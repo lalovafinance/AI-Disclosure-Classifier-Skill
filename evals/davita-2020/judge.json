@@ -1,0 +1,38 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.14781699999999998,
+ "duration_s": 19.4,
+ "turns": 5,
+ "input_tokens": 46116,
+ "output_tokens": 1077,
+ "outputs": [
+  {
+   "id": "davi20-1a-001",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.06,
+    "Generic": 0.91,
+    "NotAI": 0.0
+   },
+   "why": "\"Machine learning and artificial intelligence are increasingly driving innovations in technology\" is a trend claim; \"may employ robotics\" is not AI",
+   "verdict": "both",
+   "explanation": "Both candidates follow the rules. The AI clause is a trend claim, which the Hard cases row \"AI is transforming our industry\" and example 24 make Generic. Step 1 says robotics is not AI. The risk subheading and the failure risk in the next sentence are only context. They add no claim, under Critical rule 1 and \"What not to do\".",
+   "rule_gap": null
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0048626699999999995,
+  "duration_s": 10.7,
+  "turns": 6,
+  "input_tokens": 52596,
+  "output_tokens": 1721,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.04,
+     "Generic": 0.11,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" asserts current use"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00485574,
+  "duration_s": 10.8,
+  "turns": 5,
+  "input_tokens": 53007,
+  "output_tokens": 1743,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" asserts current use"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00498294,
+  "duration_s": 11.1,
+  "turns": 6,
+  "input_tokens": 52847,
+  "output_tokens": 1898,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Our investment in ORME also leverages certain AI technologies, licensed from named providers, asserts current use"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1285888,
+  "duration_s": 13.1,
+  "turns": 4,
+  "input_tokens": 28189,
+  "output_tokens": 601,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.27,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" asserts AI in use now; the \"nascent\" risk comes later in priority"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1160506,
+  "duration_s": 10.6,
+  "turns": 4,
+  "input_tokens": 28167,
+  "output_tokens": 548,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" asserts a held investment using AI; nascent-technology caveat is secondary"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1419148,
+  "duration_s": 10.8,
+  "turns": 4,
+  "input_tokens": 28257,
+  "output_tokens": 503,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.18,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" asserts current AI use; the nascent-technology caveat is secondary"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0653716,
+  "duration_s": 14.3,
+  "turns": 4,
+  "input_tokens": 28069,
+  "output_tokens": 699,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.12,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" licensed from Amazon and ChatGPT asserts present use; the \"nascent\" caveat doesn't outrank it."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0796399,
+  "duration_s": 16.9,
+  "turns": 5,
+  "input_tokens": 49979,
+  "output_tokens": 1101,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.62,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.16,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" licensed from Amazon and ChatGPT asserts current use through an investee; \"nascent\" adds no stated threat."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "xcel25-1a-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0594388,
+  "duration_s": 10.9,
+  "turns": 4,
+  "input_tokens": 28069,
+  "output_tokens": 672,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.12,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" licensed from Amazon and ChatGPT asserts present use through an investee."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

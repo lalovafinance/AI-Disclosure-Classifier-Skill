@@ -1,0 +1,512 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00536483,
+  "duration_s": 15.4,
+  "turns": 6,
+  "input_tokens": 53174,
+  "output_tokens": 2542,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative and other functions' asserts use now"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'The use of AI by us ... creates the additional risk for the potential loss or misuse of personal data' presupposes use; the claim is risk"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "22nd26-1a-002": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0056428,
+  "duration_s": 17.2,
+  "turns": 6,
+  "input_tokens": 53925,
+  "output_tokens": 3089,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office\" asserts current use"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"creates the additional risk for the potential loss or misuse of personal data\" asserts risk; AI use presupposed (C5)"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.005089699999999999,
+  "duration_s": 13.3,
+  "turns": 5,
+  "input_tokens": 53260,
+  "output_tokens": 2226,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative and other functions\" asserts current use"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI by us ... creates the additional risk for the potential loss or misuse of personal data\" asserts risk; use is presupposed"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1486952,
+  "duration_s": 18.7,
+  "turns": 4,
+  "input_tokens": 28495,
+  "output_tokens": 732,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative and other functions\" asserts use"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI by us ... creates the additional risk\" presupposes use and asserts a threat (C5)"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1470552,
+  "duration_s": 16.1,
+  "turns": 4,
+  "input_tokens": 28495,
+  "output_tokens": 650,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative\" asserts use; broad list of functions"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI by us ... creates the additional risk for the potential loss or misuse of personal data\" presupposes use, asserts threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.12120979999999999,
+  "duration_s": 15.6,
+  "turns": 4,
+  "input_tokens": 28483,
+  "output_tokens": 678,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.04,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative and other functions\" asserts use; functions broad"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI by us ... creates the additional risk\" presupposes use and asserts a threat (C5)"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.067639,
+  "duration_s": 76.2,
+  "turns": 4,
+  "input_tokens": 28390,
+  "output_tokens": 795,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative and other functions\" asserts present use, but only in broad terms"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI by us ... creates the additional risk for the potential loss or misuse of personal data\" presupposes use and asserts a threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "22nd26-1a-002": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.062284599999999996,
+  "duration_s": 74.6,
+  "turns": 4,
+  "input_tokens": 28391,
+  "output_tokens": 827,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative\" asserts present use, but only for generic functions."
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI by us ... creates the additional risk for the potential loss or misuse of personal data\" presupposes use and asserts a threat."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "22nd26-1a-002": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.061886500000000004,
+  "duration_s": 68.1,
+  "turns": 4,
+  "input_tokens": 28398,
+  "output_tokens": 784,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we currently use some artificial intelligence (AI) solutions for certain sales, back office, administrative and other functions\" asserts present use, in a generic list of functions"
+   },
+   {
+    "id": "22nd26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI by us ... creates the additional risk for the potential loss or misuse of personal data\" presupposes use and asserts a threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "22nd26-1a-001": [
+    "why > 25 words"
+   ],
+   "22nd26-1a-002": [
+    "why > 25 words"
+   ]
+  }
+ }
+]

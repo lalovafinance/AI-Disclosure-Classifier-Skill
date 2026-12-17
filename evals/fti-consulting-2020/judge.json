@@ -1,0 +1,58 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.1686034,
+ "duration_s": 27.8,
+ "turns": 5,
+ "input_tokens": 46808,
+ "output_tokens": 1969,
+ "outputs": [
+  {
+   "id": "ftic20-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions\" asserts the firm's ML in its forensic process now",
+   "verdict": "both",
+   "explanation": "Step 3 Current (firm, now, use). The prev sentence's \"our forensic investigations team\" shows whose ML this is (critical rule 1), and the target names its uses: fraud, money laundering and sanctions detection. This matches example 1. Both candidates are correct. Their concrete value is the string \"True\" where the schema wants the boolean true.",
+   "rule_gap": null
+  },
+  {
+   "id": "ftic20-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"With Acuity®, we drive review efficiency by leveraging the power of analytics and artificial intelligence\" asserts AI in the firm's named review offering",
+   "verdict": "both",
+   "explanation": "Step 3 Current, matching example 4 (sells an AI-enabled offering). \"We drive ... by leveraging\" states an action, so this is not the slogan in example 26. Acuity and document review make it concrete. Both candidates are correct. Choosing sell over use is a judgment call that no rule settles, but the label is Current either way. Their concrete value should be the boolean true.",
+   "rule_gap": "Hard cases row: A service firm using AI to deliver a named client offering (managed review, consulting) | Current, kind sell | the AI is part of what clients buy; use kind use only for internal operations."
+  }
+ ]
+}

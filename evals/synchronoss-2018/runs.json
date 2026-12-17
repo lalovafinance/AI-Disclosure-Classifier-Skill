@@ -1,0 +1,496 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00597572,
+  "duration_s": 22.2,
+  "turns": 6,
+  "input_tokens": 53642,
+  "output_tokens": 3789,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.01,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"applying machine learning and artificial intelligence to the uniquely valuable data sets\" describes the company's own product performing AI"
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.02,
+     "Demand": 0.12,
+     "Risk": 0.01,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions ... help Operators ... establish an AI-driven dialogue\" describes the company's own product enabling AI-driven messaging"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00563141,
+  "duration_s": 16.9,
+  "turns": 6,
+  "input_tokens": 53419,
+  "output_tokens": 3155,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"applying machine learning and artificial intelligence to the uniquely valuable data sets\" describes the firm's product, present tense"
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions are an end-to-end set of capabilities to help ... establish an AI-driven dialogue\" describes a current product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.005722039999999999,
+  "duration_s": 19.8,
+  "turns": 6,
+  "input_tokens": 53790,
+  "output_tokens": 3797,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] Advanced Analytics is a ... system, applying machine learning and artificial intelligence\" describes the company's product performing AI"
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions are ... capabilities to help ... establish an AI-driven dialogue\" describes the company's own AI-enabled product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1302994,
+  "duration_s": 14.5,
+  "turns": 4,
+  "input_tokens": 28196,
+  "output_tokens": 681,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"[FIRM] Advanced Analytics ... applying machine learning and artificial intelligence\" to network, device and application data"
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions are an end-to-end set of capabilities\" to \"establish an AI-driven dialogue\" describes a product the company sells"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.11770340000000001,
+  "duration_s": 12.2,
+  "turns": 4,
+  "input_tokens": 28210,
+  "output_tokens": 615,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"[FIRM] Advanced Analytics ... applying machine learning and artificial intelligence\" to data sets"
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions ... help ... establish an AI-driven dialogue with subscribers\" describes an AI product feature sold"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.129511,
+  "duration_s": 10.9,
+  "turns": 4,
+  "input_tokens": 28272,
+  "output_tokens": 626,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] Advanced Analytics is a ... system, applying machine learning and artificial intelligence\" describes the company's own AI product"
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions ... help Operators ... establish an AI-driven dialogue\" describes an AI product the company sells"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.08408489999999999,
+  "duration_s": 18.8,
+  "turns": 5,
+  "input_tokens": 49733,
+  "output_tokens": 1094,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Advanced Analytics is a patent pending insight generation system, applying machine learning and artificial intelligence\" describes the company's own product."
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions are an end-to-end set of capabilities to help ... establish an AI-driven dialogue\" describes a product that delivers AI-driven dialogue."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0618705,
+  "duration_s": 14.4,
+  "turns": 4,
+  "input_tokens": 28114,
+  "output_tokens": 896,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"Advanced Analytics is a patent pending insight generation system, applying machine learning and artificial intelligence\" to network and device data."
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"Our A2P solutions ... help Operators ... establish an AI-driven dialogue with subscribers\" describes a sold capability."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.07783720000000001,
+  "duration_s": 15.1,
+  "turns": 5,
+  "input_tokens": 49743,
+  "output_tokens": 1028,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Advanced Analytics is a patent pending insight generation system, applying machine learning and artificial intelligence\" describes the company's own product (fragment joined to next)."
+   },
+   {
+    "id": "sync18-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Our A2P solutions are an end-to-end set of capabilities to help ... establish an AI-driven dialogue\" describes a company product enabling AI-driven dialogue."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

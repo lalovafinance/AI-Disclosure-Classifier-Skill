@@ -1,0 +1,38 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.14506020000000003,
+ "duration_s": 16.9,
+ "turns": 5,
+ "input_tokens": 46362,
+ "output_tokens": 886,
+ "outputs": [
+  {
+   "id": "scwo21-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.93,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"Customers use our software ... via dynamic AI connections that automatically structures, repairs, synchronizes\" MMIS, EMR, CDM: firm sells AI-performing product now",
+   "verdict": "both",
+   "explanation": "Step 3 rules 'Product descriptions count as the company's' and 'AI products versus AI-driven demand' decide it: the company's software performs AI (examples 4 and 7), so it is Current. Naming MMIS, EMR and CDM makes it concrete. Both candidates follow the rules. Both store concrete as the string \"True\" instead of the boolean true.",
+   "rule_gap": null
+  }
+ ]
+}

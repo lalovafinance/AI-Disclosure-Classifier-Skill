@@ -1,0 +1,22 @@
+{
+ "gene24-1-001": {
+  "A": "opus55-medium-v06",
+  "B": "sonnet55-high-v06"
+ },
+ "gene24-1-002": {
+  "A": "sonnet55-high-v06",
+  "B": "opus55-medium-v06"
+ },
+ "gene24-1-003": {
+  "A": "opus55-medium-v06",
+  "B": "sonnet55-high-v06"
+ },
+ "gene24-1-004": {
+  "A": "sonnet55-high-v06",
+  "B": "opus55-medium-v06"
+ },
+ "gene24-1-005": {
+  "A": "sonnet55-high-v06",
+  "B": "opus55-medium-v06"
+ }
+}

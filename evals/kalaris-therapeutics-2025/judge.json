@@ -1,0 +1,258 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.41141760000000005,
+ "duration_s": 104.3,
+ "turns": 5,
+ "input_tokens": 57961,
+ "output_tokens": 11829,
+ "outputs": [
+  {
+   "id": "kala25-1a-001",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Artificial intelligence presents risks and challenges that can impact [FIRM]'s business\" asserts a threat from AI generally.",
+   "verdict": "B",
+   "explanation": "Both reach others/hypothetical/threat, which is Risk and not concrete (Step 3 Risk row; example 18). The labels match. A's why repeats the company name that masking missed, and the Troubleshooting entry for a visible company name says not to use it. B words around it. A went wrong at Step 5, in the why field.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-002",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.94,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"new laws and regulations will be adopted... that would affect... the ways in which it uses AI\"; use presupposed, regulatory impact claimed.",
+   "verdict": "both",
+   "explanation": "The asserted-versus-presupposed rule and the hard case for AI laws decide it. The sentence only assumes the firm's AI use; what it claims is possible regulatory impact and compliance cost, so it is Risk (examples 18 and 21). Both candidates give firm/hypothetical/regulation, Risk, not concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-003",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"the EU's Artificial Intelligence Act ... entered into force\" names a specific AI law; regulation is Risk.",
+   "verdict": "both",
+   "explanation": "The hard case 'AI laws and regulation, even described neutrally' makes this Risk. Example 21 treats a named jurisdiction's AI rules as concrete. Both candidates agree on every field: others/now/regulation, Risk, concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-004",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"imposes significant obligations on providers and deployers of high-risk artificial intelligence systems\"; 'This legislation' is the EU AI Act.",
+   "verdict": "both",
+   "explanation": "The hard case for AI laws makes this Risk. Under critical rule 1, context may resolve the reference 'This legislation' to the EU AI Act. A specific named law makes it concrete (example 21). Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-005",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"Colorado and California, passed laws... to regulate various uses of artificial intelligence\" is enacted AI regulation.",
+   "verdict": "A",
+   "explanation": "Both reach Risk under the hard case for AI laws. Laws that have already passed are 'completed and still in place', so Q2 is now. B went wrong at Step 2 Q2: 'planned' means a stated intention that is not yet underway, not an enacted law that takes effect later. The named states make it concrete (example 21).",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-006",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"federal regulators have issued guidance and focused enforcement efforts on the use of AI\"; no named law or regulator.",
+   "verdict": "both",
+   "explanation": "The hard case for AI laws makes this Risk. It is not concrete because, unlike example 21, it names no specific law, regulator or jurisdiction beyond 'various federal regulators'. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-007",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"If [FIRM] develops or uses AI systems... may increase its costs and compliance obligations\" is conditional regulatory cost.",
+   "verdict": "A",
+   "explanation": "'If... develops or uses' states a condition, not a deployment or a plan. The claim is regulatory cost, so it is Risk (asserted-versus-presupposed rule; example 21). The labels are identical, but B's why repeats the company name that masking missed, against the Troubleshooting rule for a visible name. B went wrong at Step 5, in the why field.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-008",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"potential government regulation related to AI use... may also increase the cost\" and \"could slow adoption of AI\" assert regulatory risk.",
+   "verdict": "both",
+   "explanation": "Both the regulation clause and the threat clause are Risk (hard case for AI laws; example 21). 'Adoption of AI in its products' is hypothetical and only presupposed, so it is not Plan. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-009",
+   "owner": "none",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.88,
+    "Generic": 0.12,
+    "NotAI": 0.0
+   },
+   "why": "\"will require the application of significant resources... in accordance with applicable law\" asserts a compliance cost burden; no actor named.",
+   "verdict": "A",
+   "explanation": "The sentence asserts a cost and compliance burden from AI, so it is Risk (threat; the responsible-AI governance row). The target has no 'we', 'our' or product, so the owner is none. B went wrong at Step 2 Q1 by bringing in the firm from the surrounding risk-factor context, which critical rule 1 forbids. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-010",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.02,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"compromising our confidential or proprietary intellectual property\" and IP \"created with the assistance of artificial intelligence tools\" assert a threat.",
+   "verdict": "A",
+   "explanation": "This follows the example 18 pattern: the use is presupposed and the harm is claimed, so it is Risk. The sentence doesn't say who uses the AI, but it presupposes the company's own use ('our' IP created with AI tools). B went wrong at Step 2 Q1: 'others' needs a competitor, supplier, attacker, regulator or the industry, and none is named. The label is unaffected.",
+   "rule_gap": "Step 3: When the target does not say whose AI it is, set owner to firm if it presupposes the company's own use (its IP, data or products handled with AI), otherwise none; use others only for a named outside actor."
+  },
+  {
+   "id": "kala25-1a-011",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.02,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"security incident because of the use of generative artificial intelligence, it may lose valuable intellectual property\" is conditional harm.",
+   "verdict": "both",
+   "explanation": "This is conditional harm from generative AI used by the firm, its vendors or partners. The sentence states that use only as a condition and does not assert it, so it is Risk (example 18; asserted-versus-presupposed rule). Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "kala25-1a-012",
+   "owner": "others",
+   "timing": "now",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.96,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "\"bad actors... use increasingly sophisticated methods, including the use of artificial intelligence\" to steal information is an attacker threat.",
+   "verdict": "both",
+   "explanation": "The hard case 'Attackers using AI in cyberattacks' makes this Risk (example 20). Both candidates agree. It is not concrete: unlike phishing in example 20, 'illegal activities involving the theft and misuse' names no specific attack, so the broad-claim side of Step 4 applies.",
+   "rule_gap": null
+  }
+ ]
+}

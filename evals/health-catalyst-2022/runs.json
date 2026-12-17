@@ -1,0 +1,2042 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00912195,
+  "duration_s": 39.1,
+  "turns": 6,
+  "input_tokens": 56961,
+  "output_tokens": 9401,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.05
+    },
+    "why": "Heading '•Machine learning.' names a topic with no stated activity; fragment"
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "'Embedded within DOS are machine learning algorithms that our customers can leverage' describes the company's product"
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "'customers can also build their own machine learning data pipelines within DOS' is a feature of the company's platform"
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.88,
+     "NotAI": 0.02
+    },
+    "why": "Product name heading '•AI (Healthcare.AI).' with no claim; fragment"
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "'suite of healthcare-specific, self-service AI products' is the company's product; capabilities are generic"
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "Benchmarking product description: 'Uses artificial intelligence to proactively identify where a customer is performing'"
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "'This application ... applies machine learning algorithms to help clinicians predict' describes the company's product now"
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "FDA regulation of ML software under the FDCA is a regulatory source of uncertainty"
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.02
+    },
+    "why": "'contributes to the marketing and design of our AI driven Health Equity Assessment and Guidance Solution'"
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "'very broad patents ... may be interpreted as covering ... machine learning' is an IP threat"
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "'to continue to develop machine learning algorithms that enhance our Solution' states ongoing building"
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "'The FDA may regulate ... machine learning functionality' is regulation, a source of uncertainty"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00829557,
+  "duration_s": 33.6,
+  "turns": 6,
+  "input_tokens": 55071,
+  "output_tokens": 7707,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Bare list item 'Machine learning' with no claim; a fragment naming a DOS feature"
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'Embedded within DOS are machine learning algorithms' describes the company's product performing AI"
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "'can also build their own machine learning data pipelines within DOS' describes an existing product capability"
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "'AI (Healthcare.AI)' is a product-name heading with no claim; fragment"
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'self-service AI products distinguished by capabilities in ... predictive modeling' describes products the company sells"
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Uses artificial intelligence to proactively identify where a customer is performing' describes the company's product in operation"
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'This application ... applies machine learning algorithms to help clinicians predict' describes the company's deployed product"
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'The FDA regulates ... machine learning functionality' names a regulator and a specific law (FDCA)"
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'contributes to the marketing and design of our AI driven Health Equity Assessment' states current design work on a named AI solution"
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'very broad patents ... may be interpreted as covering ... machine learning' states a possible infringement threat from third parties"
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'to continue to develop machine learning algorithms that enhance our Solution' asserts ongoing AI development; data need is secondary"
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'The FDA may regulate ... machine learning functionality' names a regulator and a specific law (FDCA)"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00860024,
+  "duration_s": 36.5,
+  "turns": 6,
+  "input_tokens": 56853,
+  "output_tokens": 8389,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Bullet heading 'Machine learning.' names a capability with no claim; fragment, so Generic."
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Embedded within DOS are machine learning algorithms that our customers can leverage for predictive analytics' is a product description of an existing feature."
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Customers can also build their own machine learning data pipelines within DOS' describes the company's existing platform feature; 'can' for an existing product is now."
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Heading-style product name '•AI (Healthcare.AI)' with no claim; fragment, so Generic."
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Suite of healthcare-specific, self-service AI products' is a product description of existing products; the capability list is generic, so not concrete."
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'Uses artificial intelligence to proactively identify where a customer is performing relative to benchmark sets' is a product description of current use."
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'This application ... applies machine learning algorithms to help clinicians predict' is a specific, existing product function."
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "FDA regulation of machine learning software under the named FDCA is regulation, a source of risk; names regulator and law, so concrete."
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'contributes to the marketing and design of our AI driven Health Equity Assessment and Guidance Solution' states current work on a named AI product."
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "'very broad patents ... may be interpreted as covering ... machine learning and predictive modeling methods' is a third-party infringement threat."
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'continue to develop machine learning algorithms that enhance our Solution' asserts ongoing AI development; continuing existing work is Current."
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'The FDA may regulate ... machine learning functionality ... under the Federal Food, Drug, and Cosmetic Act' is regulation by a named regulator under a named law."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "heal22-1a-012": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.2152678,
+  "duration_s": 36.4,
+  "turns": 5,
+  "input_tokens": 53406,
+  "output_tokens": 2748,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "fragment: list heading \"Machine learning.\" names a feature without a claim"
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Embedded within DOS are machine learning algorithms that our customers can leverage\" describes the firm's AI product"
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"build their own machine learning data pipelines within DOS\" is an ML capability of the firm's product"
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "fragment: list heading \"AI (Healthcare.AI).\" is a product name with no claim"
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"suite of healthcare-specific, self-service AI products\" with predictive modeling capabilities"
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "product (Touchstone) \"Uses artificial intelligence to proactively identify\" performance against benchmarks"
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"This application ... applies machine learning algorithms to help clinicians predict\" safety events"
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates ... machine learning functionality\" under the FDCA: AI regulation"
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"our AI driven Health Equity Assessment and Guidance Solution\" is a named firm AI product being designed and marketed"
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "broad patents \"covering ... machine learning and predictive modeling methods\" create infringement claim threat"
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"continue to develop machine learning algorithms that enhance our Solution\" asserts ongoing building; data dependence is secondary"
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA may regulate ... machine learning functionality\" under the FDCA: AI regulation risk"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "heal22-1-001": [
+    "label Generic != implied Current"
+   ],
+   "heal22-1-004": [
+    "label Generic != implied Current"
+   ]
+  }
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.2071882,
+  "duration_s": 34.2,
+  "turns": 5,
+  "input_tokens": 53466,
+  "output_tokens": 2898,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "fragment: list heading \"Machine learning.\" names a feature without stating any claim"
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Embedded within DOS are machine learning algorithms\" describes AI in the company's product for predictive analytics"
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"build their own machine learning data pipelines within DOS\" is an ML capability of the company's platform"
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "fragment: list heading \"AI (Healthcare.AI).\" names a product but makes no claim"
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"suite of healthcare-specific, self-service AI products\" with predictive modeling capabilities"
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "product description: benchmarking application \"Uses artificial intelligence to proactively identify\" performance gaps"
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"This application ... applies machine learning algorithms to help clinicians predict\" safety events"
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates ... machine learning functionality\" under the FDCA is AI regulation"
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"our AI driven Health Equity Assessment and Guidance Solution\" is a named AI product the company markets"
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "broad patents \"may be interpreted as covering ... machine learning\" methods: infringement-claim threat"
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.38,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"will also require large sets of de-identified information\" asserts dependence for its ML development; ongoing development presupposed"
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA may regulate ... machine learning functionality\" under the FDCA is AI regulation"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.20504819999999999,
+  "duration_s": 33.6,
+  "turns": 5,
+  "input_tokens": 53392,
+  "output_tokens": 2805,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "fragment: list heading \"Machine learning.\" names a feature with no claim"
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Embedded within DOS are machine learning algorithms that our customers can leverage\" describes the company's product"
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"build their own machine learning data pipelines within DOS\" describes an ML capability of the company's platform"
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "fragment: product name heading \"AI (Healthcare.AI)\" with no claim"
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"suite of healthcare-specific, self-service AI products\" with predictive modeling"
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"Uses artificial intelligence to proactively identify where a customer is performing relative to benchmark\""
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"This application ... applies machine learning algorithms to help clinicians predict\" safety events"
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates ... machine learning functionality\" under the FDCA: named regulator and law"
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"contributes to the marketing and design of our AI driven Health Equity Assessment and Guidance Solution\""
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "broad patents \"may be interpreted as covering ... machine learning and predictive modeling methods\": infringement threat"
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"We will also require large sets of de-identified information\" asserts dependence; ML development presupposed (C5)"
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA may regulate ... machine learning functionality\" under the FDCA: named regulator and law"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1171654,
+  "duration_s": 32.8,
+  "turns": 6,
+  "input_tokens": 54038,
+  "output_tokens": 3384,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: list heading \"Machine learning.\" with no claim of its own; the next sentence carries the product description."
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Embedded within DOS are machine learning algorithms that our customers can leverage\" describes the company's own product performing ML."
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"build their own machine learning data pipelines within DOS\" describes a capability of the company's existing platform."
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: list heading \"AI (Healthcare.AI).\" names a product but states no claim; the next sentence describes it."
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"suite of healthcare-specific, self-service AI products\" with predictive modeling and prescriptive optimization is a product description of the company's AI offering."
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Uses artificial intelligence to proactively identify where a customer is performing relative to benchmark sets\" describes the company's Touchstone product."
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"This application ... applies machine learning algorithms to help clinicians predict\" a patient safety event describes a company product."
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates medical or health-related software, including machine learning functionality\" under the FDCA: named regulator and law, regulation."
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "The affinity group \"contributes to the marketing and design of our AI driven Health Equity Assessment and Guidance Solution\", a named company product."
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Broad patents \"may be interpreted as covering ... machine learning and predictive modeling methods\" support infringement claims against the company."
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"to enable us to continue to develop machine learning algorithms that enhance our Solution\" presupposes ongoing ML development; the data need is secondary."
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA may regulate ... software, including machine learning functionality\" under the FDCA: named regulator and law, regulatory exposure."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.10928090000000001,
+  "duration_s": 34.7,
+  "turns": 5,
+  "input_tokens": 53306,
+  "output_tokens": 3448,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: bare list heading \"•Machine learning.\" states no claim; label from the heading alone."
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Embedded within DOS are machine learning algorithms that our customers can leverage\" describes the company's own product."
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Customers can also build their own machine learning data pipelines within DOS\" describes an existing product capability."
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: list heading \"•AI (Healthcare.AI).\" names a product with no claim."
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Fragment under the Healthcare.AI heading: \"suite of healthcare-specific, self-service AI products\" describes the company's product and its capabilities."
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Uses artificial intelligence to proactively identify where a customer is performing\" describes the Touchstone product."
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"This application monitors patient-level data and applies machine learning algorithms\" describes a product in operation."
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates ... machine learning functionality and predictive algorithms\" under the FDCA is regulation of AI."
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"contributes to the marketing and design of our AI driven Health Equity Assessment and Guidance Solution\" is work on the company's AI product."
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Broad third-party patents \"covering ... machine learning and predictive modeling methods\" are an infringement-claim threat."
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.57,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We will also require large sets of de-identified information\" asserts dependence; the ML development is presupposed (C5)."
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA may regulate ... machine learning functionality and predictive algorithms\" under the FDCA is a regulatory risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.103774,
+  "duration_s": 27.6,
+  "turns": 5,
+  "input_tokens": 53310,
+  "output_tokens": 2900,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: list heading \"Machine learning.\" names a topic with no claim."
+   },
+   {
+    "id": "heal22-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Embedded within DOS are machine learning algorithms\" describes the company's product performing ML."
+   },
+   {
+    "id": "heal22-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Customers can also build their own machine learning data pipelines within DOS\" describes an existing product capability."
+   },
+   {
+    "id": "heal22-1-004",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: list heading \"AI (Healthcare.AI).\" is a product name with no claim."
+   },
+   {
+    "id": "heal22-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"suite of healthcare-specific, self-service AI products\" with predictive modeling capabilities describes a product the company sells."
+   },
+   {
+    "id": "heal22-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Uses artificial intelligence to proactively identify where a customer is performing relative to benchmark sets\" describes the product."
+   },
+   {
+    "id": "heal22-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"applies machine learning algorithms to help clinicians predict\" patient safety events describes the company's application."
+   },
+   {
+    "id": "heal22-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates ... machine learning functionality\" under the FDCA is regulation of ML software."
+   },
+   {
+    "id": "heal22-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"marketing and design of our AI driven Health Equity Assessment and Guidance Solution\" is work on the company's AI product."
+   },
+   {
+    "id": "heal22-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Broad patents \"may be interpreted as covering ... machine learning and predictive modeling methods\" is an infringement threat."
+   },
+   {
+    "id": "heal22-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.28,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"continue to develop machine learning algorithms that enhance our Solution\" asserts ongoing development; the data dependence is secondary."
+   },
+   {
+    "id": "heal22-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA may regulate ... machine learning functionality and predictive algorithms\" as a medical device is regulatory exposure."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

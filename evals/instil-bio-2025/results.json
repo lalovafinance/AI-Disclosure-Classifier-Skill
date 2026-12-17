@@ -1,0 +1,79 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1473508,
+  "duration_s": 18.5,
+  "input_tokens": 46233,
+  "output_tokens": 1026,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v06-r3 inst25-1-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.062,
+   "duration_s_mean": 16.4,
+   "output_tokens_mean": 736,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.117,
+   "duration_s_mean": 13.8,
+   "output_tokens_mean": 440,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "inst25-1-001",
+   "target": "These actions may, for example, include directives to reduce agency workforce, rescinding a Biden administration executive order tasking the Center for Medicare and Medicaid Innovation, or CMMI, to consider new payment and healthcare models to limit drug spending and eliminating the Biden administration's executive order that directed HHS to establishing an AI task force and developing a strategic plan.",
+   "subheading": "•imposed a non-deductible annual fee on pharmaceutical manufacturers or importers who sell \"branded prescription drugs\" to specified federal government programs.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The deciding rule is the Hard cases row \"AI laws and regulation, even described neutrally → Risk\", like example 21. Rescinding an executive order on AI is government action on AI. That makes the owner others, the kind regulation and the timing hypothetical (\"may include\"). It is concrete because it names a specific order and HHS task force. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

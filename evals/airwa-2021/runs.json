@@ -1,0 +1,657 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00598449,
+  "duration_s": 20.2,
+  "turns": 6,
+  "input_tokens": 53907,
+  "output_tokens": 3764,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "invest",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" is a partnership whose development is not yet shown as underway"
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" states a future product not yet launched"
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our investment in a new platform and app that will integrate artificial intelligence (AI) technology\" is current spending driving R&D costs; the AI integration is still future"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "airw21-1-001": [
+    "why > 25 words"
+   ],
+   "airw21-7-003": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00582262,
+  "duration_s": 18.6,
+  "turns": 5,
+  "input_tokens": 53541,
+  "output_tokens": 3622,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application' asserts a completed partnership"
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.9,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'This app will provide ... a full suite of AI analytics' states a future product not yet launched"
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'a new platform and app that will integrate artificial intelligence (AI) technology' is a planned AI integration, like rule C8"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.006481280000000001,
+  "duration_s": 23.8,
+  "turns": 5,
+  "input_tokens": 54837,
+  "output_tokens": 4465,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.4,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement\" for an AI app is a partnership now; the development itself is still pending"
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.93,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" states a future offering"
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.4,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"our investment in a new platform and app\" drives current R&D; the AI integration is still \"will integrate\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1380188,
+  "duration_s": 22.5,
+  "turns": 4,
+  "input_tokens": 28488,
+  "output_tokens": 949,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.23,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" asserts a completed AI partnership"
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.88,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" states a future AI product feature"
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.13,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"increase is mainly driven by our investment in a new platform and app that will integrate artificial intelligence\" asserts R&D spending already made"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1270562,
+  "duration_s": 18.1,
+  "turns": 4,
+  "input_tokens": 28493,
+  "output_tokens": 971,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.68,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" is a completed partnership to build AI"
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.87,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" describes an app not yet launched"
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.23,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "R&D increase \"driven by our investment in a new platform and app that will integrate artificial intelligence\" is AI spending already made"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1281624,
+  "duration_s": 19.8,
+  "turns": 4,
+  "input_tokens": 28475,
+  "output_tokens": 1030,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" is a partnership already in place"
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" describes an AI product not yet launched"
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"increase is mainly driven by our investment in a new platform and app that will integrate artificial intelligence\" is R&D spending already made"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.09433330000000001,
+  "duration_s": 86.9,
+  "turns": 5,
+  "input_tokens": 50281,
+  "output_tokens": 1285,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.37,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" is a completed development agreement."
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" describes a product not yet launched."
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.18,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"increase is mainly driven by our investment in a new platform and app that will integrate artificial intelligence\" is spending already incurred."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0647507,
+  "duration_s": 74.4,
+  "turns": 4,
+  "input_tokens": 28376,
+  "output_tokens": 1080,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" is a completed agreement and development under way."
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.72,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" describes a not-yet-launched app, and the next sentence says the company intends to introduce it."
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.86,
+     "Plan": 0.11,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"driven by our investment in a new platform and app that will integrate artificial intelligence\" is R&D spending already incurred."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "airw21-1-002": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0656589,
+  "duration_s": 70.4,
+  "turns": 4,
+  "input_tokens": 28380,
+  "output_tokens": 1170,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.26,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"signed an exclusive agreement ... for the development of a tennis specific artificial intelligence (AI) application\" is a completed partnership investment"
+   },
+   {
+    "id": "airw21-1-002",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.18,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"This app will provide ... a full suite of AI analytics\" describes a product not yet launched"
+   },
+   {
+    "id": "airw21-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.18,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"increase is mainly driven by our investment in a new platform and app that will integrate artificial intelligence\" shows AI spending already incurred"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

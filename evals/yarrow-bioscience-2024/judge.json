@@ -1,0 +1,98 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2501894,
+ "duration_s": 55.6,
+ "turns": 5,
+ "input_tokens": 49038,
+ "output_tokens": 5597,
+ "outputs": [
+  {
+   "id": "yarr24-1a-001",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "fragment; \"attacks enhanced or facilitated by artificial intelligence\" listed among threats to IT systems",
+   "verdict": "both",
+   "explanation": "Hard case 'Attackers using AI in cyberattacks' makes this Risk. Like example 23, it is a list item that names no specific application, so it is not concrete. Both candidates agree on every field and both are correct. Under Troubleshooting the target is a parser fragment (prev is a page number), and neither why notes that.",
+   "rule_gap": null
+  },
+  {
+   "id": "yarr24-1a-002",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.1,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.85,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "employee use presupposed; asserts \"use of personal data in generative AI technologies is subject to various privacy laws\"",
+   "verdict": "both",
+   "explanation": "Step 3 'Asserted, not presupposed' and example 18 decide it. The 'When our employees use generative AI' clause presupposes use. The asserted claim is that this use 'is subject to various privacy laws', which is regulation, so Risk. Hard case 'AI laws and regulation' confirms. Both candidates agree on every field and follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "yarr24-1a-003",
+   "owner": "others",
+   "timing": "now",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Governments have passed and are likely to pass additional laws regulating generative AI\" is AI regulation",
+   "verdict": "B",
+   "explanation": "Hard case 'AI laws and regulation, even described neutrally' makes this Risk, and both get the label. They differ only at Step 2 Q2. 'Have passed' states laws already in effect, so timing is now, but A answered hypothetical from the 'likely to pass' clause. No rule says which timing a mixed now/possible sentence takes. Timing does not change the label.",
+   "rule_gap": "Step 3: When a sentence asserts both an existing and a possible AI development, answer timing for the existing one (now), just as the priority rule favors what is already happening."
+  },
+  {
+   "id": "yarr24-1a-004",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.92,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "use presupposed; \"If we are unable to use generative AI, it could ... result in competitive disadvantages\"",
+   "verdict": "both",
+   "explanation": "Example 18 and 'Asserted, not presupposed' decide it. Use is only presupposed. The claim is possible inefficiency and competitive disadvantage, which is a threat, so Risk, not concrete. Both candidates agree and follow the rules. Q3 'threat' covers harm 'from AI', not harm from losing access to AI, so the kind is decided only by analogy.",
+   "rule_gap": "| Being unable to use AI (restrictions, loss of access) could hurt efficiency or competitiveness | Risk | harm from losing AI is a threat; use is presupposed |"
+  }
+ ]
+}

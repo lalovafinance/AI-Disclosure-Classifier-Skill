@@ -1,0 +1,169 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.2165384,
+  "duration_s": 41.8,
+  "input_tokens": 49644,
+  "output_tokens": 3791,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 15,
+   "outputs_expected": 15,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 gene24-1-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 4,
+   "majority_matches_judge": 5,
+   "mean_run_accuracy_vs_judge": 0.933,
+   "cost_usd_mean": 0.09,
+   "duration_s_mean": 24.4,
+   "output_tokens_mean": 1665,
+   "label_counts_majority": {
+    "Current": 4,
+    "Generic": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 15,
+   "outputs_expected": 15,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 5,
+   "majority_matches_judge": 5,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.167,
+   "duration_s_mean": 27.1,
+   "output_tokens_mean": 1570,
+   "label_counts_majority": {
+    "Current": 4,
+    "Generic": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "gene24-1-001",
+   "target": "These solutions, known as our Digital Accelerators, are at the forefront of technological trends, and include zero trust, artificial intelligence (AI) for mission applications, AI for IT operations, hybrid multi-cloud, software factory, 5G, defensive cyber, and post-quantum cryptography.",
+   "subheading": "•intelligence, surveillance and reconnaissance (ISR) solutions.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Step 3, 'Product descriptions count as the company's', and example 4: the company sells AI offerings, so it is Current. Step 4: 'AI for mission applications' and 'AI for IT operations' name specific applications, so concrete is true. B went wrong at Step 4. Being one item in a list does not make a named AI offering vague.",
+   "rule_gap": "Hard cases row: | AI named as one item in a list of the company's offerings | Current | concrete only if the AI item names a specific application or product (\"AI for IT operations\"), not bare \"AI\" | (labels here unchanged under it)"
+  },
+  {
+   "id": "gene24-1-002",
+   "target": "Operating thousands of complex digital modernization programs across the federal government, [FIRM]IT's expansive portfolio includes cloud services, cybersecurity, network modernization, AI, application development, high-performance computing, and 5G and next-generation wireless communications.",
+   "subheading": "•intelligence, surveillance and reconnaissance (ISR) solutions.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3, 'Product descriptions count as the company's': the portfolio includes AI, so the company sells AI now and the label is Current. Step 4: bare 'AI' in a list of services names no specific application or product, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "gene24-1-003",
+   "target": "These cloud capabilities advance security and accelerate access to cutting-edge technologies such as high-performance computing and AI.",
+   "subheading": "•intelligence, surveillance and reconnaissance (ISR) solutions.",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Current",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Step 3, 'AI products versus AI-driven demand': cloud is an input customers use for AI, not an AI product, and no AI-driven demand is asserted, so the label is Generic. Step 2 Q2 gives general statements timing none. A went wrong at Q2: 'now' describes the cloud service, not any AI activity. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "gene24-1-004",
+   "target": "We apply AI to expand the human capacity to make better decisions and implement smarter actions as we automate, secure and enhance our customers' operations.",
+   "subheading": "•intelligence, surveillance and reconnaissance (ISR) solutions.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3: firm, now, use gives Current. 'We apply AI' is an action, not a slogan like example 26. Step 4: 'make better decisions' across 'customers' operations' names no specific application, so concrete is false, as with 'we leverage AI across our business'. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "gene24-1-005",
+   "target": "For the Department of Veterans Affairs (VA), [FIRM]IT leverages managed services and AI to accelerate veteran benefits claims processing, develops applications and software to improve the veteran user experience, and provides on-demand 24/7/365 IT support to more than 500,000 VA personnel nationwide.",
+   "subheading": "•intelligence, surveillance and reconnaissance (ISR) solutions.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3: firm, now, use gives Current, as in example 1. Step 4: 'veteran benefits claims processing' for the VA names a specific application and customer, so concrete is true. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

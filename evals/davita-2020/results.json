@@ -1,0 +1,77 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.14781699999999998,
+  "duration_s": 19.4,
+  "input_tokens": 46116,
+  "output_tokens": 1077,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.06,
+   "duration_s_mean": 51.8,
+   "output_tokens_mean": 573,
+   "label_counts_majority": {
+    "Generic": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.118,
+   "duration_s_mean": 13.1,
+   "output_tokens_mean": 484,
+   "label_counts_majority": {
+    "Generic": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "davi20-1a-001",
+   "target": "Machine learning and artificial intelligence are increasingly driving innovations in technology, and parts of our operations may employ robotics.",
+   "subheading": "Failing to effectively maintain, operate or upgrade our information systems or those of third-party service providers upon which we rely, including, without limitation, our clinical, billing and collections systems could materially adversely affect our business, results of operations, financial condition and cash flows.",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates follow the rules. The AI clause is a trend claim, which the Hard cases row \"AI is transforming our industry\" and example 24 make Generic. Step 1 says robotics is not AI. The risk subheading and the failure risk in the next sentence are only context. They add no claim, under Critical rule 1 and \"What not to do\".",
+   "rule_gap": null
+  }
+ ]
+}

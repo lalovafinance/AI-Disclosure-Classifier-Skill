@@ -1,0 +1,78 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.1754606,
+ "duration_s": 25.2,
+ "turns": 5,
+ "input_tokens": 48011,
+ "output_tokens": 2067,
+ "outputs": [
+  {
+   "id": "trav25-1a-001",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"We may not succeed in developing features ... in unsettled and untested areas like generative artificial intelligence\" asserts a hypothetical competitive threat",
+   "verdict": "both",
+   "explanation": "Both candidates follow the rules. Step 3 Risk row: kind is threat (competition and uncertainty from AI). The timing is hypothetical because of \"may not succeed\". No AI development is stated as underway, so Current and Plan do not apply. It names no specific application, so concrete is false. Close to example 19.",
+   "rule_gap": null
+  },
+  {
+   "id": "trav25-1a-002",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "competitors \"may be able to ... deploy new products and technologies (including in the area of generative AI) faster than us\" is a competitive threat",
+   "verdict": "both",
+   "explanation": "Both candidates follow the rules. This matches the Hard cases row \"Competitors using AI, described as a threat\" → Risk, and is almost the same as example 19, which is not concrete. The owner is others (competitors named in prev) and the timing is hypothetical because of \"may\".",
+   "rule_gap": null
+  },
+  {
+   "id": "trav25-1a-003",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.03,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"implementation of new ... systems (including generative AI) could be disruptive and/or costly\" asserts a hypothetical harm with no stated deployment",
+   "verdict": "both",
+   "explanation": "Both candidates follow the rules. Under Step 3 \"Asserted, not presupposed\", implementing generative AI is only assumed and the claim is the possible harm (\"could be disruptive\"), as in example 18. No deployment or stated plan, so not Current or Plan. Concrete is false.",
+   "rule_gap": null
+  }
+ ]
+}

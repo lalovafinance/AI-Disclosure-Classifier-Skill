@@ -1,0 +1,125 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.184859,
+  "duration_s": 33.1,
+  "input_tokens": 47625,
+  "output_tokens": 2618,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 1,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v06-r2 airw21-1-002: why > 25 words"
+   ],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.075,
+   "duration_s_mean": 77.2,
+   "output_tokens_mean": 1178,
+   "label_counts_majority": {
+    "Current": 2,
+    "Plan": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.131,
+   "duration_s_mean": 20.1,
+   "output_tokens_mean": 983,
+   "label_counts_majority": {
+    "Current": 2,
+    "Plan": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "airw21-1-001",
+   "target": "On December 3, [YEAR], Slinger signed an exclusive agreement with Flixsense Pty Limited d/b/a Gameface for the development of a tennis specific artificial intelligence (AI) application.",
+   "subheading": "It is this avid player market that Slinger is focused on penetrating with its Slinger Launcher and associated tennis accessories.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Q2 'now' covers deals that are completed and still in place, like the Hard cases row for a completed acquisition. A signed exclusive agreement is a finished partnership, not an 'announced but unfinished' one. kind is invest (partner), concrete because it names the partner and the application. Both candidates are correct; the 'next' sentence's 'intends' adds no claims (Critical rule 1).",
+   "rule_gap": "Hard cases row: A signed, in-force partnership or development agreement for AI whose product has not launched | Current | the partnership is in place now; only announced deals not yet signed or closed are Plan."
+  },
+  {
+   "id": "airw21-1-002",
+   "target": "This app will provide a wide range of analytics and other services and include practice and tennis fitness drills and activities, coaching tips and advice and a full suite of AI analytics.",
+   "subheading": "It is this avid player market that Slinger is focused on penetrating with its Slinger Launcher and associated tennis accessories.",
+   "sonnet55-high-v06": "Plan",
+   "sonnet55-high-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "opus55-medium-v06": "Plan",
+   "opus55-medium-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "judge": "Plan",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3's rule that Plan is for activities not yet underway, and example 13 (planned AI-powered app features), decide it. 'Will provide' describes a feature not yet sold, and the sentence does not say the app is being built. Concrete because it names the app and its AI analytics. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "airw21-7-003",
+   "target": "This increase is mainly driven by our investment in a new platform and app that will integrate artificial intelligence (AI) technology to offer more value to our customers.",
+   "subheading": "Research and development costs",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The Hard cases row 'R&D or capital spending on AI' makes this Current. The spending is already made, so Step 3's rule that Plan is for activities not yet underway does not apply, even though the AI integration is still to come ('will integrate'). Concrete because it names a specific platform and app. Both candidates are correct.",
+   "rule_gap": null
+  }
+ ]
+}

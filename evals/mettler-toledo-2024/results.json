@@ -1,0 +1,193 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.2373708,
+  "duration_s": 46.8,
+  "input_tokens": 49655,
+  "output_tokens": 4829,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 18,
+   "outputs_expected": 18,
+   "contract_violations": 2,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 mett24-1a-004: why > 25 words",
+    "sonnet55-high-v06-r3 mett24-1a-004: why > 25 words"
+   ],
+   "unanimous_across_runs": 5,
+   "majority_matches_judge": 5,
+   "mean_run_accuracy_vs_judge": 0.889,
+   "cost_usd_mean": 0.101,
+   "duration_s_mean": 29.4,
+   "output_tokens_mean": 2858,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 4,
+    "Generic": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 18,
+   "outputs_expected": 18,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 4,
+   "majority_matches_judge": 5,
+   "mean_run_accuracy_vs_judge": 0.833,
+   "cost_usd_mean": 0.182,
+   "duration_s_mean": 26.3,
+   "output_tokens_mean": 1915,
+   "label_counts_majority": {
+    "Current": 2,
+    "Risk": 4
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "mett24-1-001",
+   "target": "In addition, we offer weighing solutions for fast-growing areas like self-checkout and unmanned stores, as well as AI-driven image recognition solutions for fresh goods.",
+   "subheading": "Retail Weighing Solutions",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 says selling an AI product is Current, as in example 4 (AI-enabled imaging software sold). The phrase \"image recognition for fresh goods\" names a specific application, so concrete is true. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-002",
+   "target": "The rapid evolution and increased adoption of artificial intelligence technologies amplify these concerns.",
+   "subheading": "contributes to a loss or compromise of critical information, whether or not caused by us, we could face harm to our reputation and financial condition.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "This is the hard case \"Attackers using AI in cyberattacks\", which is Risk (example 20). It is not concrete because no specific attack is named. The verb \"amplify\" states a present effect, and the sentence has no may, could or if. A went wrong at Q2 by setting timing to hypothetical. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-003",
+   "target": "For instance, it is expected that laws and regulations around the use of AI and machine learning tools will increase over the next few years, but it is unknown at this time what these laws and regulations will address and how and whether they will be adopted globally.",
+   "subheading": "Our product development efforts may not produce commercially viable products in a timely manner.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is the hard case \"AI laws and regulation, even described neutrally\", which is Risk. Unlike example 21, the sentence names no specific law, so concrete is false. Timing is hypothetical because the change is expected, not committed. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-004",
+   "target": "As we introduce AI and machine learning into our technology platform (as well as those",
+   "subheading": "Our product development efforts may not produce commercially viable products in a timely manner.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Troubleshooting says to label what a fragment states, and only the firm's introduction of AI survives. A went wrong at Q3 by inferring a threat from the missing clause and the risk-factor setting. That breaks critical rule 1 and \"Do not label by section\". The asserted-versus-presupposed rule does not decide a fragment with nothing asserted.",
+   "rule_gap": "Hard cases row: A fragment whose only surviving content is a lead-in clause such as \"As we introduce AI into our platform\" with the main clause cut off | Current (not concrete) | the presupposed activity is the only claim left; do not guess the missing clause. The label stays Current under this row."
+  },
+  {
+   "id": "mett24-1a-005",
+   "target": "Further, if we fail to adopt these new technologies, we may face price pressure from competitors using lower-cost AI systems.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is the hard case \"Competitors using AI, described as a threat\", which is Risk, as in example 19. \"If we fail to adopt\" asserts no firm AI activity, so Current does not apply. The threat is broad, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "mett24-1a-006",
+   "target": "customers, including the use of artificial intelligence and machine learning solutions, to interact with suppliers, sell their products and services, and support and grow their customer base.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Generic",
+    "Risk"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "The fragment describes customers' AI use but states no demand and no threat. In the Step 3 table that is \"anything else about AI\", so it is Generic, by analogy with example 27. A went wrong at Q3 by borrowing the threat from the next sentence. That breaks critical rule 1 (context never adds claims).",
+   "rule_gap": null
+  }
+ ]
+}

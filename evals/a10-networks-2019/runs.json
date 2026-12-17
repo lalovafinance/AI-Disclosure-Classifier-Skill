@@ -1,0 +1,654 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00640078,
+  "duration_s": 22.1,
+  "turns": 6,
+  "input_tokens": 54182,
+  "output_tokens": 4528,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.0
+    },
+    "why": "'Our portfolio of software and hardware solutions combines ... machine learning' describes company products; broad, not concrete."
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "List fragment, lead-in missing; product features include 'enhanced machine learning (ML) with always-on adaptive learning'."
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.0
+    },
+    "why": "'Our portfolio of software and hardware solutions combines ... machine learning' describes company products; broad, not concrete."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00625774,
+  "duration_s": 21.6,
+  "turns": 6,
+  "input_tokens": 54300,
+  "output_tokens": 4216,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio of software and hardware solutions combines ... machine learning\" describes the company's own product; broad list, not concrete."
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Fragment of a product feature list; \"enhanced machine learning (ML) with always-on adaptive learning\" and zero-day attack detection describe the company's product."
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Fragment continued in next; same claim as record 1: \"combines ... machine learning\" describes the company's own product; broad list."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00581423,
+  "duration_s": 17.5,
+  "turns": 6,
+  "input_tokens": 53934,
+  "output_tokens": 3418,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"portfolio ... combines ... machine learning\" describes the company's own product now; generic list of capabilities, so not concrete"
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "fragment; \"enhanced machine learning (ML) with always-on adaptive learning\" names a feature of the company's TPS product"
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "fragment joined to next; the same company product description as a10n19-1-001, so not concrete"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1347728,
+  "duration_s": 18.4,
+  "turns": 4,
+  "input_tokens": 28512,
+  "output_tokens": 781,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio of software and hardware solutions combines ... machine learning\" describes AI in the company's products now"
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "fragment of a product description: TPS has \"enhanced machine learning (ML) with always-on adaptive learning\" to thwart zero-day attacks"
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio of software and hardware solutions combines ... machine learning\" describes AI in the company's products now"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1253274,
+  "duration_s": 18.0,
+  "turns": 4,
+  "input_tokens": 28523,
+  "output_tokens": 871,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio of software and hardware solutions combines ... machine learning\" describes the firm's products performing AI; broad claim"
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Fragment; product TPS features \"enhanced machine learning (ML) with always-on adaptive learning\" to thwart zero-day attacks"
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio of software and hardware solutions combines ... machine learning\" describes the firm's products performing AI; broad claim"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.12428220000000001,
+  "duration_s": 15.7,
+  "turns": 4,
+  "input_tokens": 28479,
+  "output_tokens": 834,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio of software and hardware solutions combines ... machine learning\" describes the firm's products performing ML; broad claim"
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Fragment; TPS product features \"enhanced machine learning (ML) with always-on adaptive learning\" to thwart zero-day attacks"
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio of software and hardware solutions combines ... machine learning\" describes the firm's products performing ML; broad claim"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.09490029999999999,
+  "duration_s": 89.8,
+  "turns": 5,
+  "input_tokens": 50375,
+  "output_tokens": 1308,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio ... combines ... machine learning\" describes the company's own products with ML, but ML is one item in a list of buzzwords."
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Fragment; product feature description: \"enhanced machine learning (ML) with always-on adaptive learning\" to \"thwart zero-day attacks\" in the TPS product."
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our portfolio ... combines ... machine learning\" describes the company's own products with ML, but ML is one item in a list of buzzwords; split sentence."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "a10n19-7-003": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0808479,
+  "duration_s": 76.2,
+  "turns": 5,
+  "input_tokens": 50328,
+  "output_tokens": 1207,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"portfolio of software and hardware solutions combines ... machine learning\" describes the company's own product using ML; broad, bundled with other terms."
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Fragment; product feature list: \"enhanced machine learning (ML) with always-on adaptive learning\" to thwart zero-day attacks in the TPS product."
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"portfolio ... combines ... machine learning\" describes the company's own product using ML; broad, bundled with other terms."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0808402,
+  "duration_s": 76.2,
+  "turns": 5,
+  "input_tokens": 50284,
+  "output_tokens": 1225,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.16,
+     "NotAI": 0.02
+    },
+    "why": "Product description: portfolio \"combines ... machine learning, data driven analytics, and threat intelligence\"; ML is one item in a broad bundle."
+   },
+   {
+    "id": "a10n19-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.02
+    },
+    "why": "Fragment; product feature list: \"enhanced machine learning (ML) with always-on adaptive learning\" to thwart zero-day attacks in the company's TPS product."
+   },
+   {
+    "id": "a10n19-7-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.16,
+     "NotAI": 0.02
+    },
+    "why": "Fragment cut mid-sentence; product description: portfolio \"combines ... machine learning, data driven analytics, and threat intelligence\"; ML is one item in a bundle."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

@@ -1,0 +1,496 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00525121,
+  "duration_s": 14.0,
+  "turns": 6,
+  "input_tokens": 52822,
+  "output_tokens": 2451,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"results are fed back to fine-tune machine learning algorithms\" for fraud detection; the company's own process, now"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"we drive review efficiency by leveraging ... artificial intelligence\" in the named Acuity product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0054490400000000005,
+  "duration_s": 15.6,
+  "turns": 6,
+  "input_tokens": 77050,
+  "output_tokens": 2524,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.01,
+     "Demand": 0.03,
+     "Risk": 0.02,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "\"results are fed back to fine-tune machine learning algorithms\" for fraud detection; firm's process, now"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "\"we drive review efficiency by leveraging ... artificial intelligence\" asserts current use in Acuity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00469204,
+  "duration_s": 11.4,
+  "turns": 6,
+  "input_tokens": 52686,
+  "output_tokens": 1924,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"results are fed back to fine-tune machine learning algorithms\" for fraud detection, a running process"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"we drive review efficiency by leveraging ... artificial intelligence\" in the Acuity product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1295482,
+  "duration_s": 14.5,
+  "turns": 4,
+  "input_tokens": 28226,
+  "output_tokens": 633,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"results are fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions\" describes the firm's forensic work now"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"With Acuity®, we drive review efficiency by leveraging ... artificial intelligence\" describes the firm's named AI-enabled offering"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1182984,
+  "duration_s": 12.8,
+  "turns": 4,
+  "input_tokens": 28212,
+  "output_tokens": 642,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions\" describes the firm's forensic service using ML"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"With Acuity®, we drive review efficiency by leveraging the power of analytics and artificial intelligence\" asserts a named AI-enabled offering"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.11840200000000001,
+  "duration_s": 11.8,
+  "turns": 4,
+  "input_tokens": 28208,
+  "output_tokens": 648,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions\" describes the firm's forensic process in use"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"With Acuity®, we drive review efficiency by leveraging the power of analytics and artificial intelligence\" asserts a named AI offering"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0840979,
+  "duration_s": 74.0,
+  "turns": 5,
+  "input_tokens": 49811,
+  "output_tokens": 1068,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"results are fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions\" describes the firm's own process in operation"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.87,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"With Acuity®, we drive review efficiency by leveraging the power of analytics and artificial intelligence\" asserts use in a named offering"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.07690960000000001,
+  "duration_s": 70.0,
+  "turns": 5,
+  "input_tokens": 49742,
+  "output_tokens": 945,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions\" describes the firm's own service process in operation"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"With Acuity®, we drive review efficiency by leveraging the power of analytics and artificial intelligence\" asserts use in a named review offering"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0611706,
+  "duration_s": 17.3,
+  "turns": 4,
+  "input_tokens": 28115,
+  "output_tokens": 826,
+  "outputs": [
+   {
+    "id": "ftic20-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.0
+    },
+    "why": "\"results are fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions\" describes the firm's own service in operation"
+   },
+   {
+    "id": "ftic20-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"With Acuity®, we drive review efficiency by leveraging the power of analytics and artificial intelligence\" names a product delivered now"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

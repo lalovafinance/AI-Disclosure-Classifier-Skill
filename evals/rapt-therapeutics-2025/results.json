@@ -1,0 +1,148 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.2213016,
+  "duration_s": 40.5,
+  "input_tokens": 49179,
+  "output_tokens": 4120,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 12,
+   "outputs_expected": 12,
+   "contract_violations": 4,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 rapt25-1-001: why > 25 words",
+    "sonnet55-high-v06-r1 rapt25-1a-002: why > 25 words",
+    "sonnet55-high-v06-r1 rapt25-1a-004: why > 25 words",
+    "sonnet55-high-v06-r2 rapt25-1a-004: why > 25 words"
+   ],
+   "unanimous_across_runs": 4,
+   "majority_matches_judge": 4,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.088,
+   "duration_s_mean": 19.3,
+   "output_tokens_mean": 1480,
+   "label_counts_majority": {
+    "Risk": 4
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 12,
+   "outputs_expected": 12,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 4,
+   "majority_matches_judge": 4,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.14,
+   "duration_s_mean": 16.3,
+   "output_tokens_mean": 1036,
+   "label_counts_majority": {
+    "Risk": 4
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "rapt25-1-001",
+   "target": "These actions may, for example, include directives to reduce agency workforces, rescinding a prior executive order tasking the Center for Medicare and Medicaid Innovation (\"CMMI\") to consider new payment and healthcare models to limit drug spending and eliminating a prior executive order that directed HHS to establish an artificial intelligence (\"AI\") task force and develop a strategic plan.",
+   "subheading": "Healthcare Reform",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The Hard cases row 'AI laws and regulation, even described neutrally → Risk' and example 21 decide it. Rescinding the HHS AI task-force order is government action on AI, so Q3 is regulation. Concrete is true because the sentence names a specific order. A and B agree on every field and both follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "rapt25-1a-002",
+   "target": "These actions may, for example, include directives to reduce agency workforces, rescinding a prior executive order tasking CMMI to consider new payment and healthcare models to limit drug spending and eliminating a prior executive order that directed HHS to establish an AI task force and develop a strategic plan.",
+   "subheading": "Healthcare legislative reform measures may have a material adverse effect on our business and results of operations.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The Hard cases row 'AI laws and regulation, even described neutrally → Risk' and example 21 decide it. Removing the HHS AI task-force order is government action on AI, so Q3 is regulation. Concrete is true because a specific order is named. A and B agree on every field and both follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "rapt25-1a-003",
+   "target": "We and the third parties with whom we work are subject to a variety of evolving threats, including but not limited to social-engineering attacks (including through deep fakes, which may be increasingly more difficult to identify as fake, and phishing attacks), malicious code (such as viruses and worms), malware (including as a result of advanced persistent threat intrusions), denial-of-service attacks, credential stuffing attacks, credential harvesting, personnel misconduct or error, ransomware attacks, supply-chain attacks, software bugs, server malfunctions, software or hardware failures, loss of data or other information technology assets, adware, telecommunications failures, earthquakes, fires, floods, attacks enhanced or facilitated by AI and other similar threats.",
+   "subheading": "Our employees, principal investigators, consultants and commercial partners may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The Hard cases row 'Attackers using AI in cyberattacks → Risk' decides it. Example 23 also applies: AI is one item in a risk list, so concrete is false. Owner is others and kind is threat. A and B agree on every field and both follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "rapt25-1a-004",
+   "target": "Additionally, sensitive data of the Company could be leaked, disclosed or revealed as a result of or in connection with the use of generative AI technologies by our personnel or our vendors.",
+   "subheading": "Our employees, principal investigators, consultants and commercial partners may engage in misconduct or other improper activities, including noncompliance with regulatory standards and requirements.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Both labels are correctly Risk under example 18: the use is presupposed and the claim is the leak. Both went wrong at Step 2 Q1. Q1 counts employees as the firm, and the Hard cases row on vendor AI deployed to employees makes that use the company's. So owner is firm, not others.",
+   "rule_gap": "Hard cases row: AI risk from use by both the company's personnel and its vendors or other third parties | Risk | owner firm, because employees count as the firm; the label does not change."
+  }
+ ]
+}

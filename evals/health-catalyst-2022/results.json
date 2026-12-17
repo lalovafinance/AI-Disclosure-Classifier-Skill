@@ -1,0 +1,326 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.341008,
+  "duration_s": 85.6,
+  "input_tokens": 53831,
+  "output_tokens": 9154,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 11,
+   "majority_matches_judge": 12,
+   "mean_run_accuracy_vs_judge": 0.972,
+   "cost_usd_mean": 0.11,
+   "duration_s_mean": 31.7,
+   "output_tokens_mean": 3244,
+   "label_counts_majority": {
+    "Generic": 2,
+    "Current": 7,
+    "Risk": 3
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 2,
+   "violation_examples": [
+    "opus55-medium-v06-r1 heal22-1-001: label Generic != implied Current",
+    "opus55-medium-v06-r1 heal22-1-004: label Generic != implied Current"
+   ],
+   "unanimous_across_runs": 11,
+   "majority_matches_judge": 11,
+   "mean_run_accuracy_vs_judge": 0.944,
+   "cost_usd_mean": 0.209,
+   "duration_s_mean": 34.7,
+   "output_tokens_mean": 2817,
+   "label_counts_majority": {
+    "Generic": 2,
+    "Current": 6,
+    "Risk": 4
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "heal22-1-001",
+   "target": "•Machine learning.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Troubleshooting 'target is a fragment or a heading': an AI feature name with no claim is Generic. Both labels say Generic, but A went wrong at Step 2. It answered timing now and kind sell, and firm/now/sell maps to Current in the Step 3 table. That fails the Step 5 consistency check. B's firm/none/general maps to Generic.",
+   "rule_gap": "Hard cases row: | A fragment or heading that names an AI product or feature with no claim | Generic (not concrete) | owner as named, timing none, kind general; the next sentence carries the claim |"
+  },
+  {
+   "id": "heal22-1-002",
+   "target": "Embedded within DOS are machine learning algorithms that our customers can leverage for predictive analytics.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 rule 'Product descriptions count as the company's' and Example 7: the product contains ML algorithms that customers use now, so it is Current. It is concrete because it names the product (DOS) and the application (predictive analytics). Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-003",
+   "target": "Customers can also build their own machine learning data pipelines within DOS.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 rule 'AI products versus AI-driven demand': DOS itself provides the ML pipeline capability, so selling it is Current, not Demand. Example 7 also applies: a product description counts as the company's. It is concrete because it names DOS. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-004",
+   "target": "•AI (Healthcare.AI).",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Troubleshooting 'target is a fragment or a heading': an AI product name with no claim is Generic. B went wrong at Step 2. It answered timing now and kind sell, and firm/now/sell maps to Current in the Step 3 table. Its Generic label therefore fails the Step 5 consistency check. A's firm/none/general is consistent.",
+   "rule_gap": "Hard cases row: | A fragment or heading that names an AI product or feature with no claim | Generic (not concrete) | owner as named, timing none, kind general; the next sentence carries the claim |"
+  },
+  {
+   "id": "heal22-1-005",
+   "target": "Transformational suite of healthcare-specific, self-service AI products distinguished by capabilities in analytics integration, predictive modeling, retrospective comparisons and prescriptive optimization.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 rule 'Product descriptions count as the company's' and Examples 4 and 7. Unlike the bare heading before it, this fragment states capabilities of an AI product suite, so it is Current. It is concrete because it names specific capabilities. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-006",
+   "target": "Uses artificial intelligence to proactively identify where a customer is performing relative to benchmark sets composed of proprietary and publicly-available data; subsequently recommends and prioritizes opportunities for improvement.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 rule 'Product descriptions count as the company's' and Example 7: the product (Touchstone, from the prev heading) uses AI for benchmarking now. It is concrete because it names a specific application. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-007",
+   "target": "This application monitors patient-level data and applies machine learning algorithms to help clinicians predict whether a patient is currently at risk for a safety event so that the patient's clinicians can intervene as they deem necessary to prevent harm events.",
+   "subheading": "Clinical & Quality",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 rule 'Product descriptions count as the company's' and Example 7: the application applies ML to predict patient safety events. It is concrete because it names a specific clinical application. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-008",
+   "target": "The FDA regulates medical or health-related software, including machine learning functionality and predictive algorithms, if such software falls within the definition of a \"medical device\" under the Federal Food, Drug, and Cosmetic Act (FDCA).",
+   "subheading": "Patient safety organization certification and other certification requirements",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Hard case 'AI laws and regulation, even described neutrally' is Risk, as in Example 21. The regulator is others, and the regulation is in force now. It is concrete because it names the regulator (FDA) and the law (FDCA). Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1-009",
+   "target": "Our Shades affinity group for team members of color contributes to the marketing and design of our AI driven Health Equity Assessment and Guidance Solution to overcome disparities in care in the healthcare ecosystem.",
+   "subheading": "Diversity and inclusion",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 Current row: employees market and design a named AI product the firm offers now. Marketing points to sell, and design points to build. Both kinds map to Current, so A (sell) and B (build) both follow the rules. The human-capital location does not change the class.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1a-010",
+   "target": "For example, in some cases, very broad patents are granted that may be interpreted as covering a wide field of healthcare data storage and analytics solutions or machine learning and predictive modeling methods in healthcare.",
+   "subheading": "We may be sued by third parties for alleged infringement of their proprietary rights or misappropriation of intellectual property.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Risk row, kind threat (liability). Third-party patents that may cover ML methods are a possible source of claims, as in Example 19 for a third-party threat. It is not concrete because no specific patent or claim is named. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "heal22-1a-011",
+   "target": "We will also require large sets of de-identified information to enable us to continue to develop machine learning algorithms that enhance our Solution.",
+   "subheading": "Actual or perceived failures to comply with applicable data protection, privacy and security laws, regulations, standards and other requirements could adversely affect our business, results of operations, and financial condition.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Risk",
+    "Current"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "'Continue to develop' works like the hard case 'We continue to invest in AI', which is Current and not concrete. B went wrong at Step 2, Q3. The sentence states no harm, so kind threat borrows the harm from the next sentence (critical rule 1). Two Step 3 rules conflict: presupposed activity is Current (Plan rule) but not Current (Asserted rule).",
+   "rule_gap": "Step 3 sentence: A statement that the company needs data, staff or rights in order to continue an AI activity asserts that the activity is underway (Current); it is Risk only if the sentence itself states harm or uncertainty. Under the alternative reading, where any presupposed activity yields to the main clause, this row would be Generic, or Risk if the data need counts as a threat."
+  },
+  {
+   "id": "heal22-1a-012",
+   "target": "The FDA may regulate medical or health-related software, including machine learning functionality and predictive algorithms, if such software falls within the definition of a \"medical device\" under the Federal Food, Drug, and Cosmetic Act (FDCA).",
+   "subheading": "The FDA may modify its enforcement policies with respect to medical software products, and our products may become subject to extensive regulatory requirements, which may increase the cost of conducting, or otherwise harm, our business.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Hard case 'AI laws and regulation' is Risk, as in Example 21. It is concrete because the FDA and the FDCA are named. B went wrong at Step 2, Q1. The regulator is a regulator, and Q1 lists regulators under others, so the owner is not firm. B's label is still Risk, because the Risk row accepts any owner.",
+   "rule_gap": null
+  }
+ ]
+}

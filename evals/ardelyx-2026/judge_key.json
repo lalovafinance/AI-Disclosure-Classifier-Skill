@@ -1,0 +1,30 @@
+{
+ "arde26-1a-001": {
+  "A": "opus55-medium-v06",
+  "B": "sonnet55-high-v06"
+ },
+ "arde26-1a-002": {
+  "A": "sonnet55-high-v06",
+  "B": "opus55-medium-v06"
+ },
+ "arde26-1a-003": {
+  "A": "opus55-medium-v06",
+  "B": "sonnet55-high-v06"
+ },
+ "arde26-1a-004": {
+  "A": "sonnet55-high-v06",
+  "B": "opus55-medium-v06"
+ },
+ "arde26-1a-005": {
+  "A": "sonnet55-high-v06",
+  "B": "opus55-medium-v06"
+ },
+ "arde26-1a-006": {
+  "A": "opus55-medium-v06",
+  "B": "sonnet55-high-v06"
+ },
+ "arde26-1a-007": {
+  "A": "sonnet55-high-v06",
+  "B": "opus55-medium-v06"
+ }
+}

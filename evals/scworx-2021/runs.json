@@ -1,0 +1,347 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Read:input.jsonl",
+   "Skill",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00583087,
+  "duration_s": 15.9,
+  "turns": 6,
+  "input_tokens": 54690,
+  "output_tokens": 3120,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.03
+    },
+    "why": "'our software' with 'dynamic AI connections' that automatically structure and repair data; customers use it now, so it is a sold AI product."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0054049599999999995,
+  "duration_s": 13.1,
+  "turns": 6,
+  "input_tokens": 54360,
+  "output_tokens": 2301,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Customers use our software' with 'dynamic AI connections that automatically structures, repairs, synchronizes' describes AI product performing work now"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.004575559999999999,
+  "duration_s": 12.3,
+  "turns": 5,
+  "input_tokens": 52186,
+  "output_tokens": 1926,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.03
+    },
+    "why": "\"via dynamic AI connections that automatically structures, repairs, synchronizes\" describes the company's own AI software in use"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.125636,
+  "duration_s": 13.3,
+  "turns": 4,
+  "input_tokens": 28176,
+  "output_tokens": 457,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "product description: customers use \"our software\" for visibility \"via dynamic AI connections that automatically structures, repairs, synchronizes\" MMIS, EMR, CDM systems"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.114468,
+  "duration_s": 11.3,
+  "turns": 4,
+  "input_tokens": 28186,
+  "output_tokens": 464,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"our software ... via dynamic AI connections that automatically structures, repairs, synchronizes\" MMIS, EMR, CDM systems describes the firm's AI product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1150342,
+  "duration_s": 10.5,
+  "turns": 4,
+  "input_tokens": 28168,
+  "output_tokens": 496,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"our software ... via dynamic AI connections that automatically structures, repairs ... MMIS, EMR and CDM systems\" describes the firm's AI product"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.080252,
+  "duration_s": 15.7,
+  "turns": 5,
+  "input_tokens": 49709,
+  "output_tokens": 709,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.16,
+     "NotAI": 0.0
+    },
+    "why": "\"Customers use our software ... via dynamic AI connections that automatically structures, repairs, synchronizes\" describes the company's product performing AI now, with named systems and benefits."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "scwo21-1-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.07592940000000001,
+  "duration_s": 16.9,
+  "turns": 5,
+  "input_tokens": 49706,
+  "output_tokens": 845,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"our software ... via dynamic AI connections that automatically structures, repairs, synchronizes\" systems; the company's software performs AI now."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0747454,
+  "duration_s": 13.1,
+  "turns": 5,
+  "input_tokens": 49705,
+  "output_tokens": 727,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Product description: customers use \"our software\" with \"dynamic AI connections that automatically structures, repairs, synchronizes\" systems; names concrete functions and outcomes."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

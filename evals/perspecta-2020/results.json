@@ -1,0 +1,79 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1706762,
+  "duration_s": 26.3,
+  "input_tokens": 46122,
+  "output_tokens": 2216,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 pers20-1-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.062,
+   "duration_s_mean": 13.9,
+   "output_tokens_mean": 624,
+   "label_counts_majority": {
+    "Generic": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.12,
+   "duration_s_mean": 11.8,
+   "output_tokens_mean": 415,
+   "label_counts_majority": {
+    "Generic": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "pers20-1-001",
+   "target": "Organizations must be able to offer advanced research and development initiatives that target evolving technologies and expand the U.S.' lead in myriad essential capabilities such as cybersecurity and artificial intelligence.",
+   "subheading": "Market Dynamics",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Both reach Generic under the hard case 'AI is transforming our industry' (example 24): an industry-wide expectation with no firm action. 'Organizations' means the industry's service providers, so the Q1 owner is others. B went wrong at Step 2 Q1 by answering none. It is not Demand because no customer of the firm asks it for AI (compare example 17).",
+   "rule_gap": "| An industry-wide statement that providers or organizations must offer AI capabilities, not tied to the company's own customers or sales | Generic | owner others; Demand needs the company's customers or market to want AI from the company (example 17) |"
+  }
+ ]
+}

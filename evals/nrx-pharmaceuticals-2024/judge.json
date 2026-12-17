@@ -1,0 +1,78 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.21921639999999998,
+ "duration_s": 45.3,
+ "turns": 5,
+ "input_tokens": 47965,
+ "output_tokens": 4265,
+ "outputs": [
+  {
+   "id": "nrxp24-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.08,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "list item \"Replacement of ... recruitment with an internet/AI-based ... recruitment strategy, in partnership with\" a named firm states adopted AI recruitment",
+   "verdict": "both",
+   "explanation": "Both reach Current/use/concrete (Step 3: firm, now, use; like example 1). The list item has no tense but still states an adopted replacement with a named partner. B's why relies on the 300% result in the next sentence, which Critical rule 1 bars as evidence. The target alone supports concrete, so B's fields stand but its reasoning does not.",
+   "rule_gap": "Hard cases row: A tenseless list item or fragment naming a company AI action (\"Replacement of X with AI-based Y\") | Current | read it as done unless the item states intent; context may not supply the timing."
+  },
+  {
+   "id": "nrxp24-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.02,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"We implemented an artificial intelligence (\\\"AI\\\") based national recruitment strategy\" asserts deployed AI use for trial recruitment",
+   "verdict": "both",
+   "explanation": "Both match example 1. \"We implemented an artificial intelligence based national recruitment strategy\" is firm, now, use, so Step 3 gives Current. Naming the application, recruiting trial participants, makes it concrete under Step 4. Neither candidate erred.",
+   "rule_gap": null
+  },
+  {
+   "id": "nrxp24-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "build",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.82,
+    "Plan": 0.13,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"the Company charged [PERSON] with designing and implementing an internet/AI-based national recruitment strategy\" asserts staffed AI build work underway",
+   "verdict": "B",
+   "explanation": "Both reach Current. Assigning a person to design and implement the strategy is work underway, so Q2 is now. Like the Hard cases row on AI teams, Q3 is build. A went wrong at Q3: it coded the recruitment use, which the sentence does not yet say is running. A person's name escaped masking; neither why uses it.",
+   "rule_gap": "Step 3: When a sentence says only that staff were assigned to design or implement an AI system, and not that the system is running, kind is build."
+  }
+ ]
+}

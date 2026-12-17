@@ -1,0 +1,126 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.2128606,
+  "duration_s": 42.5,
+  "input_tokens": 48438,
+  "output_tokens": 3852,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 2,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 tris26-1-002: why > 25 words",
+    "sonnet55-high-v06-r3 tris26-1-002: why > 25 words"
+   ],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.084,
+   "duration_s_mean": 17.7,
+   "output_tokens_mean": 1247,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 2
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.134,
+   "duration_s_mean": 14.7,
+   "output_tokens_mean": 968,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 2
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "tris26-1-001",
+   "target": "Major areas of product enhancement underway at the Company includes incorporation of sensing and machine learning into our technology to improve patient outcomes while also exploring potential new applications outside of our current core focus on liver and pancreatic cancer.",
+   "subheading": "Growth Opportunities - TriNav Product Improvements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Step 3 Current: firm, now (\"underway\"), build. Step 4: \"our technology\" is not a named product, and \"improve patient outcomes\" is a broad goal, not an application. That matches Example 3 (\"across our platform\"), which is not concrete. B erred at Step 4 by using the TriNav subheading to make the claim specific. Context never adds claims (Critical rule 1).",
+   "rule_gap": "Hard cases row: Building AI into the company's own product without naming the product or what the AI does (\"incorporating machine learning into our technology to improve outcomes\") | Current (not concrete) | a broad goal is not a specific application."
+  },
+  {
+   "id": "tris26-1-002",
+   "target": "These actions may include, for example, directives to reduce agency workforce, rescinding a Biden administration executive order tasking the Center for Medicare and Medicaid Innovation to consider new payment and healthcare models to limit drug spending and eliminating the Biden administration's executive order that directed HHS to establishing an AI task force and developing a strategic plan, and directing certain federal agencies to enforce existing law regarding hospital and price plan transparency and by standardizing prices across hospitals and health plans.",
+   "subheading": "Table of Contents",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Hard case: AI laws and regulation are Risk even when described neutrally. Example 21. The prev sentence says \"these actions\" are \"presently directed by executive orders\", so the government action exists now. \"May include, for example\" hedges the list, not whether the actions happen. A erred at Q2: timing none is for definitions, general statements and the firm's ended activity, not an in-force rescission.",
+   "rule_gap": "Hard cases row: Government rescinds or repeals an AI order or law | Risk, timing now | the repeal is a government action in force, not ended activity; a proposed repeal is planned, a possible one hypothetical."
+  },
+  {
+   "id": "tris26-1a-003",
+   "target": "We and the third parties upon which we rely may be subject to a variety of evolving threats, including but not limited to social-engineering attacks (including through deep fakes, which may be increasingly more difficult to identify as a fake and phishing attacks), malicious code (such as viruses and worms), malware (including as a result of advanced persistent threat intrusions), denial-of- service attacks (credential stuffing attacks), credential harvesting, personnel misconduct or error, ransomware attacks, supply-chain attacks, software bugs, server malfunctions, software or hardware failures, loss of data or other information technology assets, adware, telecommunications and electrical failures, earthquakes, fires, floods, attacks enhanced or facilitated by AI, and other similar threats.",
+   "subheading": "While we have dedicated resources to develop risk management processes and procedures intended to identify, measure, monitor and control the types of risk we are subject to, including liquidity risk, strategic risk, operational risk, cybersecurity risk, healthcare regulatory compliance risk, product liability risk, and reputational risk, those procedures may not be effective.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case: attackers using AI in cyberattacks is Risk. Q2 is hypothetical because of \"may be subject to\". The AI item is a generic entry in a long threat list with no specific attack named, so concrete is false, as in Example 23. Example 20 is concrete only because it names phishing. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

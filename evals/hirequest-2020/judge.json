@@ -1,0 +1,38 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.18579640000000003,
+ "duration_s": 35.7,
+ "turns": 5,
+ "input_tokens": 45970,
+ "output_tokens": 3002,
+ "outputs": [
+  {
+   "id": "hire20-1a-001",
+   "owner": "customers",
+   "timing": "now",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.07,
+    "Risk": 0.9,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "clients' AI use \"may reduce demand for our services\" asserts a threat to the company, not demand created by AI",
+   "verdict": "both",
+   "explanation": "Step 3 Q3: kind demand needs customers' AI to create demand; clients' AI that \"may reduce demand for our services\" is a harm, so threat → Risk (cf. Example 19). Both candidates follow the rules, with identical owner, timing, kind and concrete; only nit: concrete is the string \"False\", not the schema's boolean (Step 5).",
+   "rule_gap": null
+  }
+ ]
+}

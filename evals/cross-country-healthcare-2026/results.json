@@ -1,0 +1,433 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.4105844,
+  "duration_s": 106.5,
+  "input_tokens": 60361,
+  "output_tokens": 11293,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 51,
+   "outputs_expected": 51,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 17,
+   "majority_matches_judge": 17,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.134,
+   "duration_s_mean": 76.8,
+   "output_tokens_mean": 4816,
+   "label_counts_majority": {
+    "Current": 4,
+    "Risk": 12,
+    "Generic": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 51,
+   "outputs_expected": 51,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 17,
+   "majority_matches_judge": 17,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.249,
+   "duration_s_mean": 37.4,
+   "output_tokens_mean": 3886,
+   "label_counts_majority": {
+    "Current": 4,
+    "Risk": 12,
+    "Generic": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "cros26-1-001",
+   "target": "[FIRM], Inc. (Nasdaq: CCRN) is a healthcare workforce solutions company delivering an AI-powered digital platform and advisory services, backed by nearly 40 years of healthcare labor expertise, to help health systems optimize and sustain their entire labor ecosystem.",
+   "subheading": "Overview of Our Company",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Under Step 3, an AI product the company sells is Current (example 4). Because the sentence names a specific product, its own digital platform, the claim is concrete. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1-002",
+   "target": "Powered by real-time analytics and AI-driven insights, Intellify® helps leaders make smarter workforce decisions, streamline operations, reduce labor costs, improve flexibility, and support high-quality outcomes.",
+   "subheading": "Overview of Our Company",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "The Step 3 rule that product descriptions count as the company's decides this one (example 7): no \"we\" is needed. The product is named (Intellify), so the claim is concrete. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1-003",
+   "target": "As part of our [YEAR] IT strategy, we continued to invest in technologies for both internal and externally facing systems, with a focus on utilizing artificial intelligence (AI) and other automation technologies.",
+   "subheading": "Our Nurse and Allied Staffing and Physician Staffing revenue and contribution income is set forth in Note 17 - Segment Data to the consolidated financial statements.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This is the hard case \"We continue to invest in AI\": Current, not concrete (example 3). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-004",
+   "target": "Patient delivery settings continue to evolve, including potential changes related to AI, which may accelerate alternative modes of healthcare delivery, such as retail medicine, telemedicine, and home health.",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Q3 counts uncertainty from AI as a threat, so this is Risk. It sits close to Generic, though (\"AI is transforming our industry\", example 24), because the sentence names no harm to the company. The harm comes only from the subheading, and section placement must not decide the label. Both candidates are acceptable.",
+   "rule_gap": "Hard cases row: A possible AI-driven shift in the industry or market, stated with may or could, with no harm to the company named in the sentence | Risk | a hedged industry shift is uncertainty from AI; an unhedged trend statement stays Generic."
+  },
+  {
+   "id": "cros26-1a-005",
+   "target": "Among other things, we are currently using agentic agents to streamline work flow, and other AI automation platforms to improve our productivity and create efficiencies.",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Both candidates are Current under Step 3 (company, now, use). A went wrong at Step 4: \"streamline work flow\" and \"improve our productivity\" are broad purposes. Like \"we leverage AI across our business\", they name no specific application, product, team or result, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-006",
+   "target": "Advancements in AI and machine learning could materially disrupt traditional healthcare staffing models.",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Q3 threat: a possible material disruption from AI is stated harm, so this is Risk and not a neutral trend (which would be Generic, as in example 24). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-007",
+   "target": "Competitors - both existing and new entrants - may invest more aggressively in AI-enabled tools or develop and deploy advanced matching,",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "This matches the hard case \"Competitors using AI, described as a threat\" and example 19. The target is a fragment cut at a page break; the troubleshooting rule says to label what it states. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-008",
+   "target": "In addition, our hospital, healthcare facility, and physician-group clients may increasingly adopt AI-based systems that automate or significantly streamline functions we have historically provided, such as candidate sourcing, skills matching, and workforce forecasting.",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This is Risk under Q3 threat: clients' AI replacing the company's functions is harm, not demand created for what the company sells. The sentence names specific functions (candidate sourcing, skills matching, workforce forecasting), so concrete is true. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-009",
+   "target": "If clients use AI tools to build or enhance their own internal staffing capabilities or otherwise reduce reliance on third-party staffing firms, demand for our services could decline.",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Q3 defines demand as customers' AI creating demand, so customers' AI that lowers demand is a threat, and the label is Risk. Both candidates are correct. The word \"demand\" in the sentence could pull a labeler toward Demand, and no hard case covers that.",
+   "rule_gap": "Hard cases row: Customers' own AI that may replace the company's services or reduce demand for them | Risk | substitution is a threat; Demand is only for AI that creates demand for what the company sells."
+  },
+  {
+   "id": "cros26-1a-010",
+   "target": "AI may also make it easier for clients to increase the productivity of their permanent staff or shift to alternative labor models, each of which could reduce the need for temporary staffing.",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Same reasoning as the previous record: clients' AI that could reduce the need for the company's services is a Q3 threat, so the label is Risk. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-011",
+   "target": "The development of new service lines and business models using advanced technology solutions, including but not limited to AI, requires significant ongoing investment and continuing innovation.",
+   "subheading": "We may face challenges competing in the marketplace if we are unable to anticipate and quickly respond to changing marketplace conditions, such as alternative modes of healthcare delivery, reimbursement, customer needs, and capabilities.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "The label is Risk: a cost burden from AI counts as harm, as with the compliance costs in example 21. A went wrong at Step 2, Q2: the sentence has no may, could or if. It is a general statement of a requirement, so timing is none. No rule clearly covers resource burdens, so Generic stays plausible.",
+   "rule_gap": "Hard cases row: AI development or compliance \"requires significant investment or resources\", with no other harm stated | Risk | a cost burden from AI is a threat; not Current, because no spending is asserted."
+  },
+  {
+   "id": "cros26-1a-012",
+   "target": "Social, ethical, and security issues relating to the use of AI may result in reputational harm and liability.",
+   "subheading": "Changes in data privacy and protection laws and regulations in respect of control of personal information (and the failure to comply with such laws and regulations) could increase the Company's costs or otherwise adversely impact its operations, financial results, and reputation.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "This paraphrases example 18: the use of AI is presupposed and the claim is the company's own reputational harm and liability, so it is Risk. A went wrong at Q1: liability attaches to the user of AI, which here is the company, not others. The sentence never says whose use, so the rules leave owner open.",
+   "rule_gap": "Step 3 sentence: When a sentence says \"the use of AI\" without an owner and the stated harm falls on the company, answer owner firm."
+  },
+  {
+   "id": "cros26-1a-013",
+   "target": "Should any of these employees utilize non-approved AI, this could result in reputational harm to the Company and have an adverse effect on its operations.",
+   "subheading": "Changes in data privacy and protection laws and regulations in respect of control of personal information (and the failure to comply with such laws and regulations) could increase the Company's costs or otherwise adversely impact its operations, financial results, and reputation.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Q1 lists employees under firm, so owner is firm, not others. Both candidates went wrong at Step 2, Q1. Their label, Risk, is still correct: hypothetical harm from AI (Q3 threat).",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-014",
+   "target": "In addition, we may incorporate traditional and generative AI solutions into our information systems and products that may become important in our operations over time, such as agentic agents and other AI automation platforms to streamline work flow, improve our productivity, and create efficiencies.",
+   "subheading": "Changes in data privacy and protection laws and regulations in respect of control of personal information (and the failure to comply with such laws and regulations) could increase the Company's costs or otherwise adversely impact its operations, financial results, and reputation.",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "In the Step 3 table, firm plus hypothetical plus use is Generic; Plan needs a stated intention, and \"may incorporate\" is not one. The prior sentence's current use adds no claim here (critical rule 1). B went wrong at Step 4: \"streamline work flow\" and \"improve our productivity\" are broad purposes, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-015",
+   "target": "The ever-increasing use and evolution of technology, including AI, creates opportunities for the potential loss or misuse of personal data that we collect or use to run our business.",
+   "subheading": "Changes in data privacy and protection laws and regulations in respect of control of personal information (and the failure to comply with such laws and regulations) could increase the Company's costs or otherwise adversely impact its operations, financial results, and reputation.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "This is Risk under Q3 threat: AI creates exposure for personal data. The AI is society's general use of technology, and Q1 puts society under others. B went wrong at Q1 by choosing none, which is for sentences with no AI actor at all.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-016",
+   "target": "There is also a risk that we may not have access to the technology and qualified AI personnel resources to adequately incorporate advancements into our AI initiatives.",
+   "subheading": "Changes in data privacy and protection laws and regulations in respect of control of personal information (and the failure to comply with such laws and regulations) could increase the Company's costs or otherwise adversely impact its operations, financial results, and reputation.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Under the Step 3 rule \"Asserted, not presupposed\" (example 18), \"our AI initiatives\" is assumed and the claim is the risk, so the label is Risk, not Current. Both candidates are correct. Both cite \"C5\", which is not a rule in v0.4.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-017",
+   "target": "The rapid evolution of AI, including potential government regulations, will require significant resources to develop, test and maintain our platforms to help us implement AI responsibly.",
+   "subheading": "Changes in data privacy and protection laws and regulations in respect of control of personal information (and the failure to comply with such laws and regulations) could increase the Company's costs or otherwise adversely impact its operations, financial results, and reputation.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "This is the hard case \"AI laws and regulation\" plus responsible AI, so the label is Risk. A went wrong at Q2: \"will require\" predicts a consequence of potential regulation. Planned is only for a stated intention (\"we plan to\", \"we will launch\"), so timing is hypothetical.",
+   "rule_gap": null
+  }
+ ]
+}

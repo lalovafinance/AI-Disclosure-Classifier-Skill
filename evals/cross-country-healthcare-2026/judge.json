@@ -1,0 +1,358 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.4105844,
+ "duration_s": 106.5,
+ "turns": 5,
+ "input_tokens": 60361,
+ "output_tokens": 11293,
+ "outputs": [
+  {
+   "id": "cros26-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"delivering an AI-powered digital platform\" asserts the company sells an AI product now",
+   "verdict": "both",
+   "explanation": "Under Step 3, an AI product the company sells is Current (example 4). Because the sentence names a specific product, its own digital platform, the claim is concrete. Both candidates agree on every field.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "Product description: \"Powered by ... AI-driven insights, Intellify® helps leaders\" describes the company's named AI product",
+   "verdict": "both",
+   "explanation": "The Step 3 rule that product descriptions count as the company's decides this one (example 7): no \"we\" is needed. The product is named (Intellify), so the claim is concrete. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1-003",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.92,
+    "Plan": 0.03,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"we continued to invest in technologies ... with a focus on utilizing artificial intelligence\" asserts ongoing AI investment, stated vaguely",
+   "verdict": "both",
+   "explanation": "This is the hard case \"We continue to invest in AI\": Current, not concrete (example 3). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-004",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.7,
+    "Generic": 0.3,
+    "NotAI": 0.0
+   },
+   "why": "\"potential changes related to AI, which may accelerate alternative modes of healthcare delivery\" is uncertainty from AI in the industry",
+   "verdict": "both",
+   "explanation": "Q3 counts uncertainty from AI as a threat, so this is Risk. It sits close to Generic, though (\"AI is transforming our industry\", example 24), because the sentence names no harm to the company. The harm comes only from the subheading, and section placement must not decide the label. Both candidates are acceptable.",
+   "rule_gap": "Hard cases row: A possible AI-driven shift in the industry or market, stated with may or could, with no harm to the company named in the sentence | Risk | a hedged industry shift is uncertainty from AI; an unhedged trend statement stays Generic."
+  },
+  {
+   "id": "cros26-1a-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"we are currently using agentic agents to streamline work flow, and other AI automation platforms\" asserts use now; purposes are broad",
+   "verdict": "B",
+   "explanation": "Both candidates are Current under Step 3 (company, now, use). A went wrong at Step 4: \"streamline work flow\" and \"improve our productivity\" are broad purposes. Like \"we leverage AI across our business\", they name no specific application, product, team or result, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-006",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"Advancements in AI and machine learning could materially disrupt traditional healthcare staffing models\" states a threat",
+   "verdict": "both",
+   "explanation": "Q3 threat: a possible material disruption from AI is stated harm, so this is Risk and not a neutral trend (which would be Generic, as in example 24). Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-007",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "Fragment: \"Competitors ... may invest more aggressively in AI-enabled tools\" is a competitive threat",
+   "verdict": "both",
+   "explanation": "This matches the hard case \"Competitors using AI, described as a threat\" and example 19. The target is a fragment cut at a page break; the troubleshooting rule says to label what it states. Both candidates are correct.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-008",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.95,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "Clients \"may increasingly adopt AI-based systems that automate ... functions we have historically provided\" threatens the business",
+   "verdict": "both",
+   "explanation": "This is Risk under Q3 threat: clients' AI replacing the company's functions is harm, not demand created for what the company sells. The sentence names specific functions (candidate sourcing, skills matching, workforce forecasting), so concrete is true. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-009",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.95,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"If clients use AI tools ... demand for our services could decline\" states a threat from customers' AI",
+   "verdict": "both",
+   "explanation": "Q3 defines demand as customers' AI creating demand, so customers' AI that lowers demand is a threat, and the label is Risk. Both candidates are correct. The word \"demand\" in the sentence could pull a labeler toward Demand, and no hard case covers that.",
+   "rule_gap": "Hard cases row: Customers' own AI that may replace the company's services or reduce demand for them | Risk | substitution is a threat; Demand is only for AI that creates demand for what the company sells."
+  },
+  {
+   "id": "cros26-1a-010",
+   "owner": "customers",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.03,
+    "Risk": 0.95,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "AI \"may also make it easier for clients ... which could reduce the need for temporary staffing\" is a threat to demand",
+   "verdict": "both",
+   "explanation": "Same reasoning as the previous record: clients' AI that could reduce the need for the company's services is a Q3 threat, so the label is Risk. Both candidates match.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-011",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.7,
+    "Generic": 0.25,
+    "NotAI": 0.0
+   },
+   "why": "Developing AI-based service lines \"requires significant ongoing investment and continuing innovation\" states a cost burden",
+   "verdict": "B",
+   "explanation": "The label is Risk: a cost burden from AI counts as harm, as with the compliance costs in example 21. A went wrong at Step 2, Q2: the sentence has no may, could or if. It is a general statement of a requirement, so timing is none. No rule clearly covers resource burdens, so Generic stays plausible.",
+   "rule_gap": "Hard cases row: AI development or compliance \"requires significant investment or resources\", with no other harm stated | Risk | a cost burden from AI is a threat; not Current, because no spending is asserted."
+  },
+  {
+   "id": "cros26-1a-012",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"issues relating to the use of AI may result in reputational harm and liability\" states a threat",
+   "verdict": "B",
+   "explanation": "This paraphrases example 18: the use of AI is presupposed and the claim is the company's own reputational harm and liability, so it is Risk. A went wrong at Q1: liability attaches to the user of AI, which here is the company, not others. The sentence never says whose use, so the rules leave owner open.",
+   "rule_gap": "Step 3 sentence: When a sentence says \"the use of AI\" without an owner and the stated harm falls on the company, answer owner firm."
+  },
+  {
+   "id": "cros26-1a-013",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.97,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"Should any of these employees utilize non-approved AI, this could result in reputational harm\" is an employee-misuse threat",
+   "verdict": "neither",
+   "explanation": "Q1 lists employees under firm, so owner is firm, not others. Both candidates went wrong at Step 2, Q1. Their label, Risk, is still correct: hypothetical harm from AI (Q3 threat).",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-014",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "use",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.2,
+    "Demand": 0.0,
+    "Risk": 0.05,
+    "Generic": 0.75,
+    "NotAI": 0.0
+   },
+   "why": "\"we may incorporate traditional and generative AI solutions\" is a possibility with no commitment and no stated harm",
+   "verdict": "A",
+   "explanation": "In the Step 3 table, firm plus hypothetical plus use is Generic; Plan needs a stated intention, and \"may incorporate\" is not one. The prior sentence's current use adds no claim here (critical rule 1). B went wrong at Step 4: \"streamline work flow\" and \"improve our productivity\" are broad purposes, so concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-015",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"The ever-increasing use and evolution of technology, including AI, creates opportunities for the potential loss or misuse of personal data\"",
+   "verdict": "A",
+   "explanation": "This is Risk under Q3 threat: AI creates exposure for personal data. The AI is society's general use of technology, and Q1 puts society under others. B went wrong at Q1 by choosing none, which is for sentences with no AI actor at all.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-016",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.05,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"a risk that we may not have access to the technology and qualified AI personnel\" for \"our AI initiatives\"",
+   "verdict": "both",
+   "explanation": "Under the Step 3 rule \"Asserted, not presupposed\" (example 18), \"our AI initiatives\" is assumed and the claim is the risk, so the label is Risk, not Current. Both candidates are correct. Both cite \"C5\", which is not a rule in v0.4.",
+   "rule_gap": null
+  },
+  {
+   "id": "cros26-1a-017",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.95,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"potential government regulations, will require significant resources ... to implement AI responsibly\" is regulation raising the cost of the company's AI",
+   "verdict": "B",
+   "explanation": "This is the hard case \"AI laws and regulation\" plus responsible AI, so the label is Risk. A went wrong at Q2: \"will require\" predicts a consequence of potential regulation. Planned is only for a stated intention (\"we plan to\", \"we will launch\"), so timing is hypothetical.",
+   "rule_gap": null
+  }
+ ]
+}

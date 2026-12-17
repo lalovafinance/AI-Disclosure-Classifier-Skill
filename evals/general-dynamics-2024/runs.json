@@ -1,0 +1,962 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.006591420000000001,
+  "duration_s": 23.3,
+  "turns": 6,
+  "input_tokens": 55100,
+  "output_tokens": 4745,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.02
+    },
+    "why": "\"our Digital Accelerators ... include ... artificial intelligence (AI) for mission applications\": company offerings, list item read as AI offering"
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.37,
+     "NotAI": 0.03
+    },
+    "why": "\"[FIRM]IT's expansive portfolio includes ... AI\": company portfolio lists AI, but as one item among generic service areas"
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "\"accelerate access to cutting-edge technologies such as high-performance computing and AI\": benefit claim, no specific AI deployment stated"
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "\"We apply AI to expand the human capacity...\": asserts present use of AI; broad, no specific application named"
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "\"[FIRM]IT leverages managed services and AI to accelerate veteran benefits claims processing\": current use, named application and customer"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00590434,
+  "duration_s": 20.7,
+  "turns": 6,
+  "input_tokens": 53950,
+  "output_tokens": 3919,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.02
+    },
+    "why": "\"Digital Accelerators ... include ... AI for mission applications, AI for IT operations\" lists the company's own AI offerings"
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.02
+    },
+    "why": "\"FIRMIT's expansive portfolio includes ... AI\" states AI is in the company's current portfolio; AI is one item in a bundle"
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "\"These cloud capabilities ... accelerate access to ... such as high-performance computing and AI\" is the company's offering; vague list"
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "\"We apply AI\" asserts present company use; the purpose stated is broad, so not concrete"
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific application for a named customer"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0062759899999999995,
+  "duration_s": 22.9,
+  "turns": 6,
+  "input_tokens": 53875,
+  "output_tokens": 4679,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"include ... artificial intelligence (AI) for mission applications\" lists AI among the company's offerings; one item in a list, not concrete"
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"portfolio includes cloud services, ... AI, application development\" lists AI as one item in a bundle; not concrete"
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"These cloud capabilities ... accelerate access to ... such as ... AI\" sells cloud access to AI; vague, not concrete"
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply AI to expand the human capacity\" asserts present use; purposes are broad, so not concrete"
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM]IT leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific use case"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1857466,
+  "duration_s": 28.3,
+  "turns": 5,
+  "input_tokens": 51660,
+  "output_tokens": 1617,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"our Digital Accelerators ... include artificial intelligence (AI) for mission applications, AI for IT operations\" names the company's AI offerings"
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM]IT's expansive portfolio includes ... AI\" asserts AI offerings; AI is one item in a broad list"
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.0,
+     "Generic": 0.57,
+     "NotAI": 0.0
+    },
+    "why": "\"cloud capabilities ... accelerate access to ... AI\" shows cloud gives access to AI but does not state the company's own AI activity"
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply AI to expand the human capacity to make better decisions\" asserts AI use now, stated broadly"
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific application for the VA"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.17350720000000003,
+  "duration_s": 27.5,
+  "turns": 5,
+  "input_tokens": 51624,
+  "output_tokens": 1590,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "the company's Digital Accelerators solutions \"include ... AI for mission applications, AI for IT operations\" names AI offerings"
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"portfolio includes ... AI\" asserts AI services sold now; AI is one item in a broad list"
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "cloud capabilities \"accelerate access to ... AI\"; the cloud is not an AI product and no AI activity or demand is stated"
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply AI to expand the human capacity to make better decisions\" asserts current use, stated broadly"
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific application for the VA"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1425458,
+  "duration_s": 25.5,
+  "turns": 4,
+  "input_tokens": 29090,
+  "output_tokens": 1502,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"our Digital Accelerators ... include ... AI for mission applications, AI for IT operations\" names AI solutions the firm offers"
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM]IT's expansive portfolio includes ... AI\" asserts AI offerings, but only as one broad list item"
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "\"accelerate access to cutting-edge technologies such as ... AI\" describes a cloud benefit; no AI activity by the firm stated"
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply AI to expand the human capacity to make better decisions\" asserts use, but broadly"
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific application for the VA"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0931237,
+  "duration_s": 26.5,
+  "turns": 5,
+  "input_tokens": 51486,
+  "output_tokens": 1643,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Digital Accelerators \"include ... artificial intelligence (AI) for mission applications, AI for IT operations\" describes the company's own solutions; AI is one item in a list."
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.21,
+     "NotAI": 0.0
+    },
+    "why": "\"portfolio includes cloud services, cybersecurity, ... AI\" is a product description, but AI is only one item in a bundle."
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "\"accelerate access to cutting-edge technologies such as high-performance computing and AI\" gives cloud access to AI, with no AI use or product stated."
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.11,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply AI to expand the human capacity to make better decisions\" asserts present use, stated broadly."
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific customer application."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gene24-1-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.08760480000000001,
+  "duration_s": 24.0,
+  "turns": 5,
+  "input_tokens": 51551,
+  "output_tokens": 1631,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.0
+    },
+    "why": "Solutions \"include ... AI for mission applications, AI for IT operations\" describes the company's own offerings, but AI is one item in a long list."
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"portfolio includes cloud services, cybersecurity, ... AI\" is a product description, with AI as one item in a bundle."
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"These cloud capabilities ... accelerate access to ... AI\" describes the company's cloud offering enabling AI, but no AI activity is stated."
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply AI to expand the human capacity to make better decisions\" asserts present use, stated broadly."
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific customer and application."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0882283,
+  "duration_s": 22.6,
+  "turns": 5,
+  "input_tokens": 51477,
+  "output_tokens": 1721,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.0
+    },
+    "why": "Company solutions \"include ... artificial intelligence (AI) for mission applications, AI for IT operations\"; product description, but AI is one item in a list."
+   },
+   {
+    "id": "gene24-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.0
+    },
+    "why": "\"expansive portfolio includes cloud services, cybersecurity, network modernization, AI\"; AI is one item in a bundle of offerings."
+   },
+   {
+    "id": "gene24-1-003",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "Cloud capabilities \"accelerate access to cutting-edge technologies such as high-performance computing and AI\"; no AI use or product stated."
+   },
+   {
+    "id": "gene24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply AI to expand the human capacity to make better decisions\" asserts present use, stated broadly."
+   },
+   {
+    "id": "gene24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a customer and application."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

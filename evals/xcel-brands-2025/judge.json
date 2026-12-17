@@ -1,0 +1,38 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.1683128,
+ "duration_s": 27.7,
+ "turns": 5,
+ "input_tokens": 46406,
+ "output_tokens": 2040,
+ "outputs": [
+  {
+   "id": "xcel25-1a-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.82,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.1,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "\"Our investment in ORME also leverages certain artificial intelligence (AI) technologies\" licensed from Amazon and ChatGPT asserts present use; \"nascent\" caveat is lower priority",
+   "verdict": "both",
+   "explanation": "Present use is asserted, not presupposed (Step 3), and the priority rule puts Current ahead of the \"nascent and rapidly evolving\" risk, as in example 9. Using a vendor's AI still counts (Hard cases: vendor AI). The risk-factor subheading doesn't decide the label. Both candidates are right, but both wrote concrete as the string \"True\" instead of a boolean (Step 5).",
+   "rule_gap": "Hard cases row: AI used by an equity investee or joint venture the company has invested in but does not control → Current (owner firm, kind invest) if the investment is completed, because Q1 lists only subsidiaries."
+  }
+ ]
+}

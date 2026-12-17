@@ -1,0 +1,101 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.16823860000000002,
+  "duration_s": 25.2,
+  "input_tokens": 47211,
+  "output_tokens": 1866,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.079,
+   "duration_s_mean": 73.3,
+   "output_tokens_mean": 880,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.121,
+   "duration_s_mean": 15.5,
+   "output_tokens_mean": 582,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "alas25-1-001",
+   "target": "[FIRM] and [FIRM] use Flyways AI, a technology which leverages artificial intelligence to enable more fuel-efficient flight paths.",
+   "subheading": "ENVIRONMENTAL INITIATIVES",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 Current row (firm, now, use) and the hard case for deploying a vendor's AI; this matches example 1. The named tool and its application (fuel-efficient flight paths) make it concrete under Step 4. Both candidates are right. Both store concrete as the string \"True\", but the schema expects a boolean.",
+   "rule_gap": null
+  },
+  {
+   "id": "alas25-1a-002",
+   "target": "The continued evolution and increased usage of artificial intelligence technologies may further increase our cybersecurity risks.",
+   "subheading": "Failure to appropriately comply with evolving and expanding information security rules and regulations or to safeguard our employee or guest data could result in damage to our reputation and cause us to incur substantial legal and regulatory cost.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Risk row (threat, hypothetical \"may\"), close to example 20 but less specific. The sentence names no attackers or attack type, so concrete is false under Step 4, as in example 18. Both candidates are right. Both store concrete as the string \"False\", but the schema expects a boolean.",
+   "rule_gap": null
+  }
+ ]
+}

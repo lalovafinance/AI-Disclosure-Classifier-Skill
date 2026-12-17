@@ -1,0 +1,698 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.6331354,
+  "duration_s": 178.9,
+  "input_tokens": 68572,
+  "output_tokens": 20624,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md",
+   "Read:candidates.jsonl"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 87,
+   "outputs_expected": 87,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 29,
+   "majority_matches_judge": 29,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.16,
+   "duration_s_mean": 102.9,
+   "output_tokens_mean": 6516,
+   "label_counts_majority": {
+    "Current": 20,
+    "Plan": 1,
+    "Generic": 8
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 87,
+   "outputs_expected": 87,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 27,
+   "majority_matches_judge": 27,
+   "mean_run_accuracy_vs_judge": 0.908,
+   "cost_usd_mean": 0.305,
+   "duration_s_mean": 54.8,
+   "output_tokens_mean": 5906,
+   "label_counts_majority": {
+    "Current": 21,
+    "Demand": 1,
+    "Generic": 7
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "axec23-1-001",
+   "target": "Predictive Oncology Inc. (\"Predictive Oncology\") is a knowledge-driven company focused on applying artificial intelligence (\"AI\") to support the development of optimal cancer therapies, which can ultimately lead to more effective treatments and improved patient outcomes.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: firm, now, use, so Current. The named application (cancer therapy development) makes it concrete. The hard case \"a focus, not an action\" does not apply, because here the focus is an activity: applying AI. The company name is unmasked; log the row for the masking fix (Troubleshooting).",
+   "rule_gap": "Hard cases row: A company describing itself as focused on applying AI to a named application | Current | the focus is an activity the company performs, unlike \"Our strategy focuses on cloud, AI and IoT\"."
+  },
+  {
+   "id": "axec23-1-002",
+   "target": "Through AI, Predictive Oncology uses a biobank of 150,000+ cancer tumor samples, categorized by patient type, against drug compounds to help the drug discovery process and increase the probability of success.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: firm, now, use, so Current. A named application with a sample count makes it concrete, like example 1. The company name is unmasked. Troubleshooting says to label normally and keep the name out of why, but both candidates quote it.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-003",
+   "target": "We operate in four primary business areas: first, the application of AI for optimized, high-confidence drug-response predictions within a large experimental space that enables a more informed selection of drug/tumor combinations to increase the probability of success during development; second, creation and development of tumor-specific 3D cell culture models driving accurate prediction of drug response with high correlation to clinical response; third, contract services and research focused on solubility improvements, stability studies, and protein production, and; fourth, production of the United States Food and Drug Administration (\"FDA\")-cleared STREAMWAY® System for automated, direct-to-drain medical fluid disposal and associated products.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Both labels are Current and concrete (Step 3, example 4). They differ on kind at Step 2 Q3. The AI is one of four business areas, listed next to contract services and product sales, so the company sells AI-driven predictions. B's 'use' would mean internal operations. The kind does not change the label.",
+   "rule_gap": "Step 3: When the company offers its AI to clients as a product, service or business line, kind is sell; use is AI applied in the company's own operations."
+  },
+  {
+   "id": "axec23-1-004",
+   "target": "The Helomics segment provides services that include the application of AI, collaboration projects and clinical testing.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: firm, now, sell, so Current. The company offers an AI service, as in example 4. Naming the Helomics segment makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-005",
+   "target": "Going forward, we have determined that we will focus our resources on applying AI to support the development of optimal cancer therapies, partnering with biopharma clients to help prioritize drugs for development and identify biomarker-informed indications.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Plan",
+   "sonnet55-high-v06_runs": [
+    "Plan",
+    "Plan",
+    "Plan"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Plan",
+   "judge_concrete": true,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "A follows the rules. \"Going forward ... we will focus our resources\" asserts a future intention. Example 11 (\"intend to expand our use\") is Plan even though use is presupposed. B went wrong at Step 2 Q2 and cites \"C7\", which is not a v0.4 rule. The \"continue to invest\" hard case needs ongoing spending stated in the present.",
+   "rule_gap": "Hard cases row: Intention to expand, refocus or shift resources toward AI the company already uses | Plan | the asserted claim is the future change (example 11); \"we continue to invest\" stays Current."
+  },
+  {
+   "id": "axec23-1-006",
+   "target": "Our proprietary AI-driven platform, conducted in our Helomics division, is committed to optimizing, high-confidence drug-response predictions within a large experimental space.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow the Step 3 rule that product descriptions count as the company's (example 7), so Current, sell. Naming the platform, the division and the drug-response application makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-007",
+   "target": "Using our proprietary, multi-omic tumor profiling platform, a one-of-a-kind database of historical tumor data, and the power of AI to build predictive models of tumor drug response.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow the Troubleshooting rule for fragments: label what the fragment states. It states the company uses AI \"to build predictive models\", so Step 3 gives Current, build. Critical rule 1 bars A's 'joined to prev' from bringing in claims from context, but the fragment alone decides the label.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-008",
+   "target": "Our Patient-centric Drug Discovery using Active Learning asset (\"PEDAL\"™) is a unique technology that combines the largest privately held commercial biobank of oncology tumor samples, AI technology and historical drug response data-complete with an on-site wet lab for streamlined drug/tumor prediction evaluation.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow the Step 3 product-description rule (example 7), so Current, sell. The named product, PEDAL, makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-009",
+   "target": "We believe leveraging our unique, historical database of the drug responses of over 150,000 patient tumor samples to build AI and data-driven multi-omic predictive models of tumor drug response and outcome will provide actionable insights critical to new drug development.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both reach Current, build, concrete. The sentence asserts a belief about outcomes and presupposes the model building. The Plan rule's \"expect AI revenue to double\" example keeps presupposed company activity Current outside Risk claims. No rule says whether a presupposed gerund ('leveraging ... to build') is underway, so Plan or Generic gets some weight.",
+   "rule_gap": "Step 3: When the only assertion is an opinion or expectation about the company's own AI activity, label Current if the sentence presents the activity as existing, Plan if as proposed."
+  },
+  {
+   "id": "axec23-1-010",
+   "target": "Our large knowledgebase of tumor drug response and other data, together with proven AI, has created a unique capability for oncology drug discovery that allows for the highly efficient screening of drug responses from thousands of diverse, well-characterized patient primary tumor samples.",
+   "subheading": "Cautionary Statement Concerning Forward-Looking Statements",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: firm, now, use, so Current. \"has created\" states AI already in operation. A named application, screening drug responses from tumor samples, makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-011",
+   "target": "We are a data and AI-driven discovery services company that provides AI-driven predictive models of tumor drug response to improve clinical outcomes for patients.",
+   "subheading": "Business Strategy for Drug Discovery Solutions",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3's AI-products rule, so Current, sell, as in example 4. The company sells models that perform AI.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-012",
+   "target": "A key part of our commercialization strategy is the understanding that our AI-driven models of tumor drug response serve a key unmet need of pharmaceutical, diagnostic, and biotech industries for actionable multi-omic insights on cancer.",
+   "subheading": "Business Strategy for Drug Discovery Solutions",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3's rule on AI products versus AI-driven demand. The need is for the company's own AI models, so the label is Current, sell, not Demand. The commercialization-strategy framing does not make it a slogan, because the sentence names the product and the customer industries.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-013",
+   "target": "PEDAL, which incorporates CORE™, our active machine learning program, with tumor profile data and human tumor samples, allows for optimized, high-confidence drug-response predictions within a large experimental space.",
+   "subheading": "Business Strategy for Drug Discovery Solutions",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Both labels are Current and concrete under the product-description rule (example 7). PEDAL is a product the company offers, so kind is sell. Both labelers chose sell for PEDAL in axec23-1-008. A went wrong at Step 2 Q3: its why calls PEDAL an 'ML product' but sets kind to build.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-014",
+   "target": "This allows for a unique and streamlined approach in which AI-driven predictions are tested against samples from this expansive and diverse biobank to more efficiently and effectively narrow down viable drug-tumor pairings.",
+   "subheading": "Business Strategy for Drug Discovery Solutions",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: firm, now, use, so Current. \"This\" resolves to PEDAL through prev, which critical rule 1 allows. The named testing step against the biobank makes it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-015",
+   "target": "Our AI-driven platform is powered by a biobank of tumor samples to move molecules forward with a higher probability of success.",
+   "subheading": "Business Strategy for Drug Discovery Solutions",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow the Step 3 product-description rule (example 7), so Current, sell. The biobank and the stated purpose make it concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-016",
+   "target": "The data generated from HSC screens are analyzed by a proprietary AI predictive algorithm to identify the optimal combination(s) of buffers, pH, and excipients, resulting in increased solubility and physical stability of proteins.",
+   "subheading": "SOLUBLE BIOTECH",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: Current, use, like example 1. A \"proprietary AI predictive algorithm\" analyzes screen data for a named purpose. Step 1 is met because the sentence calls the algorithm AI.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-017",
+   "target": "The growing demand for the discovery and development of novel drug therapies are driving the demand for AI empowered solutions in the drug discovery processes.",
+   "subheading": "Drug Discovery Solutions",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Demand",
+   "opus55-medium-v06_runs": [
+    "Demand",
+    "Demand",
+    "Demand"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Demand needs customers' AI driving demand for the company's non-AI product. Here the demand is for AI itself (AI-products rule), and no company product is named. That makes it market commentary, like \"AI is transforming our industry\", so Generic. A went wrong at Step 2 Q3. B's owner should be none, not customers.",
+   "rule_gap": "Hard cases row: Market-wide demand for AI solutions, with no company product named | Generic | trend commentary; Demand needs customers' AI driving the company's non-AI sales or features it does not yet offer."
+  },
+  {
+   "id": "axec23-1-018",
+   "target": "Growing partnerships and cooperation are expected to fuel global market for AI in drug discovery.",
+   "subheading": "Drug Discovery Solutions",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Demand",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Both labels are Generic, as in example 24: no company subject. They differ on timing. \"expected to fuel global market\" is a general trend forecast, which Q2 puts under none; hypothetical is for 'may' or 'could' possibilities. B went wrong at Step 2 Q2. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-019",
+   "target": "The adoption of AI solutions in the drug development process eliminates possible obstacles, reduces cycle time, and increases the productivity and accuracy of the clinical trial process.",
+   "subheading": "Drug Discovery Solutions",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both follow the hard case \"AI is transforming our industry\" (example 24): general benefits of AI adoption, with no one in particular acting. A cites \"C9\", which is not a v0.4 rule, but its label is right.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-020",
+   "target": "Due to these advantages, the importance of AI in drug discovery and development are expected to drive the global market.",
+   "subheading": "Drug Discovery Solutions",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Demand",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Both labels are Generic, as in example 24. \"expected to drive the global market\" is a general trend statement, so Q2 timing is none, as in axec23-1-018. A went wrong at Step 2 Q2 by marking it hypothetical. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-021",
+   "target": "AI powered drug discovery market is an emerging approach that considers individual variability in multi-omics, including genes, disease and environment to develop effective therapies.",
+   "subheading": "Drug Discovery Solutions",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: Generic. It defines the AI drug discovery market and names no actor. Q2 none covers definitions (example 24).",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-022",
+   "target": "Biopharmaceutical companies, contract research organizations, academia, and other stakeholders began integrating AI-based solutions in their drug development processes to enhance outcomes and curb costs.",
+   "subheading": "Drug Discovery Solutions",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: Generic. Third parties adopting AI is stated neutrally, like the hard case 'competitors using AI, described neutrally' (example 27). The sentence does not call them the company's customers or assert demand for its products, so it is not Demand.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-023",
+   "target": "Through the implementation of AI solutions, the screening processes can be accelerated, and the turnaround time can be reduced.",
+   "subheading": "Drug Discovery Solutions",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: Generic. It says what AI can do in general, with no company actor (example 24). Critical rule 1 bars bringing in the company claim from next. A cites \"C9\", which is not a v0.4 rule.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-024",
+   "target": "AI companies addressing the needs in the drug discovery market are looking at the challenges from different angles.",
+   "subheading": "Competition and Competitive Advantages",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Both labels follow the hard case 'competitors using AI, described neutrally': Generic (example 27). No threat is asserted, so it is not Risk. They differ on timing. Competitors' present activity (\"are looking at\") is now, as in axec23-1-022. A went wrong at Step 2 Q2 by choosing none.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-1-025",
+   "target": "The ability to pair AI with Predictive Oncology's biobank provides us with a competitive advantage and barrier to entry from competitors in the drug response prediction space informed by tumor samples that can be tested in a laboratory.",
+   "subheading": "Competition and Competitive Advantages",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both reach Current, use, concrete. The competitive-advantage claim presupposes an AI capability the company has now, which the Plan rule's presupposition example treats as Current. The opinion framing leaves some weight on Generic. The company name is unmasked; log it for the masking fix (Troubleshooting).",
+   "rule_gap": "Step 3: When the only assertion is an opinion or expectation about the company's own AI activity, label Current if the sentence presents the activity as existing, Plan if as proposed."
+  },
+  {
+   "id": "axec23-1-026",
+   "target": "The information embodied in the AI-driven predictive model provides insights into each tumor's response to different therapeutic options, resulting in the ability to provide actionable insights critical to both new drug development and individualizing patient treatment and drug repurposing.",
+   "subheading": "Competition and Competitive Advantages",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both follow the Step 3 product-description rule (example 7): the company's AI model delivers named insights, so Current, sell, concrete. B's quote leaves out \"The information embodied in\" and so is not verbatim, but the label is right.",
+   "rule_gap": null
+  },
+  {
+   "id": "axec23-7-027",
+   "target": "Predictive Oncology is a knowledge-driven company focused on applying AI to support the development of optimal cancer therapies, which can ultimately lead to more effective treatments and improved patient outcomes.",
+   "subheading": "Other specific risks that may be alluded to in this report.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "This is the same sentence as axec23-1-001. Both follow Step 3: Current, use, concrete. The subheading \"Other specific risks\" does not matter, because the sentence decides (What not to do). The 'a focus, not an action' hard case does not apply, because the focus is applying AI. The company name is unmasked; log the row.",
+   "rule_gap": "Hard cases row: A company describing itself as focused on applying AI to a named application | Current | the focus is an activity the company performs, unlike \"Our strategy focuses on cloud, AI and IoT\"."
+  },
+  {
+   "id": "axec23-7-028",
+   "target": "We operate in four primary business areas: first, the application of AI for optimized, high-confidence drug-response predictions within a large experimental space that enables a more informed selection of drug/tumor combinations to increase the probability of success during development; second, creation and development of tumor-specific 3D cell culture models driving accurate prediction of drug response with high correlation to clinical response; third, contract services and research focused on solubility improvements, stability studies, and protein production, and; fourth, production of the FDA-cleared STREAMWAY System for automated, direct-to-drain medical fluid disposal and associated products.",
+   "subheading": "Other specific risks that may be alluded to in this report.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "opus55-medium-v06",
+   "judge_note": "This is the same sentence as axec23-1-003, with the candidates swapped. Both labels are Current and concrete (example 4). The AI is one of four business areas, listed next to contract services and product sales, so kind is sell. A went wrong at Step 2 Q3 by choosing use. The label is unaffected.",
+   "rule_gap": "Step 3: When the company offers its AI to clients as a product, service or business line, kind is sell; use is AI applied in the company's own operations."
+  },
+  {
+   "id": "axec23-7-029",
+   "target": "We have committed significant capital and management resources to develop our AI business and other new business areas and intend to continue to devote significant resources to the Helomics and zPREDICTA business and other new business in this market.",
+   "subheading": "Liquidity and Plan of Financing",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both follow the hard case 'R&D or capital spending on AI, with or without amounts': Current. The capital is already committed. No amount is given, so it is not concrete (example 3). \"intend to continue\" continues existing spending, so it is not Plan.",
+   "rule_gap": null
+  }
+ ]
+}

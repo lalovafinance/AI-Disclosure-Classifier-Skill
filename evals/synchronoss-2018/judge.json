@@ -1,0 +1,58 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.1927514,
+ "duration_s": 35.6,
+ "turns": 5,
+ "input_tokens": 46874,
+ "output_tokens": 3150,
+ "outputs": [
+  {
+   "id": "sync18-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.96,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.04,
+    "NotAI": 0.0
+   },
+   "why": "Product description: \"[FIRM] Advanced Analytics ... applying machine learning and artificial intelligence\" to network, device and application data",
+   "verdict": "both",
+   "explanation": "Both follow the rules. Under the Step 3 rule that product descriptions count as the company's, and Example 7, a named product \"applying machine learning and artificial intelligence\" is firm, now, sell, so Current. The named product and data sets make it concrete (Step 4). Both candidates give concrete as the string \"True\"; the schema needs boolean true.",
+   "rule_gap": null
+  },
+  {
+   "id": "sync18-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.82,
+    "Plan": 0.0,
+    "Demand": 0.1,
+    "Risk": 0.0,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "\"Our A2P solutions are an end-to-end set of capabilities\" to \"establish an AI-driven dialogue\": the company's own product performs AI",
+   "verdict": "both",
+   "explanation": "Both follow the rules. Under the Step 3 rule on AI products versus AI-driven demand, an \"end-to-end set of capabilities\" to \"establish an AI-driven dialogue\" means the product does the AI work. That makes it firm, now, sell, so Current, as in Example 4. It is not Demand, which needs a non-AI input. Both candidates give concrete as the string \"True\", not a boolean.",
+   "rule_gap": "Hard cases row: A platform sold to help customers run AI applications (chatbots, AI-driven messaging) | Current if the sentence says the product supplies the AI capability; Demand if it only carries or hosts customers' own AI | separates AI software from network infrastructure (label here stays Current under the proposal)."
+  }
+ ]
+}

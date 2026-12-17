@@ -1,0 +1,10 @@
+run,config,id,label,owner,timing,kind,concrete,p_top,why,violations
+haiku55-high-v06-r1,haiku55-high-v06,hire20-1a-001,Risk,customers,hypothetical,threat,False,0.85,"customers' AI ""may reduce demand for our services"", a threat to the company",
+haiku55-high-v06-r2,haiku55-high-v06,hire20-1a-001,Risk,customers,hypothetical,threat,False,0.85,"""may reduce demand for our services"" is a threat from clients' AI reliance, not Demand created for the company",
+haiku55-high-v06-r3,haiku55-high-v06,hire20-1a-001,Risk,customers,hypothetical,threat,False,0.9,"""may reduce demand for our services"" states a threat from clients' AI-driven automation",
+opus55-medium-v06-r1,opus55-medium-v06,hire20-1a-001,Risk,customers,now,threat,False,0.9,"clients' AI use ""may reduce demand for our services and impact our operations"" states a threat to the company",
+opus55-medium-v06-r2,opus55-medium-v06,hire20-1a-001,Risk,customers,now,threat,False,0.9,"clients' AI use to reduce labor needs ""may reduce demand for our services"" asserts a threat",
+opus55-medium-v06-r3,opus55-medium-v06,hire20-1a-001,Risk,customers,now,threat,False,0.9,"clients' reliance on ""artificial intelligence"" ""may reduce demand for our services"" states a threat, not AI-created demand",
+sonnet55-high-v06-r1,sonnet55-high-v06,hire20-1a-001,Risk,customers,now,threat,False,0.85,"Clients' use of AI ""may reduce demand for our services"" asserts a threat to the company, not demand created by AI.",
+sonnet55-high-v06-r2,sonnet55-high-v06,hire20-1a-001,Risk,customers,now,threat,False,0.82,"clients' reliance on AI ""may reduce demand for our services and impact our operations"" asserts a threat to the company",
+sonnet55-high-v06-r3,sonnet55-high-v06,hire20-1a-001,Risk,customers,hypothetical,threat,False,0.75,"clients' reliance on AI ""may reduce demand for our services and impact our operations"" states a threat, not AI-created demand",

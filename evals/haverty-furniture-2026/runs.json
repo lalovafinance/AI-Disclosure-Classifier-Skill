@@ -1,0 +1,507 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0051506500000000005,
+  "duration_s": 15.2,
+  "turns": 5,
+  "input_tokens": 53163,
+  "output_tokens": 2400,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"have and plan to continue to partner with third parties that utilize AI tools\" asserts current partnering; the purposes are a generic list"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be exposed to new or expanded liabilities and risks\" asserts threat; the AI integration is presupposed"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00521606,
+  "duration_s": 13.4,
+  "turns": 6,
+  "input_tokens": 52848,
+  "output_tokens": 2338,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'have ... partner with third parties that utilize AI tools' asserts existing AI use; 'invest in AI technologies' adds spending"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "'we may be exposed to new or expanded liabilities and risks' from integrating AI; the claim is exposure, not use"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00520619,
+  "duration_s": 12.6,
+  "turns": 6,
+  "input_tokens": 53121,
+  "output_tokens": 2252,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"to invest in AI technologies\" and partner with AI-using third parties; asserts current investment, vague"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be exposed to new or expanded liabilities and risks\" from \"integrating and introducing AI technologies\"; a threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1327672,
+  "duration_s": 21.4,
+  "turns": 4,
+  "input_tokens": 28351,
+  "output_tokens": 742,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We have and plan to continue to partner with third parties that utilize artificial intelligence\" asserts ongoing AI partnerships and investment; purposes generic"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be exposed to new or expanded liabilities and risks\" from integrating AI asserts a threat; use only presupposed"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1198232,
+  "duration_s": 17.2,
+  "turns": 4,
+  "input_tokens": 28369,
+  "output_tokens": 657,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have and plan to continue to partner with third parties that utilize AI tools and to invest in AI\" asserts ongoing investment; generic purposes"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be exposed to new or expanded liabilities and risks\" from integrating AI presupposes use and asserts a threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1200904,
+  "duration_s": 14.1,
+  "turns": 4,
+  "input_tokens": 28361,
+  "output_tokens": 672,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have and plan to continue to partner with third parties that utilize AI tools\" asserts ongoing AI partnerships; purposes are generic"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"When integrating ... AI technologies ... we may be exposed to new or expanded liabilities and risks\" asserts threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.067478,
+  "duration_s": 18.8,
+  "turns": 4,
+  "input_tokens": 28272,
+  "output_tokens": 830,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have and plan to continue to partner with third parties that utilize AI tools and to invest in AI technologies\" asserts ongoing partnering and investment"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be exposed to new or expanded liabilities and risks\" when integrating AI asserts a possible threat, not a stated deployment"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "have26-1a-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0784453,
+  "duration_s": 18.3,
+  "turns": 5,
+  "input_tokens": 50097,
+  "output_tokens": 1010,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have and plan to continue to partner with third parties that utilize [AI] tools and to invest in AI technologies\" asserts existing partnering and investment"
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.86,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be exposed to new or expanded liabilities and risks\" when integrating AI; integration is presupposed, the claim is the risk"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "have26-1a-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0763577,
+  "duration_s": 15.9,
+  "turns": 5,
+  "input_tokens": 49289,
+  "output_tokens": 853,
+  "outputs": [
+   {
+    "id": "have26-1a-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We have and plan to continue to partner with third parties that utilize AI tools and to invest in AI technologies\" asserts ongoing partnering and investment."
+   },
+   {
+    "id": "have26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.86,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be exposed to new or expanded liabilities and risks\" from integrating AI; the integration is presupposed and the claim is the risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "have26-1a-001": [
+    "why > 25 words"
+   ]
+  }
+ }
+]

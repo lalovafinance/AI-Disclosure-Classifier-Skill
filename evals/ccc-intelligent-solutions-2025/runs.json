@@ -1,0 +1,7844 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.01747067,
+  "duration_s": 82.8,
+  "turns": 6,
+  "input_tokens": 76995,
+  "output_tokens": 21878,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "'A trusted leader in AI' is a self-description, not an action."
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "'we are uniquely positioned to provide ... AI-enhanced workflows' is a belief about position, not stated activity."
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions streamline ... vehicle damage detection, claim triage' names AI products in use."
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'actively using AI-powered solutions in production environments' with counts asserts current deployment."
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "'enabling us to provide ... AI-driven workflows' states a present offering, but the sentence centers on data assets."
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'we have released several new solutions incorporating AI' states released AI products, with no specific application named."
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'We deploy real-world AI solutions at enterprise scale' asserts current deployment, not a specific product."
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions combine our data assets with proprietary frameworks' states current products; the results named are broad."
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'more than 300 AI models, some of which are in use across more than 100 insurers' gives a count and deployment."
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'we completed the acquisition ... of EvolutionIQ ... the leading AI guidance platform' is a completed AI acquisition."
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'leverage ... AI to automate and customize routing, review, and approval processes' names specific processes in the product."
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'[FIRM] Intelligent Reinspection, launched in [YEAR], ... leveraging AI to identify priority claims' names a launched product."
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "'Estimates are further automated by AI' describes the company's estimating product without 'we', so it is the firm's."
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimate - STP solution ... combining AI, digital workflows ... to automatically initiate and populate estimates' names a product."
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'outbound subrogation solutions ... by applying AI and Natural Language Processing to claims data' names a product and process."
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'[FIRM] Inbound Subrogation applies AI and NLP ... to incoming subrogation demands' names a product and process."
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'AI is applied to validate photos and inform routing' describes the First Look product, so it is the firm's current use."
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'EvolutionIQ's claims guidance solutions leverage AI to ... guide claims professionals to next best actions' names a product."
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'EvolutionIQ offers a medical summarization solution, Medhub ... accelerates decisions with AI-driven insights' names a product."
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimating-IQ enhancement incorporates AI ... by applying machine learning to prepopulate estimates' names a product."
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "'applications power ... AI, network management, and telematics capabilities' lists AI as one of several capabilities."
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI approach is based on automated deep learning and parallel processing' describes the firm's own AI methods now in use."
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'the Company completed its acquisition of EvolutionIQ ... a company that provides AI-powered guidance' is a completed AI acquisition."
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "invest",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "'the acquisition will broaden the Company's portfolio of AI-based solutions' states a future expansion to new customers."
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "'We remain committed to delivering market-leading technology including AI solutions' is a value statement, not an action."
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'new AI tools, may not be successful' states a hypothetical failure of the company's AI offerings."
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of new technologies, such as AI or autonomous vehicles, may significantly impact our results' is a hypothetical industry threat."
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of AI solutions ... may potentially impact the future market' states a hypothetical industry threat."
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'availability of off-the-shelf AI models may increase the ability of ... competitors' is a hypothetical competitive threat."
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'new offerings from existing competitors, that utilize AI-based tools' is a competitive threat framed with 'could'."
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "'AI and machine learning technology may offer certain firms ... the opportunity to make rapid advancements' is a competitive threat."
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'New solutions utilize and will continue to be based on AI technologies' states the firm's current products use AI."
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "'market acceptance of AI-based solutions is critical to our continued success' states dependence on market acceptance, a risk."
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "'organizations must overcome any concerns with placing sensitive information on a cloud-based platform' states an adoption barrier."
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'our ability to effectively market and sell AI-based solutions ... is partly dependent upon' states dependence, a risk."
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'Customers' acceptance of the use of AI may be impacted by ... concerns relating to its reliability, bias' is a risk."
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'If our customers do not accept the use of AI ... it may have a material and adverse impact' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'governments may implement data privacy and AI regulations with which we will need to comply' is a regulatory risk."
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'If we are unable to ... achieve more widespread market acceptance of enterprise AI solutions' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'compliance with multiple conflicting and changing ... AI laws and regulations' is a regulatory burden with no specific law named."
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'use or adoption of third-party AI technologies ... may result in exposure to claims of copyright infringement' is a risk."
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Issues in the development and use of AI ... may result in reputational harm, liability' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'We use machine learning and AI technologies in our solutions and business' asserts current use; the investment described is vague."
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'may result in new or enhanced governmental or regulatory scrutiny ... litigation ... legal liability' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Compliance with new or changing laws ... relating to AI may impose significant operational costs' is a regulatory risk."
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "'A failure on our part to develop solutions to permit compliance ... may result in unforeseen costs or delays' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'we aim to develop and use AI responsibly ... we may ultimately be unsuccessful' is AI governance framed as risk."
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Fragment cut at page break; 'may require additional investment' in AI datasets and models is a hypothetical cost."
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'AI technologies ... may use algorithms, datasets, or training methodologies that may be flawed' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'third parties may deploy AI technologies in a manner that reduces customer demand for our solutions' is a stated risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.01836026,
+  "duration_s": 88.2,
+  "turns": 6,
+  "input_tokens": 64897,
+  "output_tokens": 23879,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "'A trusted leader in AI' is a positioning claim, not an action"
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "'We believe we are uniquely positioned to provide' is an opinion about capability"
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions streamline existing insurance and repair processes' names products in use"
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'more than 100 U.S. auto insurers ... actively using AI-powered solutions in production'"
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "'enabling us to provide ... AI-driven workflows' presents AI offerings as existing capability"
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'we have released several new solutions incorporating AI' states released products"
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'We deploy real-world AI solutions at enterprise scale' asserts deployment now"
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions combine our data assets' with a named result, reduced processing costs"
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'has developed more than 300 AI models, some of which are in use across more than 100 insurers'"
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'we completed the acquisition ... of EvolutionIQ' an AI guidance platform, already held"
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'leverage sophisticated rules engines and AI to automate and customize routing, review'"
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Intelligent Reinspection, launched in [YEAR], ... leveraging AI to identify priority claims'"
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Estimates are further automated by AI that combines machine learning' is a product description"
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimate - STP solution ... combining AI ... to automatically initiate and populate estimates'"
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'outbound subrogation solutions automate ... by applying AI and NLP to claims data'"
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Inbound Subrogation applies AI and NLP ... to incoming subrogation demands'"
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "'AI is applied to validate photos and inform routing' describes the First Look product in context"
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'EvolutionIQ's claims guidance solutions leverage AI to help uncover insights'"
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'offers a medical summarization solution, Medhub ... accelerates decisions with AI-driven insights'"
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimating-IQ enhancement incorporates AI into the repair estimating application'"
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "'applications power ... AI ... capabilities across the markets we serve' lists AI among current capabilities"
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI approach is based on automated deep learning' describes the company's own AI method"
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'completed its acquisition of EvolutionIQ ... a company that provides AI-powered guidance'"
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'the acquisition will broaden the Company's portfolio of AI-based solutions' is a future effect"
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "'We remain committed to delivering ... AI solutions' states a commitment, not an activity"
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'new AI tools, may not be successful' states a failure risk"
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of new technologies, such as AI or autonomous vehicles, may significantly impact our results'"
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of AI solutions ... may potentially impact the future market' for the industries"
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'off-the-shelf AI models may increase the ability of existing and new competitors to compete'"
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'new offerings from existing competitors, that utilize AI-based tools' is a competitive threat"
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'AI and machine learning technology may offer certain firms ... the opportunity' is a competitive threat"
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'New solutions utilize ... AI technologies' states present use in new products; future clause is Plan"
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'market acceptance of AI-based solutions is critical to our continued success' states dependence"
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'organizations must overcome any concerns' about cloud-based AI is an obstacle to adoption"
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'our ability to effectively market and sell AI-based solutions ... is partly dependent upon' customer acceptance"
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'Customers' acceptance of the use of AI may be impacted by public perceptions' including reliability concerns"
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'If our customers do not accept the use of AI ... may have a material and adverse impact'"
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'governments may implement data privacy and AI regulations with which we will need to comply'"
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'If we are unable to ... achieve ... acceptance of enterprise AI solutions' will adversely affect results"
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'governmental laws and regulations, including ... AI laws and regulations' in a list of risk factors"
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'use or adoption of third-party AI technologies ... may result in exposure to claims' of infringement"
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Issues in the development and use of AI ... may result in reputational harm, liability'"
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "'We use machine learning and AI technologies in our solutions and business' asserts current use"
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'introduction of AI technologies ... may result in ... regulatory scrutiny, litigation' risks"
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Compliance with new or changing laws ... relating to AI may impose significant operational costs'"
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'failure on our part ... may result in unforeseen costs or delays deploying ... AI technologies'"
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'we aim to develop and use AI responsibly ... we may ultimately be unsuccessful' in resolving issues"
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Uncertainty around new and emerging AI technologies may require additional investment'; text is truncated mid-sentence"
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'AI technologies ... may use algorithms, datasets, or training methodologies that may be flawed'"
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'third parties may deploy AI technologies in a manner that reduces customer demand for our solutions'"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.02044402,
+  "duration_s": 101.3,
+  "turns": 6,
+  "input_tokens": 77338,
+  "output_tokens": 27754,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.94,
+     "NotAI": 0.0
+    },
+    "why": "'A trusted leader in AI' names AI as a focus and describes the firm; no AI activity is stated."
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "'We believe we are uniquely positioned to provide ... AI-enhanced workflows' is an aspirational belief, not stated activity."
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions streamline ... vehicle damage detection, claim triage' states AI products in use now."
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'more than 10,000 U.S. collision repairers actively using AI-powered solutions in production' states current deployment."
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "'enabling us to provide insights, analytics, and AI-driven workflows' asserts AI offerings now, but only as a broad capability claim."
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'we have released several new solutions incorporating AI' states completed releases, though none are named."
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'We deploy real-world AI solutions at enterprise scale' states current deployment; no specific application is named."
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions combine our data assets with proprietary frameworks' states current AI products; the results named are vague."
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'[FIRM] has developed more than 300 AI models, some of which are in use across more than 100 insurers' states AI built and deployed."
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'we completed the acquisition ... of EvolutionIQ, the leading AI guidance platform' is a completed AI acquisition, still held."
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Our workflow solutions leverage sophisticated rules engines and AI to automate and customize routing' states AI in current products."
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'[FIRM] Intelligent Reinspection, launched in [YEAR], ... leveraging AI to identify priority claims' is a launched AI product."
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Estimates are further automated by AI ... to predict repair requirements, suggest estimate lines' describes the firm's product function."
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimate - STP solution ... combining AI ... to automatically initiate and populate detailed estimates' describes a current product."
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "'outbound subrogation solutions automate ... by applying AI and NLP to claims data' describes a current product."
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "'[FIRM] Inbound Subrogation applies AI and NLP ... to incoming subrogation demands' describes a current product."
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "'AI is applied to validate photos and inform routing and workflow decisions' describes a current claims workflow; the subject is implicit."
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'EvolutionIQ's claims guidance solutions leverage AI to ... guide claims professionals to next best actions' describes a current product."
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'EvolutionIQ offers a medical summarization solution, Medhub ... with AI-driven insights' names a current AI product."
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimating-IQ enhancement incorporates AI ... to prepopulate estimates with parts and labor operations' is a current feature."
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "'applications power ... AI, network management, and telematics capabilities' lists AI among capabilities in a general statement."
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI approach is based on automated deep learning and parallel processing of mathematical models' describes the firm's current method."
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'the Company completed its acquisition of EvolutionIQ ... a company that provides AI-powered guidance' is a completed AI acquisition."
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.4,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'the acquisition will broaden the Company's portfolio of AI-based solutions' — acquisition completed; the broadening is a future outcome."
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "'We remain committed to delivering market-leading technology including AI solutions' is a commitment, not a stated action."
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'new features ... including new AI tools, may not be successful' is a hypothetical product risk."
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of new technologies, such as AI ... may significantly impact our results of operations' states a hypothetical industry risk."
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of AI solutions ... may potentially impact the future market for, and operations of' states a hypothetical risk."
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'availability of off-the-shelf AI models may increase the ability of ... competitors ... to compete with our solutions' is a competitive threat."
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'This could include new competitors ... that utilize AI-based tools' is a possible competitive threat; 'this' resolves from prev."
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "'AI and machine learning technology may offer certain firms ... the opportunity ... which may impact the industry broadly' is a possible threat."
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'New solutions utilize and will continue to be based on AI technologies' states AI in current new solutions."
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'the market acceptance of AI-based solutions is critical to our continued success' states dependence on AI, which is a risk."
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'organizations must overcome any concerns with placing sensitive information on a cloud-based platform' names an adoption barrier to AI."
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'our ability to effectively market and sell AI-based solutions ... is partly dependent upon' states a dependence, which is a risk."
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Customers' acceptance of the use of AI may be impacted by public perceptions ... concerns relating to its reliability, bias' is a risk."
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'If our customers do not accept the use of AI ... it may have a material and adverse impact' states a conditional risk."
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'governments may implement data privacy and AI regulations with which we will need to comply' states a regulatory risk."
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'If we are unable to ... achieve more widespread market acceptance of enterprise AI solutions' states a conditional risk."
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'AI laws and regulations' in a list of governmental laws the firm must comply with is a regulatory risk."
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'use or adoption of third-party AI technologies ... may result in exposure to claims of copyright infringement' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Issues in the development and use of AI ... may result in reputational harm, liability' states a risk."
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'We use machine learning and AI technologies in our solutions and business' states current use."
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'The introduction of AI technologies ... may result in ... litigation, confidentiality or security risks' states a risk."
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Compliance with new or changing laws ... relating to AI may impose significant operational costs' states a regulatory risk."
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'A failure on our part to develop solutions to permit compliance ... may result in unforeseen costs or delays' states a risk."
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'we aim to develop and use AI responsibly ... we may ultimately be unsuccessful' is AI governance stated as risk."
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'Uncertainty around new AI technologies may require additional investment' is a risk; the sentence is cut off mid-clause."
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'AI technologies ... may use algorithms ... that may be flawed' states a risk from AI defects."
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'third parties may deploy AI technologies in a manner that reduces customer demand for our solutions' is a competitive risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.4315586,
+  "duration_s": 76.4,
+  "turns": 5,
+  "input_tokens": 73278,
+  "output_tokens": 9488,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "\"A trusted leader in AI\" is a self-description slogan; it states no specific AI activity"
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"uniquely positioned to provide ... AI-enhanced workflows\" implies AI offerings, but the claim is framed as a belief"
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions streamline ... vehicle damage detection, claim triage\" names specific AI products sold"
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"more than 100 U.S. auto insurers ... actively using AI-powered solutions in production\""
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"enabling us to provide ... AI-driven workflows\" asserts AI offerings, stated broadly"
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we have released several new solutions incorporating AI\" asserts AI products released"
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We deploy real-world AI solutions at enterprise scale\" asserts current deployment, stated broadly"
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions combine our data assets with proprietary frameworks\" describes existing AI products"
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.98,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"developed more than 300 AI models ... in use across more than 100 insurers\""
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we completed the acquisition ... of EvolutionIQ ... the leading AI guidance platform\""
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our workflow solutions leverage ... AI to automate ... routing, review, and approval\""
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Intelligent Reinspection, launched in [YEAR] ... leveraging AI to identify priority claims\""
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimates are further automated by AI that combines machine learning ... to predict repair requirements\""
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Our Estimate - STP solution ... combining AI ... to automatically initiate and populate detailed estimates\""
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"outbound subrogation solutions ... applying AI and Natural Language Processing (\"NLP\") to claims data\""
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] Inbound Subrogation applies AI and NLP ... to incoming subrogation demands\""
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"AI is applied to validate photos and inform routing ... determining total loss\""
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"EvolutionIQ's claims guidance solutions leverage AI\" describes an acquired subsidiary's AI product"
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"Medhub ... decodes medical documents ... with AI-driven insights\" names a specific AI product"
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimating-IQ enhancement incorporates AI ... applying machine learning to prepopulate estimates\""
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] applications power ... AI\" asserts AI capabilities in its products, stated broadly"
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI approach is based on automated deep learning\" describes the firm's AI development now"
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"completed its acquisition of EvolutionIQ ... AI-powered guidance\" is a completed AI acquisition"
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "completed acquisition \"will broaden the Company's portfolio of AI-based solutions\"; the investment has already been made"
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"remain committed to delivering ... AI solutions\" asserts continuing AI offerings, vaguely"
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"including new AI tools, may not be successful\" asserts a threat"
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of new technologies, such as AI ... may significantly impact our results\""
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of AI solutions ... may potentially impact the future market\" for the firm's industries"
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"off-the-shelf\" AI models \"may increase the ability of ... competitors\" is a competitive threat"
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"new competitors ... that utilize AI-based tools\" in a competitive-threat context"
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "AI \"may offer certain firms, including insurance carriers\" rapid advances, a competitive threat"
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"New solutions utilize and will continue to be based on AI technologies\" asserts current AI products"
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"market acceptance of AI-based solutions is critical to our continued success\" states a dependence"
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"organizations must overcome any concerns\" is a barrier to accepting the firm's AI solutions"
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "the ability to sell AI-based solutions \"is partly dependent upon\" customers' acceptance of AI"
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "acceptance \"may be impacted by ... concerns relating to its reliability, bias\""
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"If our customers do not accept the use of AI ... material and adverse impact\""
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"governments may implement data privacy and AI regulations ... additional costs\""
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to ... achieve ... market acceptance of enterprise AI solutions ... materially and adversely affected\""
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "list item of international risks: \"compliance with ... AI laws and regulations\""
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "use of third-party AI \"may result in exposure to claims of copyright infringement\""
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Issues in the development and use of AI ... may result in reputational harm, liability\""
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We use machine learning and AI technologies in our solutions ... making investments in expanding\""
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"introduction of AI technologies ... may result in ... regulatory scrutiny, litigation\""
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Compliance with new or changing laws ... relating to AI may impose significant operational costs\""
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"failure ... may result in unforeseen costs or delays deploying ... features using AI\""
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "the responsible-AI aim plus \"may ultimately be unsuccessful in identifying or resolving issues\" is governance risk"
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Uncertainty around ... AI technologies may require additional investment\" is a stated threat (fragment)"
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C5: presupposed AI \"may use algorithms, datasets ... that may be flawed\""
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"third parties may deploy AI technologies in a manner that reduces customer demand\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.42066380000000003,
+  "duration_s": 74.3,
+  "turns": 5,
+  "input_tokens": 73276,
+  "output_tokens": 9508,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"A trusted leader in AI ... [FIRM] delivers technology\" broadly asserts selling AI technology now"
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"positioned to provide ... AI-enhanced workflows that strengthen our solutions\" broadly claims AI offerings"
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions streamline ... vehicle damage detection, claim triage\" names specific AI products"
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"more than 100 U.S. auto insurers ... actively using AI-powered solutions in production\""
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"enabling us to provide insights, analytics, and AI-driven workflows\" asserts AI offerings broadly"
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we have released several new solutions incorporating AI\""
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"We deploy real-world AI solutions at enterprise scale\" asserts deployment, broadly"
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions ... resulting in reduced processing costs and leakage for our customer base\""
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.98,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"has developed more than 300 AI models ... in use across more than 100 insurers\""
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"we completed the acquisition ... of EvolutionIQ ... the leading AI guidance platform\""
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our workflow solutions leverage ... AI to automate ... routing, review, and approval processes\""
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.98,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Intelligent Reinspection, launched in [YEAR] ... leveraging AI to identify priority claims\""
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimates are further automated by AI that combines machine learning ... to predict repair requirements\""
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our Estimate - STP solution ... combining AI ... to automatically initiate and populate detailed estimates\""
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"outbound subrogation solutions automate ... by applying AI and Natural Language Processing\""
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] Inbound Subrogation applies AI and NLP ... to incoming subrogation demands\""
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "product description: \"AI is applied to validate photos and inform routing ... determining total loss\""
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"EvolutionIQ's claims guidance solutions leverage AI\" (acquired subsidiary) to guide claims professionals"
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"EvolutionIQ offers a medical summarization solution, Medhub ... with AI-driven insights\""
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.98,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimating-IQ enhancement incorporates AI ... applying machine learning to prepopulate estimates\""
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] applications power ... AI ... capabilities across the markets we serve\""
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI approach is based on automated deep learning\" describes the company's AI development"
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"the Company completed its acquisition of EvolutionIQ ... AI-powered guidance\""
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "the completed acquisition \"will broaden the Company's portfolio of AI-based solutions\"; investment already made"
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"We remain committed to delivering ... AI solutions\" implies ongoing AI delivery, stated vaguely"
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"including new AI tools, may not be successful\""
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of new technologies, such as AI ... may significantly impact our results\""
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of AI solutions ... may potentially impact the future market\" for the industries served"
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"off-the-shelf\" AI models \"may increase the ability of ... competitors\" to compete"
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"new competitors ... that utilize AI-based tools\" as a competitive threat"
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "AI \"may offer certain firms, including insurance carriers\" rapid advances, in a competition risk"
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"New solutions utilize and will continue to be based on AI technologies\""
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "dependence: \"market acceptance of AI-based solutions is critical to our continued success\""
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "organizations \"must overcome any concerns\" for cloud-based AI solutions to be accepted"
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "ability to sell AI solutions \"is partly dependent upon ... customers' acceptance of the use of AI\""
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "acceptance \"may be impacted by public perceptions ... concerns relating to its reliability, bias\""
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If our customers do not accept the use of AI ... material and adverse impact\""
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"governments may implement data privacy and AI regulations with which we will need to comply\""
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable ... to achieve more widespread market acceptance of enterprise AI solutions ... materially and adversely affected\""
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "list item of international risks: \"compliance with ... AI laws and regulations\""
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "use of third-party AI \"may result in exposure to claims of copyright infringement\"; C5"
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Issues in the development and use of AI ... may result in reputational harm, liability\""
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We use machine learning and AI technologies in our solutions ... making investments in expanding the use\""
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"introduction of AI technologies ... may result in ... regulatory scrutiny, litigation\""
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Compliance with new or changing laws ... relating to AI may impose significant operational costs\""
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"failure ... may result in unforeseen costs or delays deploying ... features using AI\""
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "responsible-AI aim but \"we may ultimately be unsuccessful in identifying or resolving issues\""
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Uncertainty around new and emerging AI technologies may require additional investment\" (truncated)"
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C5: AI in our solutions \"may use algorithms ... that may be flawed or contain deficiencies\""
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"third parties may deploy AI technologies in a manner that reduces customer demand\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.4170214,
+  "duration_s": 73.5,
+  "turns": 5,
+  "input_tokens": 60978,
+  "output_tokens": 9459,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "\"A trusted leader in AI\" is a self-description slogan, not a stated AI activity"
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "\"We believe we are uniquely positioned to provide ... AI-enhanced workflows\" states positioning, not an activity"
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions streamline ... vehicle damage detection, claim triage\" names AI products in use"
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"more than 100 U.S. auto insurers ... actively using AI-powered solutions in production\" shows AI sold now"
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"enabling us to provide ... AI-driven workflows\" asserts the company provides AI workflows, but broadly"
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"we have released several new solutions incorporating AI\" asserts AI products released"
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We deploy real-world AI solutions at enterprise scale\" asserts deployment, stated broadly"
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions combine our data assets with proprietary frameworks\" describes the company's AI products"
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.98,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] has developed more than 300 AI models ... in use across more than 100 insurers\""
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"we completed the acquisition ... of EvolutionIQ ... the leading AI guidance platform\" is a completed AI acquisition"
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our workflow solutions leverage ... AI to automate and customize routing, review, and approval\""
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.98,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Intelligent Reinspection, launched in [YEAR], ... leveraging AI to identify priority claims\" names an AI product"
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"AI that combines machine learning and estimating logic to predict repair requirements\""
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our Estimate - STP solution ... combining AI ... to automatically initiate and populate detailed estimates\""
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"outbound subrogation solutions automate ... by applying AI and Natural Language Processing\""
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] Inbound Subrogation applies AI and NLP ... to incoming subrogation demands\""
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Product description (First Look): \"AI is applied to validate photos and inform routing ... total loss\""
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"EvolutionIQ's claims guidance solutions leverage AI\" describes the acquired subsidiary's AI product"
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"EvolutionIQ offers ... Medhub, which ... accelerates decisions with AI-driven insights\" names an AI product"
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.98,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Our Estimating-IQ enhancement incorporates AI ... applying machine learning to prepopulate estimates\""
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] applications power ... AI ... capabilities across the markets we serve\" asserts AI in products, broadly"
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI approach is based on automated deep learning\" describes the company's own AI development"
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"the Company completed its acquisition of EvolutionIQ ... AI-powered guidance\" is a completed AI acquisition"
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.22,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"the acquisition will broaden ... portfolio of AI-based solutions\" presupposes completed acquisition and existing AI portfolio"
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"We remain committed to delivering ... AI solutions\" continues existing AI delivery, stated vaguely"
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"including new AI tools, may not be successful\" asserts a threat"
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of new technologies, such as AI ... may significantly impact our results\" is an industry threat"
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of AI solutions ... may potentially impact the future market\" for the company's industries"
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"off-the-shelf AI models may increase the ability of ... competitors\" is a competitive threat"
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"new competitors ... that utilize AI-based tools\" names competitors' AI as a threat"
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"AI ... may offer certain firms, including insurance carriers, the opportunity to make rapid advancements\" is a competitive threat"
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"New solutions utilize and will continue to be based on AI\" asserts AI in current products (C7)"
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"market acceptance of AI-based solutions is critical to our continued success\" states dependence"
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "customers",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.65,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"organizations must overcome any concerns with placing sensitive information\" states an obstacle to AI acceptance"
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our ability to ... sell AI-based solutions ... is partly dependent upon\" customers' acceptance states dependence"
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"acceptance of the use of AI may be impacted by ... concerns relating to its reliability, bias\""
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"If our customers do not accept the use of AI ... material and adverse impact\""
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"governments may implement data privacy and AI regulations ... additional costs\""
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable to ... achieve more widespread market acceptance of enterprise AI solutions ... adversely affected\""
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "List item of international risks: \"compliance with ... AI laws and regulations\""
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"use or adoption of third-party AI technologies ... may result in exposure to claims of copyright infringement\" (C5)"
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Issues in the development and use of AI ... may result in reputational harm, liability\""
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"We use machine learning and AI technologies in our solutions ... making investments in expanding the use of AI\""
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"introduction of AI technologies into new or existing solutions may result in ... scrutiny, litigation\""
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Compliance with new or changing laws ... relating to AI may impose significant operational costs\""
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"failure ... may result in unforeseen costs or delays deploying ... features using AI\""
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"while we aim to develop and use AI responsibly ... we may ultimately be unsuccessful\" is governance and threat"
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Uncertainty around ... AI technologies may require additional investment\" asserts uncertainty and cost"
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"AI technologies incorporated into our solutions ... may be flawed or contain deficiencies\" (C5)"
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"third parties may deploy AI technologies in a manner that reduces customer demand for our solutions\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.22988200000000003,
+  "duration_s": 123.6,
+  "turns": 5,
+  "input_tokens": 73185,
+  "output_tokens": 10868,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "\"A trusted leader in AI\" is a slogan-style self-description with no specific AI activity stated."
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.42,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.53,
+     "NotAI": 0.0
+    },
+    "why": "\"We believe we are uniquely positioned to provide\" is a belief about positioning, not a stated deployment."
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions streamline ... vehicle damage detection, claim triage\" names specific AI products and uses."
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"more than 100 U.S. auto insurers ... actively using AI-powered solutions in production\" shows AI sold and in use."
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"enabling us to provide insights, analytics, and AI-driven workflows\" asserts AI offerings; the claim is broad."
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"we have released several new solutions incorporating AI\" asserts AI products already released."
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"We deploy real-world AI solutions at enterprise scale\" asserts current deployment, stated broadly."
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions combine our data assets with proprietary frameworks ... reduced processing costs\" gives a result."
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"has developed more than 300 AI models, some in use across more than 100 insurers\" gives counts and use."
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we completed the acquisition ... of EvolutionIQ, the leading AI guidance platform\" is a completed AI investment."
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Our workflow solutions leverage ... AI to automate and customize routing, review, and approval\" describes the company's product."
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Intelligent Reinspection, launched in [YEAR] ... leveraging AI to identify priority claims\" is a named launched AI product."
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimates are further automated by AI that combines machine learning and estimating logic\" describes the product's AI function."
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our Estimate - STP solution ... combining AI, digital workflows, data\" names a product that uses AI."
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"outbound subrogation solutions ... applying AI and NLP to claims data\" describes a specific AI product."
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Inbound Subrogation applies AI and NLP ... to incoming subrogation demands\" is a product description."
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI is applied to validate photos and inform routing ... total loss\" describes the product (prev names it) with specific uses."
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"claims guidance solutions leverage AI ... guide claims professionals to next best actions\" is a specific AI product."
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"offers a medical summarization solution, Medhub ... AI-driven insights\" is a named product."
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimating-IQ enhancement incorporates AI ... applying machine learning to prepopulate estimates\" is a specific AI feature."
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"applications power ... digital workflows, AI, network management\" lists AI as one item among many capabilities."
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI approach is based on automated deep learning and parallel processing\" describes the company's own AI method."
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"the Company completed its acquisition of EvolutionIQ ... AI-powered guidance\" is a completed investment in an AI company."
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"the acquisition will broaden the Company's portfolio of AI-based solutions\" presupposes existing AI products and a completed acquisition."
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "\"We remain committed to delivering market-leading technology including AI solutions\" states a commitment, not a specific action."
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"including new AI tools, may not be successful\" asserts a risk of failure."
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of new technologies, such as AI ... may significantly impact our results\" is a stated threat."
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of AI solutions ... may potentially impact the future market\" in a risk of adverse impact."
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"off-the-shelf AI models may increase the ability of ... competitors to develop technology ... compete with our solutions\"."
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"new competitors ... that utilize AI-based tools\" is a competitive threat in context."
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"AI ... may offer certain firms, including insurance carriers, the opportunity to make rapid advancements\" implies competitive disruption."
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"New solutions utilize and will continue to be based on AI technologies\" asserts present AI use in products."
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"market acceptance of AI-based solutions is critical to our continued success\" states dependence."
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"organizations must overcome any concerns with placing sensitive information on a cloud-based platform\" states an adoption barrier."
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our ability to ... sell AI-based solutions ... is partly dependent upon ... acceptance of the use of AI\" states dependence."
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"acceptance of the use of AI may be impacted by ... concerns relating to its reliability, bias\"."
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"If our customers do not accept the use of AI ... material and adverse impact\" states a risk."
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"governments may implement data privacy and AI regulations ... additional costs and expenses\"."
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"If we are unable ... to achieve more widespread market acceptance of enterprise AI solutions ... materially and adversely affected\"."
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"compliance with multiple conflicting and changing governmental laws ... and AI laws and regulations\" is a regulatory risk list item."
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use or adoption of third-party AI technologies ... may result in exposure to claims of copyright infringement\"."
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Issues in the development and use of AI ... may result in reputational harm, liability\"."
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We use machine learning and AI technologies in our solutions ... making investments in expanding the use\" asserts use and investment."
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"introduction of AI technologies ... may result in ... regulatory scrutiny ... litigation, ... legal liability\"."
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Compliance with new or changing laws ... relating to AI may impose significant operational costs\"."
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"failure ... to permit compliance ... may result in unforeseen costs or delays deploying new and improved features using AI\"."
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we may ultimately be unsuccessful in identifying or resolving issues before they arise\" asserts a risk; the AI use is presupposed."
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Uncertainty around new and emerging AI technologies may require additional investment\" (fragment joined with next: \"costly\")."
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"AI technologies incorporated into our solutions ... may use algorithms ... that may be flawed\" asserts an error and bias risk."
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"third parties may deploy AI technologies in a manner that reduces customer demand for our solutions\"."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.21839550000000002,
+  "duration_s": 120.6,
+  "turns": 5,
+  "input_tokens": 73192,
+  "output_tokens": 10284,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "'A trusted leader in AI, customer experience...' is a slogan naming AI as a focus area, with no stated activity."
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "'We believe we are uniquely positioned to provide...' states an opinion about positioning, not a stated deployment."
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions streamline... vehicle damage detection, claim triage' describes company AI products with named applications."
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'more than 100 U.S. auto insurers... actively using AI-powered solutions in production' gives customer counts for deployed AI products."
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'enabling us to provide insights, analytics, and AI-driven workflows' asserts the company provides AI-driven products, stated broadly."
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'we have released several new solutions incorporating AI' states released AI products and R&D focus."
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'We deploy real-world AI solutions at enterprise scale' asserts current deployment, stated broadly."
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI solutions combine our data assets with proprietary frameworks... reduced processing costs' names a result of deployed AI."
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'has developed more than 300 AI models, some of which are in use across more than 100 insurers' gives amounts and use."
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'we completed the acquisition... of EvolutionIQ, the leading AI guidance platform' is a completed AI acquisition."
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'Our workflow solutions leverage sophisticated rules engines and AI to automate... routing, review, and approval' describes a company product using AI."
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'Intelligent Reinspection, launched in [YEAR]... leveraging AI to identify priority claims' names a launched AI product."
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'AI that combines machine learning and estimating logic to predict repair requirements' describes the company's product function."
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimate - STP solution... combining AI, digital workflows, data' names an AI-based product and its result."
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'outbound subrogation solutions... applying AI and NLP to claims data' is a product description with a named application."
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'Inbound Subrogation applies AI and NLP... to incoming subrogation demands' describes a named company product using AI."
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'AI is applied to validate photos and inform routing... determining total loss' describes product use of AI in a named process."
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'EvolutionIQ's claims guidance solutions leverage AI to... guide claims professionals to next best actions' is a product description."
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'EvolutionIQ offers a medical summarization solution, Medhub... AI-driven insights' names an AI product."
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'Our Estimating-IQ enhancement incorporates AI... applying machine learning to prepopulate estimates' names a product and function."
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "'applications power... digital workflows, AI, network management' lists AI as one item among several product capabilities."
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'Our AI approach is based on automated deep learning and parallel processing' describes the company's own AI technology."
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'completed its acquisition of EvolutionIQ... AI-powered guidance' is a completed AI acquisition."
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "'the acquisition will broaden the Company's portfolio of AI-based solutions' refers to a completed acquisition that adds AI products."
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.42,
+     "NotAI": 0.0
+    },
+    "why": "'We remain committed to delivering market-leading technology including AI solutions' presupposes ongoing AI delivery, stated as a commitment."
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'including new AI tools, may not be successful' asserts a possible failure of the company's new offerings."
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of new technologies, such as AI... may significantly impact our results of operations' states a threat."
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "'adoption of AI solutions... may potentially impact the future market' for the company's industries is a stated exposure."
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'off-the-shelf AI models may increase the ability of... competitors to develop technology' that competes with us is a competitive threat."
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "'new competitors... that utilize AI-based tools' is stated within a competition risk."
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.62,
+     "Generic": 0.38,
+     "NotAI": 0.0
+    },
+    "why": "'may offer certain firms... the opportunity to make rapid advancements in the development of tools which may impact the industry' reads as competitive threat."
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'New solutions utilize and will continue to be based on AI technologies' asserts AI already in the company's solutions."
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.75,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "'market acceptance of AI-based solutions is critical to our continued success' states dependence on AI."
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'organizations must overcome any concerns with placing sensitive information on a cloud-based platform' states an adoption barrier."
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.83,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "'our ability to effectively market and sell AI-based solutions... is partly dependent upon... acceptance of the use of AI' states dependence."
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'acceptance of the use of AI may be impacted by... concerns relating to its reliability, bias' states a risk."
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'If our customers do not accept the use of AI... it may have a material and adverse impact' is a stated risk."
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'governments may implement data privacy and AI regulations with which we will need to comply... additional costs' is regulation risk."
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'If we are unable... to achieve more widespread market acceptance of enterprise AI solutions... will be materially and adversely affected' states dependence."
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "'compliance with multiple conflicting and changing governmental laws... and AI laws and regulations' is a regulatory risk item."
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'use or adoption of third-party AI technologies... may result in exposure to claims of copyright infringement' names a specific IP risk."
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'Issues in the development and use of AI... may result in reputational harm, liability' asserts a risk."
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "'We use machine learning and AI technologies in our solutions and business, and we are making investments in expanding' asserts use and investment."
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'introduction of AI technologies... may result in new or enhanced governmental or regulatory scrutiny, litigation' asserts a risk."
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'Compliance with new or changing laws... relating to AI may impose significant operational costs' is regulation risk."
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "'may result in unforeseen costs or delays deploying new and improved features using AI technologies' asserts a risk."
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'we may ultimately be unsuccessful in identifying or resolving issues before they arise' is a risk; the AI development is only presupposed."
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "'Uncertainty around new and emerging AI technologies may require additional investment' joined with the next fragment, is a stated uncertainty and cost risk."
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'algorithms, datasets, or training methodologies that may be flawed... biased or insufficient training data' asserts an error risk."
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "'third parties may deploy AI technologies in a manner that reduces customer demand for our solutions' is a threat."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.2129254,
+  "duration_s": 113.6,
+  "turns": 5,
+  "input_tokens": 73181,
+  "output_tokens": 9741,
+  "outputs": [
+   {
+    "id": "ccci25-1-001",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.58,
+     "NotAI": 0.0
+    },
+    "why": "\"A trusted leader in AI\" is a slogan-style self-description with no stated product or activity"
+   },
+   {
+    "id": "ccci25-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"provide ... AI-enhanced workflows that strengthen our solutions\" presupposes AI features in its offerings, though framed as a belief"
+   },
+   {
+    "id": "ccci25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions streamline ... vehicle damage detection, claim triage\" names applications"
+   },
+   {
+    "id": "ccci25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"more than 100 U.S. auto insurers ... actively using AI-powered solutions in production\""
+   },
+   {
+    "id": "ccci25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "\"enabling us to provide insights, analytics, and AI-driven workflows\" asserts delivered AI offerings, stated broadly"
+   },
+   {
+    "id": "ccci25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we have released several new solutions incorporating AI to ... enable automation\""
+   },
+   {
+    "id": "ccci25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We deploy real-world AI solutions at enterprise scale\" asserts current deployment, stated broadly"
+   },
+   {
+    "id": "ccci25-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI solutions combine our data assets with proprietary frameworks ... reduced processing costs and leakage\""
+   },
+   {
+    "id": "ccci25-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"has developed more than 300 AI models\" in use across 100 insurers"
+   },
+   {
+    "id": "ccci25-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we completed the acquisition\" of an AI guidance platform for claims"
+   },
+   {
+    "id": "ccci25-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"workflow solutions leverage ... AI to automate and customize routing, review, and approval\""
+   },
+   {
+    "id": "ccci25-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Intelligent Reinspection ... leveraging AI to identify priority claims for repair estimate reinspection\""
+   },
+   {
+    "id": "ccci25-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"AI that combines machine learning and estimating logic to predict repair requirements\""
+   },
+   {
+    "id": "ccci25-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimate - STP solution ... combining AI ... to automatically initiate and populate detailed estimates\""
+   },
+   {
+    "id": "ccci25-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"subrogation solutions ... applying AI and Natural Language Processing to claims data\""
+   },
+   {
+    "id": "ccci25-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Inbound Subrogation applies AI and NLP ... to incoming subrogation demands\""
+   },
+   {
+    "id": "ccci25-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI is applied to validate photos and inform routing ... including determining total loss\" in the company's product"
+   },
+   {
+    "id": "ccci25-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"claims guidance solutions leverage AI to ... guide claims professionals to next best actions\""
+   },
+   {
+    "id": "ccci25-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"offers a medical summarization solution, Medhub ... accelerates decisions with AI-driven insights\""
+   },
+   {
+    "id": "ccci25-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Estimating-IQ ... applying machine learning to prepopulate estimates ... based on photos of vehicle damage\""
+   },
+   {
+    "id": "ccci25-1-021",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"applications power ... digital workflows, AI, network management\"; AI is one item in a bundle"
+   },
+   {
+    "id": "ccci25-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI approach is based on automated deep learning and parallel processing of mathematical models\""
+   },
+   {
+    "id": "ccci25-7-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"the Company completed its acquisition of EvolutionIQ\", a provider of AI-powered guidance"
+   },
+   {
+    "id": "ccci25-7-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"will broaden the Company's portfolio of AI-based solutions\" presupposes an existing AI portfolio and a completed acquisition"
+   },
+   {
+    "id": "ccci25-7-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.33,
+     "NotAI": 0.0
+    },
+    "why": "\"remain committed to delivering ... including AI solutions\" presupposes ongoing delivery, stated vaguely"
+   },
+   {
+    "id": "ccci25-1a-026",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"new AI tools, may not be successful\" asserts a risk of failure"
+   },
+   {
+    "id": "ccci25-1a-027",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of new technologies, such as AI ... may significantly impact our results\""
+   },
+   {
+    "id": "ccci25-1a-028",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"adoption of AI solutions ... may potentially impact the future market\" for its industries"
+   },
+   {
+    "id": "ccci25-1a-029",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"off-the-shelf\" AI models \"may increase the ability of ... competitors\" to compete"
+   },
+   {
+    "id": "ccci25-1a-030",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"new competitors ... that utilize AI-based tools\" in a competition risk passage"
+   },
+   {
+    "id": "ccci25-1a-031",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "AI \"may offer certain firms, including insurance carriers, the opportunity to make rapid advancements\" that may impact the industry"
+   },
+   {
+    "id": "ccci25-1a-032",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"New solutions utilize and will continue to be based on AI technologies\" asserts current use and continuation"
+   },
+   {
+    "id": "ccci25-1a-033",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"market acceptance of AI-based solutions is critical to our continued success\" states dependence"
+   },
+   {
+    "id": "ccci25-1a-034",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"organizations must overcome any concerns\" before cloud-based AI solutions are widely accepted"
+   },
+   {
+    "id": "ccci25-1a-035",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "ability to sell AI-based solutions \"is partly dependent\" on customers' acceptance of AI"
+   },
+   {
+    "id": "ccci25-1a-036",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.87,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"acceptance of the use of AI may be impacted by ... concerns relating to its reliability, bias\""
+   },
+   {
+    "id": "ccci25-1a-037",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If our customers do not accept the use of AI ... material and adverse impact\""
+   },
+   {
+    "id": "ccci25-1a-038",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"governments may implement data privacy and AI regulations ... additional costs and expenses\""
+   },
+   {
+    "id": "ccci25-1a-039",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"unable ... to achieve more widespread market acceptance of enterprise AI solutions ... materially and adversely affected\""
+   },
+   {
+    "id": "ccci25-1a-040",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "list item: \"compliance with multiple conflicting and changing ... AI laws and regulations\" as an international risk"
+   },
+   {
+    "id": "ccci25-1a-041",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use or adoption of third-party AI technologies ... may result in exposure to claims of copyright infringement\""
+   },
+   {
+    "id": "ccci25-1a-042",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Issues in the development and use of AI ... may result in reputational harm, liability\""
+   },
+   {
+    "id": "ccci25-1a-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We use machine learning and AI technologies in our solutions ... making investments in expanding the use\""
+   },
+   {
+    "id": "ccci25-1a-044",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "AI introduction \"may result in new or enhanced governmental or regulatory scrutiny ... litigation\""
+   },
+   {
+    "id": "ccci25-1a-045",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "compliance with AI laws \"may impose significant operational costs and may limit our ability\""
+   },
+   {
+    "id": "ccci25-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "failure to permit compliance \"may result in unforeseen costs or delays deploying new and improved features using AI\""
+   },
+   {
+    "id": "ccci25-1a-047",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may ultimately be unsuccessful in identifying or resolving issues before they arise\""
+   },
+   {
+    "id": "ccci25-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Uncertainty around new and emerging AI technologies may require additional investment\" (fragment joined with next)"
+   },
+   {
+    "id": "ccci25-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "AI \"may use algorithms, datasets ... that may be flawed or contain deficiencies\""
+   },
+   {
+    "id": "ccci25-1a-050",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"third parties may deploy AI technologies in a manner that reduces customer demand\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

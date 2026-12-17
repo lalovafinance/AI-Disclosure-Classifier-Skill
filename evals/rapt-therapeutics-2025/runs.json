@@ -1,0 +1,817 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.006838220000000001,
+  "duration_s": 24.7,
+  "turns": 6,
+  "input_tokens": 55422,
+  "output_tokens": 5144,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'may include ... eliminating a prior executive order that directed HHS to establish an AI task force' is government AI policy uncertainty"
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "'eliminating a prior executive order that directed HHS to establish an AI task force' is government AI policy action; uncertain"
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'attacks enhanced or facilitated by AI' is one item in a broad list of threats; attackers using AI, may occur"
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'could be leaked ... use of generative AI technologies by our personnel or our vendors' is a hypothetical data-leak threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.006065549999999999,
+  "duration_s": 19.1,
+  "turns": 6,
+  "input_tokens": 55377,
+  "output_tokens": 3633,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "rescinding and eliminating prior executive orders, including one directing HHS to establish an AI task force, may create uncertainty"
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "eliminating a prior executive order that directed HHS to establish an AI task force; government action on AI is regulation risk"
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "attacks enhanced or facilitated by AI and other similar threats; AI is one item in a list of threats"
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "could be leaked ... as a result of ... the use of generative AI technologies by our personnel or our vendors"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0062939,
+  "duration_s": 21.3,
+  "turns": 6,
+  "input_tokens": 53553,
+  "output_tokens": 4217,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an AI task force\" is government AI policy change"
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an AI task force\" is government AI policy change"
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks enhanced or facilitated by AI\" is one item in a list of threats; attackers' AI is a threat"
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"could be leaked ... as a result of ... use of generative AI technologies by our personnel\" asserts a hypothetical threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.144769,
+  "duration_s": 17.8,
+  "turns": 4,
+  "input_tokens": 29015,
+  "output_tokens": 1080,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "government action \"eliminating a prior executive order that directed HHS to establish an artificial intelligence (\"AI\") task force\" is AI regulation"
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "government action \"eliminating a prior executive order that directed HHS to establish an AI task force\" is AI regulation"
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks enhanced or facilitated by AI\" listed among cybersecurity threats"
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "sensitive data \"could be leaked\" through \"use of generative AI technologies by our personnel or our vendors\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1315858,
+  "duration_s": 14.9,
+  "turns": 4,
+  "input_tokens": 29005,
+  "output_tokens": 988,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "government action on AI: \"eliminating a prior executive order that directed HHS to establish an artificial intelligence (\"AI\") task force\""
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "government action on AI: \"eliminating a prior executive order that directed HHS to establish an AI task force\""
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "attackers using AI: \"attacks enhanced or facilitated by AI\" listed among threats"
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive data ... could be leaked ... in connection with the use of generative AI technologies by our personnel or our vendors\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1442442,
+  "duration_s": 16.2,
+  "turns": 4,
+  "input_tokens": 29087,
+  "output_tokens": 1039,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an artificial intelligence (\"AI\") task force\": government action on AI creates uncertainty"
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an AI task force\": government action on AI, a source of uncertainty"
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks enhanced or facilitated by AI\" listed among threats the company faces"
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive data ... could be leaked ... in connection with the use of generative AI technologies by our personnel or our vendors\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.09209110000000001,
+  "duration_s": 21.1,
+  "turns": 5,
+  "input_tokens": 51384,
+  "output_tokens": 1547,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an artificial intelligence task force\" is government action on AI, listed as a source of policy uncertainty."
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an AI task force\" is government action on AI, listed as a source of policy uncertainty."
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks enhanced or facilitated by AI\" is a cyber threat, one item in a long list of threats."
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive data of the Company could be leaked ... in connection with the use of generative AI technologies by our personnel or our vendors\" is a data-leak risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rapt25-1-001": [
+    "why > 25 words"
+   ],
+   "rapt25-1a-002": [
+    "why > 25 words"
+   ],
+   "rapt25-1a-004": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.08486679999999999,
+  "duration_s": 18.3,
+  "turns": 5,
+  "input_tokens": 51351,
+  "output_tokens": 1406,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an artificial intelligence task force\" is government action on AI, listed among policy-change uncertainties."
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an AI task force\" is government action on AI, listed among policy-change uncertainties."
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks enhanced or facilitated by AI\" is one threat in a list of cyber threats."
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive data of the Company could be leaked ... in connection with the use of generative AI technologies by our personnel or our vendors\" states a data-leak threat."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rapt25-1a-004": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.08584030000000001,
+  "duration_s": 18.6,
+  "turns": 5,
+  "input_tokens": 51404,
+  "output_tokens": 1488,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an artificial intelligence (\"AI\") task force\" is government action on AI, in a policy-uncertainty passage"
+   },
+   {
+    "id": "rapt25-1a-002",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"eliminating a prior executive order that directed HHS to establish an AI task force\" is government action on AI, framed as policy uncertainty"
+   },
+   {
+    "id": "rapt25-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks enhanced or facilitated by AI\" is listed among evolving cyber threats"
+   },
+   {
+    "id": "rapt25-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"sensitive data ... could be leaked ... in connection with the use of generative AI technologies by our personnel or our vendors\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

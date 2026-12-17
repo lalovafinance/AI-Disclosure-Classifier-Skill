@@ -1,0 +1,123 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1860388,
+  "duration_s": 33.2,
+  "input_tokens": 47708,
+  "output_tokens": 2659,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 1,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 a10n19-7-003: why > 25 words"
+   ],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.086,
+   "duration_s_mean": 80.7,
+   "output_tokens_mean": 1247,
+   "label_counts_majority": {
+    "Current": 3
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.128,
+   "duration_s_mean": 17.4,
+   "output_tokens_mean": 829,
+   "label_counts_majority": {
+    "Current": 3
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "a10n19-1-001",
+   "target": "Our portfolio of software and hardware solutions combines industry-leading performance and scale with advanced intelligent automation, machine learning, data driven analytics, and threat intelligence to ensure security and availability of customer applications across their multi-cloud and mobile infrastructure networks, including on-premise, private and public clouds.",
+   "subheading": "",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. Step 3's product-description rule and Example 7 decide it: the company's portfolio includes ML now, so it is Current. Step 4 makes it not concrete because 'the portfolio' and 'security and availability' are broad. B's 'buzzwords' note doesn't change the class, because the 'long, excited sentence' caution applies only when no activity is stated.",
+   "rule_gap": null
+  },
+  {
+   "id": "a10n19-1-002",
+   "target": "automatic attack learning, to identify and thwart zero-day attacks, and enhanced machine learning (ML) with always-on adaptive learning.",
+   "subheading": "2.aGalaxy TPS",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Both candidates are right. The fragment describes what a product feature does, not just a product name, so the Troubleshooting fragment rule says to label what it states. Example 7 and the cyber-defense Hard cases row make it Current. The named product (TPS, from the subheading) and the zero-day application make it concrete under Step 4.",
+   "rule_gap": null
+  },
+  {
+   "id": "a10n19-7-003",
+   "target": "Our portfolio of software and hardware solutions combines industry-leading performance and scale with advanced intelligent automation, machine learning, data driven analytics, and threat intelligence to ensure security and availability of customer applications across their multi-cloud and mobile infrastructure",
+   "subheading": "",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates are right. This is the same sentence as a10n19-1-001, cut before 'networks', and the split changes nothing. Step 3's product-description rule and Example 7 make it Current. Step 4 makes it not concrete. B's 'buzzwords' remark is only commentary: the target states real product activity, so the 'no stated activity is Generic' caution doesn't apply.",
+   "rule_gap": null
+  }
+ ]
+}

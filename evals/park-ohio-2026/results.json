@@ -1,0 +1,167 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.22948040000000003,
+  "duration_s": 40.8,
+  "input_tokens": 50548,
+  "output_tokens": 4252,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 15,
+   "outputs_expected": 15,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 5,
+   "majority_matches_judge": 5,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.086,
+   "duration_s_mean": 21.7,
+   "output_tokens_mean": 1600,
+   "label_counts_majority": {
+    "Generic": 1,
+    "Risk": 4
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 1,
+   "outputs_returned": 15,
+   "outputs_expected": 15,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 5,
+   "majority_matches_judge": 5,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.161,
+   "duration_s_mean": 18.3,
+   "output_tokens_mean": 1331,
+   "label_counts_majority": {
+    "Generic": 1,
+    "Risk": 4
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "park26-1a-001",
+   "target": "We may be incorporating artificial intelligence (\"AI\") technologies into our products, services and processes.",
+   "subheading": "individual claims or consumer class actions, commercial litigation, administrative, and civil or criminal investigations or actions, regulatory intervention and sanctions or fines, investigation and remediation costs, loss of intellectual property, release of confidential information, and costs related to alteration or corruption of data or systems.",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Under Step 3, firm/hypothetical/use matches no Current, Plan or Risk row, so it falls through to Generic. Both labels say Generic. B went wrong at Step 2 Q3: kind general covers only commentary, opinions, definitions, trends, negations and ended activity. Possibly incorporating AI into products and processes is use. Rule 1: the risk is in the next sentence, not this one.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-002",
+   "target": "The introduction of AI and machine-learning technologies, particularly generative AI, into internal processes, third-party services and/or new and existing offerings, may result in new or expanded risks and liabilities due to enhanced governmental or regulatory scrutiny, litigation, compliance issues, ethical concerns, confidentiality or security risks, as well as other factors that could adversely affect our business, reputation and financial results.",
+   "subheading": "individual claims or consumer class actions, commercial litigation, administrative, and civil or criminal investigations or actions, regulatory intervention and sanctions or fines, investigation and remediation costs, loss of intellectual property, release of confidential information, and costs related to alteration or corruption of data or systems.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the \"asserted, not presupposed\" rule (Step 3) and example 18: introducing AI is assumed, and the claim is the risk and liability. Both candidates correctly give firm, hypothetical, threat, Risk and not concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-003",
+   "target": "In addition, our personnel could, unbeknownst to us, improperly utilize AI and machine-learning technology while carrying out their responsibilities.",
+   "subheading": "individual claims or consumer class actions, commercial litigation, administrative, and civil or criminal investigations or actions, regulatory intervention and sanctions or fines, investigation and remediation costs, loss of intellectual property, release of confidential information, and costs related to alteration or corruption of data or systems.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "neither",
+   "judge_note": "Both labels say Risk, which is correct (Step 3: any owner plus threat). But both went wrong at Step 2 Q1: owner \"firm\" explicitly includes employees, so \"our personnel\" is firm, not others. \"Unbeknownst to us\" makes the use unauthorized, but it is still the company's employees.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-004",
+   "target": "The use of AI in third-party services and the development of our products and services could also cause loss of intellectual property, as well as subject us to risks related to intellectual property infringement or misappropriation, data privacy and cybersecurity.",
+   "subheading": "individual claims or consumer class actions, commercial litigation, administrative, and civil or criminal investigations or actions, regulatory intervention and sanctions or fines, investigation and remediation costs, loss of intellectual property, release of confidential information, and costs related to alteration or corruption of data or systems.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Decided by the \"asserted, not presupposed\" rule and example 18: AI use in \"the development of our products\" is assumed, and only the IP, privacy and cybersecurity risk is claimed. Both candidates correctly give firm, hypothetical, threat, Risk and not concrete.",
+   "rule_gap": null
+  },
+  {
+   "id": "park26-1a-005",
+   "target": "The use of AI can lead to unintended consequences, including generating content that appears correct but is factually inaccurate, misleading or otherwise flawed, or that results in unintended biases and discriminatory outcomes, which could harm our reputation and business and expose us to risks related to inaccuracies or errors in the output of such technologies",
+   "subheading": "individual claims or consumer class actions, commercial litigation, administrative, and civil or criminal investigations or actions, regulatory intervention and sanctions or fines, investigation and remediation costs, loss of intellectual property, release of confidential information, and costs related to alteration or corruption of data or systems.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3: Risk takes any owner when the kind is threat. The sentence asserts harm from inaccurate or biased AI output (like example 18). It does not say whose AI, so owner none is acceptable, and Rule 1 stops prev from supplying firm. Both candidates match. The target has no final period, but it is a complete claim.",
+   "rule_gap": null
+  }
+ ]
+}

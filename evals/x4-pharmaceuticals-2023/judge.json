@@ -1,0 +1,58 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2110782,
+ "duration_s": 44.1,
+ "turns": 5,
+ "input_tokens": 47436,
+ "output_tokens": 3964,
+ "outputs": [
+  {
+   "id": "x4ph23-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.9,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"we have also completed a study using artificial intelligence\" on a 300-million-life claims database: completed firm AI use, not ended",
+   "verdict": "both",
+   "explanation": "Both candidates give firm/now/use, Current, concrete. That matches the Step 3 rule 'Completed is not ended', as in example 8's completed training: the study finished, and the sentence does not say it stopped. Neither went wrong at any step. A's why cites 'C12', which is no example or Hard-cases row. Both give concrete as the string \"True\", not a boolean.",
+   "rule_gap": "Hard cases row: A completed one-off AI study or analysis (for example, AI analysis of a claims database to size a market) | Current | completed use, not ended activity; Q2's 'still in place' wording leaves such one-off studies unclear."
+  },
+  {
+   "id": "x4ph23-1a-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.85,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.15,
+    "NotAI": 0.0
+   },
+   "why": "\"additional research using artificial intelligence, which interrogated a database of more than 300 million anonymized patient records\" states AI use behind the firm's estimate",
+   "verdict": "both",
+   "explanation": "Both follow the rules. The relative clause states that AI research was done; it does not presuppose it (Step 3 'Asserted, not presupposed'). The Risk subheading does not decide (last Hard-cases row). 'Additional research' lacks 'we', but the firm's estimate rests on it, and using a vendor's AI still counts (Hard cases). Both concrete values are strings, not booleans.",
+   "rule_gap": null
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.1473508,
+ "duration_s": 18.5,
+ "turns": 5,
+ "input_tokens": 46233,
+ "output_tokens": 1026,
+ "outputs": [
+  {
+   "id": "inst25-1-001",
+   "owner": "others",
+   "timing": "hypothetical",
+   "kind": "regulation",
+   "label": "Risk",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.93,
+    "Generic": 0.07,
+    "NotAI": 0.0
+   },
+   "why": "\"eliminating the Biden administration's executive order that directed HHS to establishing an AI task force\" is possible government action on AI",
+   "verdict": "both",
+   "explanation": "The deciding rule is the Hard cases row \"AI laws and regulation, even described neutrally → Risk\", like example 21. Rescinding an executive order on AI is government action on AI. That makes the owner others, the kind regulation and the timing hypothetical (\"may include\"). It is concrete because it names a specific order and HHS task force. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

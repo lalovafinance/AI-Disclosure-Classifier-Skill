@@ -1,0 +1,69 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.18923260000000003,
+ "duration_s": 33.0,
+ "turns": 5,
+ "input_tokens": 47042,
+ "output_tokens": 2956,
+ "outputs": [
+  {
+   "id": "ocul21-1-001",
+   "owner": "others",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Generic",
+   "concrete": true,
+   "probs": {
+    "Current": 0.12,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.03,
+    "Generic": 0.85,
+    "NotAI": 0.0
+   },
+   "why": "\"MSB Docs ... signed a partnership with AuthBridge ... AI-driven OCR\" is another company's AI, described without any threat"
+  },
+  {
+   "id": "ocul21-1-002",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.15,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.85,
+    "NotAI": 0.0
+   },
+   "why": "Fragment: bare list item \"AI-driven bulk ingress/egress data processing services engine\" names a product but states no claim or activity"
+  },
+  {
+   "id": "ocul21-1-003",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.15,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.85,
+    "NotAI": 0.0
+   },
+   "why": "Fragment: bare list item \"multi-cloud services alerting/logging AI-driven engine\" names a product but states no claim or activity"
+  }
+ ]
+}

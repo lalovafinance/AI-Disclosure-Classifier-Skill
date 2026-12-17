@@ -1,0 +1,77 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.18579640000000003,
+  "duration_s": 35.7,
+  "input_tokens": 45970,
+  "output_tokens": 3002,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 1,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.066,
+   "duration_s_mean": 15.1,
+   "output_tokens_mean": 673,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.116,
+   "duration_s_mean": 14.6,
+   "output_tokens_mean": 413,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "hire20-1a-001",
+   "target": "Our clients increasingly rely on automation, artificial intelligence and other new technologies to reduce their dependence on labor needs, which may reduce demand for our services and impact our operations.",
+   "subheading": "Advances in technology may disrupt the labor and recruiting markets.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Step 3 Q3: kind demand needs customers' AI to create demand; clients' AI that \"may reduce demand for our services\" is a harm, so threat → Risk (cf. Example 19). Both candidates follow the rules, with identical owner, timing, kind and concrete; only nit: concrete is the string \"False\", not the schema's boolean (Step 5).",
+   "rule_gap": null
+  }
+ ]
+}

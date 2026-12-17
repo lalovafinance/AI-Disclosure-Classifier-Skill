@@ -1,0 +1,99 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1686034,
+  "duration_s": 27.8,
+  "input_tokens": 46808,
+  "output_tokens": 1969,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.074,
+   "duration_s_mean": 53.8,
+   "output_tokens_mean": 946,
+   "label_counts_majority": {
+    "Current": 2
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.122,
+   "duration_s_mean": 13.0,
+   "output_tokens_mean": 641,
+   "label_counts_majority": {
+    "Current": 2
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "ftic20-1-001",
+   "target": "The results are fed back to fine-tune machine learning algorithms for identification and prediction of fraudulent transactions and other financial crimes such as money laundering and sanction breaches.",
+   "subheading": "Forensic and Litigation Consulting",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 Current (firm, now, use). The prev sentence's \"our forensic investigations team\" shows whose ML this is (critical rule 1), and the target names its uses: fraud, money laundering and sanctions detection. This matches example 1. Both candidates are correct. Their concrete value is the string \"True\" where the schema wants the boolean true.",
+   "rule_gap": null
+  },
+  {
+   "id": "ftic20-1-002",
+   "target": "With Acuity®, we drive review efficiency by leveraging the power of analytics and artificial intelligence while ensuring rigorous project and budget oversight.",
+   "subheading": "Economic Consulting",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": true,
+   "correct": "both",
+   "judge_note": "Step 3 Current, matching example 4 (sells an AI-enabled offering). \"We drive ... by leveraging\" states an action, so this is not the slogan in example 26. Acuity and document review make it concrete. Both candidates are correct. Choosing sell over use is a judgment call that no rule settles, but the label is Current either way. Their concrete value should be the boolean true.",
+   "rule_gap": "Hard cases row: A service firm using AI to deliver a named client offering (managed review, consulting) | Current, kind sell | the AI is part of what clients buy; use kind use only for internal operations."
+  }
+ ]
+}

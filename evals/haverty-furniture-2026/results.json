@@ -1,0 +1,106 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.19734,
+  "duration_s": 31.4,
+  "input_tokens": 68485,
+  "output_tokens": 2482,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 3,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 have26-1a-001: why > 25 words",
+    "sonnet55-high-v06-r2 have26-1a-001: why > 25 words",
+    "sonnet55-high-v06-r3 have26-1a-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.074,
+   "duration_s_mean": 17.7,
+   "output_tokens_mean": 898,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 6,
+   "outputs_expected": 6,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 2,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.124,
+   "duration_s_mean": 17.6,
+   "output_tokens_mean": 690,
+   "label_counts_majority": {
+    "Current": 1,
+    "Risk": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "have26-1a-001",
+   "target": "We have and plan to continue to partner with third parties that utilize artificial intelligence (\"AI\") tools and to invest in AI technologies to enhance our customers' shopping experience and our employees' work experience and to improve efficiencies of our supply chain, operations, management functions and talent recruitment and development.",
+   "subheading": "cyber-attacks, malware and ransomware attacks, security breaches, severe weather, natural disasters, and errors by employees.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Hard case \"We continue to invest in AI\" and Example 3 decide it. \"We have ... partner\" and \"continue ... to invest\" assert ongoing investment, so it is Current, not concrete. \"plan to continue\" is not Plan because Plan covers only activities not yet underway (Step 3). Both candidates agree. Both wrote concrete as the string \"False\", but the schema requires a boolean.",
+   "rule_gap": null
+  },
+  {
+   "id": "have26-1a-002",
+   "target": "When integrating and introducing AI technologies into our platforms, processes and systems, we may be exposed to new or expanded liabilities and risks due to evolving governmental regulations, litigation, data privacy risks and compliance issues in a disparate and at times conflicting regulatory environment, all of which could negatively affect our financial performance and business reputation.",
+   "subheading": "cyber-attacks, malware and ransomware attacks, security breaches, severe weather, natural disasters, and errors by employees.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Example 18 and the Step 3 rule \"Asserted, not presupposed\" decide it. \"When integrating and introducing AI technologies\" only presupposes use. The asserted claim is \"we may be exposed to ... liabilities\", a hypothetical threat, so it is Risk, not concrete. Both candidates agree. Both wrote concrete as the string \"False\", but the schema requires a boolean.",
+   "rule_gap": null
+  }
+ ]
+}

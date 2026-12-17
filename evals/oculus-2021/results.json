@@ -1,0 +1,126 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.18923260000000003,
+  "duration_s": 33.0,
+  "input_tokens": 47042,
+  "output_tokens": 2956,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 2,
+   "mean_run_accuracy_vs_judge": 0.667,
+   "cost_usd_mean": 0.084,
+   "duration_s_mean": 19.5,
+   "output_tokens_mean": 1472,
+   "label_counts_majority": {
+    "Current": 1,
+    "Generic": 2
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 1,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 2,
+   "violation_examples": [
+    "opus55-medium-v06-r1 ocul21-1-002: label Generic != implied Current",
+    "opus55-medium-v06-r1 ocul21-1-003: label Generic != implied Current"
+   ],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 0.556,
+   "cost_usd_mean": 0.139,
+   "duration_s_mean": 18.7,
+   "output_tokens_mean": 1068,
+   "label_counts_majority": {
+    "Generic": 1,
+    "Current": 2
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "ocul21-1-001",
+   "target": "MSB Docs > Founded in [YEAR] with estimated FY20 revenues of $7M, signed a partnership with AuthBridge in December [YEAR] to provide an AI-driven OCR digital document signature solution.",
+   "subheading": "Materials and Supplies",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Generic",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "judge": "Generic",
+   "judge_concrete": true,
+   "correct": null,
+   "judge_note": "\"MSB Docs ... signed a partnership with AuthBridge ... AI-driven OCR\" is another company's AI, described without any threat",
+   "rule_gap": null
+  },
+  {
+   "id": "ocul21-1-002",
+   "target": "Cloud-native AI-driven bulk ingress/egress data processing services engine",
+   "subheading": "Research and Development",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Current",
+    "Current"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": null,
+   "judge_note": "Fragment: bare list item \"AI-driven bulk ingress/egress data processing services engine\" names a product but states no claim or activity",
+   "rule_gap": null
+  },
+  {
+   "id": "ocul21-1-003",
+   "target": "Cloud-native multi-cloud services alerting/logging AI-driven engine",
+   "subheading": "Research and Development",
+   "sonnet55-high-v06": "Generic",
+   "sonnet55-high-v06_runs": [
+    "Generic",
+    "Generic",
+    "Generic"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Generic",
+    "Current",
+    "Current"
+   ],
+   "judge": "Generic",
+   "judge_concrete": false,
+   "correct": null,
+   "judge_note": "Fragment: bare list item \"multi-cloud services alerting/logging AI-driven engine\" names a product but states no claim or activity",
+   "rule_gap": null
+  }
+ ]
+}

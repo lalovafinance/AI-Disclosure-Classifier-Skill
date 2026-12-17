@@ -1,0 +1,350 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:SKILL.md",
+   "Glob",
+   "Read:SKILL.md",
+   "Read:SKILL.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00321609,
+  "duration_s": 16.7,
+  "turns": 6,
+  "input_tokens": 46182,
+  "output_tokens": 2697,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "label": "Generic",
+    "probabilities": {
+     "Current": 0.03,
+     "Plan": 0.04,
+     "Demand": 0.02,
+     "Risk": 0.03,
+     "Generic": 0.8,
+     "NotAI": 0.08
+    },
+    "concrete": false,
+    "reason": "Names AI only in a general list of technologies that organizations and the U.S. should lead in; no company-specific use, plan, demand, or risk is described."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pers20-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing probs",
+    "missing why"
+   ]
+  }
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00488539,
+  "duration_s": 11.9,
+  "turns": 5,
+  "input_tokens": 53184,
+  "output_tokens": 1760,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.01,
+     "Plan": 0.01,
+     "Demand": 0.01,
+     "Risk": 0.01,
+     "Generic": 0.95,
+     "NotAI": 0.01
+    },
+    "why": "\"expand the U.S.' lead in myriad essential capabilities such as cybersecurity and artificial intelligence\" names AI as a capability area, with no actor or action"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Read:input.jsonl",
+   "Skill",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.004878790000000001,
+  "duration_s": 11.3,
+  "turns": 6,
+  "input_tokens": 53074,
+  "output_tokens": 1730,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.01,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "General national-capability statement listing artificial intelligence as a lead area; no firm, customer or timed activity stated."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.12312700000000001,
+  "duration_s": 14.1,
+  "turns": 4,
+  "input_tokens": 28055,
+  "output_tokens": 378,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.92,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer ... capabilities such as cybersecurity and artificial intelligence\" is a market expectation, no firm activity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1128216,
+  "duration_s": 11.9,
+  "turns": 4,
+  "input_tokens": 28076,
+  "output_tokens": 421,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer advanced research ... such as cybersecurity and artificial intelligence\" is market commentary with no firm activity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1249314,
+  "duration_s": 9.5,
+  "turns": 4,
+  "input_tokens": 28154,
+  "output_tokens": 445,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer ... capabilities such as ... artificial intelligence\" is market commentary with no company AI activity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.06476319999999999,
+  "duration_s": 15.3,
+  "turns": 4,
+  "input_tokens": 27968,
+  "output_tokens": 677,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.01,
+     "Demand": 0.05,
+     "Risk": 0.02,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer advanced research and development initiatives\" is general market commentary naming AI as a capability area, with no action by the firm."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pers20-1-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0639492,
+  "duration_s": 13.0,
+  "turns": 4,
+  "input_tokens": 27967,
+  "output_tokens": 596,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.1,
+     "Risk": 0.03,
+     "Generic": 0.82,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer advanced research and development initiatives\" is market commentary naming AI as a capability area, with no company action."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0583146,
+  "duration_s": 13.3,
+  "turns": 4,
+  "input_tokens": 27966,
+  "output_tokens": 600,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.02,
+     "Demand": 0.12,
+     "Risk": 0.01,
+     "Generic": 0.83,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer advanced research and development initiatives\" is market commentary, with no firm action on AI."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

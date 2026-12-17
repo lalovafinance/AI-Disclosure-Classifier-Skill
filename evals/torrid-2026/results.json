@@ -1,0 +1,121 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.19174760000000002,
+  "duration_s": 36.0,
+  "input_tokens": 48061,
+  "output_tokens": 2875,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.083,
+   "duration_s_mean": 18.0,
+   "output_tokens_mean": 1184,
+   "label_counts_majority": {
+    "Risk": 3
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 9,
+   "outputs_expected": 9,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 3,
+   "majority_matches_judge": 3,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.129,
+   "duration_s_mean": 13.6,
+   "output_tokens_mean": 808,
+   "label_counts_majority": {
+    "Risk": 3
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "torr26-1a-001",
+   "target": "•our failure to effectively utilize information systems and implement new technologies or misuse or unauthorized use of these systems and technologies, including artificial intelligence and machine learning technologies;",
+   "subheading": "•our failure to find employees that reflect our brand image and embody our culture;",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates follow the rules and agree on every field. The deciding rule is the Hard cases row \"AI in a forward-looking statements disclaimer\" → Risk, and Example 23 (AI in a risk list) is the closest match. The sentence states a failure or misuse risk, not a deployment, so Step 3 gives Risk. Concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "torr26-1a-002",
+   "target": "Failure to effectively utilize information systems, implement new technologies, and manage AI-related risks could disrupt our business or reduce our sales or profitability.",
+   "subheading": "We depend on key members of our executive management team and may not be able to retain or replace these individuals or recruit additional personnel, which could harm our business.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both candidates follow the rules and agree on every field. Under the Step 3 rule \"Asserted, not presupposed\" (Example 18), any AI use is only assumed and the claim is the harm (\"could disrupt\"), so the label is Risk. The next sentence describes non-AI systems and adds no claim (Critical rule 1). Concrete is false.",
+   "rule_gap": null
+  },
+  {
+   "id": "torr26-1a-003",
+   "target": "The increasing use of artificial intelligence (\"AI\") and machine learning technologies also introduces new risks, such as AI-driven system failures, data biases, potential vulnerabilities to AI-specific threats, AI model drift, explainability issues, and potential liability for AI-related errors or biases.",
+   "subheading": "We depend on key members of our executive management team and may not be able to retain or replace these individuals or recruit additional personnel, which could harm our business.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both give Risk correctly: in Step 3, Risk takes any owner when the kind is threat. They differ only on Step 2 Q1. The sentence never says whose use is increasing, and no rule decides between owner none and owner others. I chose none because nothing names a user and context adds no claims (Critical rule 1). The label is the same either way.",
+   "rule_gap": "Hard cases row: | AI use or an AI trend with no stated user (\"the increasing use of AI introduces new risks\") | owner none; class from kind (here Risk) | the sentence names no actor; do not infer firm or others from context |"
+  }
+ ]
+}

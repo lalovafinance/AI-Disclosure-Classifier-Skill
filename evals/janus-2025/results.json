@@ -1,0 +1,324 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.30367520000000003,
+  "duration_s": 62.0,
+  "input_tokens": 56349,
+  "output_tokens": 6770,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 3,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 2,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 janu25-1a-012: why > 25 words",
+    "sonnet55-high-v06-r2 janu25-1a-012: why > 25 words"
+   ],
+   "unanimous_across_runs": 12,
+   "majority_matches_judge": 12,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.115,
+   "duration_s_mean": 31.1,
+   "output_tokens_mean": 3378,
+   "label_counts_majority": {
+    "Risk": 11,
+    "Current": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 2,
+   "outputs_returned": 36,
+   "outputs_expected": 36,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 12,
+   "majority_matches_judge": 12,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.205,
+   "duration_s_mean": 30.0,
+   "output_tokens_mean": 2672,
+   "label_counts_majority": {
+    "Risk": 11,
+    "Current": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "janu25-1a-001",
+   "target": "Emerging issues related to the development and use of artificial intelligence could give rise to legal or regulatory action, damage our reputation, or otherwise materially harm of our business.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both follow Step 3: kind threat goes to Risk at any timing. The sentence names no actor; it speaks of AI development and use in general, so owner is none. Nothing about the company's own AI is stated. Close to example 18, but without \"our\".",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-002",
+   "target": "We have begun implementing the use of certain artificial intelligence tools within our business while continuing to explore the opportunities that artificial intelligence could bring to us.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Current",
+   "sonnet55-high-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "opus55-medium-v06": "Current",
+   "opus55-medium-v06_runs": [
+    "Current",
+    "Current",
+    "Current"
+   ],
+   "judge": "Current",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both are right. \"Begun implementing\" means the use is underway, like the piloting hard case (example 6). \"Continuing to explore\" on its own would be Plan, but the Step 3 priority rule puts Current first. Concrete is false (Step 4) because \"certain AI tools\" names no application.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-003",
+   "target": "Our use of artificial intelligence technologies may not be successful and may present business, compliance, and reputational risks.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both apply the Step 3 rule \"Asserted, not presupposed\". \"Our use\" is only assumed, and the claim the sentence makes is the risk. This matches example 18.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-004",
+   "target": "The use of artificial intelligence, particularly generative artificial intelligence, presents opportunities as well as risks that could negatively impact the business.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both are right. \"The use of artificial intelligence\" is generic and has no owner; the \"our use\" in prev is context and cannot add a claim (critical rule 1). The harm to \"the business\" is asserted, so kind is threat and the label is Risk, not a Generic trend statement.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-005",
+   "target": "Artificial intelligence technologies may be developed using inaccurate, incomplete, flawed, or biased algorithms, training methodologies, or data, which could result in competitive harm, regulatory penalties, legal liability, or brand or reputational harm.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Both labels are Risk. A went wrong at Step 2 Q1: the passive \"may be developed\" names no developer, and next refers to \"technologies that we develop or use\". Setting owner to others infers a third-party actor the sentence does not state (\"What not to do\"). Owner none fits.",
+   "rule_gap": "Hard cases row: AI harm stated in the passive or about \"AI technologies\" with no actor named | Risk | owner none; use others or firm only when the sentence names who develops or uses the AI."
+  },
+  {
+   "id": "janu25-1a-006",
+   "target": "Further, a failure to timely and effectively use or deploy artificial intelligence and integrate it into new product or service offerings could negatively impact our competitiveness, particularly ahead of evolving industry trends and consumer demands.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both are right. The Q3 definition of threat includes competition from AI. A possible failure to adopt AI states no intention and no deployment, so it is neither Plan nor Current. Integrating AI into offerings is mentioned only as something that might fail.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-007",
+   "target": "Artificial intelligence technologies are complex and rapidly evolving, and while we aim to develop and use artificial intelligence responsibly and attempt to mitigate ethical and legal issues presented by its use, we may ultimately be unsuccessful in identifying or resolving issues before they arise, and the technologies that we develop or use may ultimately be flawed.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both are right. \"Aim to develop and use AI responsibly\" is responsible-AI governance, which the hard case and example 22 make Risk. \"Technologies that we develop or use\" presupposes activity without asserting a specific deployment (Step 3, \"Asserted, not presupposed\"). The main claim is the possible failure.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-008",
+   "target": "Particularly given the nascent stage of the technology, the use of artificial intelligence technologies can lead to unintended consequences, including the generation of outputs that appear correct but are factually inaccurate, misleading, or are otherwise flawed, which could harm our reputation and business and expose us to risks related to such inaccuracies or errors in these outputs.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both are right. \"The use of artificial intelligence technologies\" is generic and has no owner. The Q3 definition of threat names errors from AI, and the harm to the company is asserted. Naming hallucinated outputs describes a failure mode, not a specific application, so concrete stays false.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-009",
+   "target": "Moreover, artificial intelligence technology is subject to rapidly evolving domestic and international laws and regulations, which could impose significant costs and obligations on us.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both follow the hard case that AI laws and regulation are Risk, as in example 21. Owner firm is defensible because the sentence says the obligations fall \"on us\". Concrete is false because no law or jurisdiction is named; example 21 names the EU.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-010",
+   "target": "Emerging regulations may also pertain to data privacy, data protection, and the ethical use of artificial intelligence, as well as clarifying intellectual property considerations.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "opus55-medium-v06",
+   "judge_note": "Both labels are Risk under the hard case that AI regulation is Risk even when described neutrally. A went wrong at Step 2 Q1: the only actor is regulators, whom Q1 lists under others, and nothing ties the rule to the company. Record 009 differs because it says \"on us\".",
+   "rule_gap": "Hard cases row: AI regulation with no stated effect on the company | Risk | owner others (regulators); use owner firm only when the sentence says the rules bind or cost the company."
+  },
+  {
+   "id": "janu25-1a-011",
+   "target": "Our use of artificial intelligence could give rise to legal or regulatory action or increased scrutiny or liability and may damage our reputation or otherwise materially harm our business.",
+   "subheading": "Failure to maintain, upgrade, or replace our IT systems could materially adversely affect us.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both are right. This is nearly identical to example 18 and falls under the Step 3 rule \"Asserted, not presupposed\": \"our use\" is assumed, and the claim is the possible legal or reputational harm.",
+   "rule_gap": null
+  },
+  {
+   "id": "janu25-1a-012",
+   "target": "We have developed product software designs that we believe are less susceptible to cyber-attacks, but despite these efforts, if our products and services that include IoT solutions, artificial intelligence, or other technologies do not work as intended or are compromised, the possible consequences include, among other things, financial loss, reputational damage, exposure to legal claims or enforcement actions, theft of intellectual property, and diminution in the value of our investment in research, development, and engineering, which in turn could adversely affect our competitiveness and results of operations.",
+   "subheading": "Our ongoing development of technology products presents security and safety risks.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "Both are right. AI-enabled products appear only inside an \"if\" clause, so they are presupposed, not asserted (Step 3, \"Asserted, not presupposed\"). The asserted development of \"product software designs\" is not tied to AI (Step 1). The claim is the possible harm, which makes it Risk, as in example 18. Some probability goes to Current for the product presupposition.",
+   "rule_gap": null
+  }
+ ]
+}

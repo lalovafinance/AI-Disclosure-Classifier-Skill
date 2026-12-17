@@ -1,0 +1,59 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md",
+  "Read:output_schema.json"
+ ],
+ "is_error": false,
+ "cost_usd": 0.19734,
+ "duration_s": 31.4,
+ "turns": 6,
+ "input_tokens": 68485,
+ "output_tokens": 2482,
+ "outputs": [
+  {
+   "id": "have26-1a-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "invest",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.86,
+    "Plan": 0.08,
+    "Demand": 0.0,
+    "Risk": 0.01,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"We have and plan to continue to partner with third parties ... and to invest in AI technologies\" asserts ongoing partnering and investment; purposes broad",
+   "verdict": "both",
+   "explanation": "Hard case \"We continue to invest in AI\" and Example 3 decide it. \"We have ... partner\" and \"continue ... to invest\" assert ongoing investment, so it is Current, not concrete. \"plan to continue\" is not Plan because Plan covers only activities not yet underway (Step 3). Both candidates agree. Both wrote concrete as the string \"False\", but the schema requires a boolean.",
+   "rule_gap": null
+  },
+  {
+   "id": "have26-1a-002",
+   "owner": "firm",
+   "timing": "hypothetical",
+   "kind": "threat",
+   "label": "Risk",
+   "concrete": false,
+   "probs": {
+    "Current": 0.06,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.92,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"we may be exposed to new or expanded liabilities and risks\" asserts a possible threat; \"When integrating ... AI technologies\" only presupposes use",
+   "verdict": "both",
+   "explanation": "Example 18 and the Step 3 rule \"Asserted, not presupposed\" decide it. \"When integrating and introducing AI technologies\" only presupposes use. The asserted claim is \"we may be exposed to ... liabilities\", a hypothetical threat, so it is Risk, not concrete. Both candidates agree. Both wrote concrete as the string \"False\", but the schema requires a boolean.",
+   "rule_gap": null
+  }
+ ]
+}

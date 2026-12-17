@@ -1,0 +1,118 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.2165384,
+ "duration_s": 41.8,
+ "turns": 5,
+ "input_tokens": 49644,
+ "output_tokens": 3791,
+ "outputs": [
+  {
+   "id": "gene24-1-001",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.95,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.05,
+    "NotAI": 0.0
+   },
+   "why": "\"our Digital Accelerators ... include artificial intelligence (AI) for mission applications, AI for IT operations\" names the company's own AI offerings",
+   "verdict": "A",
+   "explanation": "Step 3, 'Product descriptions count as the company's', and example 4: the company sells AI offerings, so it is Current. Step 4: 'AI for mission applications' and 'AI for IT operations' name specific applications, so concrete is true. B went wrong at Step 4. Being one item in a list does not make a named AI offering vague.",
+   "rule_gap": "Hard cases row: | AI named as one item in a list of the company's offerings | Current | concrete only if the AI item names a specific application or product (\"AI for IT operations\"), not bare \"AI\" | (labels here unchanged under it)"
+  },
+  {
+   "id": "gene24-1-002",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "sell",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.9,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.1,
+    "NotAI": 0.0
+   },
+   "why": "\"[FIRM]IT's expansive portfolio includes ... AI\" asserts the company offers AI now; bare \"AI\" names no specific application",
+   "verdict": "both",
+   "explanation": "Step 3, 'Product descriptions count as the company's': the portfolio includes AI, so the company sells AI now and the label is Current. Step 4: bare 'AI' in a list of services names no specific application or product, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "gene24-1-003",
+   "owner": "firm",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.15,
+    "Plan": 0.0,
+    "Demand": 0.05,
+    "Risk": 0.0,
+    "Generic": 0.8,
+    "NotAI": 0.0
+   },
+   "why": "\"accelerate access to cutting-edge technologies such as ... AI\" is a benefit of the cloud; no AI use, sale or demand is stated",
+   "verdict": "B",
+   "explanation": "Step 3, 'AI products versus AI-driven demand': cloud is an input customers use for AI, not an AI product, and no AI-driven demand is asserted, so the label is Generic. Step 2 Q2 gives general statements timing none. A went wrong at Q2: 'now' describes the cloud service, not any AI activity. The label is unaffected.",
+   "rule_gap": null
+  },
+  {
+   "id": "gene24-1-004",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": false,
+   "probs": {
+    "Current": 0.92,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.08,
+    "NotAI": 0.0
+   },
+   "why": "\"We apply AI to expand the human capacity to make better decisions\" asserts present use, stated broadly",
+   "verdict": "both",
+   "explanation": "Step 3: firm, now, use gives Current. 'We apply AI' is an action, not a slogan like example 26. Step 4: 'make better decisions' across 'customers' operations' names no specific application, so concrete is false, as with 'we leverage AI across our business'. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "gene24-1-005",
+   "owner": "firm",
+   "timing": "now",
+   "kind": "use",
+   "label": "Current",
+   "concrete": true,
+   "probs": {
+    "Current": 0.97,
+    "Plan": 0.0,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.03,
+    "NotAI": 0.0
+   },
+   "why": "\"leverages managed services and AI to accelerate veteran benefits claims processing\" names a specific application for the VA",
+   "verdict": "both",
+   "explanation": "Step 3: firm, now, use gives Current, as in example 1. Step 4: 'veteran benefits claims processing' for the VA names a specific application and customer, so concrete is true. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

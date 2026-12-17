@@ -1,0 +1,80 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.15142260000000002,
+  "duration_s": 21.4,
+  "input_tokens": 46184,
+  "output_tokens": 1241,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 2,
+   "violation_examples": [
+    "sonnet55-high-v06-r1 goda20-1a-001: why > 25 words",
+    "sonnet55-high-v06-r2 goda20-1a-001: why > 25 words"
+   ],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.06,
+   "duration_s_mean": 15.4,
+   "output_tokens_mean": 615,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.121,
+   "duration_s_mean": 15.7,
+   "output_tokens_mean": 465,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "goda20-1a-001",
+   "target": "If we fail to accurately predict customers' changing needs or emerging technological trends, such as artificial intelligence, or if we fail to achieve the benefits expected from our investments in technology, our business could be harmed.",
+   "subheading": "If we do not successfully develop and market products that anticipate or respond promptly to the needs of our customers, our business and operating results may suffer.",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "sonnet55-high-v06",
+   "judge_note": "Both reach Risk by the Step 3 table, with the threat stated conditionally (\"if ... could\"), like example 19 and 23. At Step 2 Q1, A wrongly set owner to firm. The AI here is an industry trend (others), and the sentence doesn't say the company has any AI of its own. The harm falling on the company doesn't make the AI the company's.",
+   "rule_gap": null
+  }
+ ]
+}

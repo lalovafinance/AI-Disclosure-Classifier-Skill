@@ -1,0 +1,657 @@
+[
+ {
+  "run": "haiku55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.006403240000000001,
+  "duration_s": 25.9,
+  "turns": 6,
+  "input_tokens": 53260,
+  "output_tokens": 4733,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"signed a partnership with AuthBridge ... to provide an AI-driven OCR digital document signature solution\" asserts a completed partnership"
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a product name (\"AI-driven ... engine\") with no stated activity; names AI but asserts no use or build"
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a product name (\"AI-driven engine\") in a list with no stated activity; names AI but asserts no use or build"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.00629139,
+  "duration_s": 21.2,
+  "turns": 5,
+  "input_tokens": 54609,
+  "output_tokens": 4002,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.03
+    },
+    "why": "\"signed a partnership with AuthBridge ... to provide an AI-driven OCR\" asserts a signed partnership, so investment is made now"
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.09,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.86,
+     "NotAI": 0.03
+    },
+    "why": "fragment: product name \"Cloud-native AI-driven bulk ingress/egress data processing services engine\" with no activity verb or claim"
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.09,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.86,
+     "NotAI": 0.03
+    },
+    "why": "fragment: product name \"Cloud-native multi-cloud services alerting/logging AI-driven engine\" with no activity verb or claim"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "haiku55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0057789799999999995,
+  "duration_s": 17.6,
+  "turns": 6,
+  "input_tokens": 53167,
+  "output_tokens": 3489,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.06,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"signed a partnership with AuthBridge ... to provide an AI-driven OCR digital document signature solution\" asserts a completed AI partnership and product"
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "product description of an AI-driven engine listed under R&D; no verb, read as the company's AI product in development"
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "product description of an AI-driven alerting/logging engine listed under R&D; no verb, read as the company's AI product in development"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1720934,
+  "duration_s": 24.7,
+  "turns": 5,
+  "input_tokens": 49610,
+  "output_tokens": 1362,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "others",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Another company, MSB Docs, \"signed a partnership with AuthBridge... to provide an AI-driven OCR\" solution; not the firm's AI, and no threat stated"
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: list item \"AI-driven bulk ingress/egress data processing services engine\" names a product with no lead-in or stated activity"
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: list item \"multi-cloud services alerting/logging AI-driven engine\" names a product with no lead-in or stated activity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "ocul21-1-002": [
+    "label Generic != implied Current"
+   ],
+   "ocul21-1-003": [
+    "label Generic != implied Current"
+   ]
+  }
+ },
+ {
+  "run": "opus55-medium-v06-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.12335479999999999,
+  "duration_s": 16.7,
+  "turns": 4,
+  "input_tokens": 28086,
+  "output_tokens": 946,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"MSB Docs ... partnership with AuthBridge ... AI-driven OCR\" describes another company's AI, not the firm's"
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "R&D list item \"Cloud-native AI-driven bulk ingress/egress data processing services engine\" names firm AI development"
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "R&D list item \"multi-cloud services alerting/logging AI-driven engine\" names firm AI development"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "opus55-medium-v06-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1223512,
+  "duration_s": 14.8,
+  "turns": 4,
+  "input_tokens": 28090,
+  "output_tokens": 895,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "others",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "\"MSB Docs ... signed a partnership with AuthBridge ... AI-driven OCR\" describes another company's AI, not the firm's"
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "List item under R&D: \"AI-driven bulk ingress/egress data processing services engine\" reads as the firm's product in development"
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "List item under R&D: \"multi-cloud services alerting/logging AI-driven engine\" reads as the firm's product in development"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0874411,
+  "duration_s": 23.0,
+  "turns": 5,
+  "input_tokens": 49517,
+  "output_tokens": 1470,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"signed a partnership with AuthBridge ... to provide an AI-driven OCR digital document signature solution\" is a completed partnership to offer an AI product"
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a list-item product name \"AI-driven bulk ingress/egress data processing services engine\" with no stated claim or activity"
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a list-item product name \"services alerting/logging AI-driven engine\" with no stated claim or activity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0805234,
+  "duration_s": 18.6,
+  "turns": 5,
+  "input_tokens": 49487,
+  "output_tokens": 1353,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"signed a partnership with AuthBridge ... to provide an AI-driven OCR digital document signature solution\" asserts a completed partnership and an AI product."
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: \"Cloud-native AI-driven bulk ingress/egress data processing services engine\" is a product name with no stated claim or lead-in."
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: \"Cloud-native multi-cloud services alerting/logging AI-driven engine\" is a product name with no stated claim or lead-in."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0829949,
+  "duration_s": 16.9,
+  "turns": 5,
+  "input_tokens": 49517,
+  "output_tokens": 1594,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"signed a partnership ... to provide an AI-driven OCR digital document signature solution\" is a completed partnership; ownership by the firm is only implied."
+   },
+   {
+    "id": "ocul21-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: \"Cloud-native AI-driven ... data processing services engine\" is a product name with no stated claim or activity."
+   },
+   {
+    "id": "ocul21-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: \"Cloud-native multi-cloud services alerting/logging AI-driven engine\" is a product name with no stated claim or activity."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ }
+]

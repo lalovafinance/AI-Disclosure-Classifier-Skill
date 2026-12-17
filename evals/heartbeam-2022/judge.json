@@ -1,0 +1,78 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.1801564,
+ "duration_s": 31.4,
+ "turns": 5,
+ "input_tokens": 47229,
+ "output_tokens": 2466,
+ "outputs": [
+  {
+   "id": "hear22-1-001",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "use",
+   "label": "Plan",
+   "concrete": true,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.6,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.4,
+    "NotAI": 0.0
+   },
+   "why": "\"will also enable the use of artificial intelligence on our future database\" of longitudinal 12-lead ECGs: future AI use on firm data",
+   "verdict": "B",
+   "explanation": "Under Step 3 Plan, firm AI use not yet underway, \"will\" read as a commitment. Step 4: the sentence names a specific application, AI on a database of longitudinal 12-lead ECGs, so concrete is true (like Example 11). A went wrong at Step 4 by setting concrete false. Both share an open question: Plan versus Generic for enablement wording.",
+   "rule_gap": "Hard cases row: 'A firm product or dataset that \"will enable\" AI use, with no stated intention to use AI' → Generic (enablement is not intention); under this row the label becomes Generic, concrete true."
+  },
+  {
+   "id": "hear22-1-002",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "build",
+   "label": "Plan",
+   "concrete": false,
+   "probs": {
+    "Current": 0.02,
+    "Plan": 0.92,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.06,
+    "NotAI": 0.0
+   },
+   "why": "\"Future research and development efforts are expected to focus on the application of ... artificial intelligence\" states intended AI development",
+   "verdict": "both",
+   "explanation": "Under Step 3 Plan, \"future\" R&D that is \"expected to focus on\" AI is a stated intention not yet underway. It is not the Current R&D hard case, which covers spending happening now. Step 4: \"a range of cardiac conditions\" is broad, with no named product, amount or result, so concrete is false. Both candidates follow the rules.",
+   "rule_gap": null
+  },
+  {
+   "id": "hear22-1-003",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "build",
+   "label": "Plan",
+   "concrete": true,
+   "probs": {
+    "Current": 0.03,
+    "Plan": 0.95,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.02,
+    "NotAI": 0.0
+   },
+   "why": "\"we plan to develop an AI based diagnostic system to supplement our diagnostic expert system\" is a stated intention for a specific product",
+   "verdict": "both",
+   "explanation": "Matches Example 13 (\"we plan to introduce AI-powered features\"): Step 3 Plan. Under Step 1, the existing \"software expert system\" is not tied to AI, so it does not make this Current. Step 4: names a specific product, an AI diagnostic system, so concrete is true. Both candidates follow the rules.",
+   "rule_gap": null
+  }
+ ]
+}

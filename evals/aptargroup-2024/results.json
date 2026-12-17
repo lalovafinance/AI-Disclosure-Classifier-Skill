@@ -1,0 +1,77 @@
+{
+ "judge": {
+  "skill_triggered": true,
+  "read_examples": true,
+  "cost_usd": 0.1463562,
+  "duration_s": 17.9,
+  "input_tokens": 46159,
+  "output_tokens": 993,
+  "tools": [
+   "Skill",
+   "Read:candidates.jsonl",
+   "Read:examples.md"
+  ]
+ },
+ "configs": {
+  "sonnet55-high-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 1,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.064,
+   "duration_s_mean": 53.0,
+   "output_tokens_mean": 514,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  },
+  "opus55-medium-v06": {
+   "runs": 3,
+   "skill_triggered": 3,
+   "read_examples": 0,
+   "outputs_returned": 3,
+   "outputs_expected": 3,
+   "contract_violations": 0,
+   "violation_examples": [],
+   "unanimous_across_runs": 1,
+   "majority_matches_judge": 1,
+   "mean_run_accuracy_vs_judge": 1.0,
+   "cost_usd_mean": 0.116,
+   "duration_s_mean": 11.9,
+   "output_tokens_mean": 369,
+   "label_counts_majority": {
+    "Risk": 1
+   }
+  }
+ },
+ "sentences": [
+  {
+   "id": "apta24-1a-001",
+   "target": "The rapid evolution and increased adoption of artificial intelligence technologies may intensify our cybersecurity risks.",
+   "subheading": "Risks Related to Our Operations and Industry",
+   "sonnet55-high-v06": "Risk",
+   "sonnet55-high-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "opus55-medium-v06": "Risk",
+   "opus55-medium-v06_runs": [
+    "Risk",
+    "Risk",
+    "Risk"
+   ],
+   "judge": "Risk",
+   "judge_concrete": false,
+   "correct": "both",
+   "judge_note": "The Hard cases row 'Attackers using AI in cyberattacks → Risk' and example 20 decide it. Others' AI 'may intensify' the firm's cyber risk, so the class is Risk. The claim is broad, so concrete is false. Both candidates match on every field. Each writes concrete as the string \"False\" where the Step 5 schema expects a boolean, which is a format slip and not a labeling error.",
+   "rule_gap": null
+  }
+ ]
+}

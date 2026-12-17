@@ -185,6 +185,91 @@ Next steps:
 
 Cost of this test: about $19 (v0.6 runs $12.94, plus v0.4 Opus and Haiku runs on the held-out filings). 27 of the Opus runs hit the account's spend limit at first and were rerun.
 
+## v0.6 on 50 filings
+
+The eval set now has **50 10-Ks**: the 12 above plus **38 new ones**.
+- **How the 38 were chosen:** these are the remaining cached filings with at least one AI sentence. Six of the single-sentence filings were left out at random.
+- **The new filings are light on AI:** 221 sentences in all. CCC Intelligent Solutions has 50, Axe Compute 29 and Cross Country Healthcare 17; most have 1 to 5.
+- **What runs on them:** v0.6 only. Sonnet 5.5 high, Opus 5.5 medium and Haiku 5.5 high each run 3 times.
+- **Reference labels:** a blinded Opus 5.5 high judge under v0.4 rules sets them, as for the first 12 filings. On the 38 new filings it chose between the Sonnet and Opus v0.6 majority labels; on the first 12 it chose between their v0.4 labels.
+- **Numbers:** in `fifty_filings.json`, with the `cross_model.py` output for all 50 and for the 38 new filings.
+
+### Results
+
+Majority label of 3 runs per model, v0.6. On the 38 new filings no model had a three-way split.
+
+| | 38 new filings | All 50 filings |
+|---|---|---|
+| Sentences | 221 | 488 |
+| **Majority = judge: Sonnet** | **217 (98.2%)** | **476 (97.5%)** |
+| Majority = judge: Opus | 213 (96.4%) | 473 (96.9%) |
+| Majority = judge: Haiku | 213 (96.4%) | 472 (96.7%) |
+| Single-run accuracy: Sonnet / Opus / Haiku | 98.2% / 96.5% / 96.4% | 96.7% / 96.9% / 95.7% |
+| All three models agree | 205 (92.8%) | 466 (95.5%) |
+| Sonnet and Opus agree / Sonnet and Haiku / Opus and Haiku | 211 / 213 / 207 | 477 / 474 / 469 |
+| Fleiss' kappa across the three models' majorities | 0.92 | 0.96 |
+| Same label in all 3 runs: Sonnet / Opus / Haiku | 215 / 212 / 209 | 467¹ / 475 / 457 |
+| Labels lost to changed ids: Sonnet / Opus / Haiku | 0 / 0 / 1 | 13¹ / 0 / 7 |
+| Cost of 3 runs on the 38 filings: Sonnet / Opus / Haiku | $9.95 / $17.92 / $0.75 | |
+
+¹ Sonnet lost 13 labels to renamed ids on DarioHealth; those sentences count as not stable and not correct.
+
+Other results on the 38 new filings:
+- **Where all three models agree, they always match the judge** (205 of 205).
+- **A vote of the three majorities matches the judge on 217**, the same as Sonnet alone.
+- **The judge's labels:** Risk 100, Current 89, Generic 27, Plan 5. No Demand and no NotAI, so these filings test the Current/Risk/Generic boundaries, not the Demand rows v0.6 added.
+
+### Where the models miss
+
+On the 38 new filings, the misses are mostly Current against Generic, with no class always wrong.
+
+- **Sonnet misses 4.** On three it is one of two models with the same wrong label:
+  - AERWINS's "we will seek to capitalize on the relationships of [PERSON]…" (Plan, not Generic);
+  - CCC's "we remain committed to delivering … AI solutions" (Current, not Generic);
+  - an Oculus acquisition-target description (Current, not Generic).
+
+  It alone calls Mettler-Toledo's "as we introduce AI … into our technology platform" Risk, where the judge says Current.
+- **Opus misses 8 and is alone on 6 of them.** It reads too much into weak sentences:
+  - it calls these Current where the judge says Generic: two bare Oculus product-list fragments, CCC's "we believe we are uniquely positioned to provide … AI-enhanced workflows", and CCC's "remain committed" sentence;
+  - it calls a Health Catalyst data-needs sentence and a Mettler-Toledo sentence about customers' AI Risk;
+  - it calls Axe Compute's "going forward … we will focus our resources on applying AI" Current, not Plan;
+  - it calls Axe Compute's market-wide demand sentence Demand, not Generic (Haiku does too).
+- **Haiku misses 8 and is alone on 5 of them.** It reads too little into sentences where the firm's AI work or AI risk is indirect:
+  - it calls Kalaris's "the rapid evolution of AI will require significant resources" and Cross Country's new service lines "using … AI" Generic, not Risk;
+  - it calls Prime Medicine's machine-learning process step Generic, not Current;
+  - it calls CCC's EvolutionIQ acquisition Plan, not Current;
+  - it calls a General Dynamics cloud sentence Current, not Generic.
+- **When the models split, the majority of the three is usually right:** on 12 of the 16 splits. On the other 4 the odd model out is right: Opus on 2, Sonnet and Haiku on 1 each.
+
+**The judge proposed 46 new rows or rule sentences on these 221 sentences**, more than one in five. Several would settle the misses above:
+- "We are (or believe we are) positioned to provide AI…" is Generic.
+- "We remain committed to delivering AI solutions" is Generic.
+- A fragment or heading that names an AI product with no claim is Generic.
+- Market-wide demand for AI with no company product named is Generic.
+- A need for data or staff "to continue" an AI activity means the activity is underway: Current.
+
+They are candidates for v0.7 and are listed in each filing's `judge.json`.
+
+### Reading
+
+- **Under v0.6 the three models are close to each other on accuracy across all 50 filings:** 96.7% to 97.5% majority accuracy, and 95.5% three-way agreement. Under v0.4, Haiku had trailed by 12 points on the tuning filings.
+- **On new filings Sonnet is best and Opus does not beat Haiku.** Opus at medium effort over-reads hedged or fragmentary sentences as Current or Risk, while Haiku under-reads indirect ones as Generic. These are opposite errors, which is why the three-model majority is usually right.
+- **Haiku is the cost choice:** 96.4% on the new filings at about 1/13 of Sonnet's cost and 1/24 of Opus's. Sonnet is the accuracy choice. Opus medium is the most expensive and not the most accurate here.
+- **Agreement between models predicts accuracy.** All 205 sentences where the three agree match the judge, so a cheap screen is possible: run Haiku and Sonnet and send only their disagreements to review. This is the cascade idea, now with v0.6 numbers behind it.
+- **Caveats:**
+  - These are accuracy against one Opus judge, not human labels.
+  - The judge saw only Sonnet's and Opus's labels as candidates, never Haiku's. This may favor the two candidate models a little; the judge still chose "neither" on 8 sentences.
+  - The judge ran under v0.4 rules while the models ran under v0.6. v0.6's rows C1 to C12 are not in the judge's rules, but no class v0.6 changes most (Demand, NotAI) occurs in the new filings.
+
+### Cost and runs
+
+- **The new 38 filings cost about $39 in all:** model runs $28.62, judge $9.17 (including one rerun), and about $1 of Opus runs that had to be repeated.
+- **Spend limit:** the account hit its monthly spend limit partway through. 13 Opus runs and all 38 judge runs failed and were rerun later.
+- **A rerun mistake:** in the rerun I passed the run count as 3 instead of the run number. Several jobs then wrote to the same run folder at once, and 4 runs were rerun again one at a time.
+- **Two other repeats:**
+  - The AERWINS judge output had a stray `}` in each line and was rerun.
+  - One Haiku run (Perspecta r1) answered without loading the skill. It is kept as is.
+
 ## Reproduce
 
 From `evals/`, with `CLAUDE_BIN` set if needed:

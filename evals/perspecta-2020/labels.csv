@@ -1,0 +1,10 @@
+run,config,id,label,owner,timing,kind,concrete,p_top,why,violations
+haiku55-high-v06-r1,haiku55-high-v06,pers20-1-001,Generic,,,,False,0,,missing owner; missing timing; missing kind; missing probs; missing why
+haiku55-high-v06-r2,haiku55-high-v06,pers20-1-001,Generic,none,none,general,False,0.95,"""expand the U.S.' lead in myriad essential capabilities such as cybersecurity and artificial intelligence"" names AI as a capability area, with no actor or action",
+haiku55-high-v06-r3,haiku55-high-v06,pers20-1-001,Generic,none,none,general,False,0.95,"General national-capability statement listing artificial intelligence as a lead area; no firm, customer or timed activity stated.",
+opus55-medium-v06-r1,opus55-medium-v06,pers20-1-001,Generic,others,none,general,False,0.92,"""Organizations must be able to offer ... capabilities such as cybersecurity and artificial intelligence"" is a market expectation, no firm activity",
+opus55-medium-v06-r2,opus55-medium-v06,pers20-1-001,Generic,none,none,general,False,0.93,"""Organizations must be able to offer advanced research ... such as cybersecurity and artificial intelligence"" is market commentary with no firm activity",
+opus55-medium-v06-r3,opus55-medium-v06,pers20-1-001,Generic,none,none,general,False,0.93,"""Organizations must be able to offer ... capabilities such as ... artificial intelligence"" is market commentary with no company AI activity",
+sonnet55-high-v06-r1,sonnet55-high-v06,pers20-1-001,Generic,none,none,general,False,0.9,"""Organizations must be able to offer advanced research and development initiatives"" is general market commentary naming AI as a capability area, with no action by the firm.",why > 25 words
+sonnet55-high-v06-r2,sonnet55-high-v06,pers20-1-001,Generic,none,none,general,False,0.82,"""Organizations must be able to offer advanced research and development initiatives"" is market commentary naming AI as a capability area, with no company action.",
+sonnet55-high-v06-r3,sonnet55-high-v06,pers20-1-001,Generic,none,none,general,False,0.83,"""Organizations must be able to offer advanced research and development initiatives"" is market commentary, with no firm action on AI.",

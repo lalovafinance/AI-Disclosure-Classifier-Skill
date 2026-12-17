@@ -1,0 +1,58 @@
+{
+ "run": "judge",
+ "skill_triggered": true,
+ "read_examples": true,
+ "tools": [
+  "Skill",
+  "Read:candidates.jsonl",
+  "Read:examples.md"
+ ],
+ "is_error": false,
+ "cost_usd": 0.16264040000000002,
+ "duration_s": 25.2,
+ "turns": 5,
+ "input_tokens": 47171,
+ "output_tokens": 2253,
+ "outputs": [
+  {
+   "id": "aerw22-1-001",
+   "owner": "firm",
+   "timing": "planned",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.4,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.6,
+    "NotAI": 0.0
+   },
+   "why": "\"AI companies\" is one of many candidate target industries for an acquisition search; no stated intention specific to AI",
+   "verdict": "A",
+   "explanation": "Decided by the 'Vague aspirations are Generic' rule and the hard case \"Our strategy focuses on cloud, AI and IoT\" (a focus, not an action). B went wrong at Step 2 Q3: kind invest needs an intention to invest in AI, but the commitment is to acquire some business, with AI only one candidate industry in a list.",
+   "rule_gap": "Hard cases row: AI listed as one of several candidate industries or targets in a search for an acquisition or investment (e.g., a blank-check company's target sectors) | Generic | a search area, not a stated intention to invest in AI; this would move the sentence from a Plan/Generic boundary to Generic with 0.90 or more."
+  },
+  {
+   "id": "aerw22-1-002",
+   "owner": "none",
+   "timing": "none",
+   "kind": "general",
+   "label": "Generic",
+   "concrete": false,
+   "probs": {
+    "Current": 0.0,
+    "Plan": 0.05,
+    "Demand": 0.0,
+    "Risk": 0.0,
+    "Generic": 0.95,
+    "NotAI": 0.0
+   },
+   "why": "\"Industries that fit this well, include ... AI companies\" names AI in an industry list; no action stated",
+   "verdict": "both",
+   "explanation": "Both candidates follow the hard case \"Our strategy focuses on cloud, AI and IoT\" → Generic (a focus, not an action) and the 'Vague aspirations are Generic' rule in Step 3. Their Step 2 answers (none, none, general) and the label match. Neither candidate went wrong.",
+   "rule_gap": null
+  }
+ ]
+}
