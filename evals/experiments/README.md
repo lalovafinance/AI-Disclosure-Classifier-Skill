@@ -265,7 +265,7 @@ They are candidates for v0.7 and are listed in each filing's `judge.json`.
 
 - **The new 38 filings cost about $39 in all:** model runs $28.62, judge $9.17 (including one rerun), and about $1 of Opus runs that had to be repeated.
 - **Spend limit:** the account hit its monthly spend limit partway through. 13 Opus runs and all 38 judge runs failed and were rerun later.
-- **A rerun mistake:** in the rerun I passed the run count as 3 instead of the run number. Several jobs then wrote to the same run folder at once, and 4 runs were rerun again one at a time.
+- **Overlapping reruns:** `run_labelers.sh` takes the last run number as its second argument, and the first rerun passed 3 there for every job. Several jobs then wrote to the same run folder at once, so 4 runs were rerun again one at a time.
 - **Two other repeats:**
   - The AERWINS judge output had a stray `}` in each line and was rerun.
   - One Haiku run (Perspecta r1) answered without loading the skill. It is kept as is.

@@ -2,7 +2,7 @@
 # Run headless Claude Code labelers with the skill installed as a project skill.
 # Usage: run_labelers.sh EVAL_DIR REPS "name:model:effort" ...   (runs 1..REPS; set FIRST_REP to add runs, e.g. FIRST_REP=4 REPS=5)
 # Each run gets its own folder with a fresh copy of the skill and input.jsonl, so runs are independent.
-# --strict-mcp-config keeps the user's claude.ai connectors (Docs, Gmail, ...) out of the runs.
+# --strict-mcp-config keeps the account's claude.ai connectors out of the runs.
 set -u
 CLAUDE="${CLAUDE_BIN:-claude}"   # set CLAUDE_BIN if claude is not on PATH
 SKILL="${SKILL_DIR:-$(cd "$(dirname "$0")/../../ai-disclosure-classifier" && pwd)}"   # SKILL_DIR: test another copy of the skill

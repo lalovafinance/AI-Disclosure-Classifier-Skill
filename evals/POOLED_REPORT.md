@@ -106,7 +106,7 @@ existing labels. The judge saw Sonnet's and Opus's labels but not Haiku's, which
 - **Cost:** about 12 times cheaper than Sonnet per sentence.
 - **Setup note:** one Haiku run tried to call a claude.ai connector (Claude Docs) that the headless runs could see.
   The call was refused for lack of permission and changed nothing. The run scripts now pass `--strict-mcp-config`
-  so the user's connectors are not loaded.
+  so the account's connectors are not loaded.
 
 **Bottom line for Haiku:** not good enough as the only labeler on this evidence, mainly because it misses Demand.
 It could still be worth testing as a first pass, with Sonnet relabeling what Haiku calls Generic.
