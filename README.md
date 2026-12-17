@@ -1,5 +1,12 @@
 # AI Disclosure Classifier Skill
 
+More and more companies talk about artificial intelligence in their annual reports, but counting how often a 10-K
+says "AI" doesn't tell you whether the company is actually doing anything with it. I built this skill to separate real
+AI activity, such as a company using or selling AI today, from plans, from demand created by customers' AI, from risk
+warnings and from general talk. I use these labels in my research project, *Does AI Talk Pay Off?*, to test whether
+companies that describe concrete AI activity go on to invest more in R&D and become more productive. I'm sharing the
+skill so others can label AI disclosures the same way, check the rules and help improve them.
+
 A Claude skill that classifies sentences from 10-K filings that mention artificial intelligence into six classes:
 
 | Class | Meaning | Example |
@@ -12,8 +19,7 @@ A Claude skill that classifies sentences from 10-K filings that mention artifici
 | **NotAI** | the keyword means something else | "Outbreaks of highly pathogenic AI (avian influenza)…" |
 
 For each sentence it returns one JSON object: the class, a probability for each class, a flag for concrete claims and
-a short reason. The labels separate evidence of actual AI activity from AI talk. They were built for the research
-project *Does AI Talk Pay Off? Forecasting R&D Investment and Labor Productivity from 10-K Text*.
+a short reason.
 
 **Status:** version 0.4.0. The labeling rules are not yet validated against human labels. The tests in `evals/` score
 them against a blinded Claude judge instead. The triggering tests and the TF-IDF baseline in
