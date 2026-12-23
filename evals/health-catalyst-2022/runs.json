@@ -1364,6 +1364,751 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.05106340000000001,
+  "duration_s": 19.4,
+  "turns": 3,
+  "input_tokens": 31856,
+  "output_tokens": 2339,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Bullet heading naming machine learning as a capability of the company's platform; terse but describes an existing offering."
+   },
+   {
+    "id": "heal22-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "States ML algorithms are embedded in DOS today and available to customers for predictive analytics."
+   },
+   {
+    "id": "heal22-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Customers can currently build their own ML data pipelines within DOS; describes an existing product feature."
+   },
+   {
+    "id": "heal22-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "Bullet heading naming Healthcare.AI as an existing product line."
+   },
+   {
+    "id": "heal22-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Describes the existing Healthcare.AI suite of self-service AI products and their predictive and prescriptive capabilities."
+   },
+   {
+    "id": "heal22-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Touchstone benchmarking application uses AI to identify performance gaps and recommend improvements; a present product capability."
+   },
+   {
+    "id": "heal22-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Application applies ML algorithms to patient data to predict safety-event risk; an operating product feature."
+   },
+   {
+    "id": "heal22-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.5,
+     "NotAI": 0.05
+    },
+    "why": "Describes FDA regulation of ML software in the general business regulatory discussion; not framed as a company-specific risk."
+   },
+   {
+    "id": "heal22-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.15
+    },
+    "why": "Mentions an existing AI-driven Health Equity solution; the AI reference is incidental to the diversity discussion."
+   },
+   {
+    "id": "heal22-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.25,
+     "NotAI": 0.1
+    },
+    "why": "Risk factor: broad patents could be read to cover ML and predictive modeling methods, exposing the company to infringement claims."
+   },
+   {
+    "id": "heal22-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.45,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor on data rights: continued ML algorithm development depends on obtaining large de-identified data sets."
+   },
+   {
+    "id": "heal22-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "Risk factor: FDA may regulate the company's ML and predictive software as a medical device, raising costs."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "heal22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0478191,
+  "duration_s": 17.0,
+  "turns": 2,
+  "input_tokens": 20367,
+  "output_tokens": 2186,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Bullet heading naming a machine learning capability of the company's existing platform; terse, so some chance it is only generic."
+   },
+   {
+    "id": "heal22-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Says machine learning algorithms are embedded in DOS today and customers can use them for predictive analytics."
+   },
+   {
+    "id": "heal22-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Customers can build their own machine learning data pipelines within DOS. This is a present product capability."
+   },
+   {
+    "id": "heal22-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Bullet heading for the existing Healthcare.AI product line; short label, so it could be read as generic."
+   },
+   {
+    "id": "heal22-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Describes the existing Healthcare.AI suite of self-service AI products and its capabilities."
+   },
+   {
+    "id": "heal22-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Touchstone uses AI now to benchmark customers and recommend improvement opportunities."
+   },
+   {
+    "id": "heal22-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Application applies machine learning algorithms to patient data to predict safety events; a deployed use."
+   },
+   {
+    "id": "heal22-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.5,
+     "NotAI": 0.05
+    },
+    "why": "Regulatory background on FDA oversight of ML software in the business section; not a stated company-specific risk."
+   },
+   {
+    "id": "heal22-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.2
+    },
+    "why": "Mentions an existing AI-driven Health Equity solution, but in a diversity context, so it is incidental."
+   },
+   {
+    "id": "heal22-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Risk factor: broad third-party patents could be read to cover machine learning methods, exposing the company to infringement claims."
+   },
+   {
+    "id": "heal22-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.3,
+     "Demand": 0.1,
+     "Risk": 0.45,
+     "Generic": 0.0,
+     "NotAI": 0.05
+    },
+    "why": "Risk factor on data rights: continued ML development depends on large de-identified datasets, which creates dependency exposure."
+   },
+   {
+    "id": "heal22-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Risk factor: FDA may regulate ML and predictive algorithm software as a medical device, which raises costs."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "heal22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0478791,
+  "duration_s": 16.1,
+  "turns": 2,
+  "input_tokens": 20367,
+  "output_tokens": 2192,
+  "outputs": [
+   {
+    "id": "heal22-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.1
+    },
+    "why": "Bullet heading naming machine learning as a capability of the company's platform; terse, so some ambiguity."
+   },
+   {
+    "id": "heal22-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "States machine learning algorithms are embedded in DOS today and available to customers for predictive analytics."
+   },
+   {
+    "id": "heal22-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Customers can build their own machine learning pipelines within DOS, a present product capability."
+   },
+   {
+    "id": "heal22-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.1
+    },
+    "why": "Bullet heading for the company's existing Healthcare.AI product line; terse, so some ambiguity."
+   },
+   {
+    "id": "heal22-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Describes the existing Healthcare.AI suite of self-service AI products and their predictive and prescriptive capabilities."
+   },
+   {
+    "id": "heal22-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Touchstone benchmarking application uses AI to identify performance gaps and recommend improvements; a present product feature."
+   },
+   {
+    "id": "heal22-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Existing patient safety application applies machine learning to patient data to predict safety events."
+   },
+   {
+    "id": "heal22-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.62,
+     "NotAI": 0.05
+    },
+    "why": "General description of FDA regulation of ML and predictive software in the business regulatory section; not specific to company use."
+   },
+   {
+    "id": "heal22-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.15
+    },
+    "why": "Mentions the company's AI-driven Health Equity Assessment and Guidance Solution as an existing offering, though in a diversity context."
+   },
+   {
+    "id": "heal22-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.72,
+     "Generic": 0.22,
+     "NotAI": 0.03
+    },
+    "why": "Risk factor: broad patents might cover machine learning and predictive modeling methods, exposing the company to infringement claims."
+   },
+   {
+    "id": "heal22-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.45,
+     "Generic": 0.0,
+     "NotAI": 0.05
+    },
+    "why": "In a privacy risk factor, says continued ML development depends on access to de-identified data; a dependency risk with some intent."
+   },
+   {
+    "id": "heal22-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.62,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "Risk factor: FDA may regulate ML and predictive software as a medical device, which could burden the company's products."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "heal22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "heal22-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

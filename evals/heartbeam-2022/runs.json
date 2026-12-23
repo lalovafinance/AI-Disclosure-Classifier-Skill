@@ -435,6 +435,239 @@
   }
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0272397,
+  "duration_s": 8.1,
+  "turns": 3,
+  "input_tokens": 28463,
+  "output_tokens": 652,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Says the future database will enable use of AI. This is a forward-looking intent, not a current deployment."
+   },
+   {
+    "id": "hear22-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.87,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says future R&D is expected to focus on applying AI to cardiac conditions. This is a planned development effort."
+   },
+   {
+    "id": "hear22-1-003",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.93,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.02
+    },
+    "why": "Says the initial product uses a non-AI expert system, and the company plans to develop an AI-based diagnostic system."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hear22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hear22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hear22-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.027229700000000003,
+  "duration_s": 7.7,
+  "turns": 3,
+  "input_tokens": 28463,
+  "output_tokens": 651,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says the future database will let the company use AI. This is a forward-looking intention, not a current use."
+   },
+   {
+    "id": "hear22-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Future R&D is expected to focus on applying AI and signal processing to cardiac conditions. This is a stated plan."
+   },
+   {
+    "id": "hear22-1-003",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.95,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "The company says it plans to develop an AI-based diagnostic system. Its current product is a non-AI expert system."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hear22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hear22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hear22-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0244589,
+  "duration_s": 6.1,
+  "turns": 2,
+  "input_tokens": 18670,
+  "output_tokens": 528,
+  "outputs": [
+   {
+    "id": "hear22-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Says the future database will enable AI use. This is a forward-looking intent, and no AI is deployed now."
+   },
+   {
+    "id": "hear22-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.88,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Future R&D is expected to focus on applying signal processing and AI to cardiac conditions. This is a planned development effort."
+   },
+   {
+    "id": "hear22-1-003",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.95,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.02
+    },
+    "why": "States 'we plan to develop an AI based diagnostic system'. The current product is a non-AI expert system, so the AI is a plan."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hear22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hear22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hear22-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

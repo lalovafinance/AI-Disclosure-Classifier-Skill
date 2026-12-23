@@ -3087,6 +3087,1719 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0827549,
+  "duration_s": 22.2,
+  "turns": 2,
+  "input_tokens": 24504,
+  "output_tokens": 4024,
+  "outputs": [
+   {
+    "id": "axec23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company describes itself as focused on applying AI to cancer therapy development, which is its current business."
+   },
+   {
+    "id": "axec23-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States it presently uses AI with its tumor biobank against drug compounds."
+   },
+   {
+    "id": "axec23-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Lists applying AI for drug-response predictions as an existing primary business area."
+   },
+   {
+    "id": "axec23-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Helomics segment currently provides services including the application of AI."
+   },
+   {
+    "id": "axec23-1-005",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Forward-looking strategic decision to focus resources on applying AI going forward."
+   },
+   {
+    "id": "axec23-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes its proprietary AI-driven platform operating in the Helomics division."
+   },
+   {
+    "id": "axec23-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Describes using its profiling platform, database and AI to build predictive models."
+   },
+   {
+    "id": "axec23-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes PEDAL, an existing technology combining biobank, AI and drug response data."
+   },
+   {
+    "id": "axec23-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Belief statement about leveraging its database to build AI models; building is ongoing, benefits anticipated."
+   },
+   {
+    "id": "axec23-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says its knowledgebase plus proven AI has created an existing drug discovery capability."
+   },
+   {
+    "id": "axec23-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says it is an AI-driven company that provides AI predictive models of tumor drug response."
+   },
+   {
+    "id": "axec23-1-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.05,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Commercialization strategy premised on an industry unmet need for its AI-driven models."
+   },
+   {
+    "id": "axec23-1-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "PEDAL incorporates its active machine learning program CORE to make predictions."
+   },
+   {
+    "id": "axec23-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Describes current approach where AI predictions are tested against biobank samples."
+   },
+   {
+    "id": "axec23-1-015",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States its AI-driven platform is powered by a biobank of tumor samples."
+   },
+   {
+    "id": "axec23-1-016",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Screening data is analyzed by a proprietary AI predictive algorithm in its Soluble business."
+   },
+   {
+    "id": "axec23-1-017",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.9,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Market statement that growing drug discovery needs drive demand for AI solutions."
+   },
+   {
+    "id": "axec23-1-018",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Market outlook: partnerships expected to fuel the global AI drug discovery market."
+   },
+   {
+    "id": "axec23-1-019",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "General industry claim about benefits of AI adoption in drug development, not company-specific."
+   },
+   {
+    "id": "axec23-1-020",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says AI's importance is expected to drive the global market."
+   },
+   {
+    "id": "axec23-1-021",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "General industry description of the AI-powered drug discovery market as an emerging approach."
+   },
+   {
+    "id": "axec23-1-022",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Describes industry stakeholders adopting AI-based solutions, showing market uptake."
+   },
+   {
+    "id": "axec23-1-023",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "General statement about what AI solutions can do for screening, not company-specific."
+   },
+   {
+    "id": "axec23-1-024",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Generic remark about competitor AI companies approaching drug discovery from different angles."
+   },
+   {
+    "id": "axec23-1-025",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says pairing AI with its biobank gives it a competitive advantage today."
+   },
+   {
+    "id": "axec23-1-026",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Describes its AI-driven predictive model providing insights into tumor response."
+   },
+   {
+    "id": "axec23-7-027",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company describes itself as focused on applying AI to cancer therapy development."
+   },
+   {
+    "id": "axec23-7-028",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Lists applying AI for drug-response predictions as an existing primary business area."
+   },
+   {
+    "id": "axec23-7-029",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Has committed resources to its AI business and intends to keep devoting significant resources."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "axec23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-025": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-026": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-027": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-028": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-029": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.08346490000000001,
+  "duration_s": 23.2,
+  "turns": 2,
+  "input_tokens": 24504,
+  "output_tokens": 4095,
+  "outputs": [
+   {
+    "id": "axec23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "Company describes its existing focus on applying AI to cancer therapy development."
+   },
+   {
+    "id": "axec23-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.01
+    },
+    "why": "States it currently uses AI with its tumor biobank to aid drug discovery."
+   },
+   {
+    "id": "axec23-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.1
+    },
+    "why": "Lists application of AI for drug-response predictions as one of its operating business areas."
+   },
+   {
+    "id": "axec23-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.05
+    },
+    "why": "Helomics segment currently provides services including application of AI."
+   },
+   {
+    "id": "axec23-1-005",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "Going forward, company will focus resources on applying AI; a stated strategic intention."
+   },
+   {
+    "id": "axec23-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "Describes its proprietary AI-driven platform operating in the Helomics division."
+   },
+   {
+    "id": "axec23-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.02
+    },
+    "why": "Fragment describing its use of AI to build predictive models of tumor drug response."
+   },
+   {
+    "id": "axec23-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "Describes PEDAL, an existing technology combining AI with biobank and drug response data."
+   },
+   {
+    "id": "axec23-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Belief that its AI models built on its database will give insights; describes ongoing AI work."
+   },
+   {
+    "id": "axec23-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Says its knowledgebase with proven AI has created a capability for screening drug responses."
+   },
+   {
+    "id": "axec23-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "Company identifies as an AI-driven services provider of predictive models."
+   },
+   {
+    "id": "axec23-1-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.1,
+     "Demand": 0.62,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "Asserts its AI models serve a key unmet need of pharma, diagnostic and biotech industries."
+   },
+   {
+    "id": "axec23-1-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "PEDAL incorporates its active machine learning program CORE for drug-response predictions."
+   },
+   {
+    "id": "axec23-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.02
+    },
+    "why": "Describes how AI-driven predictions are tested against biobank samples in its approach."
+   },
+   {
+    "id": "axec23-1-015",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.02
+    },
+    "why": "Its AI-driven platform is powered by its biobank to advance molecules."
+   },
+   {
+    "id": "axec23-1-016",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "HSC screen data analyzed by a proprietary AI algorithm to optimize protein formulations."
+   },
+   {
+    "id": "axec23-1-017",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "Growing drug development needs are driving demand for AI-empowered solutions in drug discovery."
+   },
+   {
+    "id": "axec23-1-018",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.23,
+     "NotAI": 0.02
+    },
+    "why": "Market-level expectation that partnerships will fuel the global AI drug discovery market."
+   },
+   {
+    "id": "axec23-1-019",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.28,
+     "Risk": 0.0,
+     "Generic": 0.68,
+     "NotAI": 0.02
+    },
+    "why": "Industry-wide claim about benefits of adopting AI in drug development, not company-specific."
+   },
+   {
+    "id": "axec23-1-020",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.02
+    },
+    "why": "AI's importance in drug discovery is expected to drive the global market."
+   },
+   {
+    "id": "axec23-1-021",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.84,
+     "NotAI": 0.04
+    },
+    "why": "General industry description of the AI-powered drug discovery market as an emerging approach."
+   },
+   {
+    "id": "axec23-1-022",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.46,
+     "NotAI": 0.02
+    },
+    "why": "Industry stakeholders began adopting AI solutions in drug development, indicating market uptake."
+   },
+   {
+    "id": "axec23-1-023",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.73,
+     "NotAI": 0.02
+    },
+    "why": "General statement that AI solutions can accelerate screening and cut turnaround time."
+   },
+   {
+    "id": "axec23-1-024",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.15,
+     "Generic": 0.78,
+     "NotAI": 0.02
+    },
+    "why": "Observation about other AI companies approaching drug discovery challenges; general competitive context."
+   },
+   {
+    "id": "axec23-1-025",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.16,
+     "NotAI": 0.02
+    },
+    "why": "Pairing AI with its biobank is claimed as its existing competitive advantage."
+   },
+   {
+    "id": "axec23-1-026",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Its AI-driven predictive model provides insights into tumor response to therapies."
+   },
+   {
+    "id": "axec23-7-027",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "Company is focused on applying AI to support cancer therapy development."
+   },
+   {
+    "id": "axec23-7-028",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.1
+    },
+    "why": "Lists application of AI for drug-response prediction as an existing business area."
+   },
+   {
+    "id": "axec23-7-029",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.65,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.0,
+     "NotAI": 0.05
+    },
+    "why": "Has committed resources to its AI business and intends to keep investing significant resources."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "axec23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-025": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-026": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-027": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-028": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-029": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0839049,
+  "duration_s": 24.1,
+  "turns": 2,
+  "input_tokens": 24504,
+  "output_tokens": 4139,
+  "outputs": [
+   {
+    "id": "axec23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.01
+    },
+    "why": "Company states it is focused on applying AI to cancer therapy development, which describes its current business."
+   },
+   {
+    "id": "axec23-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "Describes how the company currently uses AI with its tumor biobank for drug discovery."
+   },
+   {
+    "id": "axec23-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Lists the company's current business areas, the first of which is applying AI to drug-response prediction."
+   },
+   {
+    "id": "axec23-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "The Helomics segment currently provides services that include applying AI."
+   },
+   {
+    "id": "axec23-1-005",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "'Going forward' the company will focus resources on applying AI, which is a strategic commitment."
+   },
+   {
+    "id": "axec23-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "Describes its proprietary AI-driven platform operated in the Helomics division."
+   },
+   {
+    "id": "axec23-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "Fragment describing the company's use of its platform and AI to build predictive tumor drug-response models."
+   },
+   {
+    "id": "axec23-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "Describes the PEDAL technology, which combines a biobank, AI and drug response data, as an existing asset."
+   },
+   {
+    "id": "axec23-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.01
+    },
+    "why": "Belief that its database-driven AI models will give insights. The company is already building them, though the benefit is forward-looking."
+   },
+   {
+    "id": "axec23-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "States that the company's knowledgebase and proven AI have created an existing drug discovery capability."
+   },
+   {
+    "id": "axec23-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "The company describes itself as an AI-driven services provider that offers predictive models today."
+   },
+   {
+    "id": "axec23-1-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.1,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "Commercialization strategy rests on an unmet industry need for its AI-driven models."
+   },
+   {
+    "id": "axec23-1-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "PEDAL incorporates the company's machine learning program CORE, which is a current product feature."
+   },
+   {
+    "id": "axec23-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.11,
+     "NotAI": 0.01
+    },
+    "why": "Describes the current workflow in which AI-driven predictions are tested against biobank samples."
+   },
+   {
+    "id": "axec23-1-015",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "States that the company's AI-driven platform is powered by its biobank."
+   },
+   {
+    "id": "axec23-1-016",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "Data from HSC screens is analyzed by a proprietary AI algorithm in current Soluble operations."
+   },
+   {
+    "id": "axec23-1-017",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.01
+    },
+    "why": "Market background saying growing demand for drug development is driving demand for AI-empowered solutions."
+   },
+   {
+    "id": "axec23-1-018",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.19,
+     "NotAI": 0.01
+    },
+    "why": "Market outlook that partnerships are expected to fuel the global market for AI in drug discovery."
+   },
+   {
+    "id": "axec23-1-019",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.35,
+     "Risk": 0.0,
+     "Generic": 0.64,
+     "NotAI": 0.01
+    },
+    "why": "Industry-level statement about the benefits of AI adoption in drug development, not specific to the company."
+   },
+   {
+    "id": "axec23-1-020",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.19,
+     "NotAI": 0.01
+    },
+    "why": "Market-growth statement that AI's importance in drug discovery is expected to drive the global market."
+   },
+   {
+    "id": "axec23-1-021",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.28,
+     "Risk": 0.0,
+     "Generic": 0.69,
+     "NotAI": 0.01
+    },
+    "why": "General definition of the AI-powered drug discovery market as an emerging approach."
+   },
+   {
+    "id": "axec23-1-022",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.55,
+     "Risk": 0.0,
+     "Generic": 0.44,
+     "NotAI": 0.01
+    },
+    "why": "Industry stakeholders adopting AI-based solutions indicates market uptake, though it isn't specific to the company."
+   },
+   {
+    "id": "axec23-1-023",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.27,
+     "Risk": 0.0,
+     "Generic": 0.69,
+     "NotAI": 0.01
+    },
+    "why": "General statement of what AI solutions can do for screening, not specific to the company."
+   },
+   {
+    "id": "axec23-1-024",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.05,
+     "Generic": 0.84,
+     "NotAI": 0.01
+    },
+    "why": "Generic remark on how AI competitors approach the drug discovery market."
+   },
+   {
+    "id": "axec23-1-025",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.33,
+     "NotAI": 0.02
+    },
+    "why": "Claims a competitive advantage from pairing AI with the company's own biobank."
+   },
+   {
+    "id": "axec23-1-026",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.11,
+     "NotAI": 0.01
+    },
+    "why": "Describes what the company's existing AI-driven predictive model provides."
+   },
+   {
+    "id": "axec23-7-027",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.01
+    },
+    "why": "Company is focused on applying AI to support cancer therapy development."
+   },
+   {
+    "id": "axec23-7-028",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Lists the company's current business areas, the first of which is applying AI to drug-response prediction."
+   },
+   {
+    "id": "axec23-7-029",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.4,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "Company has already committed capital to its AI business and intends to keep investing, so this reads as current activity."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "axec23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-025": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-1-026": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-027": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-028": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "axec23-7-029": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -4623,6 +6336,1550 @@
      "NotAI": 0.0
     },
     "why": "\"We have committed significant capital and management resources to develop our AI business\" asserts ongoing investment, no amount"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1628006,
+  "duration_s": 41.6,
+  "turns": 6,
+  "input_tokens": 60765,
+  "output_tokens": 6837,
+  "outputs": [
+   {
+    "id": "axec23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"focused on applying artificial intelligence (\"AI\") to support the development of optimal cancer therapies\" asserts the company applies AI now"
+   },
+   {
+    "id": "axec23-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Through AI, Predictive Oncology uses a biobank of 150,000+ cancer tumor samples\" states current use for drug discovery"
+   },
+   {
+    "id": "axec23-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"the application of AI for optimized, high-confidence drug-response predictions\" is a current business area"
+   },
+   {
+    "id": "axec23-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.87,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"The Helomics segment provides services that include the application of AI\"; AI is one item in a list of services"
+   },
+   {
+    "id": "axec23-1-005",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.33,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Going forward, we have determined that we will focus our resources on applying AI\" states an intended shift in focus"
+   },
+   {
+    "id": "axec23-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary AI-driven platform, conducted in our Helomics division\" describes the company's own AI platform"
+   },
+   {
+    "id": "axec23-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Fragment joined to prev: platform uses \"the power of AI to build predictive models of tumor drug response\""
+   },
+   {
+    "id": "axec23-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"PEDAL ... combines the largest privately held commercial biobank ... AI technology and historical drug response data\" describes the company's product"
+   },
+   {
+    "id": "axec23-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging our unique, historical database ... to build AI and data-driven multi-omic predictive models\" presupposes ongoing model building; benefits are a belief"
+   },
+   {
+    "id": "axec23-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.0
+    },
+    "why": "\"together with proven AI, has created a unique capability\" for screening drug responses in patient tumor samples"
+   },
+   {
+    "id": "axec23-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"provides AI-driven predictive models of tumor drug response\" states the company sells AI models"
+   },
+   {
+    "id": "axec23-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.02,
+     "Demand": 0.13,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"our AI-driven models of tumor drug response serve a key unmet need\" presupposes the company's AI products on offer"
+   },
+   {
+    "id": "axec23-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"PEDAL, which incorporates CORE™, our active machine learning program\" is the company's own ML product"
+   },
+   {
+    "id": "axec23-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-driven predictions are tested against samples from this expansive and diverse biobank\" describes the company's approach"
+   },
+   {
+    "id": "axec23-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI-driven platform is powered by a biobank of tumor samples\" describes the company's own platform"
+   },
+   {
+    "id": "axec23-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"analyzed by a proprietary AI predictive algorithm to identify the optimal combination(s) of buffers, pH, and excipients\""
+   },
+   {
+    "id": "axec23-1-017",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.73,
+     "NotAI": 0.0
+    },
+    "why": "\"driving the demand for AI empowered solutions\" is market commentary with no company subject"
+   },
+   {
+    "id": "axec23-1-018",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.01,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.79,
+     "NotAI": 0.0
+    },
+    "why": "\"expected to fuel global market for AI in drug discovery\" is an industry forecast, no company action"
+   },
+   {
+    "id": "axec23-1-019",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "\"The adoption of AI solutions in the drug development process eliminates possible obstacles\" is a general statement of what AI does"
+   },
+   {
+    "id": "axec23-1-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.01,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.84,
+     "NotAI": 0.0
+    },
+    "why": "\"importance of AI in drug discovery ... expected to drive the global market\" is industry commentary"
+   },
+   {
+    "id": "axec23-1-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "\"AI powered drug discovery market is an emerging approach\" is a general market description"
+   },
+   {
+    "id": "axec23-1-022",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"Biopharmaceutical companies ... began integrating AI-based solutions\" describes others' use neutrally"
+   },
+   {
+    "id": "axec23-1-023",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"Through the implementation of AI solutions, the screening processes can be accelerated\" is what AI can do in general"
+   },
+   {
+    "id": "axec23-1-024",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"AI companies ... are looking at the challenges from different angles\" describes competitors neutrally"
+   },
+   {
+    "id": "axec23-1-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.43,
+     "NotAI": 0.0
+    },
+    "why": "\"The ability to pair AI with Predictive Oncology's biobank\" presupposes the company's AI use, framed as an advantage"
+   },
+   {
+    "id": "axec23-1-026",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.11,
+     "NotAI": 0.0
+    },
+    "why": "\"The information embodied in the AI-driven predictive model provides insights into each tumor's response\" describes the company's model"
+   },
+   {
+    "id": "axec23-7-027",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"focused on applying AI to support the development of optimal cancer therapies\" asserts the company applies AI now"
+   },
+   {
+    "id": "axec23-7-028",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"the application of AI for optimized, high-confidence drug-response predictions\" is a current business area"
+   },
+   {
+    "id": "axec23-7-029",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"committed significant capital and management resources to develop our AI business\" asserts ongoing investment, no amount"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.155625,
+  "duration_s": 38.9,
+  "turns": 5,
+  "input_tokens": 60125,
+  "output_tokens": 6377,
+  "outputs": [
+   {
+    "id": "axec23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"focused on applying artificial intelligence (\"AI\") to support the development of optimal cancer therapies\" states current AI use, broadly."
+   },
+   {
+    "id": "axec23-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Predictive Oncology uses a biobank of 150,000+ cancer tumor samples\" through AI for drug discovery."
+   },
+   {
+    "id": "axec23-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We operate in four primary business areas: first, the application of AI for optimized, high-confidence drug-response predictions\"."
+   },
+   {
+    "id": "axec23-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"The Helomics segment provides services that include the application of AI\" describes a current AI service."
+   },
+   {
+    "id": "axec23-1-005",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Going forward, we have determined that we will focus our resources on applying AI\" states an intention; existing use is only implied."
+   },
+   {
+    "id": "axec23-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary AI-driven platform, conducted in our Helomics division\" is the company's own AI product."
+   },
+   {
+    "id": "axec23-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Fragment joined to prev: \"Using our proprietary... platform... and the power of AI to build predictive models of tumor drug response\"."
+   },
+   {
+    "id": "axec23-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"PEDAL... combines the largest privately held commercial biobank..., AI technology and historical drug response data\" describes the company's product."
+   },
+   {
+    "id": "axec23-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging our unique, historical database... to build AI and data-driven multi-omic predictive models\" presupposes ongoing model building."
+   },
+   {
+    "id": "axec23-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our large knowledgebase... together with proven AI, has created a unique capability for oncology drug discovery\"."
+   },
+   {
+    "id": "axec23-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"provides AI-driven predictive models of tumor drug response\" is a service the company sells."
+   },
+   {
+    "id": "axec23-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.03,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"our AI-driven models of tumor drug response serve a key unmet need\" describes the company's existing AI product."
+   },
+   {
+    "id": "axec23-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"PEDAL, which incorporates CORE™, our active machine learning program\" is the company's own AI product."
+   },
+   {
+    "id": "axec23-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-driven predictions are tested against samples from this expansive and diverse biobank\" describes the running process."
+   },
+   {
+    "id": "axec23-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI-driven platform is powered by a biobank of tumor samples\" describes the company's product."
+   },
+   {
+    "id": "axec23-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"analyzed by a proprietary AI predictive algorithm to identify the optimal combination(s) of buffers, pH, and excipients\"."
+   },
+   {
+    "id": "axec23-1-017",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "\"driving the demand for AI empowered solutions\" is market commentary with no company subject; AI is the product, not an input."
+   },
+   {
+    "id": "axec23-1-018",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "\"expected to fuel global market for AI in drug discovery\" is an industry trend."
+   },
+   {
+    "id": "axec23-1-019",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"The adoption of AI solutions in the drug development process eliminates possible obstacles\" is general commentary."
+   },
+   {
+    "id": "axec23-1-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"the importance of AI in drug discovery and development are expected to drive the global market\" is an industry trend."
+   },
+   {
+    "id": "axec23-1-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"AI powered drug discovery market is an emerging approach\" is a general market description."
+   },
+   {
+    "id": "axec23-1-022",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "\"Biopharmaceutical companies... began integrating AI-based solutions\" describes others' adoption neutrally, with no company claim."
+   },
+   {
+    "id": "axec23-1-023",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"Through the implementation of AI solutions, the screening processes can be accelerated\" is a general statement of what AI can do."
+   },
+   {
+    "id": "axec23-1-024",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"AI companies addressing the needs in the drug discovery market are looking at the challenges from different angles\" is neutral on competitors."
+   },
+   {
+    "id": "axec23-1-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"The ability to pair AI with Predictive Oncology's biobank provides us with a competitive advantage\" asserts the company's AI use."
+   },
+   {
+    "id": "axec23-1-026",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"The AI-driven predictive model provides insights into each tumor's response\" describes the company's own model."
+   },
+   {
+    "id": "axec23-7-027",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"focused on applying AI to support the development of optimal cancer therapies\" states current AI use, broadly."
+   },
+   {
+    "id": "axec23-7-028",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We operate in four primary business areas: first, the application of AI for optimized, high-confidence drug-response predictions\"."
+   },
+   {
+    "id": "axec23-7-029",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have committed significant capital and management resources to develop our AI business\" asserts ongoing investment, with no amount."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.15815069999999998,
+  "duration_s": 38.0,
+  "turns": 6,
+  "input_tokens": 60786,
+  "output_tokens": 6364,
+  "outputs": [
+   {
+    "id": "axec23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"focused on applying artificial intelligence\" to cancer therapy development states company AI work now, though framed as a focus."
+   },
+   {
+    "id": "axec23-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Through AI, Predictive Oncology uses a biobank of 150,000+ cancer tumor samples\" against drug compounds."
+   },
+   {
+    "id": "axec23-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"We operate in four primary business areas: first, the application of AI for ... drug-response predictions\"."
+   },
+   {
+    "id": "axec23-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"The Helomics segment provides services that include the application of AI\"; AI is one item in a bundle."
+   },
+   {
+    "id": "axec23-1-005",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Going forward ... we will focus our resources on applying AI\" is a stated intention; boundary with continuing existing AI work."
+   },
+   {
+    "id": "axec23-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary AI-driven platform, conducted in our Helomics division\" is the company's own AI product."
+   },
+   {
+    "id": "axec23-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Fragment joined to prev: \"Using our proprietary ... platform ... and the power of AI to build predictive models of tumor drug response\"."
+   },
+   {
+    "id": "axec23-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"PEDAL ... combines the largest ... biobank ..., AI technology and historical drug response data\" describes the company's product."
+   },
+   {
+    "id": "axec23-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging our ... database ... to build AI and data-driven multi-omic predictive models\" describes model building; outcome is stated as belief."
+   },
+   {
+    "id": "axec23-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"knowledgebase ..., together with proven AI, has created a unique capability\" for drug response screening."
+   },
+   {
+    "id": "axec23-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are a data and AI-driven discovery services company that provides AI-driven predictive models of tumor drug response\"."
+   },
+   {
+    "id": "axec23-1-012",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"our AI-driven models of tumor drug response serve a key unmet need\"; the company sells AI products."
+   },
+   {
+    "id": "axec23-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"PEDAL, which incorporates CORE™, our active machine learning program\"."
+   },
+   {
+    "id": "axec23-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-driven predictions are tested against samples from this ... biobank\" describes the company's process."
+   },
+   {
+    "id": "axec23-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI-driven platform is powered by a biobank of tumor samples\"."
+   },
+   {
+    "id": "axec23-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"analyzed by a proprietary AI predictive algorithm to identify the optimal combination(s) of buffers, pH, and excipients\"."
+   },
+   {
+    "id": "axec23-1-017",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.77,
+     "NotAI": 0.0
+    },
+    "why": "\"driving the demand for AI empowered solutions\" is a market trend with no company subject."
+   },
+   {
+    "id": "axec23-1-018",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"expected to fuel global market for AI in drug discovery\" is market commentary."
+   },
+   {
+    "id": "axec23-1-019",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"The adoption of AI solutions ... eliminates possible obstacles\" is a general statement about AI."
+   },
+   {
+    "id": "axec23-1-020",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.0,
+     "Generic": 0.92,
+     "NotAI": 0.0
+    },
+    "why": "\"the importance of AI in drug discovery ... expected to drive the global market\" is industry commentary."
+   },
+   {
+    "id": "axec23-1-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.0
+    },
+    "why": "\"AI powered drug discovery market is an emerging approach\" is a definition/trend statement."
+   },
+   {
+    "id": "axec23-1-022",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"Biopharmaceutical companies ... began integrating AI-based solutions\" is neutral industry adoption, not company activity."
+   },
+   {
+    "id": "axec23-1-023",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"Through the implementation of AI solutions, the screening processes can be accelerated\" has no company subject."
+   },
+   {
+    "id": "axec23-1-024",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.08,
+     "Generic": 0.92,
+     "NotAI": 0.0
+    },
+    "why": "\"AI companies addressing the needs ... are looking at the challenges from different angles\" describes competitors neutrally."
+   },
+   {
+    "id": "axec23-1-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"The ability to pair AI with Predictive Oncology's biobank provides us with a competitive advantage\"."
+   },
+   {
+    "id": "axec23-1-026",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"The information embodied in the AI-driven predictive model provides insights into each tumor's response\"; product description."
+   },
+   {
+    "id": "axec23-7-027",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"focused on applying AI to support the development of optimal cancer therapies\" states company AI work now."
+   },
+   {
+    "id": "axec23-7-028",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"We operate in four primary business areas: first, the application of AI for ... drug-response predictions\"."
+   },
+   {
+    "id": "axec23-7-029",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We have committed significant capital and management resources to develop our AI business\" asserts ongoing investment, no amount."
    }
   ],
   "missing_ids": [],

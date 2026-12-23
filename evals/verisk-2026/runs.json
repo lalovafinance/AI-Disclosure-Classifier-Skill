@@ -3317,6 +3317,921 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0549385,
+  "duration_s": 15.5,
+  "turns": 2,
+  "input_tokens": 21811,
+  "output_tokens": 2318,
+  "outputs": [
+   {
+    "id": "vrsk26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "States the company is now modernizing its core solutions with machine learning and AI."
+   },
+   {
+    "id": "vrsk26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "The company says it has already developed solutions that apply machine learning and automation."
+   },
+   {
+    "id": "vrsk26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Existing claims solutions include generative AI-powered damage assessment and image analytics fraud warnings."
+   },
+   {
+    "id": "vrsk26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "The company has solutions that use AI and generative AI to extract data from and summarize medical records."
+   },
+   {
+    "id": "vrsk26-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "Describes data collection that already uses remote sensing and machine learning technologies."
+   },
+   {
+    "id": "vrsk26-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.3
+    },
+    "why": "AI appears only in a list of employee degree specialties. It describes no product or use."
+   },
+   {
+    "id": "vrsk26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that customers' or third parties' AI use could replace the company's products or reduce their relevance."
+   },
+   {
+    "id": "vrsk26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that proprietary or copyrighted content could be fed into AI models without the company's knowledge."
+   },
+   {
+    "id": "vrsk26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI-enhanced ecosystems and datasets could compete with the company's products."
+   },
+   {
+    "id": "vrsk26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI tools could duplicate the company's products and reduce their value."
+   },
+   {
+    "id": "vrsk26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that the company's own AI use could cause ethical, compliance, privacy, bias and IP issues."
+   },
+   {
+    "id": "vrsk26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that increasing AI use may create new attack methods and legal and ethical challenges."
+   },
+   {
+    "id": "vrsk26-1a-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.38,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company says it is actively adding new AI features to its services. This work is ongoing."
+   },
+   {
+    "id": "vrsk26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Says no assurance that AI strategies and offerings will succeed or avoid harming reputation and results."
+   },
+   {
+    "id": "vrsk26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI-reliant product features may be exposed to unanticipated security threats."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "vrsk26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0552685,
+  "duration_s": 16.0,
+  "turns": 2,
+  "input_tokens": 21811,
+  "output_tokens": 2351,
+  "outputs": [
+   {
+    "id": "vrsk26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "States the company is modernizing its core solutions now using machine learning and AI."
+   },
+   {
+    "id": "vrsk26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Says the company has developed solutions that apply automation and machine learning."
+   },
+   {
+    "id": "vrsk26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes existing solutions that include generative AI-powered damage assessment and image analytics fraud warnings."
+   },
+   {
+    "id": "vrsk26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "Existing solutions use AI and generative AI to extract and summarize medical records."
+   },
+   {
+    "id": "vrsk26-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "The company collects geospatial data using remote sensing and machine learning technologies, so AI is in current use in operations."
+   },
+   {
+    "id": "vrsk26-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.25
+    },
+    "why": "The only AI mention is as one of many fields of staff expertise in a human capital description."
+   },
+   {
+    "id": "vrsk26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that customers' or third parties' AI use could replace the company's products or reduce their relevance."
+   },
+   {
+    "id": "vrsk26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Warns that proprietary or copyrighted material could be fed into AI models without the company's knowledge."
+   },
+   {
+    "id": "vrsk26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.96,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI-enhanced customer ecosystems or datasets could compete more effectively with the company's products."
+   },
+   {
+    "id": "vrsk26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.96,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI tools could duplicate the company's products and reduce their value proposition."
+   },
+   {
+    "id": "vrsk26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that the company's own AI use could cause ethical, compliance, privacy, bias and IP problems."
+   },
+   {
+    "id": "vrsk26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Warns that growing AI use may create new attack methods and legal and ethical challenges that could hurt brands and demand."
+   },
+   {
+    "id": "vrsk26-1a-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "States the company is actively adding new AI features to its services, which is ongoing deployment."
+   },
+   {
+    "id": "vrsk26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Says the AI landscape is inherently risky and AI offerings may fail or harm reputation and financial results."
+   },
+   {
+    "id": "vrsk26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI-reliant product features may be exposed to unanticipated security threats."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "vrsk26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0539385,
+  "duration_s": 14.4,
+  "turns": 2,
+  "input_tokens": 21811,
+  "output_tokens": 2218,
+  "outputs": [
+   {
+    "id": "vrsk26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "States the company is modernizing core solutions using machine learning and AI now."
+   },
+   {
+    "id": "vrsk26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says it has developed solutions applying machine learning and automation to data sources."
+   },
+   {
+    "id": "vrsk26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Describes existing solutions that include generative AI-powered damage assessment and image analytics."
+   },
+   {
+    "id": "vrsk26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says it has solutions that use AI and generative AI to extract and summarize medical records."
+   },
+   {
+    "id": "vrsk26-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "Company collects geospatial data using remote sensing and machine learning technologies."
+   },
+   {
+    "id": "vrsk26-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.15
+    },
+    "why": "AI appears only in a list of staff credentials. It doesn't describe an AI product or use."
+   },
+   {
+    "id": "vrsk26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that customers' AI use could replace its products or reduce their relevance."
+   },
+   {
+    "id": "vrsk26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "Warns that proprietary material could be fed into AI models without its knowledge."
+   },
+   {
+    "id": "vrsk26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI-enhanced ecosystems and datasets could compete more effectively with its products."
+   },
+   {
+    "id": "vrsk26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI tools could duplicate its products and reduce their value."
+   },
+   {
+    "id": "vrsk26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that its own AI use could cause ethical, compliance, privacy, bias and IP issues."
+   },
+   {
+    "id": "vrsk26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that growing AI use may create new attack methods and legal and ethical challenges."
+   },
+   {
+    "id": "vrsk26-1a-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States it is actively adding new AI features to its services. This is ongoing activity, though it sits in a risk section."
+   },
+   {
+    "id": "vrsk26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Says the AI landscape is risky and AI offerings may fail or harm its reputation and results."
+   },
+   {
+    "id": "vrsk26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI-reliant product features may be exposed to unanticipated security threats."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "vrsk26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "vrsk26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -5798,6 +6713,834 @@
      "NotAI": 0.0
     },
     "why": "\"Product features that rely on AI may be susceptible to unanticipated security threats\"; AI presupposed, exposure asserted (C5)"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.11602409999999999,
+  "duration_s": 24.4,
+  "turns": 5,
+  "input_tokens": 54723,
+  "output_tokens": 3529,
+  "outputs": [
+   {
+    "id": "vrsk26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are modernizing and advancing the capabilities of our core solutions using ... machine learning and artificial intelligence\" asserts work under way."
+   },
+   {
+    "id": "vrsk26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"We have developed a suite of solutions that apply ... machine learning\" describes the company's own products."
+   },
+   {
+    "id": "vrsk26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"generative AI-powered damage assessment\" is a feature of the company's solutions."
+   },
+   {
+    "id": "vrsk26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We have solutions that leverage AI and generative AI to automatically extract unstructured data from and summarize medical records\"."
+   },
+   {
+    "id": "vrsk26-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "\"we collect data ... by using the latest remote sensing and machine learning technologies\" states current use for data collection."
+   },
+   {
+    "id": "vrsk26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Staff degrees in \"data science and artificial intelligence\" among many fields; expertise with no AI work stated (C12)."
+   },
+   {
+    "id": "vrsk26-1a-007",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"AI use by our customers ... could result in the replacement of our existing products\" is a competitive threat."
+   },
+   {
+    "id": "vrsk26-1a-008",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"proprietary or copyrighted material which could be fed into AI models without our knowledge\" is a threat."
+   },
+   {
+    "id": "vrsk26-1a-009",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.01,
+     "Risk": 0.96,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based ecosystems ... developed by our customers ... could compete more effectively with our products\"."
+   },
+   {
+    "id": "vrsk26-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"duplication of our products or solutions by AI tools and reduce the relevance or value proposition\"."
+   },
+   {
+    "id": "vrsk26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Our own use of AI ... could lead to unanticipated consequences\": use presupposed, risk asserted (C5)."
+   },
+   {
+    "id": "vrsk26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.86,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Increasing use of AI ... may create new attack methods ... and raise ethical, technological, legal, regulatory ... challenges\"."
+   },
+   {
+    "id": "vrsk26-1a-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we are actively adding new AI features to our services\" asserts work under way, stated broadly."
+   },
+   {
+    "id": "vrsk26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"AI landscape is ... inherently risky, no assurance ... will be successful or will not harm our reputation\"."
+   },
+   {
+    "id": "vrsk26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.86,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Product features that rely on AI may be susceptible to unanticipated security threats\": exposure of presupposed AI (C5)."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1157629,
+  "duration_s": 24.5,
+  "turns": 5,
+  "input_tokens": 54731,
+  "output_tokens": 3495,
+  "outputs": [
+   {
+    "id": "vrsk26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.06,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"We are modernizing and advancing the capabilities of our core solutions using ... machine learning and artificial intelligence\" asserts ongoing use, stated broadly."
+   },
+   {
+    "id": "vrsk26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.03
+    },
+    "why": "\"We have developed a suite of solutions that apply ... machine learning\" asserts built AI-based products, with no specific application named."
+   },
+   {
+    "id": "vrsk26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"generative AI-powered damage assessment\" is a feature of the company's own solutions."
+   },
+   {
+    "id": "vrsk26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We have solutions that leverage AI and generative AI to automatically extract unstructured data from and summarize medical records\" names a specific application."
+   },
+   {
+    "id": "vrsk26-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.02
+    },
+    "why": "\"we collect data ... by using the latest remote sensing and machine learning technologies\" asserts current use for property data."
+   },
+   {
+    "id": "vrsk26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.22,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.76,
+     "NotAI": 0.02
+    },
+    "why": "Staff degrees listed, \"data science and artificial intelligence\" among many fields; expertise with no AI work stated (C12)."
+   },
+   {
+    "id": "vrsk26-1a-007",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"AI use by our customers or other third parties could result in the replacement of our existing products\" is a threat."
+   },
+   {
+    "id": "vrsk26-1a-008",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"proprietary or copyrighted material which could be fed into AI models without our knowledge\" is an intellectual property threat."
+   },
+   {
+    "id": "vrsk26-1a-009",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based ecosystems ... developed by our customers ... could compete more effectively with our products\" is a competitive threat."
+   },
+   {
+    "id": "vrsk26-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"duplication of our products or solutions by AI tools and reduce the relevance or value proposition\" is a competitive threat."
+   },
+   {
+    "id": "vrsk26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Our own use of AI to enhance our products could lead to unanticipated consequences\" presupposes use and asserts a risk (C5)."
+   },
+   {
+    "id": "vrsk26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Increasing use of AI ... in our internal systems may create new attack methods ... and raise ethical, technological, legal ... challenges\" is a risk."
+   },
+   {
+    "id": "vrsk26-1a-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we are actively adding new AI features to our services\" asserts work underway, stated broadly."
+   },
+   {
+    "id": "vrsk26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.84,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"AI landscape is developing and inherently risky, no assurance ... will not harm our reputation, financial condition\" states uncertainty and harm."
+   },
+   {
+    "id": "vrsk26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Product features that rely on AI may be susceptible to unanticipated security threats\" asserts exposure of the company's own products."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1136023,
+  "duration_s": 22.7,
+  "turns": 5,
+  "input_tokens": 54712,
+  "output_tokens": 3292,
+  "outputs": [
+   {
+    "id": "vrsk26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are modernizing and advancing the capabilities of our core solutions using ... machine learning and artificial intelligence\" asserts ongoing use, stated broadly"
+   },
+   {
+    "id": "vrsk26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "\"We have developed a suite of solutions that apply ... machine learning\" asserts built and sold ML solutions, described broadly"
+   },
+   {
+    "id": "vrsk26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"generative AI-powered damage assessment\" is a named feature in the company's solutions"
+   },
+   {
+    "id": "vrsk26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We have solutions that leverage AI and generative AI to automatically extract ... and summarize medical records\" names the application"
+   },
+   {
+    "id": "vrsk26-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "\"we collect data ... by using the latest remote sensing and machine learning technologies\" asserts current use for structure data"
+   },
+   {
+    "id": "vrsk26-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.83,
+     "NotAI": 0.02
+    },
+    "why": "\"hold advanced degrees ... specializing in ... data science and artificial intelligence\" is staff expertise in a list, with no AI work stated"
+   },
+   {
+    "id": "vrsk26-1a-007",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"AI use by our customers or other third parties could result in the replacement of our existing products\" is a competitive threat"
+   },
+   {
+    "id": "vrsk26-1a-008",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"proprietary or copyrighted material which could be fed into AI models without our knowledge\" states an IP exposure"
+   },
+   {
+    "id": "vrsk26-1a-009",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-based ecosystems ... developed by our customers ... could compete more effectively with our products\" is a competitive threat"
+   },
+   {
+    "id": "vrsk26-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"duplication of our products or solutions by AI tools and reduce the relevance or value proposition\" is a competitive threat"
+   },
+   {
+    "id": "vrsk26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Our own use of AI ... could lead to unanticipated consequences\" presupposes use and asserts risk (C5)"
+   },
+   {
+    "id": "vrsk26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"may create new attack methods for adversaries and raise ethical, technological, legal, regulatory ... challenges\" asserts risk"
+   },
+   {
+    "id": "vrsk26-1a-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we are actively adding new AI features to our services\" asserts work underway, stated broadly"
+   },
+   {
+    "id": "vrsk26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"no assurance can be given that such strategies and offerings will be successful or will not harm our reputation\" states uncertainty and harm"
+   },
+   {
+    "id": "vrsk26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Product features that rely on AI may be susceptible to unanticipated security threats\" asserts exposure"
    }
   ],
   "missing_ids": [],

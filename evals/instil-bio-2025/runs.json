@@ -227,6 +227,125 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0264661,
+  "duration_s": 10.2,
+  "turns": 3,
+  "input_tokens": 28071,
+  "output_tokens": 655,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.75,
+     "NotAI": 0.15
+    },
+    "why": "Passing mention of a rescinded Biden executive order on an HHS AI task force, given as policy context. It says nothing about the company's own AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "inst25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.025636100000000002,
+  "duration_s": 9.0,
+  "turns": 3,
+  "input_tokens": 28071,
+  "output_tokens": 572,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.18,
+     "Generic": 0.65,
+     "NotAI": 0.15
+    },
+    "why": "Mentions a rescinded executive order on an HHS AI task force as a policy example. It says nothing about company AI use, plans, demand, or AI-specific risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "inst25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0223049,
+  "duration_s": 7.3,
+  "turns": 2,
+  "input_tokens": 18474,
+  "output_tokens": 391,
+  "outputs": [
+   {
+    "id": "inst25-1-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.8,
+     "NotAI": 0.1
+    },
+    "why": "AI appears only as a passing reference to a rescinded executive order on an HHS AI task force. It says nothing about the company's own AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "inst25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

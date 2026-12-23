@@ -4357,6 +4357,750 @@
   }
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0462611,
+  "duration_s": 14.0,
+  "turns": 2,
+  "input_tokens": 20660,
+  "output_tokens": 1913,
+  "outputs": [
+   {
+    "id": "extr18-1-001",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.05,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Industry trend: AI and other accelerators add network complexity, driving enterprise network needs. No company-specific action."
+   },
+   {
+    "id": "extr18-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "Glossary-style definition of AI."
+   },
+   {
+    "id": "extr18-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "General statement about the objective of AI work; not company-specific."
+   },
+   {
+    "id": "extr18-1-004",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.02
+    },
+    "why": "General description of what AI-based solutions can do."
+   },
+   {
+    "id": "extr18-1-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.02,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.83,
+     "NotAI": 0.02
+    },
+    "why": "Says AI can be applied to Wi-Fi radio settings in network administration. It is a general statement, not tied to the company's products."
+   },
+   {
+    "id": "extr18-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "Glossary-style definition of machine learning."
+   },
+   {
+    "id": "extr18-1-007",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "Explains in general terms how ML lets AI processes learn."
+   },
+   {
+    "id": "extr18-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.0,
+     "Generic": 0.67,
+     "NotAI": 0.03
+    },
+    "why": "Industry-level claim that AI/ML could improve the network experience; no company action."
+   },
+   {
+    "id": "extr18-1-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.32,
+     "Risk": 0.0,
+     "Generic": 0.62,
+     "NotAI": 0.03
+    },
+    "why": "General statement on benefits administrators get from AI/ML with network automation; not company-specific."
+   },
+   {
+    "id": "extr18-1-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.55,
+     "Risk": 0.0,
+     "Generic": 0.43,
+     "NotAI": 0.02
+    },
+    "why": "Says AI, ML and NA have raised the importance of the network, which points to market demand for networking."
+   },
+   {
+    "id": "extr18-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.07
+    },
+    "why": "In the Intellectual Property section, lists ML/AI expertise as part of the company's technical know-how. The fragment is ambiguous."
+   },
+   {
+    "id": "extr18-7-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.05,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Industry trend: AI and other accelerators add network complexity, driving enterprise network needs. No company-specific action."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "extr18-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-7-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0462111,
+  "duration_s": 14.4,
+  "turns": 2,
+  "input_tokens": 20660,
+  "output_tokens": 1908,
+  "outputs": [
+   {
+    "id": "extr18-1-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.05,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Industry background: AI and other trends add network complexity. This is not about the company's own products."
+   },
+   {
+    "id": "extr18-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "Defines AI in general terms, with no company-specific activity."
+   },
+   {
+    "id": "extr18-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "General statement on the purpose of AI work, with no company link."
+   },
+   {
+    "id": "extr18-1-004",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.01
+    },
+    "why": "General description of what AI-based solutions do, not tied to the company."
+   },
+   {
+    "id": "extr18-1-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.84,
+     "NotAI": 0.01
+    },
+    "why": "Says how AI can be applied in network administration. It doesn't say the company does this."
+   },
+   {
+    "id": "extr18-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "Definition of machine learning as a branch of AI."
+   },
+   {
+    "id": "extr18-1-007",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "Explains in general terms how ML lets AI processes learn."
+   },
+   {
+    "id": "extr18-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.89,
+     "NotAI": 0.01
+    },
+    "why": "Industry-level claim that AI and ML could improve networks. No company-specific action."
+   },
+   {
+    "id": "extr18-1-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.12,
+     "Risk": 0.0,
+     "Generic": 0.84,
+     "NotAI": 0.01
+    },
+    "why": "Industry background on benefits of AI and ML with network automation (NA). Not specific to the company."
+   },
+   {
+    "id": "extr18-1-010",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.79,
+     "NotAI": 0.01
+    },
+    "why": "Broad industry statement that AI, ML and NA raise the importance of the network."
+   },
+   {
+    "id": "extr18-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.43,
+     "NotAI": 0.02
+    },
+    "why": "Under Intellectual Property, lists ML and AI expertise as a company asset or area of reliance. The sentence is a fragment."
+   },
+   {
+    "id": "extr18-7-012",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.05,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Industry background: AI and other trends add network complexity. This is not about the company's own products."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "extr18-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-7-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0470111,
+  "duration_s": 14.4,
+  "turns": 2,
+  "input_tokens": 20660,
+  "output_tokens": 1988,
+  "outputs": [
+   {
+    "id": "extr18-1-001",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.05,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Industry background: AI and other trends add complexity and strain traditional networks, which drives market demand for new network capabilities."
+   },
+   {
+    "id": "extr18-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "Textbook definition of AI with no link to the company's products."
+   },
+   {
+    "id": "extr18-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "General statement about the purpose of AI work, not about the company."
+   },
+   {
+    "id": "extr18-1-004",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "General description of what AI-based solutions can do with large data volumes."
+   },
+   {
+    "id": "extr18-1-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "Says AI can be applied to Wi-Fi radio settings in network administration. It is a general statement and doesn't say the company does this."
+   },
+   {
+    "id": "extr18-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "Textbook definition of machine learning."
+   },
+   {
+    "id": "extr18-1-007",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.03
+    },
+    "why": "General explanation of how ML lets AI processes learn."
+   },
+   {
+    "id": "extr18-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "Industry-level statement that AI and ML could improve the network experience, with no company-specific claim."
+   },
+   {
+    "id": "extr18-1-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "General benefits administrators can get from using AI and ML with network automation, with no company-specific claim."
+   },
+   {
+    "id": "extr18-1-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Says AI, ML and NA have raised the importance of the network, which describes market demand for networking."
+   },
+   {
+    "id": "extr18-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.1
+    },
+    "why": "Fragment in the Intellectual Property list, likely naming ML and AI expertise as something the company holds. The context is thin."
+   },
+   {
+    "id": "extr18-7-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.05,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Industry background: AI and other trends add complexity and strain traditional networks, which drives market demand for new network capabilities."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "extr18-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "extr18-7-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -6842,6 +7586,666 @@
      "NotAI": 0.0
     },
     "why": "\"add complexity to challenge the capabilities of traditional networks\" is industry commentary with no company action or stated demand."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.10294829999999999,
+  "duration_s": 18.8,
+  "turns": 5,
+  "input_tokens": 52400,
+  "output_tokens": 2699,
+  "outputs": [
+   {
+    "id": "extr18-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"Accelerators such as ... AI ... add complexity to challenge the capabilities of traditional networks\" is trend commentary with no company action."
+   },
+   {
+    "id": "extr18-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"AI is a set of technologies that enable computers to simulate\" is a definition."
+   },
+   {
+    "id": "extr18-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"the objective of most work in AI is to augment the capabilities of humans\" is general commentary."
+   },
+   {
+    "id": "extr18-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.0
+    },
+    "why": "\"AI can be applied to\" Wi-Fi settings is a general statement of capability with no company subject."
+   },
+   {
+    "id": "extr18-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"Machine Learning is a set of technologies, and itself a branch of AI\" is a definition."
+   },
+   {
+    "id": "extr18-1-007",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"ML enables AI-based processes to 'learn'\" explains the technology in general terms."
+   },
+   {
+    "id": "extr18-1-008",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"have the potential to vastly improve the network experience\" is general commentary with no company action."
+   },
+   {
+    "id": "extr18-1-009",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "\"administrators can make significant advances\" describes what AI can do in general; no company subject."
+   },
+   {
+    "id": "extr18-1-010",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "\"have increased the relevance and importance of the network\" is trend commentary; no demand for the company's products stated."
+   },
+   {
+    "id": "extr18-1-011",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"expertise in machine learning and artificial intelligence;\" is a list item naming expertise, with no AI work stated (fragment)."
+   },
+   {
+    "id": "extr18-7-012",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"Accelerators such as ... AI ... add complexity to challenge the capabilities of traditional networks\" is trend commentary."
+   }
+  ],
+  "missing_ids": [
+   "extr18-1-004"
+  ],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1019883,
+  "duration_s": 17.9,
+  "turns": 5,
+  "input_tokens": 52400,
+  "output_tokens": 2603,
+  "outputs": [
+   {
+    "id": "extr18-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.07,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"Accelerators such as ... artificial intelligence ... add complexity\" is trend commentary with no company activity"
+   },
+   {
+    "id": "extr18-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"AI is a set of technologies that enable computers to simulate\" is a definition"
+   },
+   {
+    "id": "extr18-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"the objective of most work in AI is to augment the capabilities of humans\" is general commentary"
+   },
+   {
+    "id": "extr18-1-004",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.99,
+     "NotAI": 0.01
+    },
+    "why": "\"AI-based solutions can deal with ... volumes of digitally-encoded information\" states what AI can do in general"
+   },
+   {
+    "id": "extr18-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"AI can be applied to\" Wi-Fi settings is a general statement of capability with no company subject"
+   },
+   {
+    "id": "extr18-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"Machine Learning is a set of technologies, and itself a branch of AI\" is a definition"
+   },
+   {
+    "id": "extr18-1-007",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 1.0,
+     "NotAI": 0.0
+    },
+    "why": "\"ML enables AI-based processes to 'learn' from past behaviors\" explains the technology in general"
+   },
+   {
+    "id": "extr18-1-008",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.97,
+     "NotAI": 0.0
+    },
+    "why": "\"have the potential to vastly improve the network experience\" is hypothetical, with no company action"
+   },
+   {
+    "id": "extr18-1-009",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "\"administrators can make significant advances\" with AI and ML is general commentary on benefits"
+   },
+   {
+    "id": "extr18-1-010",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"AI, ML and NA have increased the relevance and importance of the network\" is a trend statement; no sales or customer ask stated"
+   },
+   {
+    "id": "extr18-1-011",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"expertise in machine learning and artificial intelligence;\" is a list item stating expertise, with no AI work stated (C12)"
+   },
+   {
+    "id": "extr18-7-012",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.07,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"Accelerators such as ... artificial intelligence ... add complexity\" is trend commentary with no company activity"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.10020319999999999,
+  "duration_s": 17.6,
+  "turns": 5,
+  "input_tokens": 52415,
+  "output_tokens": 2422,
+  "outputs": [
+   {
+    "id": "extr18-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.05,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"add complexity to challenge the capabilities of traditional networks\" is industry commentary with no company activity"
+   },
+   {
+    "id": "extr18-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "\"AI is a set of technologies that enable computers to simulate\" is a definition"
+   },
+   {
+    "id": "extr18-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "\"the objective of most work in AI is to augment the capabilities of humans\" is general commentary"
+   },
+   {
+    "id": "extr18-1-004",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "\"AI-based solutions can deal with\" large data volumes is a general statement of what AI can do"
+   },
+   {
+    "id": "extr18-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.01
+    },
+    "why": "\"AI can be applied to\" Wi-Fi settings is a general statement with no company subject"
+   },
+   {
+    "id": "extr18-1-006",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "\"Machine Learning is a set of technologies, and itself a branch of AI\" is a definition"
+   },
+   {
+    "id": "extr18-1-007",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.98,
+     "NotAI": 0.02
+    },
+    "why": "\"ML enables AI-based processes to learn from past behaviors\" is an explanation of the technology"
+   },
+   {
+    "id": "extr18-1-008",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.04,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.01
+    },
+    "why": "\"have the potential to vastly improve the network experience\" is hypothetical commentary with no threat"
+   },
+   {
+    "id": "extr18-1-009",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.04,
+     "Risk": 0.0,
+     "Generic": 0.93,
+     "NotAI": 0.01
+    },
+    "why": "\"administrators can make significant advances\" is a general statement about what AI enables"
+   },
+   {
+    "id": "extr18-1-010",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.0,
+     "Generic": 0.91,
+     "NotAI": 0.01
+    },
+    "why": "\"have increased the relevance and importance of the network\" is an industry trend statement"
+   },
+   {
+    "id": "extr18-1-011",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.79,
+     "NotAI": 0.01
+    },
+    "why": "\"expertise in machine learning and artificial intelligence;\" is a list item (fragment) with no AI work stated"
+   },
+   {
+    "id": "extr18-7-012",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.05,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"add complexity to challenge the capabilities of traditional networks\" is industry commentary with no company activity"
    }
   ],
   "missing_ids": [],

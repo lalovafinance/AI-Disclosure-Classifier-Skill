@@ -3933,6 +3933,1092 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0631881,
+  "duration_s": 23.5,
+  "turns": 2,
+  "input_tokens": 22443,
+  "output_tokens": 2873,
+  "outputs": [
+   {
+    "id": "rgen26-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Lists AI-facilitated cyber-attacks as a threat to systems and data security."
+   },
+   {
+    "id": "rgen26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says widespread AI adoption has changed the attack surfaces threat actors target."
+   },
+   {
+    "id": "rgen26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States that AI in offerings may pose security risks to confidential and personal data."
+   },
+   {
+    "id": "rgen26-1a-004",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States 'we plan to build and integrate AI' into business practices, then adds risks."
+   },
+   {
+    "id": "rgen26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Describes IP risks, including leakage of confidential information through generative AI tools."
+   },
+   {
+    "id": "rgen26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Lists cybersecurity, privacy, legal, operational and other risks AI could pose."
+   },
+   {
+    "id": "rgen26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Lists specific harms (bias, hallucinations, data poisoning) from the company's AI development or use."
+   },
+   {
+    "id": "rgen26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Expects more AI regulation that could significantly raise development and compliance burden and cost."
+   },
+   {
+    "id": "rgen26-1a-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Factual description of state AI laws, with no company-specific impact stated."
+   },
+   {
+    "id": "rgen26-1a-010",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Fragment describing federal policy stance on state AI regulation."
+   },
+   {
+    "id": "rgen26-1a-011",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.88,
+     "NotAI": 0.02
+    },
+    "why": "Fragment citing an Executive Order on a national AI policy framework."
+   },
+   {
+    "id": "rgen26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Notes a complicated, possibly litigated patchwork of state AI laws, implying compliance uncertainty."
+   },
+   {
+    "id": "rgen26-1a-013",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Factual timeline of EU AI Act implementation."
+   },
+   {
+    "id": "rgen26-1a-014",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Describes AI Act obligations on providers and deployers, without tying them to the company."
+   },
+   {
+    "id": "rgen26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says that if it develops or deploys AI, it may face costly compliance requirements."
+   },
+   {
+    "id": "rgen26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says the company may face novel legal and business risks from adopting AI, even without AI laws."
+   },
+   {
+    "id": "rgen26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Warns vendors' AI tools may not meet regulatory or industry standards on privacy and security."
+   },
+   {
+    "id": "rgen26-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Says bad actors use AI for unauthorized access and theft of information and IP."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rgen26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.06258810000000001,
+  "duration_s": 21.9,
+  "turns": 2,
+  "input_tokens": 22443,
+  "output_tokens": 2813,
+  "outputs": [
+   {
+    "id": "rgen26-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Lists cyber-attacks facilitated by AI as a threat to systems and information security."
+   },
+   {
+    "id": "rgen26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says widespread AI adoption has widened the attack surfaces threat actors target."
+   },
+   {
+    "id": "rgen26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI in offerings may create security risks for confidential and personal data."
+   },
+   {
+    "id": "rgen26-1a-004",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.45,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States intent to build and integrate AI into business practices, then adds legal and regulatory risks."
+   },
+   {
+    "id": "rgen26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes IP and confidentiality risks from generative AI tools."
+   },
+   {
+    "id": "rgen26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Lists cybersecurity, privacy, legal, and operational risks AI could pose to the business."
+   },
+   {
+    "id": "rgen26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Enumerates harms such as bias, hallucinations, and data leakage that may arise from the company's AI use."
+   },
+   {
+    "id": "rgen26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Expects more AI regulation that could raise the cost and burden of research and compliance."
+   },
+   {
+    "id": "rgen26-1a-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.35,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Describes U.S. state AI laws as background, with no company-specific impact."
+   },
+   {
+    "id": "rgen26-1a-010",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Reports federal endorsement of a moratorium on state AI regulation enforcement. This is regulatory background."
+   },
+   {
+    "id": "rgen26-1a-011",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "Cites an executive order on a national AI policy framework. This is regulatory background."
+   },
+   {
+    "id": "rgen26-1a-012",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Notes a fragmented state AI legislative landscape that may be litigated, without a company-specific effect."
+   },
+   {
+    "id": "rgen26-1a-013",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Gives the EU AI Act implementation timeline as regulatory background."
+   },
+   {
+    "id": "rgen26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Describes significant AI Act obligations for high-risk systems. It is mostly regulatory description with an implied compliance burden."
+   },
+   {
+    "id": "rgen26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI systems in scope could force costly compliance requirements on the company."
+   },
+   {
+    "id": "rgen26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says adopting AI may expose the company to novel legal and business risks."
+   },
+   {
+    "id": "rgen26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says vendors' AI tools may fail regulatory or industry standards on privacy and security."
+   },
+   {
+    "id": "rgen26-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says bad actors use AI for illegal access and theft of information, which threatens the company."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rgen26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0624581,
+  "duration_s": 20.1,
+  "turns": 2,
+  "input_tokens": 22443,
+  "output_tokens": 2800,
+  "outputs": [
+   {
+    "id": "rgen26-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Lists AI-facilitated cyber-attacks as a threat to the company's systems and information."
+   },
+   {
+    "id": "rgen26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says widespread AI adoption has changed the attack surfaces threat actors target, which raises cybersecurity risk."
+   },
+   {
+    "id": "rgen26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States that AI in the company's offerings may create security risks for confidential and personal data."
+   },
+   {
+    "id": "rgen26-1a-004",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Opens with a stated plan to build and integrate AI into business practices, then adds risk language."
+   },
+   {
+    "id": "rgen26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Describes IP risks, including disclosure of confidential information, from using generative AI tools."
+   },
+   {
+    "id": "rgen26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States that AI could pose cybersecurity, privacy, regulatory, legal and other risks to the business."
+   },
+   {
+    "id": "rgen26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Lists specific harms, such as bias, hallucinations and data leakage, that may arise from the company's AI development or use."
+   },
+   {
+    "id": "rgen26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Expects more AI regulation that could significantly raise the company's R&D and compliance burden and cost."
+   },
+   {
+    "id": "rgen26-1a-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.35,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Describes state AI legislation generally, with no company-specific effect."
+   },
+   {
+    "id": "rgen26-1a-010",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Describes federal policy on state AI regulation, which is general regulatory background."
+   },
+   {
+    "id": "rgen26-1a-011",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.8,
+     "NotAI": 0.05
+    },
+    "why": "Fragment citing an executive order on a national AI policy framework, which is general regulatory background."
+   },
+   {
+    "id": "rgen26-1a-012",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Describes a fragmented AI regulatory landscape in general terms, without tying it to the company."
+   },
+   {
+    "id": "rgen26-1a-013",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Factual statement of the EU AI Act implementation timeline, with no company-specific content."
+   },
+   {
+    "id": "rgen26-1a-014",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Describes what the EU AI Act requires of providers and deployers, as general regulatory background."
+   },
+   {
+    "id": "rgen26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says that if the company develops or deploys regulated AI systems, it may face costly compliance requirements."
+   },
+   {
+    "id": "rgen26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Warns of novel legal and business risks from the company's adoption of AI technologies."
+   },
+   {
+    "id": "rgen26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Warns that vendors' AI tools may fail to meet regulatory or privacy and security standards."
+   },
+   {
+    "id": "rgen26-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says bad actors use AI for unauthorized access and theft, a threat to company information and IP."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rgen26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rgen26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -6872,6 +7958,987 @@
      "NotAI": 0.0
     },
     "why": "\"bad actors... use increasingly sophisticated methods, including the use of AI, to engage in illegal activities\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1271258,
+  "duration_s": 29.7,
+  "turns": 5,
+  "input_tokens": 56081,
+  "output_tokens": 4360,
+  "outputs": [
+   {
+    "id": "rgen26-1a-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated by use of artificial intelligence\" is one item in a list of cyber threats"
+   },
+   {
+    "id": "rgen26-1a-002",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"risks posed by widespread adoption of artificial intelligence have impacted the attack surfaces targeted by threat actors\""
+   },
+   {
+    "id": "rgen26-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of ... AI in our offerings may present risks\"; use is presupposed and the risk is the claim (C5)"
+   },
+   {
+    "id": "rgen26-1a-004",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.72,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We plan to build and integrate AI into our business practices\" is a stated intention; Plan comes before Risk"
+   },
+   {
+    "id": "rgen26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI technology can give rise to intellectual property risks\" through generative AI tools"
+   },
+   {
+    "id": "rgen26-1a-006",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI could also pose cybersecurity, data privacy ... risks and challenges that could affect our business\""
+   },
+   {
+    "id": "rgen26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"harms may flow from our development, use, or deployment of AI technologies\"; a list of possible harms"
+   },
+   {
+    "id": "rgen26-1a-008",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increasing government regulation related to artificial intelligence ... increase the burden and cost\""
+   },
+   {
+    "id": "rgen26-1a-009",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"states have proposed or passed dozens of laws ... regulating various uses and applications of AI\"; no specific law named"
+   },
+   {
+    "id": "rgen26-1a-010",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"federal moratorium on enforcement of certain state-level AI regulation\"; fragment, read with the next sentence's executive order"
+   },
+   {
+    "id": "rgen26-1a-011",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Executive Order on 'Ensuring a National Policy Framework for Artificial Intelligence'\"; fragment joined to prev, names a specific action"
+   },
+   {
+    "id": "rgen26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"complicated legislative patchwork\" of state AI regulation that \"may be litigated\""
+   },
+   {
+    "id": "rgen26-1a-013",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"EU's Artificial Intelligence Act ... began its implementation\"; names a specific law and jurisdiction"
+   },
+   {
+    "id": "rgen26-1a-014",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI Act ... imposes significant obligations on providers and deployers of high-risk artificial intelligence systems\""
+   },
+   {
+    "id": "rgen26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If we develop or deploy AI systems that are governed by these laws ... burdensome and costly\" requirements"
+   },
+   {
+    "id": "rgen26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be subject to novel legal and business risks relating to our adoption of these new technologies\""
+   },
+   {
+    "id": "rgen26-1a-017",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "vendors' AI tool providers \"may not meet existing or rapidly evolving regulatory or industry standards\""
+   },
+   {
+    "id": "rgen26-1a-018",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"bad actors ... use increasingly sophisticated methods, including the use of AI, to engage in illegal activities\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1256429,
+  "duration_s": 28.0,
+  "turns": 5,
+  "input_tokens": 56094,
+  "output_tokens": 4203,
+  "outputs": [
+   {
+    "id": "rgen26-1a-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated by use of artificial intelligence\" lists AI-enabled attacks as a threat to the company's systems"
+   },
+   {
+    "id": "rgen26-1a-002",
+    "owner": "others",
+    "timing": "none",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"risks posed by widespread adoption of artificial intelligence have impacted the attack surfaces targeted by threat actors\" states a cyber threat"
+   },
+   {
+    "id": "rgen26-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.86,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"in our offerings may present risks and challenges\": use is presupposed and the claim is the security risk (C5)"
+   },
+   {
+    "id": "rgen26-1a-004",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.72,
+     "Demand": 0.0,
+     "Risk": 0.23,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We plan to build and integrate AI into our business practices\" states an intention; the risk clause comes later in priority"
+   },
+   {
+    "id": "rgen26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"can give rise to intellectual property risks\" through disclosure of confidential information via generative AI tools"
+   },
+   {
+    "id": "rgen26-1a-006",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"AI could also pose cybersecurity, data privacy, IT, regulatory, legal... risks\" is a list of harms"
+   },
+   {
+    "id": "rgen26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"harms may flow from our development, use, or deployment of AI\": use is presupposed and the harms are the claim"
+   },
+   {
+    "id": "rgen26-1a-008",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increasing government regulation related to artificial intelligence... increase the burden and cost\" is a regulatory risk"
+   },
+   {
+    "id": "rgen26-1a-009",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"states have proposed or passed dozens of laws... regulating various uses and applications of AI\" is regulation, even if neutral"
+   },
+   {
+    "id": "rgen26-1a-010",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"federal moratorium on enforcement of certain state-level AI regulation\" is government action on AI"
+   },
+   {
+    "id": "rgen26-1a-011",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Fragment joined to prev: \"Executive Order on 'Ensuring a National Policy Framework for Artificial Intelligence'\" is named government action"
+   },
+   {
+    "id": "rgen26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"complicated legislative patchwork that may be litigated\" describes regulatory uncertainty around AI laws"
+   },
+   {
+    "id": "rgen26-1a-013",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"the EU's Artificial Intelligence Act began its implementation\" names a specific law and jurisdiction"
+   },
+   {
+    "id": "rgen26-1a-014",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"AI Act... imposes significant obligations on providers and deployers of high-risk artificial intelligence systems\""
+   },
+   {
+    "id": "rgen26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If we develop or deploy AI systems that are governed by these laws... burdensome and costly\" requirements"
+   },
+   {
+    "id": "rgen26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be subject to novel legal and business risks relating to our adoption of these new technologies\""
+   },
+   {
+    "id": "rgen26-1a-017",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"providers of these AI tools may not meet existing or rapidly evolving regulatory or industry standards\" is a vendor risk"
+   },
+   {
+    "id": "rgen26-1a-018",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"bad actors... use increasingly sophisticated methods, including the use of AI, to engage in illegal activities\" is a threat"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1232433,
+  "duration_s": 24.5,
+  "turns": 5,
+  "input_tokens": 56063,
+  "output_tokens": 3977,
+  "outputs": [
+   {
+    "id": "rgen26-1a-001",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"attacks facilitated by use of artificial intelligence\" lists AI-enabled cyberattacks as a threat"
+   },
+   {
+    "id": "rgen26-1a-002",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"risks posed by widespread adoption of artificial intelligence have impacted the attack surfaces targeted by threat actors\""
+   },
+   {
+    "id": "rgen26-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of ... AI, in our offerings may present risks\": use is presupposed and the claim is the risk (C5)"
+   },
+   {
+    "id": "rgen26-1a-004",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.72,
+     "Demand": 0.0,
+     "Risk": 0.23,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We plan to build and integrate AI into our business practices\" states an intention; Plan outranks Risk"
+   },
+   {
+    "id": "rgen26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI technology can give rise to intellectual property risks\""
+   },
+   {
+    "id": "rgen26-1a-006",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI could also pose cybersecurity, data privacy ... risks and challenges that could affect our business\""
+   },
+   {
+    "id": "rgen26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"risks related to bias, AI hallucinations ... may flow from our development, use, or deployment of AI\""
+   },
+   {
+    "id": "rgen26-1a-008",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"increasing government regulation related to artificial intelligence ... may significantly increase the burden and cost\""
+   },
+   {
+    "id": "rgen26-1a-009",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"a number of states have proposed or passed dozens of laws ... regulating various uses and applications of AI\""
+   },
+   {
+    "id": "rgen26-1a-010",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Trump Administration has endorsed a federal moratorium on enforcement of certain state-level AI regulation\""
+   },
+   {
+    "id": "rgen26-1a-011",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "fragment; \"Executive Order on 'Ensuring a National Policy Framework for Artificial Intelligence'\" is government action on AI"
+   },
+   {
+    "id": "rgen26-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"complicated legislative patchwork\" on state AI regulation that may be litigated"
+   },
+   {
+    "id": "rgen26-1a-013",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"EU's Artificial Intelligence Act ... began its implementation\" names a specific law and jurisdiction"
+   },
+   {
+    "id": "rgen26-1a-014",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"AI Act ... imposes significant obligations on providers and deployers of high-risk artificial intelligence systems\""
+   },
+   {
+    "id": "rgen26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If we develop or deploy AI systems ... we may be required to implement higher standards\""
+   },
+   {
+    "id": "rgen26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be subject to novel legal and business risks relating to our adoption of these new technologies\""
+   },
+   {
+    "id": "rgen26-1a-017",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"providers of these AI tools may not meet existing or rapidly evolving regulatory or industry standards\""
+   },
+   {
+    "id": "rgen26-1a-018",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"bad actors ... use ... AI, to engage in illegal activities involving the unauthorized access, theft and misuse\""
    }
   ],
   "missing_ids": [],

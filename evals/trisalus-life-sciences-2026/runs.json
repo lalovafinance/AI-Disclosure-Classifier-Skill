@@ -438,6 +438,238 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.029928499999999997,
+  "duration_s": 7.7,
+  "turns": 3,
+  "input_tokens": 29594,
+  "output_tokens": 690,
+  "outputs": [
+   {
+    "id": "tris26-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Product enhancement 'underway' incorporating machine learning into the technology to improve outcomes. It is forward-looking development, not a deployed capability."
+   },
+   {
+    "id": "tris26-1-002",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.9
+    },
+    "why": "AI appears only in a description of a rescinded executive order creating an HHS AI task force. It says nothing about the company's AI use."
+   },
+   {
+    "id": "tris26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Lists cyber threats, including attacks enhanced or facilitated by AI, as a risk to the company's systems and operations."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "tris26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "tris26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "tris26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0270679,
+  "duration_s": 6.2,
+  "turns": 2,
+  "input_tokens": 19247,
+  "output_tokens": 562,
+  "outputs": [
+   {
+    "id": "tris26-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Product enhancement 'underway' to incorporate machine learning into the technology. This is an in-development initiative, so it reads as a plan, not a deployed use."
+   },
+   {
+    "id": "tris26-1-002",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.9
+    },
+    "why": "AI appears only in a description of a federal executive order about an HHS AI task force. It says nothing about the company's own AI use."
+   },
+   {
+    "id": "tris26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Cybersecurity risk factor listing threats, including attacks enhanced or facilitated by AI, as a possible harm to the company."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "tris26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "tris26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "tris26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.030001899999999998,
+  "duration_s": 8.2,
+  "turns": 2,
+  "input_tokens": 19238,
+  "output_tokens": 859,
+  "outputs": [
+   {
+    "id": "tris26-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Machine learning and sensing are being incorporated into the company's technology as a product enhancement still underway, so this is a development plan."
+   },
+   {
+    "id": "tris26-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.55,
+     "NotAI": 0.35
+    },
+    "why": "The sentence lists government policy actions, including rescinding an HHS AI task force order. The AI mention is incidental and not about the company's own AI."
+   },
+   {
+    "id": "tris26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "AI is named as a way to enhance cyberattacks on the company and its vendors, in a list of security threats."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "tris26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "tris26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "tris26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

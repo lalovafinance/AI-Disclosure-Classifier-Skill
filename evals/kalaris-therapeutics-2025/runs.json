@@ -1353,6 +1353,750 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.054171899999999995,
+  "duration_s": 16.8,
+  "turns": 2,
+  "input_tokens": 22288,
+  "output_tokens": 2056,
+  "outputs": [
+   {
+    "id": "kala25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "States AI poses security risks to the company's confidential and personal data."
+   },
+   {
+    "id": "kala25-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Evolving AI regulation could affect the company's business, results and compliance costs."
+   },
+   {
+    "id": "kala25-1a-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.73,
+     "NotAI": 0.02
+    },
+    "why": "Factual description of the EU AI Act's entry into force, with no company-specific impact stated."
+   },
+   {
+    "id": "kala25-1a-004",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.68,
+     "NotAI": 0.02
+    },
+    "why": "Describes the general obligations the AI Act imposes on providers and deployers, not the company specifically."
+   },
+   {
+    "id": "kala25-1a-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.78,
+     "NotAI": 0.02
+    },
+    "why": "Notes that U.S. states passed AI laws. This is general regulatory context."
+   },
+   {
+    "id": "kala25-1a-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.78,
+     "NotAI": 0.02
+    },
+    "why": "Reports federal regulator guidance and enforcement on AI. This is general context, not tied to the company."
+   },
+   {
+    "id": "kala25-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Conditional on company AI use, regulation may raise its costs and compliance obligations."
+   },
+   {
+    "id": "kala25-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI regulation and ethics failures could raise R&D costs and slow adoption of AI in its products."
+   },
+   {
+    "id": "kala25-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "AI's rapid evolution will require significant resources and compliance effort, creating cost and harm exposure."
+   },
+   {
+    "id": "kala25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "AI use can create IP risks, including exposing confidential IP and weakening ownership claims."
+   },
+   {
+    "id": "kala25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "A breach from generative AI use could cost IP and confidential information and harm reputation."
+   },
+   {
+    "id": "kala25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.43,
+     "NotAI": 0.02
+    },
+    "why": "Bad actors use AI for theft of data and IP. This is an external threat in a risk factor, stated generally."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "kala25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0531899,
+  "duration_s": 15.0,
+  "turns": 2,
+  "input_tokens": 22315,
+  "output_tokens": 1947,
+  "outputs": [
+   {
+    "id": "kala25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI poses security risks to the company's confidential information, proprietary information and personal data."
+   },
+   {
+    "id": "kala25-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Evolving AI regulation could affect the company's business and use of AI, and raise compliance costs."
+   },
+   {
+    "id": "kala25-1a-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.35,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Factual statement about the EU AI Act taking effect, with no company-specific impact stated."
+   },
+   {
+    "id": "kala25-1a-004",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.35,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Describes what the EU AI Act requires in general terms, with no company-specific exposure."
+   },
+   {
+    "id": "kala25-1a-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Describes U.S. state AI laws in general terms, with no company-specific link."
+   },
+   {
+    "id": "kala25-1a-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Notes that federal regulators have issued AI guidance and enforcement, with no company-specific link."
+   },
+   {
+    "id": "kala25-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "If the company develops or uses regulated AI systems, compliance obligations and costs may rise."
+   },
+   {
+    "id": "kala25-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "AI regulation could raise R&D costs, and ethics failures could slow AI adoption in the company's products."
+   },
+   {
+    "id": "kala25-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "AI's rapid evolution will require significant resources for compliance and to minimize harmful impacts."
+   },
+   {
+    "id": "kala25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI use can create IP risks, including compromised confidential IP and weaker ownership claims."
+   },
+   {
+    "id": "kala25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "A breach tied to generative AI use could cost the company IP and confidential information and harm its reputation."
+   },
+   {
+    "id": "kala25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Bad actors use AI for theft and misuse of personal data, confidential information and IP, which is a threat to the company."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "kala25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0549419,
+  "duration_s": 17.2,
+  "turns": 2,
+  "input_tokens": 22288,
+  "output_tokens": 2133,
+  "outputs": [
+   {
+    "id": "kala25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "States AI poses security risks to the company's confidential information and personal data."
+   },
+   {
+    "id": "kala25-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Evolving AI regulation may affect the business and its AI use, with compliance costs."
+   },
+   {
+    "id": "kala25-1a-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.38,
+     "Generic": 0.58,
+     "NotAI": 0.04
+    },
+    "why": "Factual description of the EU AI Act's entry into force, with no company-specific effect stated."
+   },
+   {
+    "id": "kala25-1a-004",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.57,
+     "NotAI": 0.03
+    },
+    "why": "Describes the AI Act's obligations on providers and deployers in general terms, not tied to the company."
+   },
+   {
+    "id": "kala25-1a-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.38,
+     "Generic": 0.6,
+     "NotAI": 0.02
+    },
+    "why": "Notes that US states passed AI laws. It is a general regulatory landscape statement."
+   },
+   {
+    "id": "kala25-1a-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.38,
+     "Generic": 0.6,
+     "NotAI": 0.02
+    },
+    "why": "Federal regulators issued AI guidance and enforcement. It is general context, not specific to the company."
+   },
+   {
+    "id": "kala25-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Conditional on the company's AI use, regulation may raise its costs and compliance obligations."
+   },
+   {
+    "id": "kala25-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI regulation may raise R&D costs, and ethics failures could slow adoption of AI in its products."
+   },
+   {
+    "id": "kala25-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.11,
+     "NotAI": 0.0
+    },
+    "why": "AI's rapid evolution will require significant resources to implement compliantly, a cost and compliance risk."
+   },
+   {
+    "id": "kala25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "AI use can create IP risks, including exposing confidential IP and weakening ownership claims."
+   },
+   {
+    "id": "kala25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "A breach tied to generative AI use could cause loss of IP and confidential information, and reputational harm."
+   },
+   {
+    "id": "kala25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.19,
+     "NotAI": 0.01
+    },
+    "why": "Bad actors use AI for theft and misuse of personal information and IP, a threat to the company."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "kala25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "kala25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

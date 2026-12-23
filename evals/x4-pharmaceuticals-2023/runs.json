@@ -330,6 +330,181 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0279907,
+  "duration_s": 7.9,
+  "turns": 3,
+  "input_tokens": 28957,
+  "output_tokens": 627,
+  "outputs": [
+   {
+    "id": "x4ph23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Company states it completed a study using AI to analyze insurance claims data to estimate the WHIM patient population."
+   },
+   {
+    "id": "x4ph23-1a-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Company describes AI-based research on patient records it used to estimate prevalence; the sentence itself reports use, not an AI risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "x4ph23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "x4ph23-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0244321,
+  "duration_s": 5.5,
+  "turns": 2,
+  "input_tokens": 18920,
+  "output_tokens": 430,
+  "outputs": [
+   {
+    "id": "x4ph23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Company states it completed a study using AI to analyze claims data, which is a concrete current use."
+   },
+   {
+    "id": "x4ph23-1a-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Patient estimate relies on completed AI research of claims records. It sits in a risk-factor section, but the sentence itself reports AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "x4ph23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "x4ph23-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.024082100000000002,
+  "duration_s": 5.2,
+  "turns": 2,
+  "input_tokens": 18920,
+  "output_tokens": 395,
+  "outputs": [
+   {
+    "id": "x4ph23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.1
+    },
+    "why": "Company states it completed a study using AI on claims data to estimate patient population; actual present use of AI."
+   },
+   {
+    "id": "x4ph23-1a-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "States its patient estimate rests on completed AI-based research of patient records, though it appears within a risk-factor context."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "x4ph23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "x4ph23-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,
@@ -494,6 +669,176 @@
      "NotAI": 0.0
     },
     "why": "\"additional research using artificial intelligence, which interrogated a database of more than 300 million anonymized patient records\" is company AI analysis behind its estimate."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.062013399999999996,
+  "duration_s": 7.5,
+  "turns": 4,
+  "input_tokens": 27454,
+  "output_tokens": 780,
+  "outputs": [
+   {
+    "id": "x4ph23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"we have also completed a study using artificial intelligence, interrogating a database\" asserts a completed, specific AI analysis"
+   },
+   {
+    "id": "x4ph23-1a-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.04,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"additional research using artificial intelligence, which interrogated a database\" supports the firm's patient estimate; AI is used on claims data"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0782692,
+  "duration_s": 8.8,
+  "turns": 5,
+  "input_tokens": 48955,
+  "output_tokens": 934,
+  "outputs": [
+   {
+    "id": "x4ph23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"we have also completed a study using artificial intelligence, interrogating a database of approximately 300 million American lives\" is a completed company study that used AI."
+   },
+   {
+    "id": "x4ph23-1a-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "\"additional research using artificial intelligence, which interrogated a database of more than 300 million anonymized patient records\" supports the company's patient estimate, so the company used AI."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "x4ph23-1-001": [
+    "why > 25 words"
+   ],
+   "x4ph23-1a-002": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0627934,
+  "duration_s": 7.3,
+  "turns": 4,
+  "input_tokens": 27464,
+  "output_tokens": 854,
+  "outputs": [
+   {
+    "id": "x4ph23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"we have also completed a study using artificial intelligence, interrogating a database of approximately 300 million\" asserts completed AI use"
+   },
+   {
+    "id": "x4ph23-1a-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.04,
+     "Generic": 0.16,
+     "NotAI": 0.0
+    },
+    "why": "\"additional research using artificial intelligence, which interrogated a database of more than 300 million\" patient records, used for the company's estimate"
    }
   ],
   "missing_ids": [],

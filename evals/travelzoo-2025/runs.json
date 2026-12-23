@@ -431,6 +431,237 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0250029,
+  "duration_s": 7.8,
+  "turns": 2,
+  "input_tokens": 18846,
+  "output_tokens": 512,
+  "outputs": [
+   {
+    "id": "trav25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor: company may fail to develop attractive features, including in generative AI and Metaverse areas."
+   },
+   {
+    "id": "trav25-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Competitive risk: rivals may develop and deploy generative AI products faster than the company."
+   },
+   {
+    "id": "trav25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Risk that implementing new systems, including generative AI, may be disruptive, costly, or hard to integrate."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "trav25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "trav25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "trav25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0250429,
+  "duration_s": 8.2,
+  "turns": 2,
+  "input_tokens": 18846,
+  "output_tokens": 516,
+  "outputs": [
+   {
+    "id": "trav25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "Warns the company may fail to develop attractive features, including in generative AI; a risk-factor statement about possible failure."
+   },
+   {
+    "id": "trav25-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.13,
+     "NotAI": 0.02
+    },
+    "why": "Competitive risk: rivals may deploy generative AI products faster than the company."
+   },
+   {
+    "id": "trav25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "Says implementing new systems, including generative AI, could be disruptive or costly and hurt the business; framed as a risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "trav25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "trav25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "trav25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.025262899999999998,
+  "duration_s": 7.2,
+  "turns": 2,
+  "input_tokens": 18846,
+  "output_tokens": 538,
+  "outputs": [
+   {
+    "id": "trav25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "Risk-factor statement that the company may fail to develop attractive features, including in generative AI; speculative, no concrete AI activity."
+   },
+   {
+    "id": "trav25-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.2,
+     "NotAI": 0.02
+    },
+    "why": "Competitors may deploy generative AI products faster than the company; competitive threat framed as a risk, with no company AI activity."
+   },
+   {
+    "id": "trav25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.84,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "Implementing new systems, including generative AI, could be disruptive or costly and hurt results; a hypothetical implementation risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "trav25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "trav25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "trav25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -643,6 +874,219 @@
      "NotAI": 0.0
     },
     "why": "\"implementation of new... systems (including generative AI) could be disruptive and/or costly\" asserts a hypothetical harm, with no deployment stated."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0635262,
+  "duration_s": 9.1,
+  "turns": 4,
+  "input_tokens": 27398,
+  "output_tokens": 949,
+  "outputs": [
+   {
+    "id": "trav25-1a-001",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We may not succeed in developing features... like generative artificial intelligence\" states a risk of failing to compete in AI."
+   },
+   {
+    "id": "trav25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"They may be able to research, develop and deploy new products... generative AI faster than us\" describes a competitive threat."
+   },
+   {
+    "id": "trav25-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"implementation of new... systems (including generative AI) could be disruptive and/or costly\" asserts a hypothetical harm."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0637822,
+  "duration_s": 9.2,
+  "turns": 4,
+  "input_tokens": 27387,
+  "output_tokens": 979,
+  "outputs": [
+   {
+    "id": "trav25-1a-001",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We may not succeed in developing features... like generative artificial intelligence\" states a possible failure, which is a threat."
+   },
+   {
+    "id": "trav25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"They may be able to research, develop and deploy... generative AI faster than us\" describes a competitive threat."
+   },
+   {
+    "id": "trav25-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.84,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"implementation of new... systems (including generative AI) could be disruptive and/or costly\" asserts a possible harm, with AI as one item."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0639222,
+  "duration_s": 9.3,
+  "turns": 4,
+  "input_tokens": 27387,
+  "output_tokens": 993,
+  "outputs": [
+   {
+    "id": "trav25-1a-001",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We may not succeed in developing features... including in... generative artificial intelligence\" states a risk of failing to compete in AI."
+   },
+   {
+    "id": "trav25-1a-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"They may be able to research, develop and deploy new products... (including in the area of generative AI) faster than us\" is a competitive threat."
+   },
+   {
+    "id": "trav25-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.84,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"implementation of new... systems (including generative AI) could be disruptive and/or costly\" asserts a risk; implementation is only presupposed."
    }
   ],
   "missing_ids": [],

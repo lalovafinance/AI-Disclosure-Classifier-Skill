@@ -2759,6 +2759,750 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0479445,
+  "duration_s": 14.8,
+  "turns": 2,
+  "input_tokens": 21060,
+  "output_tokens": 1919,
+  "outputs": [
+   {
+    "id": "pltk25-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "States the platform is powered by ML and AI engines for marketing, operations and monetization."
+   },
+   {
+    "id": "pltk25-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.58,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Digital Studio suite is 'being developed' to use AI and generative AI, so it is in development, not deployed."
+   },
+   {
+    "id": "pltk25-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Efforts have involved automating creative content generation with generative AI models."
+   },
+   {
+    "id": "pltk25-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Says the company 'utilizes' generative AI and LLMs in VIP and customer support workflows."
+   },
+   {
+    "id": "pltk25-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.0
+    },
+    "why": "Marketing Suite uses AI-driven LTV prediction and budget allocation models, described as operating tools."
+   },
+   {
+    "id": "pltk25-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "AB Boost system offers automation and optimization using AI recommendations."
+   },
+   {
+    "id": "pltk25-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "Lists AI/ML software and algorithms in the platform that enhance traditional data analytics."
+   },
+   {
+    "id": "pltk25-1-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Lists AI regulations such as the EU AI Act among laws applicable to the company; regulatory exposure, no company AI use."
+   },
+   {
+    "id": "pltk25-1-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Continues the list of potentially applicable AI laws (US Executive Order on AI); regulatory exposure."
+   },
+   {
+    "id": "pltk25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.12,
+     "NotAI": 0.03
+    },
+    "why": "Risk factor naming AI regulations like the EU AI Act as possible sources of penalties and compliance obligations."
+   },
+   {
+    "id": "pltk25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "AI executive order could result in monetary penalties and new compliance obligations."
+   },
+   {
+    "id": "pltk25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Threat actors using AI to evade security controls is a cybersecurity risk to the company."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pltk25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.048864500000000005,
+  "duration_s": 14.4,
+  "turns": 2,
+  "input_tokens": 21060,
+  "output_tokens": 2011,
+  "outputs": [
+   {
+    "id": "pltk25-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "States the platform is powered by ML and AI engines for marketing, operations and monetization now."
+   },
+   {
+    "id": "pltk25-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Digital Studio suite 'is being developed' to use AI and generative AI; in development, not yet deployed."
+   },
+   {
+    "id": "pltk25-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company's efforts have automated creative content generation using generative AI models."
+   },
+   {
+    "id": "pltk25-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says it utilizes generative AI and LLMs in VIP and customer support workflows."
+   },
+   {
+    "id": "pltk25-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "Marketing Suite is an existing tool using AI-driven LTV predictions and budget recommendation models."
+   },
+   {
+    "id": "pltk25-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.87,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.02
+    },
+    "why": "AB Boost is an existing system offering automation and AI recommendations."
+   },
+   {
+    "id": "pltk25-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Lists AI/ML software and algorithms as an existing platform component supplementing data analytics."
+   },
+   {
+    "id": "pltk25-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.5,
+     "NotAI": 0.1
+    },
+    "why": "Fragment listing laws including AI regulations (EU AI Act) applicable to the company; regulatory background, no company AI use."
+   },
+   {
+    "id": "pltk25-1-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.5,
+     "NotAI": 0.1
+    },
+    "why": "Fragment naming the U.S. AI Executive Order within a list of applicable regulations; no company AI use."
+   },
+   {
+    "id": "pltk25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "Risk-factor fragment: AI regulations like the EU AI Act could create penalties and compliance burdens."
+   },
+   {
+    "id": "pltk25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.17,
+     "NotAI": 0.03
+    },
+    "why": "Risk factor: the AI executive order could result in monetary penalties and new compliance obligations."
+   },
+   {
+    "id": "pltk25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Risk factor: threat actors using AI make cyberattacks more sophisticated and harder to detect."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pltk25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.047564499999999996,
+  "duration_s": 12.5,
+  "turns": 2,
+  "input_tokens": 21060,
+  "output_tokens": 1881,
+  "outputs": [
+   {
+    "id": "pltk25-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "States the platform is powered by ML and AI engines for marketing, operations and monetization now."
+   },
+   {
+    "id": "pltk25-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.62,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Digital Studio suite 'is being developed' to use AI and generative AI models, so it is in development and not yet deployed."
+   },
+   {
+    "id": "pltk25-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Company efforts have involved automating creative content generation with generative AI models."
+   },
+   {
+    "id": "pltk25-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "'We also utilize generative AI' in VIP and customer support, with LLM suggestions integrated into agents' platform."
+   },
+   {
+    "id": "pltk25-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Marketing Suite tools use AI-driven LTV prediction and budget recommendation models, described as operating features."
+   },
+   {
+    "id": "pltk25-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "AB Boost system offers automation and optimization using AI recommendations as a present product feature."
+   },
+   {
+    "id": "pltk25-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "Platform component of software and algorithms supporting AI and ML models to supplement data analytics."
+   },
+   {
+    "id": "pltk25-1-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "Lists AI regulations like the EU AI Act among laws creating compliance exposure."
+   },
+   {
+    "id": "pltk25-1-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "Names the US AI executive order as an applicable regulation within the compliance-risk discussion."
+   },
+   {
+    "id": "pltk25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.13,
+     "NotAI": 0.05
+    },
+    "why": "AI regulations listed in risk factor on laws that could bring penalties and compliance obligations."
+   },
+   {
+    "id": "pltk25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.07,
+     "NotAI": 0.03
+    },
+    "why": "AI executive order noncompliance could cause monetary penalties and new compliance obligations."
+   },
+   {
+    "id": "pltk25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Threat actors using AI make cyberattacks more sophisticated and harder to detect, a security risk to the company."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pltk25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "pltk25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -4782,6 +5526,684 @@
      "NotAI": 0.0
     },
     "why": "Attackers \"using techniques and tools - including artificial intelligence - that circumvent security controls, evade detection\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1047802,
+  "duration_s": 20.3,
+  "turns": 5,
+  "input_tokens": 53217,
+  "output_tokens": 2711,
+  "outputs": [
+   {
+    "id": "pltk25-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our platform is powered by Machine Learning Platform and artificial intelligence engines for various use-cases in marketing, games operations and monetization\""
+   },
+   {
+    "id": "pltk25-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.16,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"is being developed to use digital and AI technologies\" including generative AI for art and customer support; being built counts as now"
+   },
+   {
+    "id": "pltk25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our efforts have involved automating the process of generating creative content ... using state-of-the-art generative AI models\""
+   },
+   {
+    "id": "pltk25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We also utilize generative AI on VIP and Customer Support domains\" with LLMs integrated into agents' work platform"
+   },
+   {
+    "id": "pltk25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Product description: Marketing Suite \"based on Lifetime Value predictions and budget allocation recommendations models driven by AI\""
+   },
+   {
+    "id": "pltk25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "Product description: AB Boost \"offers automation and optimization using statistical calculations and AI recommendations\""
+   },
+   {
+    "id": "pltk25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "Company product line: \"Software and algorithms to support artificial intelligence and machine learning models to enhance and supplement traditional data analytics\""
+   },
+   {
+    "id": "pltk25-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"artificial intelligence regulations such as the EU Artificial Intelligence Act\" listed among laws applicable to the company; names a specific law"
+   },
+   {
+    "id": "pltk25-1-009",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence\" continues the list of applicable AI regulation (fragment)"
+   },
+   {
+    "id": "pltk25-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"artificial intelligence regulations such as the EU Artificial Intelligence Act\", joined with next sentence: \"could result in monetary penalties\""
+   },
+   {
+    "id": "pltk25-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "AI Executive Order \"could result in monetary penalties and create a range of new compliance obligations\""
+   },
+   {
+    "id": "pltk25-1a-012",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors ... using techniques and tools - including artificial intelligence - that circumvent security controls, evade detection\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.09244780000000001,
+  "duration_s": 21.0,
+  "turns": 4,
+  "input_tokens": 29602,
+  "output_tokens": 2958,
+  "outputs": [
+   {
+    "id": "pltk25-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our platform is powered by Machine Learning Platform and artificial intelligence (\"AI\") engines for various use-cases in marketing, games operations and monetization\" describes AI in the firm's platform."
+   },
+   {
+    "id": "pltk25-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"is being developed to use digital and AI technologies\" including \"generative AI models for efficient art processes\": a product being built is underway."
+   },
+   {
+    "id": "pltk25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our efforts have involved automating the process of generating creative content ... using state-of-the-art generative AI models\" states use."
+   },
+   {
+    "id": "pltk25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We also utilize generative AI on VIP and Customer Support domains\" with LLM suggestions integrated into the agents' work platform."
+   },
+   {
+    "id": "pltk25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Marketing Suite\" tools use \"Lifetime Value predictions and budget allocation recommendations models driven by AI\": a product description of the firm's own tool."
+   },
+   {
+    "id": "pltk25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"AB Boost\" system \"offers automation and optimization using statistical calculations and AI recommendations\" describes the firm's own product."
+   },
+   {
+    "id": "pltk25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.16,
+     "NotAI": 0.0
+    },
+    "why": "\"Software and algorithms to support artificial intelligence and machine learning models\": a firm technology component, described broadly (list item)."
+   },
+   {
+    "id": "pltk25-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"artificial intelligence regulations such as the EU Artificial Intelligence Act\" in a list of applicable laws; regulation counts as Risk (fragment joined to next)."
+   },
+   {
+    "id": "pltk25-1-009",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence\" is a named AI regulation (fragment joined to prev)."
+   },
+   {
+    "id": "pltk25-1a-010",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"artificial intelligence regulations such as the EU Artificial Intelligence Act\" ... \"could result in monetary penalties\" (fragment joined to next)."
+   },
+   {
+    "id": "pltk25-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "The AI Executive Order \"could result in monetary penalties and create a range of new compliance obligations\" (fragment joined to prev)."
+   },
+   {
+    "id": "pltk25-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Threat actors use techniques \"including artificial intelligence - that circumvent security controls, evade detection\": attackers using AI."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pltk25-1-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1083362,
+  "duration_s": 22.5,
+  "turns": 5,
+  "input_tokens": 53206,
+  "output_tokens": 3071,
+  "outputs": [
+   {
+    "id": "pltk25-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our platform is powered by Machine Learning Platform and artificial intelligence engines\" for marketing, operations and monetization asserts use."
+   },
+   {
+    "id": "pltk25-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"is being developed to use digital and AI technologies\" including generative AI models; being built counts as now."
+   },
+   {
+    "id": "pltk25-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our efforts have involved automating the process of generating creative content ... using state-of-the-art generative AI models\"."
+   },
+   {
+    "id": "pltk25-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We also utilize generative AI on VIP and Customer Support domains\" with LLM-based suggestions for agents."
+   },
+   {
+    "id": "pltk25-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"Lifetime Value predictions and budget allocation recommendations models driven by AI\" for user acquisition campaigns."
+   },
+   {
+    "id": "pltk25-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Product description: AB testing system that \"offers automation and optimization using statistical calculations and AI recommendations\"."
+   },
+   {
+    "id": "pltk25-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Product description: \"Software and algorithms to support artificial intelligence and machine learning models to enhance ... data analytics\"."
+   },
+   {
+    "id": "pltk25-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Fragment listing \"artificial intelligence regulations such as the EU Artificial Intelligence Act\"; regulation is Risk."
+   },
+   {
+    "id": "pltk25-1-009",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Fragment naming the U.S. \"Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence\"; regulation."
+   },
+   {
+    "id": "pltk25-1a-010",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: \"artificial intelligence regulations such as the EU Artificial Intelligence Act\" in a risk-factor passage."
+   },
+   {
+    "id": "pltk25-1a-011",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"which could result in monetary penalties and create a range of new compliance obligations\" from the AI executive order."
+   },
+   {
+    "id": "pltk25-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"threat actors ... using techniques and tools - including artificial intelligence - that circumvent security controls\"; attackers using AI."
    }
   ],
   "missing_ids": [],

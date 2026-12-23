@@ -330,6 +330,183 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0255397,
+  "duration_s": 7.7,
+  "turns": 3,
+  "input_tokens": 28263,
+  "output_tokens": 523,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Describes an existing product applying machine learning and AI to data sets to deliver business-specific insights."
+   },
+   {
+    "id": "sync18-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "Describes existing A2P solutions that help customers establish AI-driven dialogue with subscribers; a present product capability."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "sync18-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "sync18-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0255697,
+  "duration_s": 7.1,
+  "turns": 3,
+  "input_tokens": 28263,
+  "output_tokens": 526,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Describes Advanced Analytics as an existing product applying machine learning and AI to network, device and application data."
+   },
+   {
+    "id": "sync18-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "A2P messaging solutions are described as an existing offering that helps customers establish AI-driven dialogue with subscribers."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "sync18-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "sync18-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0256197,
+  "duration_s": 7.0,
+  "turns": 3,
+  "input_tokens": 28263,
+  "output_tokens": 531,
+  "outputs": [
+   {
+    "id": "sync18-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "Describes the company's existing Advanced Analytics product as applying machine learning and AI to network, device and application data."
+   },
+   {
+    "id": "sync18-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.27,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's existing A2P Messaging Commerce solutions help establish AI-driven dialogue, which describes a current offering."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "sync18-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "sync18-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

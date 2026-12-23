@@ -6662,6 +6662,1149 @@
   }
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.07357490000000001,
+  "duration_s": 21.1,
+  "turns": 2,
+  "input_tokens": 24519,
+  "output_tokens": 3100,
+  "outputs": [
+   {
+    "id": "hsic26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company states it sells AI software solutions to dental customers now."
+   },
+   {
+    "id": "hsic26-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.35,
+     "Generic": 0.6,
+     "NotAI": 0.05
+    },
+    "why": "Describes FDA regulatory activity on AI-enabled devices; industry-level, not company-specific."
+   },
+   {
+    "id": "hsic26-1-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "AI proliferation may bring additional regulation, framed as compliance exposure."
+   },
+   {
+    "id": "hsic26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "States the company's products and services use new technologies such as AI."
+   },
+   {
+    "id": "hsic26-1-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Rapidly changing AI regulation creates compliance uncertainty, but the sentence is general."
+   },
+   {
+    "id": "hsic26-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.35,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Factual description of US AI regulatory status and enforcement, not company-specific."
+   },
+   {
+    "id": "hsic26-1-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Proliferating state AI laws may apply to the company's business."
+   },
+   {
+    "id": "hsic26-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "General description of other countries' AI legal frameworks."
+   },
+   {
+    "id": "hsic26-1-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Factual description of the EU AI Act; no company-specific statement."
+   },
+   {
+    "id": "hsic26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Future success depends on ability to utilize AI and new technologies; framed as dependency risk."
+   },
+   {
+    "id": "hsic26-1a-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company has increased AI use and offers AI caries-detection features in practice management systems."
+   },
+   {
+    "id": "hsic26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI in healthcare offerings poses clinical risks such as misdiagnosis."
+   },
+   {
+    "id": "hsic26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI deficiencies could cause liability, regulatory action and reputational harm."
+   },
+   {
+    "id": "hsic26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "AI patient-data scenarios raise ethical and privacy issues, risking reputation and reduced AI acceptance."
+   },
+   {
+    "id": "hsic26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Company's AI ethics safeguards may be insufficient against negative outcomes."
+   },
+   {
+    "id": "hsic26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Generative AI and employee non-compliance could endanger IP, lose data and cause harm."
+   },
+   {
+    "id": "hsic26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Attackers use AI techniques in cyberattacks, a threat to the company."
+   },
+   {
+    "id": "hsic26-1a-018",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "Factual statement of FDA regulation of AI-enabled medical devices; not company-specific."
+   },
+   {
+    "id": "hsic26-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Evolving privacy laws, including those on AI, create compliance uncertainty."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hsic26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0720649,
+  "duration_s": 20.9,
+  "turns": 2,
+  "input_tokens": 24519,
+  "output_tokens": 2949,
+  "outputs": [
+   {
+    "id": "hsic26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Company states it currently sells AI software solutions to dental customers."
+   },
+   {
+    "id": "hsic26-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.7,
+     "NotAI": 0.05
+    },
+    "why": "Describes FDA's growing regulatory activity on AI-enabled devices; general regulatory background, not company-specific."
+   },
+   {
+    "id": "hsic26-1-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.43,
+     "NotAI": 0.02
+    },
+    "why": "AI proliferation may bring additional regulation affecting privacy compliance; forward-looking regulatory exposure."
+   },
+   {
+    "id": "hsic26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company's products and services currently use new technologies such as AI."
+   },
+   {
+    "id": "hsic26-1-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.68,
+     "NotAI": 0.02
+    },
+    "why": "General statement that AI regulation is changing rapidly; not specific to the company."
+   },
+   {
+    "id": "hsic26-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.68,
+     "NotAI": 0.02
+    },
+    "why": "Describes US AI legal landscape and regulator enforcement generally."
+   },
+   {
+    "id": "hsic26-1-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.48,
+     "NotAI": 0.02
+    },
+    "why": "Proliferating state AI laws may apply to the company's business; regulatory exposure."
+   },
+   {
+    "id": "hsic26-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.78,
+     "NotAI": 0.02
+    },
+    "why": "Describes other countries' AI legal frameworks generally."
+   },
+   {
+    "id": "hsic26-1-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.83,
+     "NotAI": 0.02
+    },
+    "why": "Factual description of the EU AI Act; general regulatory background."
+   },
+   {
+    "id": "hsic26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor statement: future success depends on ability to develop and use new technologies like AI."
+   },
+   {
+    "id": "hsic26-1a-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Company has increased AI use and offers AI caries-detection features in its practice management systems."
+   },
+   {
+    "id": "hsic26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes clinical risks such as misdiagnosis from AI in the company's healthcare offerings."
+   },
+   {
+    "id": "hsic26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI deficiencies could cause competitive harm, legal liability, regulatory action and reputational harm."
+   },
+   {
+    "id": "hsic26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI patient-data scenarios raise ethical and privacy issues, risking reputational harm and reduced AI acceptance."
+   },
+   {
+    "id": "hsic26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Company's AI ethics safeguards may be insufficient against negative outcomes."
+   },
+   {
+    "id": "hsic26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Generative AI and employee non-compliance could endanger IP, cause data loss and reputational harm."
+   },
+   {
+    "id": "hsic26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "Attackers use AI techniques such as deepfakes and adaptive malware, increasing cybersecurity risk."
+   },
+   {
+    "id": "hsic26-1a-018",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.78,
+     "NotAI": 0.02
+    },
+    "why": "General description of FDA regulation of software including AI-enabled devices."
+   },
+   {
+    "id": "hsic26-1a-019",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.58,
+     "NotAI": 0.02
+    },
+    "why": "Privacy laws evolving, including AI-related ones; general regulatory statement with a passing AI mention."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hsic26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0726649,
+  "duration_s": 20.6,
+  "turns": 2,
+  "input_tokens": 24519,
+  "output_tokens": 3009,
+  "outputs": [
+   {
+    "id": "hsic26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company sells AI software solutions to dental customers now."
+   },
+   {
+    "id": "hsic26-1-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.45,
+     "NotAI": 0.05
+    },
+    "why": "Describes growing FDA activity on AI-enabled devices, within a discussion of regulatory exposure for the company's software."
+   },
+   {
+    "id": "hsic26-1-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Evolving privacy and AI laws may bring additional regulation, framed as a compliance burden."
+   },
+   {
+    "id": "hsic26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's products and services currently use new technologies such as AI."
+   },
+   {
+    "id": "hsic26-1-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "General statement that AI regulation is changing quickly, with no company-specific link."
+   },
+   {
+    "id": "hsic26-1-006",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Describes the US legal environment for AI and regulator enforcement in general terms."
+   },
+   {
+    "id": "hsic26-1-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "Proliferating state AI laws may apply to the company's business, which is a regulatory exposure."
+   },
+   {
+    "id": "hsic26-1-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Describes other countries' AI legal frameworks in general terms."
+   },
+   {
+    "id": "hsic26-1-009",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Factual description of the EU AI Act, with no company-specific impact."
+   },
+   {
+    "id": "hsic26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Future success depends on the company's ability to adopt AI and other new technologies, a dependency risk."
+   },
+   {
+    "id": "hsic26-1a-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company has increased AI use and offers AI features, such as caries detection, in its practice management systems."
+   },
+   {
+    "id": "hsic26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes clinical risks such as misdiagnosis from AI in the company's healthcare offerings."
+   },
+   {
+    "id": "hsic26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI deficiencies could cause liability, regulatory action, competitive harm and reputational harm."
+   },
+   {
+    "id": "hsic26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI use cases raise ethical and privacy issues, risking reputational harm and reduced AI market acceptance."
+   },
+   {
+    "id": "hsic26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "The company's AI ethics safeguards may be insufficient against negative outcomes."
+   },
+   {
+    "id": "hsic26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Generative AI and employee non-compliance could endanger IP, cause data loss and reputational harm."
+   },
+   {
+    "id": "hsic26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Attackers use AI techniques such as deepfakes and adaptive malware, raising the company's cyber risk."
+   },
+   {
+    "id": "hsic26-1a-018",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "General description of FDA regulation of software and AI-enabled medical devices."
+   },
+   {
+    "id": "hsic26-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Evolving privacy laws, including those on AI, may be interpreted inconsistently, creating compliance exposure."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hsic26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "hsic26-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -10444,6 +11587,1038 @@
      "NotAI": 0.0
     },
     "why": "\"Laws and regulations relating to privacy ... continually evolving ... including those relating to AI\" is regulatory uncertainty"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1344001,
+  "duration_s": 26.0,
+  "turns": 5,
+  "input_tokens": 60107,
+  "output_tokens": 4266,
+  "outputs": [
+   {
+    "id": "hsic26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"We sell ... artificial intelligence ... software solutions\" asserts selling now; AI is one item in a bundle."
+   },
+   {
+    "id": "hsic26-1-002",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"FDA has become increasingly active in addressing the regulation of ... artificial intelligence and machine learning-enabled medical devices\" is AI regulation."
+   },
+   {
+    "id": "hsic26-1-003",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"laws ... relating to artificial intelligence, the proliferation of which may result in additional regulation\" is regulatory uncertainty."
+   },
+   {
+    "id": "hsic26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our products and services utilize new technologies, such as AI\" asserts present use, stated vaguely."
+   },
+   {
+    "id": "hsic26-1-005",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"The regulatory landscape for AI is changing rapidly\" describes AI regulation, a source of uncertainty."
+   },
+   {
+    "id": "hsic26-1-006",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"regulators pursue AI-related enforcement actions under existing federal consumer protection laws\" describes AI regulation."
+   },
+   {
+    "id": "hsic26-1-007",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-specific laws are proliferating and may be applicable to our business\" is regulatory exposure."
+   },
+   {
+    "id": "hsic26-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"applying their data and consumer protection laws to AI ... implementing specific legal frameworks\" is AI regulation."
+   },
+   {
+    "id": "hsic26-1-009",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"the EU AI Act ... establishes a comprehensive regulatory framework for AI\" names a specific law."
+   },
+   {
+    "id": "hsic26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"Our future success depends on our ability to ... utilize new technologies, such as artificial intelligence\" is dependence on AI."
+   },
+   {
+    "id": "hsic26-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"increased ... our use of AI ... making AI features available within our practice management systems ... detect caries\"."
+   },
+   {
+    "id": "hsic26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI in healthcare offerings poses certain clinical risks\" presupposes use and asserts a threat (C5)."
+   },
+   {
+    "id": "hsic26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"could undermine the decisions ... AI applications produce ... subjecting us to ... legal liability\" is a threat."
+   },
+   {
+    "id": "hsic26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"AI scenarios ... present ethical, privacy, or other social issues, risking reputational harm\"; names patient summarization and perio charting."
+   },
+   {
+    "id": "hsic26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.83,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"safeguards ... to promote the ethical implementation of AI may not be sufficient\" is governance and exposure."
+   },
+   {
+    "id": "hsic26-1a-016",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"generative AI ... could endanger our intellectual property, lead to misuse or loss of data\" is a threat."
+   },
+   {
+    "id": "hsic26-1a-017",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"They increasingly exploit AI ... generative AI-phishing, deepfake impersonations\" describes attackers using AI."
+   },
+   {
+    "id": "hsic26-1a-018",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"FDA regulates ... AI and machine learning-enabled medical devices\" is AI regulation, even if neutral."
+   },
+   {
+    "id": "hsic26-1a-019",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"privacy and data protection ... continually evolving ... including those relating to AI\" is regulatory uncertainty."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1378681,
+  "duration_s": 28.9,
+  "turns": 5,
+  "input_tokens": 60164,
+  "output_tokens": 4590,
+  "outputs": [
+   {
+    "id": "hsic26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"We sell ... artificial intelligence ... software solutions to our dental customers\" asserts selling; AI is one item in a bundle."
+   },
+   {
+    "id": "hsic26-1-002",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"FDA has become increasingly active in addressing the regulation of ... AI and machine learning-enabled medical devices\" is regulation."
+   },
+   {
+    "id": "hsic26-1-003",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"laws ... relating to artificial intelligence, the proliferation of which may result in additional regulation\" is regulatory uncertainty."
+   },
+   {
+    "id": "hsic26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.08,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our products and services utilize new technologies, such as AI\" asserts present use, stated broadly."
+   },
+   {
+    "id": "hsic26-1-005",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"The regulatory landscape for AI is changing rapidly\" describes regulation as a source of uncertainty."
+   },
+   {
+    "id": "hsic26-1-006",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"regulators pursue AI-related enforcement actions under existing federal consumer protection laws\" is regulation."
+   },
+   {
+    "id": "hsic26-1-007",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-specific laws are proliferating and may be applicable to our business\" is regulation affecting the company."
+   },
+   {
+    "id": "hsic26-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Other countries are ... implementing specific legal frameworks with respect to AI\" is regulation."
+   },
+   {
+    "id": "hsic26-1-009",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"the EU AI Act ... establishes a comprehensive regulatory framework for AI\" names a specific law."
+   },
+   {
+    "id": "hsic26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our future success depends on our ability to ... utilize new technologies, such as artificial intelligence\" is dependence on AI."
+   },
+   {
+    "id": "hsic26-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"We have increased ... our use of AI ... making AI features available within our practice management systems ... detect caries\"."
+   },
+   {
+    "id": "hsic26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI in healthcare offerings poses certain clinical risks\": use presupposed, risk asserted."
+   },
+   {
+    "id": "hsic26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"could undermine the decisions, predictions, or analysis AI applications produce ... legal liability\" asserts a threat."
+   },
+   {
+    "id": "hsic26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"present ethical, privacy, or other social issues, risking reputational harm and/or reduced market demand or acceptance of AI solutions\"."
+   },
+   {
+    "id": "hsic26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"safeguards ... to promote the ethical implementation of AI may not be sufficient\" is governance and risk, no specific deployment."
+   },
+   {
+    "id": "hsic26-1a-016",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"generative AI ... could endanger our intellectual property, lead to misuse or loss of data\" asserts a threat."
+   },
+   {
+    "id": "hsic26-1a-017",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"They increasingly exploit AI and machine learning techniques, such as generative AI-phishing, deepfake impersonations\" describes attackers."
+   },
+   {
+    "id": "hsic26-1a-018",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates ... AI and machine learning-enabled medical devices\" is regulation by a named regulator."
+   },
+   {
+    "id": "hsic26-1a-019",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"Laws and regulations ... are continually evolving ... including those relating to AI\" is regulatory uncertainty."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1378983,
+  "duration_s": 29.6,
+  "turns": 5,
+  "input_tokens": 60121,
+  "output_tokens": 4611,
+  "outputs": [
+   {
+    "id": "hsic26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"We sell ... artificial intelligence ... software solutions to our dental customers\" asserts selling AI products"
+   },
+   {
+    "id": "hsic26-1-002",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"FDA has become increasingly active\" regulating \"AI and machine learning-enabled medical devices\" is regulation"
+   },
+   {
+    "id": "hsic26-1-003",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"laws ... relating to AI, the proliferation of which may result in additional regulation\""
+   },
+   {
+    "id": "hsic26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Our products and services utilize new technologies, such as AI\" states present use, vaguely"
+   },
+   {
+    "id": "hsic26-1-005",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"regulatory landscape for AI is changing rapidly\" describes regulatory uncertainty"
+   },
+   {
+    "id": "hsic26-1-006",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"regulators pursue AI-related enforcement actions under existing federal consumer protection laws\""
+   },
+   {
+    "id": "hsic26-1-007",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"AI-specific laws are proliferating and may be applicable to our business\""
+   },
+   {
+    "id": "hsic26-1-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"applying their data and consumer protection laws to AI ... implementing specific legal frameworks\""
+   },
+   {
+    "id": "hsic26-1-009",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"EU AI Act ... establishes a comprehensive regulatory framework for AI\" names a specific law"
+   },
+   {
+    "id": "hsic26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our future success depends on our ability to ... utilize new technologies, such as artificial intelligence\" is dependence"
+   },
+   {
+    "id": "hsic26-1a-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"making AI features available within our practice management systems ... helps dentists ... detect caries\""
+   },
+   {
+    "id": "hsic26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI in healthcare offerings poses certain clinical risks\" asserts a threat; use is presupposed"
+   },
+   {
+    "id": "hsic26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could undermine the decisions ... AI applications produce ... subjecting us to ... legal liability\""
+   },
+   {
+    "id": "hsic26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"present ethical, privacy, or other social issues, risking reputational harm and/or reduced market demand\""
+   },
+   {
+    "id": "hsic26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"safeguards ... to promote the ethical implementation of AI may not be sufficient\" is governance and risk"
+   },
+   {
+    "id": "hsic26-1a-016",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"generative AI ... could endanger our intellectual property, lead to misuse or loss of data\""
+   },
+   {
+    "id": "hsic26-1a-017",
+    "owner": "others",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Attackers \"increasingly exploit AI ... generative AI-phishing, deepfake impersonations\" in cyberattacks"
+   },
+   {
+    "id": "hsic26-1a-018",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"The FDA regulates certain computer software ... including AI and machine learning-enabled medical devices\""
+   },
+   {
+    "id": "hsic26-1a-019",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"privacy and data protection laws ... evolving ... including those relating to AI\""
    }
   ],
   "missing_ids": [],

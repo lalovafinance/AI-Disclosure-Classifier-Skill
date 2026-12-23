@@ -432,6 +432,239 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0272307,
+  "duration_s": 7.5,
+  "turns": 2,
+  "input_tokens": 19091,
+  "output_tokens": 636,
+  "outputs": [
+   {
+    "id": "ende24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "AI named as a technological change the company must adapt to; framed as a competitive risk, with no described use or plan."
+   },
+   {
+    "id": "ende24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Failing to adapt and AI-generated fake content diluting content value could hurt revenue and results; an explicit adverse-effect risk."
+   },
+   {
+    "id": "ende24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "AI cited as a tool that makes cyberattacks stronger and harder to detect; a cybersecurity threat in a risk factor."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "ende24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ende24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ende24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.030159799999999997,
+  "duration_s": 8.8,
+  "turns": 3,
+  "input_tokens": 29306,
+  "output_tokens": 771,
+  "outputs": [
+   {
+    "id": "ende24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.1,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor language: failure to adapt to technological advances including AI could cost consumers and revenue; no actual AI use described."
+   },
+   {
+    "id": "ende24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI-generated fake or similar content dilutes content value and piracy could reduce revenue and harm results."
+   },
+   {
+    "id": "ende24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Cybersecurity risk factor: attackers' tools, including AI, are evolving and make breaches harder to detect or prevent."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "ende24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ende24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ende24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.029109799999999998,
+  "duration_s": 7.7,
+  "turns": 3,
+  "input_tokens": 29306,
+  "output_tokens": 666,
+  "outputs": [
+   {
+    "id": "ende24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says the company must adapt to technological advances including AI, framed as a competitive risk. The AI mention is a passing item in a list."
+   },
+   {
+    "id": "ende24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that fake content made with AI applications could dilute content value and hurt revenue and results."
+   },
+   {
+    "id": "ende24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "Cybersecurity risk factor noting that attackers use AI tools to breach defenses, which makes attacks more frequent and harder to detect."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "ende24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ende24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ende24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

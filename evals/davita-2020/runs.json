@@ -228,6 +228,123 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0219443,
+  "duration_s": 6.2,
+  "turns": 2,
+  "input_tokens": 18433,
+  "output_tokens": 369,
+  "outputs": [
+   {
+    "id": "davi20-1a-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "Broad statement that ML/AI drive technology innovation, with only a hedged 'may employ robotics'. No specific company AI use, plan, or risk is stated in this sentence."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "davi20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.021874300000000003,
+  "duration_s": 6.5,
+  "turns": 2,
+  "input_tokens": 18433,
+  "output_tokens": 362,
+  "outputs": [
+   {
+    "id": "davi20-1a-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.08,
+     "Demand": 0.02,
+     "Risk": 0.1,
+     "Generic": 0.68,
+     "NotAI": 0.02
+    },
+    "why": "Broad industry observation that ML/AI drive technology innovation; the 'may employ robotics' part is hedged and gives no concrete company AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "davi20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.022300300000000002,
+  "duration_s": 6.8,
+  "turns": 2,
+  "input_tokens": 18457,
+  "output_tokens": 395,
+  "outputs": [
+   {
+    "id": "davi20-1a-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.73,
+     "NotAI": 0.02
+    },
+    "why": "Broad statement that ML/AI drive technology innovation, with only hedged 'may employ robotics'. It names no specific company AI use, plan or risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "davi20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

@@ -90,6 +90,7 @@ which the measures need but the model must not see. Check the records for people
 
 - `evals/POOLED_REPORT.md`: version 0.4 on 145 sentences from five 10-Ks, comparing the three models.
 - `evals/CONSISTENCY_REPORT.md`: whether version 0.4 gives the same labels when run five times.
+- `evals/SKILL_VS_NO_SKILL.md`: Sonnet 5.5 with and without the skill on 50 10-Ks: consistency, accuracy and speed.
 - `evals/experiments/README.md`: candidate rule versions 0.5 and 0.6, a bare-prompt baseline, a Haiku-then-Sonnet
   cascade, and version 0.6 on 488 sentences from 50 10-Ks. There, each model's majority label matches the judge on
   96.7% to 97.5% of sentences.

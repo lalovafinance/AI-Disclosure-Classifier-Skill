@@ -5153,6 +5153,1434 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0756687,
+  "duration_s": 23.4,
+  "turns": 2,
+  "input_tokens": 23183,
+  "output_tokens": 3843,
+  "outputs": [
+   {
+    "id": "gpn26-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.55,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Strategic priority of investing in AI capabilities and partnerships to support agent-driven commerce; forward-looking positioning, with some ongoing investment."
+   },
+   {
+    "id": "gpn26-1-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.25,
+     "NotAI": 0.05
+    },
+    "why": "New regulations, including the EU AI Regulation, could impose privacy obligations and compliance costs; AI is one incidental item in a regulatory list."
+   },
+   {
+    "id": "gpn26-1-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Expects AI innovation to drive new regulation targeting AI risks, in a regulatory-risk context."
+   },
+   {
+    "id": "gpn26-7-004",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "Anticipates increased AI use in the payments industry because of its benefits and growth potential; a market adoption trend, not company-specific."
+   },
+   {
+    "id": "gpn26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor summary: business may be affected by AI laws, regulations and related litigation."
+   },
+   {
+    "id": "gpn26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Cybersecurity threats may be worsened by AI, adding complexity, data usage and new attack surfaces."
+   },
+   {
+    "id": "gpn26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor heading: AI laws, regulations and related private litigation may affect the business."
+   },
+   {
+    "id": "gpn26-1a-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company's development and use of AI is ongoing, which is a current activity, though it sits inside a risk factor."
+   },
+   {
+    "id": "gpn26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Admits the company may fail to identify or resolve ethical and legal issues from its AI use."
+   },
+   {
+    "id": "gpn26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "AI technologies it develops or uses may be flawed."
+   },
+   {
+    "id": "gpn26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "AI and machine learning use carries risks of flawed, insufficient or biased algorithms and datasets."
+   },
+   {
+    "id": "gpn26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Opaque AI models and processes could increase the risk of unintended deficiencies."
+   },
+   {
+    "id": "gpn26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Rapidly evolving AI laws and regulations could impose significant costs and obligations on the company."
+   },
+   {
+    "id": "gpn26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Regulatory changes may require significant compliance effort or limit services, with a cross-reference on AI regulation."
+   },
+   {
+    "id": "gpn26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "The company's ability to leverage AI could be restricted by compliance costs and legal requirements."
+   },
+   {
+    "id": "gpn26-1a-016",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.2,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "General observation about generative AI changing the corporate landscape, with no company-specific action."
+   },
+   {
+    "id": "gpn26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Incorporating AI into the businesses presents numerous risks and uncertainties."
+   },
+   {
+    "id": "gpn26-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "The regulatory framework lags generative AI developments, creating compliance uncertainty."
+   },
+   {
+    "id": "gpn26-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Ethical considerations around AI, including the risk of misleading or harmful content."
+   },
+   {
+    "id": "gpn26-1a-020",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Unpredictable AI-generated content amplifies the risk of unintended consequences and biases."
+   },
+   {
+    "id": "gpn26-1a-021",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Unclear explanation requirements for AI content and training data create a risk of intellectual property disputes."
+   },
+   {
+    "id": "gpn26-1a-022",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company is exploring opportunities to expand its portfolio with AI capabilities, which is a forward-looking initiative."
+   },
+   {
+    "id": "gpn26-1a-023",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Cross-reference to the risk factor on AI laws, regulations and litigation, about risks of AI use and deployment."
+   },
+   {
+    "id": "gpn26-1a-024",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Failure to comply with laws and social expectations of fairness relating to AI could harm business or reputation."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gpn26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-7-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0748187,
+  "duration_s": 22.7,
+  "turns": 2,
+  "input_tokens": 23183,
+  "output_tokens": 3758,
+  "outputs": [
+   {
+    "id": "gpn26-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Strategic priority of investing in AI capabilities to position platforms for agent-driven commerce; forward-looking, with some current investment."
+   },
+   {
+    "id": "gpn26-1-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "New regulations including the EU AI Regulation could create new obligations and limit data use."
+   },
+   {
+    "id": "gpn26-1-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "AI innovation expected to drive new regulation; regulatory exposure framing, though phrased as a general trend."
+   },
+   {
+    "id": "gpn26-7-004",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.45,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Anticipates increased AI use in the payments industry due to its benefits; an industry adoption trend, not a company-specific action."
+   },
+   {
+    "id": "gpn26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor summary: AI laws and related litigation may affect the business."
+   },
+   {
+    "id": "gpn26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "AI may exacerbate cyber threats, expanding attack surfaces."
+   },
+   {
+    "id": "gpn26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor heading: AI laws and litigation may affect the business."
+   },
+   {
+    "id": "gpn26-1a-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company's development and use of AI technology is ongoing, indicating current use."
+   },
+   {
+    "id": "gpn26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Company may fail to identify or resolve ethical and legal issues of its AI use."
+   },
+   {
+    "id": "gpn26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI technologies the company develops or uses may be flawed."
+   },
+   {
+    "id": "gpn26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "AI and machine learning use risks flawed or biased algorithms and datasets."
+   },
+   {
+    "id": "gpn26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Opaque AI models could raise the risk of unintended deficiencies."
+   },
+   {
+    "id": "gpn26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Evolving AI laws and regulations could impose significant costs and obligations."
+   },
+   {
+    "id": "gpn26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "New laws may require compliance efforts or limit services; cross-reference on AI regulation."
+   },
+   {
+    "id": "gpn26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Ability to leverage AI could be restricted by costs and legal requirements."
+   },
+   {
+    "id": "gpn26-1a-016",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.15,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "General statement that generative AI has altered the corporate landscape; no company-specific action."
+   },
+   {
+    "id": "gpn26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Incorporating AI into the businesses presents numerous risks and uncertainties."
+   },
+   {
+    "id": "gpn26-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Regulatory framework lagging generative AI creates compliance uncertainty."
+   },
+   {
+    "id": "gpn26-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Ethical risks of AI deployment, including misleading or harmful content."
+   },
+   {
+    "id": "gpn26-1a-020",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "AI-generated content is unpredictable, amplifying risk of unintended consequences and bias."
+   },
+   {
+    "id": "gpn26-1a-021",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Unclear AI explainability and training-data requirements create risk of intellectual property disputes."
+   },
+   {
+    "id": "gpn26-1a-022",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.83,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Company is exploring opportunities to expand its portfolio with AI capabilities; exploratory, forward-looking."
+   },
+   {
+    "id": "gpn26-1a-023",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Cross-reference to the risk factor on AI laws and the risks of AI use and deployment."
+   },
+   {
+    "id": "gpn26-1a-024",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Failing to comply with laws and social expectations relating to AI could damage business and reputation."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gpn26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-7-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0748727,
+  "duration_s": 22.2,
+  "turns": 2,
+  "input_tokens": 23159,
+  "output_tokens": 3773,
+  "outputs": [
+   {
+    "id": "gpn26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Describes ongoing investment in AI capabilities to support agent-driven commerce, framed as a strategic priority."
+   },
+   {
+    "id": "gpn26-1-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "New regulations, including the EU AI Regulation, could create new obligations. AI is one item in a broader privacy-law list."
+   },
+   {
+    "id": "gpn26-1-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Expects AI and machine learning innovation to drive new regulation, which is a regulatory exposure."
+   },
+   {
+    "id": "gpn26-7-004",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.45,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Anticipates increased AI use across the payments industry because of its benefits. This is an industry trend, not a company-specific action."
+   },
+   {
+    "id": "gpn26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor summary bullet: AI laws, regulations and related litigation may affect the business."
+   },
+   {
+    "id": "gpn26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI use may worsen cyber threats by adding complexity, data usage and new attack surfaces."
+   },
+   {
+    "id": "gpn26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor heading: AI laws, regulations and related litigation may affect the business."
+   },
+   {
+    "id": "gpn26-1a-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States that the company's development and use of AI is ongoing."
+   },
+   {
+    "id": "gpn26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns the company may fail to identify or resolve ethical and legal issues from its AI use."
+   },
+   {
+    "id": "gpn26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI technologies it develops or uses may be flawed."
+   },
+   {
+    "id": "gpn26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI and machine learning carry risks of flawed, insufficient or biased algorithms and datasets."
+   },
+   {
+    "id": "gpn26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Opaque AI models could increase the risk of unintended deficiencies."
+   },
+   {
+    "id": "gpn26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Evolving AI laws and regulations could impose significant costs and obligations."
+   },
+   {
+    "id": "gpn26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Regulatory changes may require significant compliance efforts or limit services. The sentence cross-references AI regulation oversight."
+   },
+   {
+    "id": "gpn26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Its ability to leverage AI could be restricted by costs and legal requirements."
+   },
+   {
+    "id": "gpn26-1a-016",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.15,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Broad statement that generative AI has changed the corporate landscape, with no company-specific action or risk."
+   },
+   {
+    "id": "gpn26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Incorporating AI into its businesses presents numerous risks and uncertainties."
+   },
+   {
+    "id": "gpn26-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The global regulatory framework lags generative AI, creating compliance uncertainty."
+   },
+   {
+    "id": "gpn26-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Ethical risk that AI generates misleading or harmful content."
+   },
+   {
+    "id": "gpn26-1a-020",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Unpredictable AI-generated content amplifies the risk of unintended consequences and biases."
+   },
+   {
+    "id": "gpn26-1a-021",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Unclear explainability and training-data requirements create a risk of intellectual property disputes over AI content."
+   },
+   {
+    "id": "gpn26-1a-022",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company is exploring opportunities to expand its portfolio with AI capabilities, which is a forward-looking intent."
+   },
+   {
+    "id": "gpn26-1a-023",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Cross-reference to the risk factor on AI laws, litigation and the risks of AI use and deployment."
+   },
+   {
+    "id": "gpn26-1a-024",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Failure to comply with laws and social expectations of fairness relating to AI could damage the business or its reputation."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gpn26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-7-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gpn26-1a-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -9010,6 +10438,1301 @@
      "Demand": 0.0,
      "Risk": 0.92,
      "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"failure to comply with laws... and social expectations of corporate fairness relating to AI, could damage our business\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.14766459999999998,
+  "duration_s": 36.4,
+  "turns": 5,
+  "input_tokens": 57412,
+  "output_tokens": 6142,
+  "outputs": [
+   {
+    "id": "gpn26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"including investing in AI capabilities and strategic partnerships\" asserts ongoing investment, stated broadly"
+   },
+   {
+    "id": "gpn26-1-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"new regulations (including the EU Artificial Intelligence Regulation...) could create new privacy rights\" names a specific law and obligations"
+   },
+   {
+    "id": "gpn26-1-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"expected to continue to drive regulation targeted to the specific risks\" describes AI regulation as a source of uncertainty"
+   },
+   {
+    "id": "gpn26-1-004",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.05,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"we anticipate the increased use of AI in the payments industry\" is an industry trend, with no company action"
+   },
+   {
+    "id": "gpn26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"may be affected by current and future laws and regulations governing the development, use and deployment of AI\""
+   },
+   {
+    "id": "gpn26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"threats may be facilitated and exacerbated by the use of AI technologies\" and add new attack surfaces"
+   },
+   {
+    "id": "gpn26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"may be affected by current and future laws and regulations governing the development, use and deployment of AI\""
+   },
+   {
+    "id": "gpn26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our development and use of AI technology is ongoing\" asserts present development and use, with no detail"
+   },
+   {
+    "id": "gpn26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"we may ultimately be unsuccessful in identifying or resolving these issues\" asserts an exposure from our AI use"
+   },
+   {
+    "id": "gpn26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"the technologies that we develop or use may ultimately be flawed\" states an AI error risk"
+   },
+   {
+    "id": "gpn26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI and machine learning is subject to risks that algorithms and datasets are flawed\" or biased"
+   },
+   {
+    "id": "gpn26-1a-012",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"not always transparent, which could increase the risk of unintended deficiencies\" states an AI model risk"
+   },
+   {
+    "id": "gpn26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI technology is subject to rapidly evolving laws and regulations, which could impose significant costs and obligations on us\""
+   },
+   {
+    "id": "gpn26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Fragment joined to prev: new laws \"may require significant development and compliance efforts\" and could adversely affect the business, with AI oversight cross-referenced"
+   },
+   {
+    "id": "gpn26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our ability to leverage AI could be restricted by significant costs and costly legal requirements\""
+   },
+   {
+    "id": "gpn26-1a-016",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.07,
+     "Generic": 0.93,
+     "NotAI": 0.0
+    },
+    "why": "\"The rise in the use of generative AI has dramatically altered the corporate landscape\" is commentary on a trend"
+   },
+   {
+    "id": "gpn26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Incorporating AI... into our businesses presents numerous risks and uncertainties\" asserts risk; the use is presupposed"
+   },
+   {
+    "id": "gpn26-1a-018",
+    "owner": "others",
+    "timing": "none",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"regulatory framework has not kept pace... created uncertainties regarding compliance\" is regulatory uncertainty"
+   },
+   {
+    "id": "gpn26-1a-019",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"ethical considerations also exist given the potential risk of generating misleading or harmful content\""
+   },
+   {
+    "id": "gpn26-1a-020",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"amplifies the risk of unintended consequences and biases\" states a risk from AI-generated content"
+   },
+   {
+    "id": "gpn26-1a-021",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"there is a risk of intellectual property disputes\" over AI-generated content and training data"
+   },
+   {
+    "id": "gpn26-1a-022",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.88,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We are exploring opportunities to expand our portfolio with AI capabilities\" is exploring, with no deployment yet"
+   },
+   {
+    "id": "gpn26-1a-023",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: cross-reference to \"future laws and regulations governing the development, use and deployment of AI\" and \"risks of the use and deployment of AI\""
+   },
+   {
+    "id": "gpn26-1a-024",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"failure to comply with laws... and social expectations of corporate fairness relating to AI, could damage our business\""
+   }
+  ],
+  "missing_ids": [
+   "gpn26-7-004"
+  ],
+  "extra_ids": [
+   "gpn26-1-004"
+  ],
+  "violations": {
+   "gpn26-1a-014": [
+    "probs sum 0.920"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1561053,
+  "duration_s": 43.2,
+  "turns": 5,
+  "input_tokens": 57504,
+  "output_tokens": 6952,
+  "outputs": [
+   {
+    "id": "gpn26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"including investing in AI capabilities and strategic partnerships\" asserts ongoing investment, stated vaguely within a strategy bullet"
+   },
+   {
+    "id": "gpn26-1-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"New regulations (including the EU Artificial Intelligence Regulation...) ... could create new ... obligations for companies\" names a specific AI law as regulatory risk"
+   },
+   {
+    "id": "gpn26-1-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"expected to continue to drive regulation targeted to the specific risks\" describes AI regulation as a source of uncertainty"
+   },
+   {
+    "id": "gpn26-7-004",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.04,
+     "Risk": 0.08,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"we anticipate the increased use of AI in the payments industry\" is an industry trend with no company action"
+   },
+   {
+    "id": "gpn26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"may be affected by current and future laws and regulations governing ... AI technologies\" asserts regulatory risk"
+   },
+   {
+    "id": "gpn26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"threats may be facilitated and exacerbated by the use of AI technologies\" describes attackers' AI as a threat"
+   },
+   {
+    "id": "gpn26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"may be affected by current and future laws and regulations governing the development, use and deployment of AI\" asserts regulatory risk"
+   },
+   {
+    "id": "gpn26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.06,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our development and use of AI technology is ongoing\" asserts the company is building and using AI now, vaguely"
+   },
+   {
+    "id": "gpn26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.13,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.72,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we may ultimately be unsuccessful in identifying or resolving these issues\"; the main clause asserts risk, use is presupposed"
+   },
+   {
+    "id": "gpn26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"the technologies that we develop or use may ultimately be flawed\" asserts a threat; use is presupposed"
+   },
+   {
+    "id": "gpn26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI and machine learning is subject to risks that algorithms and datasets are flawed\" states error and bias risk"
+   },
+   {
+    "id": "gpn26-1a-012",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"not always transparent, which could increase the risk of unintended deficiencies\" states a risk from AI models"
+   },
+   {
+    "id": "gpn26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"subject to rapidly evolving ... laws and regulations, which could impose significant costs and obligations on us\""
+   },
+   {
+    "id": "gpn26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Fragment joined to prev; cross-reference on \"government regulation and oversight of AI technologies\" that could adversely affect the business"
+   },
+   {
+    "id": "gpn26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our ability to leverage AI could be restricted by significant costs and costly legal requirements\" is regulation raising cost of own AI"
+   },
+   {
+    "id": "gpn26-1a-016",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"The rise in the use of generative AI has dramatically altered the corporate landscape\" is commentary, no company action"
+   },
+   {
+    "id": "gpn26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Incorporating AI ... into our businesses presents numerous risks and uncertainties\" asserts risk; incorporation is presupposed"
+   },
+   {
+    "id": "gpn26-1a-018",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"regulatory framework has not kept pace ... created uncertainties regarding compliance\" is regulatory uncertainty"
+   },
+   {
+    "id": "gpn26-1a-019",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"ethical considerations also exist given the potential risk of generating misleading or harmful content\""
+   },
+   {
+    "id": "gpn26-1a-020",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"unpredictable nature of AI-generated content further amplifies the risk of unintended consequences and biases\""
+   },
+   {
+    "id": "gpn26-1a-021",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"there is a risk of intellectual property disputes\" over AI-generated content and training data"
+   },
+   {
+    "id": "gpn26-1a-022",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.09,
+     "Plan": 0.86,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are exploring opportunities to expand our portfolio with AI capabilities\" is exploring, not yet underway"
+   },
+   {
+    "id": "gpn26-1a-023",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Fragment; cross-reference to risk of \"laws and regulations governing the development, use and deployment of AI technologies\""
+   },
+   {
+    "id": "gpn26-1a-024",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"failure to comply with laws ... and social expectations of corporate fairness relating to AI, could damage our business\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1539043,
+  "duration_s": 40.5,
+  "turns": 5,
+  "input_tokens": 57409,
+  "output_tokens": 6766,
+  "outputs": [
+   {
+    "id": "gpn26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"including investing in AI capabilities and strategic partnerships\" asserts ongoing investment, stated vaguely."
+   },
+   {
+    "id": "gpn26-1-002",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"New regulations (including the EU Artificial Intelligence Regulation...) could create new privacy rights\" names specific laws as a source of obligations."
+   },
+   {
+    "id": "gpn26-1-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"expected to continue to drive regulation targeted to the specific risks\" describes AI regulation, which counts as Risk even when neutral."
+   },
+   {
+    "id": "gpn26-7-004",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.05,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"we anticipate the increased use of AI in the payments industry\" is an industry trend with no firm action."
+   },
+   {
+    "id": "gpn26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"may be affected by current and future laws and regulations governing the development, use and deployment of AI\""
+   },
+   {
+    "id": "gpn26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"facilitated and exacerbated by the use of AI technologies... introduce new attack surfaces\" describes AI-enabled threats."
+   },
+   {
+    "id": "gpn26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"may be affected by current and future laws and regulations governing the development, use and deployment of AI\""
+   },
+   {
+    "id": "gpn26-1a-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our development and use of AI technology is ongoing\" asserts present development and use, with no detail."
+   },
+   {
+    "id": "gpn26-1a-009",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we may ultimately be unsuccessful in identifying or resolving these issues\" asserts exposure; the responsible-use intent is governance."
+   },
+   {
+    "id": "gpn26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"the technologies that we develop or use may ultimately be flawed\" presupposes the AI and asserts a threat."
+   },
+   {
+    "id": "gpn26-1a-011",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"subject to risks that algorithms and datasets are flawed... or contain biased information\""
+   },
+   {
+    "id": "gpn26-1a-012",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"not always transparent, which could increase the risk of unintended deficiencies\" states an AI risk."
+   },
+   {
+    "id": "gpn26-1a-013",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"subject to rapidly evolving... laws and regulations, which could impose significant costs and obligations on us\""
+   },
+   {
+    "id": "gpn26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Joined to prev: new laws \"may require significant development and compliance efforts... regulation and oversight of AI technologies\"; cross-reference to regulatory risk."
+   },
+   {
+    "id": "gpn26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our ability to leverage AI could be restricted by significant costs and costly legal requirements\""
+   },
+   {
+    "id": "gpn26-1a-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.08,
+     "Generic": 0.92,
+     "NotAI": 0.0
+    },
+    "why": "\"The rise in the use of generative AI has dramatically altered the corporate landscape\" is commentary with no actor."
+   },
+   {
+    "id": "gpn26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Incorporating AI... into our businesses presents numerous risks and uncertainties\" asserts a risk; the use is presupposed."
+   },
+   {
+    "id": "gpn26-1a-018",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"regulatory framework has not kept pace... created uncertainties regarding compliance\" is regulatory uncertainty about AI."
+   },
+   {
+    "id": "gpn26-1a-019",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"ethical considerations also exist given the potential risk of generating misleading or harmful content\""
+   },
+   {
+    "id": "gpn26-1a-020",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"amplifies the risk of unintended consequences and biases\" states a harm from AI-generated content."
+   },
+   {
+    "id": "gpn26-1a-021",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"there is a risk of intellectual property disputes\" over AI-generated content."
+   },
+   {
+    "id": "gpn26-1a-022",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are exploring opportunities to expand our portfolio with AI capabilities\" is exploration, not yet use."
+   },
+   {
+    "id": "gpn26-1a-023",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Joined to prev: cross-reference to risk of \"laws and regulations governing the development, use and deployment of AI technologies\"."
+   },
+   {
+    "id": "gpn26-1a-024",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
      "NotAI": 0.0
     },
     "why": "\"failure to comply with laws... and social expectations of corporate fairness relating to AI, could damage our business\""

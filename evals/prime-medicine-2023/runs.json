@@ -943,6 +943,522 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0402351,
+  "duration_s": 11.4,
+  "turns": 2,
+  "input_tokens": 20301,
+  "output_tokens": 1454,
+  "outputs": [
+   {
+    "id": "prim23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company describes leveraging high-throughput screening and machine learning as an existing capability to build data-driven models for designing Prime Editing systems."
+   },
+   {
+    "id": "prim23-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "The company's screening process already generates data used to develop proprietary machine learning algorithms for pegRNA and ngRNA activity prediction."
+   },
+   {
+    "id": "prim23-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.1
+    },
+    "why": "Bare section heading with no substantive statement; it only introduces the machine learning discussion that follows."
+   },
+   {
+    "id": "prim23-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company trains machine learning algorithms on its screening data to predict active pegRNAs, an ongoing approach, named PEGASUS."
+   },
+   {
+    "id": "prim23-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Machine learning is presently being used to develop more efficient and precise Prime Editors and build internal expertise."
+   },
+   {
+    "id": "prim23-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "The company is integrating machine learning tools now to develop correlative analyses for LNP discovery and formulation, though benefits are still believed, not proven."
+   },
+   {
+    "id": "prim23-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company states it is employing machine learning and data management for manufacturing control and regulatory specifications, though the benefits are forward-looking."
+   },
+   {
+    "id": "prim23-1a-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.75,
+     "NotAI": 0.05
+    },
+    "why": "Describes competitors' stated technologies, including Metagenomi's machine learning use, not the company's own AI use; competitive landscape context."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "prim23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0408251,
+  "duration_s": 11.6,
+  "turns": 2,
+  "input_tokens": 20301,
+  "output_tokens": 1513,
+  "outputs": [
+   {
+    "id": "prim23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company states it leverages high-throughput screening and machine learning to build data-driven models for designing Prime Editing systems."
+   },
+   {
+    "id": "prim23-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Existing screening process generates data used to develop proprietary machine learning algorithms for pegRNA and ngRNA activity prediction."
+   },
+   {
+    "id": "prim23-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.1
+    },
+    "why": "Bare section heading 'Machine Learning' with no substantive claim in the sentence itself."
+   },
+   {
+    "id": "prim23-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company assembles screening data and trains machine learning algorithms to predict active pegRNAs; the next sentence names the PEGASUS algorithm."
+   },
+   {
+    "id": "prim23-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Machine learning and high-throughput screening are presently building internal expertise and being used to develop more efficient, precise Prime Editors."
+   },
+   {
+    "id": "prim23-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company is integrating machine learning with automation and data tools for correlative analyses to expedite LNP discovery and formulation work."
+   },
+   {
+    "id": "prim23-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company is employing automation, data management and machine learning to optimize and control manufacturing processes and support regulatory specifications."
+   },
+   {
+    "id": "prim23-1a-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.75,
+     "NotAI": 0.05
+    },
+    "why": "Competitor description noting Metagenomi uses machine learning; it is not the company's own AI use. It is a general competitive-landscape mention."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "prim23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0413151,
+  "duration_s": 11.9,
+  "turns": 2,
+  "input_tokens": 20301,
+  "output_tokens": 1562,
+  "outputs": [
+   {
+    "id": "prim23-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company describes using machine learning with high-throughput screening as an existing capability to build design models for Prime Editing."
+   },
+   {
+    "id": "prim23-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Screening process already generates data used to develop proprietary ML prediction algorithms, though the wording is partly forward-looking."
+   },
+   {
+    "id": "prim23-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.1
+    },
+    "why": "Bare section heading with no substantive claim about company AI use."
+   },
+   {
+    "id": "prim23-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company trains machine learning algorithms on its screening data to predict active pegRNAs, via its PEGASUS algorithm."
+   },
+   {
+    "id": "prim23-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States machine learning is currently being used to develop more efficient and precise Prime Editors."
+   },
+   {
+    "id": "prim23-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company is integrating machine learning into LNP discovery analyses now, though benefits are stated as belief."
+   },
+   {
+    "id": "prim23-1-007",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.4,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says it is employing machine learning for manufacturing control, with its importance framed prospectively."
+   },
+   {
+    "id": "prim23-1a-008",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.6,
+     "NotAI": 0.05
+    },
+    "why": "Describes a competitor's stated use of machine learning, not the company's own AI use; competitive landscape context."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "prim23-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "prim23-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -1407,6 +1923,477 @@
      "NotAI": 0.0
     },
     "why": "Metagenomi \"states it is using ... machine learning to discover novel genome editing systems\"; competitor described neutrally, no threat asserted"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0966786,
+  "duration_s": 17.5,
+  "turns": 5,
+  "input_tokens": 51717,
+  "output_tokens": 2206,
+  "outputs": [
+   {
+    "id": "prim23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging high-throughput screening and machine learning ... to build a data-driven model for designing optimized Prime Editing systems\" asserts use"
+   },
+   {
+    "id": "prim23-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.66,
+     "Plan": 0.12,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.0
+    },
+    "why": "Company's screening process \"provides data that can be used to develop proprietary machine learning algorithms\" for pegRNA activity prediction; product-description use"
+   },
+   {
+    "id": "prim23-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"Machine Learning\" with no claim stated"
+   },
+   {
+    "id": "prim23-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use those data to train machine learning algorithms that can accurately predict highly active pegRNA molecules\" asserts building models now"
+   },
+   {
+    "id": "prim23-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"machine learning are allowing us to grow our internal technical expertise ... and are being used to develop Prime Editors\""
+   },
+   {
+    "id": "prim23-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We are integrating ... machine learning to develop correlative analyses\" for LNP discovery and formulation development"
+   },
+   {
+    "id": "prim23-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also employing automation, data management, and machine learning\" to optimize and control manufacturing processes"
+   },
+   {
+    "id": "prim23-1a-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Competitor Metagenomi \"using metagenomics ... and machine learning to discover novel genome editing systems\", described neutrally with no threat stated"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0950164,
+  "duration_s": 16.1,
+  "turns": 5,
+  "input_tokens": 51682,
+  "output_tokens": 2053,
+  "outputs": [
+   {
+    "id": "prim23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging high-throughput screening and machine learning ... to build a data-driven model for designing optimized Prime Editing systems\" asserts current use"
+   },
+   {
+    "id": "prim23-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.62,
+     "Plan": 0.18,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Process \"provides data that can be used to develop proprietary machine learning algorithms for pegRNA and ngRNA activity prediction\"; own process, named application"
+   },
+   {
+    "id": "prim23-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: bare heading \"Machine Learning\" states no claim"
+   },
+   {
+    "id": "prim23-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use those data to train machine learning algorithms that can accurately predict highly active pegRNA molecules\" asserts ongoing building of ML"
+   },
+   {
+    "id": "prim23-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"high-throughput screening and machine learning ... are being used to develop Prime Editors that are both more efficient and more precise\""
+   },
+   {
+    "id": "prim23-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We are integrating ... machine learning to develop correlative analyses\" for LNP discovery and formulation development"
+   },
+   {
+    "id": "prim23-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also employing automation, data management, and machine learning\" to optimize and control manufacturing processes"
+   },
+   {
+    "id": "prim23-1a-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Competitor Metagenomi \"states it is using ... machine learning to discover novel genome editing systems\"; described neutrally, no threat asserted"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0993966,
+  "duration_s": 19.0,
+  "turns": 5,
+  "input_tokens": 51724,
+  "output_tokens": 2475,
+  "outputs": [
+   {
+    "id": "prim23-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.07,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging high-throughput screening and machine learning ... to build a data-driven model for designing optimized Prime Editing systems\" asserts current use"
+   },
+   {
+    "id": "prim23-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"provides data that can be used to develop proprietary machine learning algorithms for pegRNA and ngRNA activity prediction\" describes the existing process; borderline with Plan"
+   },
+   {
+    "id": "prim23-1-003",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.88,
+     "NotAI": 0.02
+    },
+    "why": "Fragment: a bare heading \"Machine Learning\" with no claim"
+   },
+   {
+    "id": "prim23-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use those data to train machine learning algorithms that can accurately predict highly active pegRNA molecules\" asserts current model building"
+   },
+   {
+    "id": "prim23-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.86,
+     "Plan": 0.06,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"high-throughput screening and machine learning ... are being used to develop Prime Editors that are both more efficient and more precise\""
+   },
+   {
+    "id": "prim23-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.86,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We are integrating ... machine learning to develop correlative analyses\" for LNP discovery and formulation development"
+   },
+   {
+    "id": "prim23-1-007",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.16,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"We are also employing automation, data management, and machine learning\" to optimize and control manufacturing processes"
+   },
+   {
+    "id": "prim23-1a-008",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.85,
+     "NotAI": 0.02
+    },
+    "why": "Competitor \"Metagenomi, which states it is using ... machine learning to discover novel genome editing systems\" is described neutrally"
    }
   ],
   "missing_ids": [],

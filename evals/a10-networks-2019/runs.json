@@ -432,6 +432,238 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0252429,
+  "duration_s": 6.5,
+  "turns": 2,
+  "input_tokens": 18851,
+  "output_tokens": 534,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "States the company's portfolio currently combines machine learning and intelligent automation to secure customer applications; a present product capability."
+   },
+   {
+    "id": "a10n19-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Describes Galaxy TPS product features: automatic attack learning and enhanced machine learning with adaptive learning, in the company's current offering."
+   },
+   {
+    "id": "a10n19-7-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "Same portfolio statement: current products combine machine learning and intelligent automation to secure customer applications; a present product capability."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "a10n19-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "a10n19-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "a10n19-7-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.028311799999999998,
+  "duration_s": 8.3,
+  "turns": 3,
+  "input_tokens": 28825,
+  "output_tokens": 685,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "Says the company's existing portfolio combines machine learning and intelligent automation. This is a present product capability, stated in marketing terms."
+   },
+   {
+    "id": "a10n19-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Describes Galaxy TPS features, including automatic attack learning and enhanced machine learning with adaptive learning, as part of the existing product."
+   },
+   {
+    "id": "a10n19-7-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "Duplicate of the portfolio sentence. It says current products combine machine learning and intelligent automation, and the sentence is cut off mid-clause."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "a10n19-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "a10n19-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "a10n19-7-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0257229,
+  "duration_s": 6.6,
+  "turns": 2,
+  "input_tokens": 18851,
+  "output_tokens": 582,
+  "outputs": [
+   {
+    "id": "a10n19-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "States the existing product portfolio combines machine learning and intelligent automation to deliver security today."
+   },
+   {
+    "id": "a10n19-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Describes Galaxy TPS product capabilities, including enhanced machine learning with adaptive learning, as a present feature."
+   },
+   {
+    "id": "a10n19-7-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "Same statement as the first record: the current portfolio combines machine learning and intelligent automation. The sentence is split across a page break."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "a10n19-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "a10n19-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "a10n19-7-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

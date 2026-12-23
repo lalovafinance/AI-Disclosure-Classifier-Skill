@@ -638,6 +638,352 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.032529100000000005,
+  "duration_s": 8.6,
+  "turns": 2,
+  "input_tokens": 19467,
+  "output_tokens": 1017,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Lists AI for mission applications and AI for IT operations among its existing Digital Accelerators solutions, though only as items in a list."
+   },
+   {
+    "id": "gene24-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "AI is named as part of the existing portfolio the company operates now, but with no detail on the use."
+   },
+   {
+    "id": "gene24-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.05
+    },
+    "why": "Cloud capabilities are said to speed access to technologies such as AI. This is a vague, enabling statement with no specific AI product or use."
+   },
+   {
+    "id": "gene24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "Present-tense statement that the company applies AI to improve decisions and automate customer operations. It is high-level but describes actual use."
+   },
+   {
+    "id": "gene24-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States that it uses AI now for the VA to speed up veteran benefits claims processing. This is a concrete deployed use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gene24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0327111,
+  "duration_s": 8.5,
+  "turns": 2,
+  "input_tokens": 19485,
+  "output_tokens": 1028,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "Lists AI for mission applications and AI for IT operations among the company's existing Digital Accelerator solutions offered to customers."
+   },
+   {
+    "id": "gene24-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "AI is named as part of the company's existing IT portfolio, in a list with cloud and cybersecurity. The mention is brief."
+   },
+   {
+    "id": "gene24-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Cloud offerings are said to speed customer access to AI and high-performance computing. This is an existing capability, but the claim is vague."
+   },
+   {
+    "id": "gene24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "States 'we apply AI' to improve decisions and automate customer operations. This describes present use, but in broad terms."
+   },
+   {
+    "id": "gene24-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Concrete present-tense deployment: the company uses AI for the VA to speed up veterans' benefits claims processing."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gene24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0330334,
+  "duration_s": 7.5,
+  "turns": 3,
+  "input_tokens": 30056,
+  "output_tokens": 905,
+  "outputs": [
+   {
+    "id": "gene24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Lists AI for mission applications and IT operations among the company's existing Digital Accelerator solutions. Reads partly as a technology list."
+   },
+   {
+    "id": "gene24-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "AI is named in the existing IT portfolio the company operates for federal customers. It is a brief mention in a list."
+   },
+   {
+    "id": "gene24-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "AI appears only as an example of cutting-edge technology the cloud capabilities give access to. No specific AI product or use."
+   },
+   {
+    "id": "gene24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "States the company applies AI now to automate, secure and enhance customer operations."
+   },
+   {
+    "id": "gene24-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes a concrete current use of AI for the VA, speeding up veteran benefits claims processing."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gene24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gene24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

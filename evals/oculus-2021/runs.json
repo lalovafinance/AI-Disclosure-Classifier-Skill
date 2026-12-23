@@ -439,6 +439,237 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0262345,
+  "duration_s": 9.3,
+  "turns": 2,
+  "input_tokens": 18450,
+  "output_tokens": 792,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.1
+    },
+    "why": "Describes a partnership delivering an AI-driven OCR signature solution, which is an actual AI offering. It is a third party's product, so the label is less certain."
+   },
+   {
+    "id": "ocul21-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "R&D bullet naming an AI-driven data processing engine as a product or development item. It doesn't say whether it is deployed or still planned."
+   },
+   {
+    "id": "ocul21-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "R&D bullet listing an AI-driven alerting/logging engine as a product component. The text doesn't say whether it is live or still planned."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "ocul21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ocul21-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ocul21-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0252145,
+  "duration_s": 7.9,
+  "turns": 2,
+  "input_tokens": 18450,
+  "output_tokens": 690,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "Describes a partnership already signed to provide an AI-driven OCR signature solution, so AI is in a current offering."
+   },
+   {
+    "id": "ocul21-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "R&D bullet naming an AI-driven data processing engine as a product. It reads as a current offering, with no stated future timing."
+   },
+   {
+    "id": "ocul21-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "R&D bullet naming an AI-driven alerting/logging engine as a product. It reads as a current offering, with no stated future timing."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "ocul21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ocul21-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ocul21-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.025994499999999997,
+  "duration_s": 9.3,
+  "turns": 2,
+  "input_tokens": 18450,
+  "output_tokens": 768,
+  "outputs": [
+   {
+    "id": "ocul21-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "MSB Docs signed a partnership to provide an AI-driven OCR signature solution. This is a concrete AI offering, but it comes through a third party."
+   },
+   {
+    "id": "ocul21-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "A bullet in the R&D list names a specific AI-driven data processing engine. It's a concrete product, though it may still be in development."
+   },
+   {
+    "id": "ocul21-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "A bullet in the R&D list names a specific AI-driven alerting/logging engine. It's a concrete product, though it may still be in development."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "ocul21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ocul21-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "ocul21-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

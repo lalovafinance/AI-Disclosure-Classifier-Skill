@@ -226,6 +226,124 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0211469,
+  "duration_s": 5.7,
+  "turns": 2,
+  "input_tokens": 18467,
+  "output_tokens": 278,
+  "outputs": [
+   {
+    "id": "apta24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "Says AI adoption 'may intensify' cybersecurity risks. It's a risk-factor statement about AI as a threat, not a description of company AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "apta24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0239774,
+  "duration_s": 6.6,
+  "turns": 3,
+  "input_tokens": 28057,
+  "output_tokens": 409,
+  "outputs": [
+   {
+    "id": "apta24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.02
+    },
+    "why": "States AI's rapid evolution and adoption may intensify cybersecurity risks, in a risk factor section. This is an AI-related risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "apta24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0210669,
+  "duration_s": 4.3,
+  "turns": 2,
+  "input_tokens": 18467,
+  "output_tokens": 270,
+  "outputs": [
+   {
+    "id": "apta24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States that AI's rapid evolution and adoption may intensify cybersecurity risks to the company, which is a risk-factor statement."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "apta24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

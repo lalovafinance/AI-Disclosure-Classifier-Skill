@@ -331,6 +331,180 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0255747,
+  "duration_s": 8.4,
+  "turns": 2,
+  "input_tokens": 18757,
+  "output_tokens": 604,
+  "outputs": [
+   {
+    "id": "aerw22-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.1
+    },
+    "why": "SPAC states it will seek to acquire businesses in listed industries including AI companies. This is an intended acquisition focus, not current AI use."
+   },
+   {
+    "id": "aerw22-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.2
+    },
+    "why": "Lists AI companies among many industries that fit the acquisition criteria. It is a passing mention with no AI-specific commitment or use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "aerw22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "aerw22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.025844699999999998,
+  "duration_s": 7.9,
+  "turns": 2,
+  "input_tokens": 18757,
+  "output_tokens": 631,
+  "outputs": [
+   {
+    "id": "aerw22-1-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.05
+    },
+    "why": "SPAC acquisition strategy lists 'AI companies' as one of many target industries; no AI use or AI initiative by the registrant."
+   },
+   {
+    "id": "aerw22-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.05
+    },
+    "why": "Passing mention of 'AI companies' in a list of industries the SPAC may target; no specific AI activity."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "aerw22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "aerw22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.026104699999999998,
+  "duration_s": 7.3,
+  "turns": 2,
+  "input_tokens": 18757,
+  "output_tokens": 657,
+  "outputs": [
+   {
+    "id": "aerw22-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.5,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.03
+    },
+    "why": "SPAC states it will seek to acquire businesses, including AI companies, as targets. This is an acquisition intent, not AI use. It could also read as Generic."
+   },
+   {
+    "id": "aerw22-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.3,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.62,
+     "NotAI": 0.06
+    },
+    "why": "Lists AI companies among industries that fit the target criteria. No concrete AI use, plan or risk is described."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "aerw22-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "aerw22-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

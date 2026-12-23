@@ -437,6 +437,237 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0260765,
+  "duration_s": 8.4,
+  "turns": 2,
+  "input_tokens": 18843,
+  "output_tokens": 619,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Signed an exclusive agreement to develop a tennis AI app. The app is still in development and not yet deployed."
+   },
+   {
+    "id": "airw21-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.9,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says the future app 'will provide' AI analytics. It describes a planned product, not a deployed one."
+   },
+   {
+    "id": "airw21-7-003",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "R&D spending is real, but the platform 'will integrate' AI. The AI use is forward-looking."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "airw21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "airw21-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "airw21-7-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.025936499999999998,
+  "duration_s": 7.7,
+  "turns": 2,
+  "input_tokens": 18843,
+  "output_tokens": 605,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.75,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Exclusive agreement signed to develop a tennis AI app. The app is still in development, not yet deployed."
+   },
+   {
+    "id": "airw21-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Future-tense description of an app that will include a full suite of AI analytics. It is a planned product."
+   },
+   {
+    "id": "airw21-7-003",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "R&D spending is driven by a new platform and app that will integrate AI. The AI integration is still future."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "airw21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "airw21-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "airw21-7-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.026016499999999998,
+  "duration_s": 7.3,
+  "turns": 2,
+  "input_tokens": 18843,
+  "output_tokens": 613,
+  "outputs": [
+   {
+    "id": "airw21-1-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.05
+    },
+    "why": "Signed an agreement to develop a tennis AI app. This is a development commitment, and the product is not yet launched."
+   },
+   {
+    "id": "airw21-1-002",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.9,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Future-tense description of the planned app, including AI analytics, which has not been released."
+   },
+   {
+    "id": "airw21-7-003",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "R&D spend is on a new platform that 'will integrate' AI. The AI capability is future, though the investment is current."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "airw21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "airw21-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "airw21-7-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

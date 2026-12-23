@@ -3724,6 +3724,1035 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0620063,
+  "duration_s": 16.8,
+  "turns": 2,
+  "input_tokens": 22711,
+  "output_tokens": 2664,
+  "outputs": [
+   {
+    "id": "iff26-7-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "AI-related risks listed among risk factors in a forward-looking list, with no company-specific AI use."
+   },
+   {
+    "id": "iff26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor statement that failing to manage AI risks could cause material liabilities and harm the business."
+   },
+   {
+    "id": "iff26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Reliance on AI and cloud adds complexity and risk of unauthorized access or disclosure of information."
+   },
+   {
+    "id": "iff26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor statement that failing to manage AI risks could cause material liabilities and harm the business."
+   },
+   {
+    "id": "iff26-1a-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Company states it is increasingly using AI tools in operations and R&D."
+   },
+   {
+    "id": "iff26-1a-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "States that third-party partners use AI tools. It describes partners' use, not the company's own, and sets up the risk discussion."
+   },
+   {
+    "id": "iff26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI-related risks from use of AI tools by company, employees or partners, or from failing to adopt them as fast as competitors."
+   },
+   {
+    "id": "iff26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Use of AI may cause data disclosure, privacy risks and IP loss or disputes."
+   },
+   {
+    "id": "iff26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "AI may weaken IP rights and cause disputes over ownership and inventorship."
+   },
+   {
+    "id": "iff26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Using AI to draft patent applications may cause errors and weaken patent protection."
+   },
+   {
+    "id": "iff26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "AI-reliant analyses and processes may be deficient, inaccurate or biased without the company noticing."
+   },
+   {
+    "id": "iff26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "AI can amplify cybersecurity and IT risks and add compliance challenges."
+   },
+   {
+    "id": "iff26-1a-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.05,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Says AI is already changing how the company and competitors operate, such as faster R&D and efficiencies. The wording is fairly general."
+   },
+   {
+    "id": "iff26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.88,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Failure to capitalize on AI as fast as competitors could leave the company at a disadvantage."
+   },
+   {
+    "id": "iff26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "IP is vulnerable to unauthorized access and breaches, including from increasing use of AI tools."
+   },
+   {
+    "id": "iff26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "Cross-reference to the AI risk factor about failing to manage AI-related risks and opportunities."
+   },
+   {
+    "id": "iff26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "The company may be unable to obtain or defend IP rights in technology developed using AI tools."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "iff26-7-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.06098630000000001,
+  "duration_s": 16.4,
+  "turns": 2,
+  "input_tokens": 22711,
+  "output_tokens": 2562,
+  "outputs": [
+   {
+    "id": "iff26-7-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Bullet listing AI-related risks among forward-looking risk factors; no specific company AI activity."
+   },
+   {
+    "id": "iff26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor headline: AI-related risks could cause material liabilities and adverse effects."
+   },
+   {
+    "id": "iff26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Reliance on AI adds complexity and risk of unauthorized access or disclosure of information."
+   },
+   {
+    "id": "iff26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Repeated risk factor statement on AI-related risks leading to material liabilities."
+   },
+   {
+    "id": "iff26-1a-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Company states it is increasingly using AI tools in operations and R&D."
+   },
+   {
+    "id": "iff26-1a-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Says third-party partners use AI tools; factual statement of present use, though by others."
+   },
+   {
+    "id": "iff26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Possible exposure to AI risks from use by the company or partners, or from failing to adopt AI as fast as competitors."
+   },
+   {
+    "id": "iff26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Use of AI may cause data disclosure, privacy and IP loss risks."
+   },
+   {
+    "id": "iff26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI may weaken IP rights and cause inventorship and ownership disputes."
+   },
+   {
+    "id": "iff26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Using AI to draft patent applications may cause errors weakening patent protection."
+   },
+   {
+    "id": "iff26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "AI-reliant analyses and processes may be deficient, inaccurate or biased and go undetected."
+   },
+   {
+    "id": "iff26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI can amplify cybersecurity and IT risks and add compliance challenges."
+   },
+   {
+    "id": "iff26-1a-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.1,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "States AI is already changing how the company and competitors operate, improving R&D, supply chain and productivity."
+   },
+   {
+    "id": "iff26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Failure to capitalize on AI benefits as fast as competitors may disadvantage the company."
+   },
+   {
+    "id": "iff26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "IP vulnerable to unauthorized access, including from increasing use of AI tools."
+   },
+   {
+    "id": "iff26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Cross-reference to the AI-related risks risk factor."
+   },
+   {
+    "id": "iff26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "May be unable to obtain or defend IP in technology developed with AI tools."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "iff26-7-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.060852300000000005,
+  "duration_s": 15.7,
+  "turns": 2,
+  "input_tokens": 22735,
+  "output_tokens": 2539,
+  "outputs": [
+   {
+    "id": "iff26-7-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "Forward-looking-statement list naming AI-related risks among other uncertainties; no specifics."
+   },
+   {
+    "id": "iff26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor heading: AI-related risks could cause material liabilities and adverse effects."
+   },
+   {
+    "id": "iff26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Reliance on AI and cloud adds complexity and risk of unauthorized access or disclosure."
+   },
+   {
+    "id": "iff26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Repeats the risk-factor heading on AI-related risks and opportunities, with possible material liabilities."
+   },
+   {
+    "id": "iff26-1a-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company is increasingly using AI tools in operations and R&D."
+   },
+   {
+    "id": "iff26-1a-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says many third-party partners use AI tools; a factual statement about current use by others."
+   },
+   {
+    "id": "iff26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "May be exposed to AI risks from use or from failing to adopt AI as fast as competitors."
+   },
+   {
+    "id": "iff26-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "AI use may cause disclosure of data, privacy risks and IP loss or disputes."
+   },
+   {
+    "id": "iff26-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI may weaken IP rights and cause inventorship and ownership disputes."
+   },
+   {
+    "id": "iff26-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "AI-drafted patent applications may contain errors, weakening patent protection."
+   },
+   {
+    "id": "iff26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "AI-reliant analyses and processes may be deficient, inaccurate or biased without detection."
+   },
+   {
+    "id": "iff26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI can amplify cybersecurity and IT risks and add compliance challenges."
+   },
+   {
+    "id": "iff26-1a-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.1,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Says AI is already changing how the company and competitors operate, but gives no specific deployment."
+   },
+   {
+    "id": "iff26-1a-014",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.87,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Failure to capitalize on AI as fast as competitors could leave the company disadvantaged."
+   },
+   {
+    "id": "iff26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "IP vulnerable to unauthorized access, including from increasing use of AI tools."
+   },
+   {
+    "id": "iff26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Cross-reference to the AI-related risk factor."
+   },
+   {
+    "id": "iff26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "May be unable to obtain or defend IP rights in technology developed with AI tools."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "iff26-7-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "iff26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -6508,6 +7537,936 @@
      "NotAI": 0.0
     },
     "why": "\"we may be unable to obtain or defend intellectual property rights\" in technology developed relying on AI tools is a threat."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.125967,
+  "duration_s": 27.3,
+  "turns": 5,
+  "input_tokens": 56503,
+  "output_tokens": 4158,
+  "outputs": [
+   {
+    "id": "iff26-7-001",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"artificial intelligence related risks\" appears in a list of risk factors"
+   },
+   {
+    "id": "iff26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts a threat"
+   },
+   {
+    "id": "iff26-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"adds complexity and risk, including through unauthorized access or disclosure\"; AI reliance is presupposed"
+   },
+   {
+    "id": "iff26-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts a threat"
+   },
+   {
+    "id": "iff26-1a-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have been increasingly using AI tools in our operations, research and development\" asserts use"
+   },
+   {
+    "id": "iff26-1a-006",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.07,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"Many of our third-party partners also utilize AI tools\" describes others' use with no threat stated"
+   },
+   {
+    "id": "iff26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"may be exposed to AI-related risks\" when using or failing to adopt AI tools"
+   },
+   {
+    "id": "iff26-1a-008",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI ... may create risks, such as unauthorized disclosure of personal data\""
+   },
+   {
+    "id": "iff26-1a-009",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI may also weaken IP rights\" with resulting ownership disputes"
+   },
+   {
+    "id": "iff26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI to draft patent applications may lead to inaccuracies\" asserts a threat"
+   },
+   {
+    "id": "iff26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"processes relying on AI may also be deficient, inaccurate, or biased\""
+   },
+   {
+    "id": "iff26-1a-012",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI can amplify cybersecurity and IT risks and introduce compliance challenges\""
+   },
+   {
+    "id": "iff26-1a-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "\"AI is already changing the way we and our competitors do business\" is a broad trend claim, no specific firm action"
+   },
+   {
+    "id": "iff26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"failure to capitalize on the AI benefits ... may put us in a disadvantageous position\""
+   },
+   {
+    "id": "iff26-1a-015",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"intellectual property is vulnerable to unauthorized access ... due to increasing use of AI tools\""
+   },
+   {
+    "id": "iff26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could materially adversely affect our business\""
+   },
+   {
+    "id": "iff26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be unable to obtain or defend intellectual property rights\" in technology developed using AI tools"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1226029,
+  "duration_s": 23.4,
+  "turns": 5,
+  "input_tokens": 56566,
+  "output_tokens": 3796,
+  "outputs": [
+   {
+    "id": "iff26-7-001",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"artificial intelligence related risks\" listed among risk factors in a cautionary list"
+   },
+   {
+    "id": "iff26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts a threat"
+   },
+   {
+    "id": "iff26-1a-003",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"reliance on ... AI ... adds complexity and risk, including through unauthorized access\" asserts exposure"
+   },
+   {
+    "id": "iff26-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts a threat"
+   },
+   {
+    "id": "iff26-1a-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We have been increasingly using AI tools in our operations, research and development\" asserts present use"
+   },
+   {
+    "id": "iff26-1a-006",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.11,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"third-party partners also utilize AI tools\" is others' use with no threat stated"
+   },
+   {
+    "id": "iff26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may be exposed to AI-related risks\" including failing to adopt AI as fast as competitors"
+   },
+   {
+    "id": "iff26-1a-008",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI ... may create risks, such as unauthorized disclosure\" presupposes use, asserts risk"
+   },
+   {
+    "id": "iff26-1a-009",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI may also weaken IP rights\" with resulting ownership disputes"
+   },
+   {
+    "id": "iff26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI to draft patent applications may lead to inaccuracies\" asserts a threat"
+   },
+   {
+    "id": "iff26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"processes relying on AI may also be deficient, inaccurate, or biased\" asserts a threat"
+   },
+   {
+    "id": "iff26-1a-012",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI can amplify cybersecurity and IT risks and introduce compliance challenges\""
+   },
+   {
+    "id": "iff26-1a-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.42,
+     "NotAI": 0.0
+    },
+    "why": "\"AI is already changing the way we ... do business by ... accelerating research and development\" asserts own use, in generic terms"
+   },
+   {
+    "id": "iff26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"failure to capitalize on the AI benefits ... as our competitors may put us in a disadvantageous position\""
+   },
+   {
+    "id": "iff26-1a-015",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"intellectual property is vulnerable to unauthorized access ... due to increasing use of AI tools\""
+   },
+   {
+    "id": "iff26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could materially adversely affect our business\" cross-reference"
+   },
+   {
+    "id": "iff26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.89,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"may be unable to obtain or defend intellectual property rights\" in technology developed relying on AI tools"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1258672,
+  "duration_s": 25.9,
+  "turns": 5,
+  "input_tokens": 56527,
+  "output_tokens": 4147,
+  "outputs": [
+   {
+    "id": "iff26-7-001",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"artificial intelligence related risks\" appears as an item in a list of risk factors."
+   },
+   {
+    "id": "iff26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts exposure and harm."
+   },
+   {
+    "id": "iff26-1a-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"adds complexity and risk, including through unauthorized access or disclosure\" asserts a threat tied to reliance on AI."
+   },
+   {
+    "id": "iff26-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could result in material liabilities\" asserts exposure and harm."
+   },
+   {
+    "id": "iff26-1a-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.01,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have been increasingly using AI tools in our operations, research and development\" asserts ongoing use, stated broadly."
+   },
+   {
+    "id": "iff26-1a-006",
+    "owner": "others",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.07,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"Many of our third-party partners also utilize AI tools\" describes others' use with no threat stated."
+   },
+   {
+    "id": "iff26-1a-007",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may be exposed to AI-related risks\" where we use AI tools or fail to adopt them as fast as competitors."
+   },
+   {
+    "id": "iff26-1a-008",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI ... may create risks, such as unauthorized disclosure of personal data\"; use is presupposed."
+   },
+   {
+    "id": "iff26-1a-009",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"AI may also weaken IP rights ... additional disputes over intellectual property ownership\" states a harm."
+   },
+   {
+    "id": "iff26-1a-010",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI to draft patent applications may lead to inaccuracies\" is a risk; use is presupposed."
+   },
+   {
+    "id": "iff26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"business processes relying on AI may also be deficient, inaccurate, or biased\" asserts a threat."
+   },
+   {
+    "id": "iff26-1a-012",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI can amplify cybersecurity and IT risks and introduce compliance challenges\" states a threat."
+   },
+   {
+    "id": "iff26-1a-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"AI is already changing the way we ... do business\" by accelerating R&D and creating efficiencies; the purposes are listed generically."
+   },
+   {
+    "id": "iff26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.84,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"Any failure to capitalize on the AI benefits ... may put us in a disadvantageous position\" is a competitive threat."
+   },
+   {
+    "id": "iff26-1a-015",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"intellectual property is vulnerable to unauthorized access ... including due to increasing use of AI tools\" states a threat."
+   },
+   {
+    "id": "iff26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"exposed to AI-related risks ... could materially adversely affect our business\" asserts exposure and harm."
+   },
+   {
+    "id": "iff26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we may be unable to obtain or defend intellectual property rights\" in technology developed by relying on AI tools."
    }
   ],
   "missing_ids": [],

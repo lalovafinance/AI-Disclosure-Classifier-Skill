@@ -333,6 +333,181 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0306569,
+  "duration_s": 8.4,
+  "turns": 3,
+  "input_tokens": 28841,
+  "output_tokens": 543,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company states it currently uses AI solutions for sales, back office and administrative functions; concrete present-tense use, though described vaguely."
+   },
+   {
+    "id": "22nd26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes AI use creating risk of data loss, misuse, confidential information disclosure, with costs, reputational damage and penalties."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "22nd26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "22nd26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.024034899999999998,
+  "duration_s": 6.9,
+  "turns": 2,
+  "input_tokens": 18859,
+  "output_tokens": 410,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company currently uses AI solutions for sales, back office and administrative functions. This is actual present use, though described in a risk-factor context."
+   },
+   {
+    "id": "22nd26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's and its partners' AI use creates risk of personal data loss or misuse, with penalties, reputational harm and legal costs."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "22nd26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "22nd26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0238949,
+  "duration_s": 6.0,
+  "turns": 2,
+  "input_tokens": 18859,
+  "output_tokens": 396,
+  "outputs": [
+   {
+    "id": "22nd26-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company currently uses AI solutions for sales, back office and administrative functions; a factual statement of present use."
+   },
+   {
+    "id": "22nd26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI use creates additional risk of data loss, misuse or disclosure, with costs, reputational damage and penalties."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "22nd26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "22nd26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

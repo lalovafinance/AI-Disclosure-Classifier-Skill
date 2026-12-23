@@ -432,6 +432,237 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0258165,
+  "duration_s": 6.9,
+  "turns": 2,
+  "input_tokens": 19023,
+  "output_tokens": 521,
+  "outputs": [
+   {
+    "id": "torr26-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Risk-factor bullet listing failure to use or misuse of systems, including AI and machine learning, as a risk to the business."
+   },
+   {
+    "id": "torr26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Risk-factor heading saying failure to manage AI-related risks could disrupt the business or reduce sales and profitability."
+   },
+   {
+    "id": "torr26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Describes new AI risks: system failures, biases, model drift and liability for AI errors."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "torr26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "torr26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "torr26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.025876499999999997,
+  "duration_s": 6.6,
+  "turns": 2,
+  "input_tokens": 19023,
+  "output_tokens": 527,
+  "outputs": [
+   {
+    "id": "torr26-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Risk-factor bullet listing failure to use or misuse of systems, including AI and machine learning, as a business risk."
+   },
+   {
+    "id": "torr26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Risk factor heading: failure to use new technologies and manage AI-related risks could disrupt business or reduce sales and profit."
+   },
+   {
+    "id": "torr26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.01
+    },
+    "why": "Describes new AI-specific risks (system failures, bias, model drift, liability) from increasing AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "torr26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "torr26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "torr26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0258065,
+  "duration_s": 5.9,
+  "turns": 2,
+  "input_tokens": 19023,
+  "output_tokens": 520,
+  "outputs": [
+   {
+    "id": "torr26-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Risk-factor bullet listing failure to use or misuse of systems, including AI and machine learning, as a business risk."
+   },
+   {
+    "id": "torr26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "Risk-factor heading saying failure to manage AI-related risks could disrupt the business or reduce sales and profitability."
+   },
+   {
+    "id": "torr26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Describes new AI risks such as system failures, bias, model drift and liability for AI errors."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "torr26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "torr26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "torr26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

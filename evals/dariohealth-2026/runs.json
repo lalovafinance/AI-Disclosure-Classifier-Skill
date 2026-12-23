@@ -18204,6 +18204,3144 @@
   }
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.14741289999999999,
+  "duration_s": 43.1,
+  "turns": 2,
+  "input_tokens": 31196,
+  "output_tokens": 7813,
+  "outputs": [
+   {
+    "id": "drio26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Claims the firm owns AI built on its proprietary device data as part of its existing platform."
+   },
+   {
+    "id": "drio26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.05
+    },
+    "why": "Describes the delivered platform with AI-personalized care, but in promotional, acquisition-history framing."
+   },
+   {
+    "id": "drio26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.05
+    },
+    "why": "States the firm provides tailored interventions using AI precision and personalization today; mostly marketing language."
+   },
+   {
+    "id": "drio26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Says the platform delivers an AI-driven adaptive, continuous care experience now."
+   },
+   {
+    "id": "drio26-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.02
+    },
+    "why": "States the firm's AI is trained on real-world clinical data from its own devices."
+   },
+   {
+    "id": "drio26-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Says the firm has developed and commercialized AI-driven personalization from its accumulated data."
+   },
+   {
+    "id": "drio26-1-007",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.05
+    },
+    "why": "Section heading only, with no substantive statement about AI use."
+   },
+   {
+    "id": "drio26-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "Proprietary AI is the platform engine, trained on 13 billion device data points."
+   },
+   {
+    "id": "drio26-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.01
+    },
+    "why": "Describes the firm's models as grounded in longitudinal clinical data, with a concrete data-based differentiator."
+   },
+   {
+    "id": "drio26-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "Says the firm applies AI developed in D2C to its B2B businesses."
+   },
+   {
+    "id": "drio26-1-011",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.57,
+     "NotAI": 0.03
+    },
+    "why": "General flywheel claim that data and AI drive better experience and growth, without a specific deployment."
+   },
+   {
+    "id": "drio26-1-012",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.73,
+     "NotAI": 0.02
+    },
+    "why": "Heading with a promotional aspiration, with no concrete AI use."
+   },
+   {
+    "id": "drio26-1-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.01
+    },
+    "why": "States the firm is successfully integrating AI to improve care and operations on its platform."
+   },
+   {
+    "id": "drio26-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.43,
+     "NotAI": 0.02
+    },
+    "why": "Says AI has been instrumental in delivering personalized care, a general claim of existing use."
+   },
+   {
+    "id": "drio26-1-015",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "States the firm employs curated generative AI models trained on its own user data."
+   },
+   {
+    "id": "drio26-1-016",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.77,
+     "NotAI": 0.03
+    },
+    "why": "Heading only, with no substantive statement."
+   },
+   {
+    "id": "drio26-1-017",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.48,
+     "NotAI": 0.02
+    },
+    "why": "Data fuels AI-driven insights that predict risk and optimize engagement; somewhat promotional."
+   },
+   {
+    "id": "drio26-1-018",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.38,
+     "NotAI": 0.02
+    },
+    "why": "Proprietary datasets provide the foundation for developing AI models, which implies ongoing development."
+   },
+   {
+    "id": "drio26-1-019",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.38,
+     "NotAI": 0.02
+    },
+    "why": "Says existing AI capabilities are built on proprietary data and research; introduces a list."
+   },
+   {
+    "id": "drio26-1-020",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "Reports 8 years of AI work, including LLMs and a chatbot, with delivered interventions and interactions."
+   },
+   {
+    "id": "drio26-1-021",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.72,
+     "NotAI": 0.03
+    },
+    "why": "Two-word heading with no substantive content."
+   },
+   {
+    "id": "drio26-1-022",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.33,
+     "NotAI": 0.02
+    },
+    "why": "Says the firm delivers commercial value by using AI-driven personalization with devices and human expertise."
+   },
+   {
+    "id": "drio26-1-023",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "Says the firm has developed and acquired a suite of AI-driven capabilities."
+   },
+   {
+    "id": "drio26-1-024",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "Enhanced the platform with a proprietary AI layer in Q4; launched in D2C."
+   },
+   {
+    "id": "drio26-1-025",
+    "label": "Current",
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.01
+    },
+    "why": "Describes the AI components in the deployed IQ platform: member support, engagement and insights."
+   },
+   {
+    "id": "drio26-1-026",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "Says the firm has developed an operations initiative using AI agents and agentic AI."
+   },
+   {
+    "id": "drio26-1-027",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.01
+    },
+    "why": "Says AI tools are already deployed and agent deployment is expanding across named use cases."
+   },
+   {
+    "id": "drio26-1-028",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "Reports early use cases of AI agents with a positive impact on repeatable work."
+   },
+   {
+    "id": "drio26-1-029",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.01
+    },
+    "why": "Says several agents are in regular use, with an example AI-enabled scrum master agent."
+   },
+   {
+    "id": "drio26-1-030",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.19,
+     "NotAI": 0.01
+    },
+    "why": "Describes an AI governance structure, a Center of Excellence overseeing SHIFT development."
+   },
+   {
+    "id": "drio26-1-031",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.14,
+     "NotAI": 0.01
+    },
+    "why": "Describes the governance model designed to align AI initiatives with compliance and to evaluate new use cases."
+   },
+   {
+    "id": "drio26-1-032",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.43,
+     "NotAI": 0.02
+    },
+    "why": "Roadmap heading that leads into forward-looking AI plans."
+   },
+   {
+    "id": "drio26-1-033",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.93,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.01
+    },
+    "why": "Says the firm will continue maturing SHIFT and deploying AI agents, and will monitor the cost impact."
+   },
+   {
+    "id": "drio26-1-034",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.02
+    },
+    "why": "Says the firm has leveraged its AI investments to deliver high ROI."
+   },
+   {
+    "id": "drio26-1-035",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.73,
+     "NotAI": 0.02
+    },
+    "why": "General belief about how competition will change as AI spreads; no firm-specific AI use."
+   },
+   {
+    "id": "drio26-1-036",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.48,
+     "NotAI": 0.02
+    },
+    "why": "Competitive positioning statement that cites AI-driven personalization as a differentiator."
+   },
+   {
+    "id": "drio26-1-037",
+    "label": "Current",
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.15
+    },
+    "why": "Lists machine-learning-driven analyses among study designs; AI is mentioned only in passing."
+   },
+   {
+    "id": "drio26-1-038",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.01
+    },
+    "why": "Says the firm integrates machine learning into research and product development to personalize and predict."
+   },
+   {
+    "id": "drio26-1-039",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.1
+    },
+    "why": "Describes a study of an ML predictive model for personalized diabetes management."
+   },
+   {
+    "id": "drio26-1-040",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.15
+    },
+    "why": "Title of a presented ML study on glycemic response; evidence of the firm's ML work."
+   },
+   {
+    "id": "drio26-1-041",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.1
+    },
+    "why": "ML decision trees were used to identify glycemic patterns in the firm's user data."
+   },
+   {
+    "id": "drio26-1-042",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.2
+    },
+    "why": "Title of a presented ML analysis of demographic factors on the platform."
+   },
+   {
+    "id": "drio26-1-043",
+    "label": "Current",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.25
+    },
+    "why": "Patent title mentioning natural language processing, acquired with Twill; AI is only in the title."
+   },
+   {
+    "id": "drio26-7-044",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.09,
+     "NotAI": 0.01
+    },
+    "why": "Says the firm's most developed AI tools use experience from over 150,000 members."
+   },
+   {
+    "id": "drio26-7-045",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.01
+    },
+    "why": "Deployed conditions will also be powered by the AI-driven platform; present claim with a future element."
+   },
+   {
+    "id": "drio26-1a-046",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.0,
+     "NotAI": 0.01
+    },
+    "why": "Risk factor stating AI use exposes the firm to accuracy, bias, privacy and regulatory risks."
+   },
+   {
+    "id": "drio26-1a-047",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.01,
+     "NotAI": 0.01
+    },
+    "why": "Factual statement that AI and ML are incorporated into IQ, SHIFT and decision-support, although it sits in the risk section."
+   },
+   {
+    "id": "drio26-1a-048",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.01,
+     "NotAI": 0.01
+    },
+    "why": "States that AI development and use present significant operational, legal and reputational risks."
+   },
+   {
+    "id": "drio26-1a-049",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.0,
+     "NotAI": 0.01
+    },
+    "why": "Describes AI hallucination and inaccuracy as a risk."
+   },
+   {
+    "id": "drio26-1a-050",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.0,
+     "NotAI": 0.01
+    },
+    "why": "Says incorrect AI outputs could harm user outcomes, customer trust and reputation."
+   },
+   {
+    "id": "drio26-1a-051",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.0,
+     "NotAI": 0.01
+    },
+    "why": "Says AI bias could cause discriminatory outcomes and expose the firm to regulatory scrutiny and litigation."
+   },
+   {
+    "id": "drio26-1a-052",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.0,
+     "NotAI": 0.02
+    },
+    "why": "Says AI reliance on large datasets may raise privacy, data protection and IP risks."
+   },
+   {
+    "id": "drio26-1a-053",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.83,
+     "Generic": 0.0,
+     "NotAI": 0.02
+    },
+    "why": "Third-party AI model dependency, framed as a risk (the next sentence lists its vulnerabilities)."
+   },
+   {
+    "id": "drio26-1a-054",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.01,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.98,
+     "Generic": 0.0,
+     "NotAI": 0.01
+    },
+    "why": "Says evolving AI regulation may raise compliance costs or restrict AI capabilities."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "drio26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-025": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-026": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-027": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-028": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-029": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-030": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-031": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-032": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-033": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-034": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-035": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-036": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-037": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-038": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-039": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-040": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-041": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-042": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-043": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-7-044": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-7-045": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-046": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-047": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-048": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-049": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-050": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-051": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-052": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-053": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-054": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.15074289999999999,
+  "duration_s": 43.6,
+  "turns": 2,
+  "input_tokens": 31196,
+  "output_tokens": 8146,
+  "outputs": [
+   {
+    "id": "drio26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Claims the company owns AI built on its proprietary device data as part of its existing platform."
+   },
+   {
+    "id": "drio26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Describes delivered data-driven precision AI personalized care solutions, though framed as marketing."
+   },
+   {
+    "id": "drio26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "States the company uses AI precision and personalization to provide tailored interventions today."
+   },
+   {
+    "id": "drio26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Says the company ensures an AI-driven adaptive care experience, a current offering."
+   },
+   {
+    "id": "drio26-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "States the company's AI is trained on real-world clinical data, a competitive claim about existing AI."
+   },
+   {
+    "id": "drio26-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company has developed and commercialized AI-driven personalization."
+   },
+   {
+    "id": "drio26-1-007",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "Section heading only, with no substantive claim in the sentence."
+   },
+   {
+    "id": "drio26-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Proprietary AI is the platform's engine, trained on 13 billion data points."
+   },
+   {
+    "id": "drio26-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's models are grounded in proprietary clinical-grade data."
+   },
+   {
+    "id": "drio26-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the company applies its D2C-developed AI to its B2B businesses."
+   },
+   {
+    "id": "drio26-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Says data and AI drive personalization, outcomes and growth in a general business-model statement."
+   },
+   {
+    "id": "drio26-1-012",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "Heading with aspirational AI branding and no specific claim."
+   },
+   {
+    "id": "drio26-1-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says the company is successfully integrating AI into care and operations."
+   },
+   {
+    "id": "drio26-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Says AI has been instrumental in delivering personalized care, a present-perfect claim of use."
+   },
+   {
+    "id": "drio26-1-015",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company employs curated generative AI models trained on its own data."
+   },
+   {
+    "id": "drio26-1-016",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.05
+    },
+    "why": "Heading only."
+   },
+   {
+    "id": "drio26-1-017",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Says the data asset fuels AI-driven insights that predict risks and optimize engagement."
+   },
+   {
+    "id": "drio26-1-018",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Datasets provide the foundation for developing the company's AI models."
+   },
+   {
+    "id": "drio26-1-019",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's existing AI capabilities are built on proprietary data and research."
+   },
+   {
+    "id": "drio26-1-020",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Cites 8 years of AI work including LLMs and a chatbot, with interventions delivered."
+   },
+   {
+    "id": "drio26-1-021",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "Heading fragment only."
+   },
+   {
+    "id": "drio26-1-022",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says the company delivers value by leveraging AI-driven personalization."
+   },
+   {
+    "id": "drio26-1-023",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says the company has developed and acquired a suite of AI-driven capabilities."
+   },
+   {
+    "id": "drio26-1-024",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Says the company enhanced its platform with a proprietary AI layer in Q4."
+   },
+   {
+    "id": "drio26-1-025",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Describes the AI-driven components in the deployed IQ platform."
+   },
+   {
+    "id": "drio26-1-026",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says the company has developed SHIFT, which uses AI agents to improve operations."
+   },
+   {
+    "id": "drio26-1-027",
+    "label": "Current",
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Says SHIFT has deployed several AI tools and is expanding AI agent deployment."
+   },
+   {
+    "id": "drio26-1-028",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Reports early positive impact from AI agents already in use."
+   },
+   {
+    "id": "drio26-1-029",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "States several AI agents are in regular use, with an example scrum master agent."
+   },
+   {
+    "id": "drio26-1-030",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says SHIFT is being developed under a Center of Excellence governing AI deployment risks."
+   },
+   {
+    "id": "drio26-1-031",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes an existing AI governance model for aligning and evaluating AI use cases."
+   },
+   {
+    "id": "drio26-1-032",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Roadmap heading, forward-looking."
+   },
+   {
+    "id": "drio26-1-033",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.88,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "States the company will continue to mature SHIFT and expand AI agent deployment."
+   },
+   {
+    "id": "drio26-1-034",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Says the company has leveraged its AI investments to deliver high ROI."
+   },
+   {
+    "id": "drio26-1-035",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "General belief about AI becoming widely available and data being the differentiator."
+   },
+   {
+    "id": "drio26-1-036",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Competitive positioning that cites AI and data-driven personalization as a differentiator."
+   },
+   {
+    "id": "drio26-1-037",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.25
+    },
+    "why": "Lists machine-learning-driven analyses among the company's research studies."
+   },
+   {
+    "id": "drio26-1-038",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the company integrates analytics and machine learning into research and products."
+   },
+   {
+    "id": "drio26-1-039",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.1
+    },
+    "why": "Describes a machine-learning predictive model for diabetes management from a study."
+   },
+   {
+    "id": "drio26-1-040",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.15
+    },
+    "why": "Study title referencing machine learning decision trees."
+   },
+   {
+    "id": "drio26-1-041",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.1
+    },
+    "why": "Reports that machine learning decision trees were used to identify glycemic patterns."
+   },
+   {
+    "id": "drio26-1-042",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.15
+    },
+    "why": "Study title referencing machine learning in blood glucose management."
+   },
+   {
+    "id": "drio26-1-043",
+    "label": "Current",
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.25
+    },
+    "why": "Lists an acquired patent on natural language processing, an AI technology the company holds."
+   },
+   {
+    "id": "drio26-7-044",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's most developed AI tools leverage D2C member experience."
+   },
+   {
+    "id": "drio26-7-045",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.4,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says deployed conditions will also be powered by the AI-driven behavior change platform, mixing present and future."
+   },
+   {
+    "id": "drio26-1a-046",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor stating AI use exposes the company to accuracy, bias, privacy and regulatory risks."
+   },
+   {
+    "id": "drio26-1a-047",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "States the company incorporates AI into IQ, SHIFT and decision-support, within a risk section."
+   },
+   {
+    "id": "drio26-1a-048",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States AI development and use present operational, legal and reputational risks."
+   },
+   {
+    "id": "drio26-1a-049",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns AI models may produce inaccurate outputs or hallucinations."
+   },
+   {
+    "id": "drio26-1a-050",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Warns incorrect AI outputs could harm user outcomes, customer trust and reputation."
+   },
+   {
+    "id": "drio26-1a-051",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Warns AI bias could cause discriminatory outcomes, regulatory scrutiny and litigation."
+   },
+   {
+    "id": "drio26-1a-052",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns data reliance may raise privacy, data protection and IP risks and allegations."
+   },
+   {
+    "id": "drio26-1a-053",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor statement that reliance on third-party AI models and infrastructure creates dependencies."
+   },
+   {
+    "id": "drio26-1a-054",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Warns evolving AI regulation may raise costs and restrict AI capabilities."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "drio26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-025": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-026": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-027": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-028": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-029": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-030": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-031": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-032": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-033": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-034": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-035": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-036": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-037": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-038": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-039": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-040": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-041": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-042": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-043": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-7-044": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-7-045": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-046": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-047": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-048": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-049": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-050": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-051": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-052": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-053": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-054": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1520829,
+  "duration_s": 45.5,
+  "turns": 2,
+  "input_tokens": 31196,
+  "output_tokens": 8280,
+  "outputs": [
+   {
+    "id": "drio26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "States AI is built on the company's proprietary device data as part of its existing platform."
+   },
+   {
+    "id": "drio26-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.05
+    },
+    "why": "Marketing description of the platform that mentions precision AI personalized care in passing."
+   },
+   {
+    "id": "drio26-1-003",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.05
+    },
+    "why": "Promotional list of capabilities, with 'data-driven AI precision and personalization' as one buzzword."
+   },
+   {
+    "id": "drio26-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.05
+    },
+    "why": "Says the company ensures an AI-driven adaptive care experience today, but the wording is vague."
+   },
+   {
+    "id": "drio26-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.05
+    },
+    "why": "Says the AI is trained on real-world clinical data that competitors cannot replicate."
+   },
+   {
+    "id": "drio26-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company has developed and commercialized AI-driven personalization."
+   },
+   {
+    "id": "drio26-1-007",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.1
+    },
+    "why": "Section heading with no substantive claim."
+   },
+   {
+    "id": "drio26-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Proprietary AI is the platform's engine, trained on 13 billion proprietary data points."
+   },
+   {
+    "id": "drio26-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's models are grounded in longitudinal clinical-grade data."
+   },
+   {
+    "id": "drio26-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company applies its D2C-developed AI to its B2B businesses."
+   },
+   {
+    "id": "drio26-1-011",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "General business-model claim that data and AI drive personalization and growth, with no specific deployment."
+   },
+   {
+    "id": "drio26-1-012",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Promotional heading with no concrete claim."
+   },
+   {
+    "id": "drio26-1-013",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the company is successfully integrating AI into its platform and operations now."
+   },
+   {
+    "id": "drio26-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Says AI has been instrumental in delivering personalized care, but gives no specifics."
+   },
+   {
+    "id": "drio26-1-015",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company employs curated generative AI models trained on its own data."
+   },
+   {
+    "id": "drio26-1-016",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.05
+    },
+    "why": "Section heading only."
+   },
+   {
+    "id": "drio26-1-017",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Says the data asset fuels AI-driven insights that predict health risks and optimize engagement."
+   },
+   {
+    "id": "drio26-1-018",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Says proprietary datasets are the foundation for developing AI models, which is partly ongoing and partly aspirational."
+   },
+   {
+    "id": "drio26-1-019",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Introduces the proprietary data and research that existing AI capabilities are built on."
+   },
+   {
+    "id": "drio26-1-020",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Cites developed LLMs, a conversational AI chatbot, and millions of delivered interventions."
+   },
+   {
+    "id": "drio26-1-021",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.05
+    },
+    "why": "Sub-heading only."
+   },
+   {
+    "id": "drio26-1-022",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "States the company delivers value by leveraging AI-driven personalization with devices and human expertise."
+   },
+   {
+    "id": "drio26-1-023",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company has developed AI-driven capabilities and acquired technology to enhance them."
+   },
+   {
+    "id": "drio26-1-024",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "States the company added a proprietary AI layer to its platform in Q4."
+   },
+   {
+    "id": "drio26-1-025",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Describes the AI-driven components the existing platform incorporates."
+   },
+   {
+    "id": "drio26-1-026",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company has developed an operations initiative using AI agents and agentic AI."
+   },
+   {
+    "id": "drio26-1-027",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "AI tools already deployed, with deployment of AI agents expanding across several named use cases."
+   },
+   {
+    "id": "drio26-1-028",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Early use cases of AI agents have shown a positive impact."
+   },
+   {
+    "id": "drio26-1-029",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says several AI agents are already in regular use, such as a scrum master agent."
+   },
+   {
+    "id": "drio26-1-030",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company is developing an AI initiative under Center of Excellence oversight to manage AI risks."
+   },
+   {
+    "id": "drio26-1-031",
+    "label": "Current",
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes an AI governance model aligning initiatives with compliance frameworks and evaluating new use cases."
+   },
+   {
+    "id": "drio26-1-032",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Heading introducing the AI roadmap."
+   },
+   {
+    "id": "drio26-1-033",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.9,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company will continue to mature its AI agents initiative and monitor cost impact."
+   },
+   {
+    "id": "drio26-1-034",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says the company has leveraged its AI investments, among other factors, to deliver high customer ROI."
+   },
+   {
+    "id": "drio26-1-035",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.25,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Belief about how AI availability shifts competitive differentiation toward data; a general market view."
+   },
+   {
+    "id": "drio26-1-036",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.05
+    },
+    "why": "Competitive positioning boilerplate listing AI and data-driven personalization among differentiators."
+   },
+   {
+    "id": "drio26-1-037",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.2
+    },
+    "why": "Says its research includes machine-learning-driven analyses, which is a minor mention."
+   },
+   {
+    "id": "drio26-1-038",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "States the company integrates machine learning into research and product development to personalize and predict."
+   },
+   {
+    "id": "drio26-1-039",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.25
+    },
+    "why": "Describes a study of an ML-based predictive model combining behavioral and clinical data."
+   },
+   {
+    "id": "drio26-1-040",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.25
+    },
+    "why": "Study title referencing machine learning decision trees."
+   },
+   {
+    "id": "drio26-1-041",
+    "label": "Current",
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.25
+    },
+    "why": "Describes ML decision trees used to identify glycemic response patterns."
+   },
+   {
+    "id": "drio26-1-042",
+    "label": "Current",
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.3
+    },
+    "why": "Study title mentioning machine learning and blood glucose management."
+   },
+   {
+    "id": "drio26-1-043",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.5
+    },
+    "why": "Patent title mentioning natural language processing; no statement about the company's own AI use."
+   },
+   {
+    "id": "drio26-7-044",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company's most developed AI tools use D2C member experience to drive engagement."
+   },
+   {
+    "id": "drio26-7-045",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says deployed conditions 'will also be powered by' the AI-driven platform, which is forward-looking."
+   },
+   {
+    "id": "drio26-1a-046",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor that AI use exposes the company to accuracy, bias, privacy, and regulatory harms."
+   },
+   {
+    "id": "drio26-1a-047",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States which platform components currently incorporate AI and ML, though it sits in a risk factor."
+   },
+   {
+    "id": "drio26-1a-048",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "States AI development and use present significant operational, legal, and reputational risks."
+   },
+   {
+    "id": "drio26-1a-049",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Warns AI models may hallucinate or produce inaccurate outputs."
+   },
+   {
+    "id": "drio26-1a-050",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Warns that incorrect AI outputs could harm user outcomes, customer trust, and reputation."
+   },
+   {
+    "id": "drio26-1a-051",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "Warns of AI bias leading to discriminatory outcomes, regulatory scrutiny, and litigation."
+   },
+   {
+    "id": "drio26-1a-052",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Warns that datasets used by AI may raise privacy, data protection, and IP risks."
+   },
+   {
+    "id": "drio26-1a-053",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Risk of dependence on third-party AI models and infrastructure."
+   },
+   {
+    "id": "drio26-1a-054",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Evolving AI regulation may raise compliance costs and restrict AI capabilities."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "drio26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-021": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-022": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-023": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-024": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-025": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-026": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-027": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-028": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-029": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-030": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-031": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-032": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-033": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-034": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-035": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-036": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-037": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-038": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-039": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-040": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-041": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-042": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1-043": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-7-044": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-7-045": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-046": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-047": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-048": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-049": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-050": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-051": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-052": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-053": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "drio26-1a-054": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -28568,6 +31706,2829 @@
      "NotAI": 0.0
     },
     "why": "\"new or changing laws ... may increase our compliance costs ... or restrict our ability to develop or deploy certain AI capabilities\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.24829600000000002,
+  "duration_s": 71.8,
+  "turns": 6,
+  "input_tokens": 74153,
+  "output_tokens": 12642,
+  "outputs": [
+   {
+    "id": "drio26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"owns the complete chain of value ... AI built on that proprietary data\" describes the company's own AI-based platform."
+   },
+   {
+    "id": "drio26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.0
+    },
+    "why": "\"develop and deliver ... data-driven, precision AI personalized care solutions\" describes the company's own AI offering, stated broadly."
+   },
+   {
+    "id": "drio26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging ... data-driven AI precision and personalization ... we provide tailored interventions\" asserts company use, but vaguely."
+   },
+   {
+    "id": "drio26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"we ensure an AI driven adaptive and continuous care experience\" asserts the company delivers AI-driven care now."
+   },
+   {
+    "id": "drio26-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.86,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM]'s AI and clinical evidence base is trained on real-world clinical data\" states the company's AI is trained."
+   },
+   {
+    "id": "drio26-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"we have developed and commercialized AI-driven personalization\" asserts built and sold AI."
+   },
+   {
+    "id": "drio26-1-007",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"AI and Data-Driven Personalization\" with no claim."
+   },
+   {
+    "id": "drio26-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary AI ... trained on 13 billion proprietary data points\" asserts the company's AI is built and running."
+   },
+   {
+    "id": "drio26-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.86,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.0
+    },
+    "why": "\"our models are grounded in longitudinal, condition-specific, clinical-grade data\" describes the company's own models."
+   },
+   {
+    "id": "drio26-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply our AI, developed in the D2C market, to our B2B businesses\" asserts use."
+   },
+   {
+    "id": "drio26-1-011",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "\"Data and associated AI, machine learning and analytics is what drives improved personalized user experience\" has no \"we\" or company product as subject."
+   },
+   {
+    "id": "drio26-1-012",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"Creating a Hyper-personalized Digital Health Future\" with no stated activity."
+   },
+   {
+    "id": "drio26-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"We are successfully integrating AI to enhance patient care, streamline operations\" asserts ongoing use, stated broadly."
+   },
+   {
+    "id": "drio26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"AI has been instrumental in harnessing the power of data\" has no \"we\", \"our\" or company product as subject (C9)."
+   },
+   {
+    "id": "drio26-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We employ curated generative AI models trained on our decade of user journey data\" asserts use and building."
+   },
+   {
+    "id": "drio26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"Data and AI as a Strategic Asset\" with no claim."
+   },
+   {
+    "id": "drio26-1-017",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.38,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.62,
+     "NotAI": 0.0
+    },
+    "why": "\"This wealth of information serves as a critical asset, fueling AI-driven insights\" has no \"we\" or \"our\" in the target."
+   },
+   {
+    "id": "drio26-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.23,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary datasets ... a unique foundation for developing advanced AI models\" states the company's AI model development."
+   },
+   {
+    "id": "drio26-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI capabilities are built upon a rich foundation of proprietary data and research\" asserts existing capabilities."
+   },
+   {
+    "id": "drio26-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"development of large language models, conversational AI chatbot ... delivering over 15 million behavioral health interventions\" gives built AI and numbers."
+   },
+   {
+    "id": "drio26-1-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"Core AI\" with no claim."
+   },
+   {
+    "id": "drio26-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.86,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.14,
+     "NotAI": 0.0
+    },
+    "why": "\"We deliver measurable commercial value by leveraging AI-driven personalization\" asserts present use, stated broadly."
+   },
+   {
+    "id": "drio26-1-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have developed, and made strategic technology acquisitions to enhance, a suite of AI-driven capabilities\" asserts built and acquired AI."
+   },
+   {
+    "id": "drio26-1-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we enhanced our digital health platform with [FIRM]IQ, a proprietary AI layer\" names a deployed AI product."
+   },
+   {
+    "id": "drio26-1-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The [FIRM]IQ platform incorporates multiple AI-driven components\" describes the company's product."
+   },
+   {
+    "id": "drio26-1-026",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we have developed [FIRM]SHIFT, an operations initiative focused on using AI agents\" asserts a developed initiative."
+   },
+   {
+    "id": "drio26-1-027",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"has already successfully deployed several AI tools and is currently expanding deployment of AI agents\" names uses."
+   },
+   {
+    "id": "drio26-1-028",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Early use cases have shown a positive impact on how AI agents take on repeatable ... activities\" reports results of AI agents in use."
+   },
+   {
+    "id": "drio26-1-029",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"we already have several agents in regular use ... an AI-enabled scrum master agent\" names a deployed tool."
+   },
+   {
+    "id": "drio26-1-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.14,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we are developing [FIRM]SHIFT under the oversight of a Center of Excellence\": the main clause states building now (C6)."
+   },
+   {
+    "id": "drio26-1-031",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"This governance model is designed to align AI-related initiatives with our existing ... compliance frameworks\" is AI governance, no deployment stated."
+   },
+   {
+    "id": "drio26-1-032",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"On [FIRM]'s AI Roadmap\" with no claim."
+   },
+   {
+    "id": "drio26-1-033",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.84,
+     "Plan": 0.14,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"continue to mature [FIRM]SHIFT with the meaningful usage and deployment of AI agents\" continues a tool already in use (C7)."
+   },
+   {
+    "id": "drio26-1-034",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.84,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.16,
+     "NotAI": 0.0
+    },
+    "why": "\"we have leveraged our AI investments ... to deliver the highest ROIs\" asserts completed AI investment; AI is one item in a bundle."
+   },
+   {
+    "id": "drio26-1-035",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.07,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"we believe the primary competitive differentiator will be the quality and proprietary depth of the underlying data\" is opinion."
+   },
+   {
+    "id": "drio26-1-036",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.58,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.42,
+     "NotAI": 0.0
+    },
+    "why": "\"we differentiate ourselves through ... AI and data-driven personalization\" asserts present use, but AI is one item in a list."
+   },
+   {
+    "id": "drio26-1-037",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "Company studies include \"machine-learning-driven analyses\", though ML is one item in a list of study designs."
+   },
+   {
+    "id": "drio26-1-038",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] integrates advanced analytics and machine learning into its research and product development\" asserts use for generic purposes."
+   },
+   {
+    "id": "drio26-1-039",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.28,
+     "NotAI": 0.0
+    },
+    "why": "\"a machine learning-based predictive model ... to support personalized diabetes management\" is a company study of a built model."
+   },
+   {
+    "id": "drio26-1-040",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a study title \"Machine Learning Decision Trees for Glycemic Response Stratification\"; a company study read as an item (C12)."
+   },
+   {
+    "id": "drio26-1-041",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.68,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.32,
+     "NotAI": 0.0
+    },
+    "why": "\"Machine learning decision trees were used to identify glycemic response patterns\" describes ML applied in a company study."
+   },
+   {
+    "id": "drio26-1-042",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a study title \"Machine Learning and Demographic Factors in Blood Glucose Management\"; a company study read as an item (C12)."
+   },
+   {
+    "id": "drio26-1-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Patent title \"...USING INTERACTIVITY AND NATURAL LANGUAGE PROCESSING\" acquired through the Twill acquisition; company AI patent (C12)."
+   },
+   {
+    "id": "drio26-7-044",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Our most developed AI tools leverage direct-to-consumer experience from over 150,000 members\" asserts tools built and running."
+   },
+   {
+    "id": "drio26-7-045",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "sell",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"conditions will also be powered by our AI-driven behavior change platform\": deployed solutions will gain AI (C8)."
+   },
+   {
+    "id": "drio26-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"Our use of AI and machine learning ... exposes us to risks\": use is presupposed and the risk is asserted (C5)."
+   },
+   {
+    "id": "drio26-1a-047",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"We incorporate AI and machine learning technologies into aspects of our platform, including [FIRM]IQ, [FIRM]SHIFT\" asserts use."
+   },
+   {
+    "id": "drio26-1a-048",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The development and use of AI technologies present significant operational, legal and reputational risks.\""
+   },
+   {
+    "id": "drio26-1a-049",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"AI models may produce inaccurate, unreliable, incomplete or misleading outputs, including so-called hallucinations\" is a threat."
+   },
+   {
+    "id": "drio26-1a-050",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"If our AI-enabled tools generate incorrect analyses or recommendations ... could adversely affect user outcomes\" is a threat."
+   },
+   {
+    "id": "drio26-1a-051",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"AI systems may also reflect or amplify biases ... expose us to regulatory scrutiny, litigation, or reputational harm\" is a threat."
+   },
+   {
+    "id": "drio26-1a-052",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI capabilities rely on large datasets ... may raise privacy, data protection and intellectual property risks\" (C5)."
+   },
+   {
+    "id": "drio26-1a-053",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "\"we may rely on third-party models, tools and infrastructure\" is hypothetical, with no threat stated in the sentence itself."
+   },
+   {
+    "id": "drio26-1a-054",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"new or changing laws ... may increase our compliance costs ... or restrict our ability to develop or deploy certain AI capabilities\" is regulation risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "drio26-1-031": [
+    "label Risk != implied Generic"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.2440557,
+  "duration_s": 70.8,
+  "turns": 5,
+  "input_tokens": 73485,
+  "output_tokens": 12484,
+  "outputs": [
+   {
+    "id": "drio26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"AI built on that proprietary data\" describes the firm's own AI as part of its platform"
+   },
+   {
+    "id": "drio26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"precision AI personalized care solutions\" are the platform the firm developed and acquired companies to build"
+   },
+   {
+    "id": "drio26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging ... data-driven AI precision and personalization, we provide tailored interventions\" asserts use, stated broadly"
+   },
+   {
+    "id": "drio26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"we ensure an AI driven adaptive and continuous care experience\" describes the firm's current offering"
+   },
+   {
+    "id": "drio26-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM]'s AI ... is trained on real-world clinical data\" asserts the firm's AI exists and is trained"
+   },
+   {
+    "id": "drio26-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"we have developed and commercialized AI-driven personalization\" after collecting billions of data points"
+   },
+   {
+    "id": "drio26-1-007",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"AI and Data-Driven Personalization\" with no claim"
+   },
+   {
+    "id": "drio26-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary AI ... trained on 13 billion proprietary data points\" states a built, running AI with a figure"
+   },
+   {
+    "id": "drio26-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"our models are grounded in longitudinal, condition-specific, clinical-grade data\" asserts the firm's own models"
+   },
+   {
+    "id": "drio26-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply our AI, developed in the D2C market, to our B2B businesses\" asserts use"
+   },
+   {
+    "id": "drio26-1-011",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "\"Data and associated AI ... is what drives improved personalized user experience\" has no \"we\", \"our\" or product subject (C9)"
+   },
+   {
+    "id": "drio26-1-012",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"AI Creating a Hyper-personalized Digital Health Future\" with no stated activity"
+   },
+   {
+    "id": "drio26-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We are successfully integrating AI to enhance patient care, streamline operations\" asserts ongoing use, stated broadly"
+   },
+   {
+    "id": "drio26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"AI has been instrumental in harnessing the power of data\" has no company subject (C9)"
+   },
+   {
+    "id": "drio26-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We employ curated generative AI models trained on our decade of user journey data\""
+   },
+   {
+    "id": "drio26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.92,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a heading \"Data and AI as a Strategic Asset\", a value with no action"
+   },
+   {
+    "id": "drio26-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"fueling AI-driven insights that enhance decision-making, predict health risks\" describes the firm's data feeding its AI, but with no \"we\" subject"
+   },
+   {
+    "id": "drio26-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary datasets ... providing a unique foundation for developing advanced AI models\""
+   },
+   {
+    "id": "drio26-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI capabilities are built upon a rich foundation of proprietary data and research\""
+   },
+   {
+    "id": "drio26-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"development of large language models, conversational AI chatbot ... delivering over 15 million behavioral health interventions\""
+   },
+   {
+    "id": "drio26-1-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: the heading \"Core AI\" with no claim"
+   },
+   {
+    "id": "drio26-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"We deliver measurable commercial value by leveraging AI-driven personalization\" asserts use, with AI one item in a bundle"
+   },
+   {
+    "id": "drio26-1-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"We have developed, and made strategic technology acquisitions to enhance, a suite of AI-driven capabilities\""
+   },
+   {
+    "id": "drio26-1-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we enhanced our digital health platform with [FIRM]IQ, a proprietary AI layer\" is a named product already added"
+   },
+   {
+    "id": "drio26-1-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The [FIRM]IQ platform incorporates multiple AI-driven components\" is a product description"
+   },
+   {
+    "id": "drio26-1-026",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we have developed [FIRM]SHIFT, an operations initiative focused on using AI agents and tools\""
+   },
+   {
+    "id": "drio26-1-027",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"has already successfully deployed several AI tools and is currently expanding deployment of AI agents\""
+   },
+   {
+    "id": "drio26-1-028",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Early use cases have shown a positive impact on how AI agents take on repeatable ... activities\""
+   },
+   {
+    "id": "drio26-1-029",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we already have several agents in regular use\", including an AI-enabled scrum master agent"
+   },
+   {
+    "id": "drio26-1-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.07,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"To help manage the risks ... we are developing [FIRM]SHIFT under the oversight of a Center of Excellence\": main clause states building (C6)"
+   },
+   {
+    "id": "drio26-1-031",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"This governance model is designed to align AI-related initiatives with our existing ... compliance frameworks\" is AI governance"
+   },
+   {
+    "id": "drio26-1-032",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: the heading \"On [FIRM]'s AI Roadmap\" with no claim"
+   },
+   {
+    "id": "drio26-1-033",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"continue to mature [FIRM]SHIFT with the meaningful usage and deployment of AI agents\" continues an existing tool (C7)"
+   },
+   {
+    "id": "drio26-1-034",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"we have leveraged our AI investments\" asserts spending already made, with AI one item in a bundle"
+   },
+   {
+    "id": "drio26-1-035",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.06,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"we believe the primary competitive differentiator will be the quality ... of the underlying data\" is opinion"
+   },
+   {
+    "id": "drio26-1-036",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"we differentiate ourselves through ... AI and data-driven personalization\" asserts the firm's AI, in a bundle"
+   },
+   {
+    "id": "drio26-1-037",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"Studies encompass ... machine-learning-driven analyses\": the firm's own studies, ML one item in a list (C12)"
+   },
+   {
+    "id": "drio26-1-038",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] integrates advanced analytics and machine learning into its research and product development\""
+   },
+   {
+    "id": "drio26-1-039",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"This study described a machine learning-based predictive model\" in the firm's evidence list (C12)"
+   },
+   {
+    "id": "drio26-1-040",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a study title \"Machine Learning Decision Trees for Glycemic Response Stratification\" with no stated claim"
+   },
+   {
+    "id": "drio26-1-041",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "\"Machine learning decision trees were used to identify glycemic response patterns\" in the firm's study (C12)"
+   },
+   {
+    "id": "drio26-1-042",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "Fragment: a study title \"Machine Learning and Demographic Factors in Blood Glucose Management\" with no claim"
+   },
+   {
+    "id": "drio26-1-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Patent title \"... USING INTERACTIVITY AND NATURAL LANGUAGE PROCESSING\" acquired with Twill: the firm's AI patent (C12)"
+   },
+   {
+    "id": "drio26-7-044",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Our most developed AI tools leverage direct-to-consumer experience from over 150,000 members\""
+   },
+   {
+    "id": "drio26-7-045",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"conditions will also be powered by our AI-driven behavior change platform\": deployed solutions to gain AI (C8)"
+   },
+   {
+    "id": "drio26-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"Our use of AI and machine learning ... exposes us to risks related to model accuracy, bias, privacy\" (C5)"
+   },
+   {
+    "id": "drio26-1a-047",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.04,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"We incorporate AI and machine learning technologies into aspects of our platform, including [FIRM]IQ, [FIRM]SHIFT\""
+   },
+   {
+    "id": "drio26-1a-048",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"The development and use of AI technologies present significant operational, legal and reputational risks\""
+   },
+   {
+    "id": "drio26-1a-049",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"AI models may produce inaccurate, unreliable, incomplete or misleading outputs, including so-called hallucinations\""
+   },
+   {
+    "id": "drio26-1a-050",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"If our AI-enabled tools generate incorrect analyses or recommendations, our products may be less effective\" (C5)"
+   },
+   {
+    "id": "drio26-1a-051",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"AI systems may also reflect or amplify biases ... expose us to regulatory scrutiny, litigation, or reputational harm\""
+   },
+   {
+    "id": "drio26-1a-052",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.01,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI capabilities rely on large datasets ... may raise privacy, data protection and intellectual property risks\" (C5)"
+   },
+   {
+    "id": "drio26-1a-053",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.4,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "\"we may rely on third-party models, tools and infrastructure\" is hypothetical with no threat stated in the sentence"
+   },
+   {
+    "id": "drio26-1a-054",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"new or changing laws ... may increase our compliance costs ... or restrict our ability to develop or deploy certain AI capabilities\""
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md",
+   "Read:output_schema.json"
+  ],
+  "is_error": false,
+  "cost_usd": 0.26262820000000003,
+  "duration_s": 81.3,
+  "turns": 6,
+  "input_tokens": 74158,
+  "output_tokens": 14074,
+  "outputs": [
+   {
+    "id": "drio26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"AI built on that proprietary data\" is part of the chain of value the firm owns."
+   },
+   {
+    "id": "drio26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"develop and deliver ... precision AI personalized care solutions\" describes the firm's own product, stated broadly."
+   },
+   {
+    "id": "drio26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"Leveraging ... data-driven AI precision and personalization, we provide tailored interventions\" asserts use, vaguely."
+   },
+   {
+    "id": "drio26-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"we ensure an AI driven adaptive and continuous care experience\" describes the delivered product."
+   },
+   {
+    "id": "drio26-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM]'s AI ... is trained on real-world clinical data\" states a built and trained model."
+   },
+   {
+    "id": "drio26-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"we have developed and commercialized AI-driven personalization\" asserts built and sold AI."
+   },
+   {
+    "id": "drio26-1-007",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.75,
+     "NotAI": 0.0
+    },
+    "why": "Heading fragment \"AI and Data-Driven Personalization\" with no claim."
+   },
+   {
+    "id": "drio26-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our proprietary AI ... trained on 13 billion proprietary data points\" states a built model with an amount."
+   },
+   {
+    "id": "drio26-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"our models are grounded in longitudinal, condition-specific, clinical-grade data\" describes the firm's own models."
+   },
+   {
+    "id": "drio26-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We apply our AI, developed in the D2C market, to our B2B businesses\" asserts use."
+   },
+   {
+    "id": "drio26-1-011",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "\"Data and associated AI ... drives improved personalized user experience\" has no \"we\" or \"our\" subject (C9)."
+   },
+   {
+    "id": "drio26-1-012",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "Heading fragment with no claim about activity."
+   },
+   {
+    "id": "drio26-1-013",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We are successfully integrating AI to enhance patient care\" asserts ongoing use, stated broadly."
+   },
+   {
+    "id": "drio26-1-014",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"AI has been instrumental in harnessing the power of data\" has no company subject (C9)."
+   },
+   {
+    "id": "drio26-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We employ curated generative AI models trained on our decade of user journey data\" asserts use."
+   },
+   {
+    "id": "drio26-1-016",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Heading \"Data and AI as a Strategic Asset\" states a value, not an action."
+   },
+   {
+    "id": "drio26-1-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"fueling AI-driven insights that enhance decision-making\" describes the firm's data feeding its AI, stated vaguely."
+   },
+   {
+    "id": "drio26-1-018",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"foundation for developing advanced AI models tailored to real-world patient needs\" describes building AI."
+   },
+   {
+    "id": "drio26-1-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI capabilities are built upon a rich foundation of proprietary data and research\" asserts built AI."
+   },
+   {
+    "id": "drio26-1-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"development of large language models, conversational AI chatbot ... delivering over 15 million behavioral health interventions\" gives built AI with amounts."
+   },
+   {
+    "id": "drio26-1-021",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "Heading fragment \"Core AI\" with no claim."
+   },
+   {
+    "id": "drio26-1-022",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"We deliver measurable commercial value by leveraging AI-driven personalization\" asserts use, stated broadly."
+   },
+   {
+    "id": "drio26-1-023",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We have developed, and made strategic technology acquisitions to enhance, a suite of AI-driven capabilities\" asserts built AI."
+   },
+   {
+    "id": "drio26-1-024",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we enhanced our digital health platform with [FIRM]IQ, a proprietary AI layer\" is a named, introduced product."
+   },
+   {
+    "id": "drio26-1-025",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"The [FIRM]IQ platform incorporates multiple AI-driven components\" describes the firm's own product."
+   },
+   {
+    "id": "drio26-1-026",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we have developed [FIRM]SHIFT, an operations initiative ... using AI agents\" asserts built and used AI."
+   },
+   {
+    "id": "drio26-1-027",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"has already successfully deployed several AI tools\" with named use cases."
+   },
+   {
+    "id": "drio26-1-028",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Early use cases have shown a positive impact on how AI agents take on repeatable ... activities\" reports results of deployed agents."
+   },
+   {
+    "id": "drio26-1-029",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "\"we already have several agents in regular use ... AI-enabled scrum master agent\" names a deployed tool."
+   },
+   {
+    "id": "drio26-1-030",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.12,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "C6: \"we are developing [FIRM]SHIFT under the oversight of a Center of Excellence\"; the main clause states building now."
+   },
+   {
+    "id": "drio26-1-031",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"This governance model is designed to align AI-related initiatives with ... compliance frameworks\" is AI governance, with no deployment stated."
+   },
+   {
+    "id": "drio26-1-032",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "Heading fragment \"On [FIRM]'s AI Roadmap\" with no claim."
+   },
+   {
+    "id": "drio26-1-033",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.13,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C7: \"continue to mature [FIRM]SHIFT with the meaningful usage and deployment of AI agents\" continues an existing tool."
+   },
+   {
+    "id": "drio26-1-034",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"we have leveraged our AI investments\" asserts ongoing investment; AI is one item in a bundle."
+   },
+   {
+    "id": "drio26-1-035",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"As AI capabilities become more broadly available, we believe the primary competitive differentiator will be ... data\" is opinion."
+   },
+   {
+    "id": "drio26-1-036",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.52,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.48,
+     "NotAI": 0.0
+    },
+    "why": "\"we differentiate ourselves through ... AI and data-driven personalization\" asserts the firm has it, stated broadly."
+   },
+   {
+    "id": "drio26-1-037",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "C12: \"machine-learning-driven analyses\" is one item in a list of the firm's studies."
+   },
+   {
+    "id": "drio26-1-038",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"integrates advanced analytics and machine learning into its research and product development\" asserts use."
+   },
+   {
+    "id": "drio26-1-039",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "C12: \"machine learning-based predictive model\" in the firm's own study of personalized diabetes management."
+   },
+   {
+    "id": "drio26-1-040",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "C12: study title \"Machine Learning Decision Trees\" in the firm's list of studies (heading fragment)."
+   },
+   {
+    "id": "drio26-1-041",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"Machine learning decision trees were used to identify glycemic response patterns\" describes the firm's own analysis."
+   },
+   {
+    "id": "drio26-1-042",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "C12: study title \"Machine Learning and Demographic Factors\" in the firm's list of studies (heading fragment)."
+   },
+   {
+    "id": "drio26-1-043",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.0
+    },
+    "why": "C12: patent title \"...USING INTERACTIVITY AND NATURAL LANGUAGE PROCESSING\" is among patents the firm acquired."
+   },
+   {
+    "id": "drio26-7-044",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Our most developed AI tools leverage direct-to-consumer experience from over 150,000 members\" describes existing tools."
+   },
+   {
+    "id": "drio26-7-045",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "C8: deployed solutions \"will also be powered by our AI-driven behavior change platform\" adds AI to existing offerings."
+   },
+   {
+    "id": "drio26-1a-046",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C5: \"Our use of AI and machine learning ... exposes us to risks\"; use is presupposed, the risk is asserted."
+   },
+   {
+    "id": "drio26-1a-047",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.03,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"We incorporate AI and machine learning technologies into aspects of our platform, including [FIRM]IQ, [FIRM]SHIFT\" asserts use."
+   },
+   {
+    "id": "drio26-1a-048",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"The development and use of AI technologies present significant operational, legal and reputational risks.\""
+   },
+   {
+    "id": "drio26-1a-049",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI models may produce inaccurate, unreliable, incomplete or misleading outputs, including so-called hallucinations\" states a threat."
+   },
+   {
+    "id": "drio26-1a-050",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.06,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If our AI-enabled tools generate incorrect analyses or recommendations ... could adversely affect user outcomes\" states a threat."
+   },
+   {
+    "id": "drio26-1a-051",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI systems may also reflect or amplify biases ... expose us to regulatory scrutiny, litigation, or reputational harm\" states a threat."
+   },
+   {
+    "id": "drio26-1a-052",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "C5: \"Our AI capabilities rely on large datasets ... may raise privacy, data protection and intellectual property risks\"."
+   },
+   {
+    "id": "drio26-1a-053",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.43,
+     "Generic": 0.52,
+     "NotAI": 0.0
+    },
+    "why": "\"we may rely on third-party models, tools and infrastructure\" is hypothetical with no threat stated in the target."
+   },
+   {
+    "id": "drio26-1a-054",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"new or changing laws ... may increase our compliance costs ... or restrict our ability to develop or deploy certain AI capabilities\"."
    }
   ],
   "missing_ids": [],

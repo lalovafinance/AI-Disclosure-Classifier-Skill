@@ -233,6 +233,126 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0238497,
+  "duration_s": 6.6,
+  "turns": 3,
+  "input_tokens": 27984,
+  "output_tokens": 411,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.04,
+     "Demand": 0.68,
+     "Risk": 0.0,
+     "Generic": 0.23,
+     "NotAI": 0.02
+    },
+    "why": "Market-dynamics sentence says organizations must offer R&D in AI and cybersecurity, describing customer and market expectations, not the company's own offerings."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pers20-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0241135,
+  "duration_s": 6.9,
+  "turns": 3,
+  "input_tokens": 28020,
+  "output_tokens": 430,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.04,
+     "Demand": 0.68,
+     "Risk": 0.0,
+     "Generic": 0.22,
+     "NotAI": 0.03
+    },
+    "why": "Market dynamics: organizations (customers) must offer advanced R&D in areas like AI. This describes market demand and expectations, not the company's own AI activity."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pers20-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0243797,
+  "duration_s": 6.5,
+  "turns": 3,
+  "input_tokens": 27984,
+  "output_tokens": 464,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.8,
+     "Risk": 0.02,
+     "Generic": 0.12,
+     "NotAI": 0.01
+    },
+    "why": "Market dynamics: organizations must offer R&D in areas like AI to meet evolving customer and government expectations. This describes market demand, not the company's own AI."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pers20-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,
@@ -341,6 +461,122 @@
      "NotAI": 0.0
     },
     "why": "\"Organizations must be able to offer advanced research and development initiatives\" is market commentary, with no firm action on AI."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.059581999999999996,
+  "duration_s": 8.0,
+  "turns": 4,
+  "input_tokens": 26970,
+  "output_tokens": 725,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.03,
+     "Demand": 0.13,
+     "Risk": 0.02,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer advanced research and development initiatives\" is market commentary with no company action or AI-driven demand."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.059082,
+  "duration_s": 8.1,
+  "turns": 4,
+  "input_tokens": 26970,
+  "output_tokens": 675,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.02,
+     "Demand": 0.13,
+     "Risk": 0.03,
+     "Generic": 0.82,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer advanced research and development initiatives\" is market commentary with no firm action; AI is only named as a capability area."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "pers20-1-001": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0736173,
+  "duration_s": 8.3,
+  "turns": 5,
+  "input_tokens": 47968,
+  "output_tokens": 669,
+  "outputs": [
+   {
+    "id": "pers20-1-001",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.05,
+     "Risk": 0.02,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"Organizations must be able to offer advanced research and development initiatives\" is market commentary with no company AI action."
    }
   ],
   "missing_ids": [],

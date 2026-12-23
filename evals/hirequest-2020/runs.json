@@ -228,6 +228,123 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0208107,
+  "duration_s": 5.3,
+  "turns": 2,
+  "input_tokens": 18391,
+  "output_tokens": 274,
+  "outputs": [
+   {
+    "id": "hire20-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Clients adopting AI and automation to reduce labor needs may lower demand for the company's services. This is framed as a business risk, not a company AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hire20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0208207,
+  "duration_s": 4.8,
+  "turns": 2,
+  "input_tokens": 18391,
+  "output_tokens": 275,
+  "outputs": [
+   {
+    "id": "hire20-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.75,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Clients adopting AI and automation to cut labor needs may reduce demand for the company's services. This is a risk to the business, not use of AI by the company."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hire20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.020826699999999997,
+  "duration_s": 4.3,
+  "turns": 2,
+  "input_tokens": 18395,
+  "output_tokens": 274,
+  "outputs": [
+   {
+    "id": "hire20-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Clients adopting AI/automation may reduce demand for the company's services and hurt operations; framed as a business risk, not company AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "hire20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

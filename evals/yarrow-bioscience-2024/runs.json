@@ -534,6 +534,294 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0289797,
+  "duration_s": 7.3,
+  "turns": 2,
+  "input_tokens": 19183,
+  "output_tokens": 778,
+  "outputs": [
+   {
+    "id": "yarr24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Lists AI-enhanced attacks as a cybersecurity threat to the company."
+   },
+   {
+    "id": "yarr24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Employee use of generative AI exposes the company to privacy law obligations. Framed as a compliance risk."
+   },
+   {
+    "id": "yarr24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "New laws regulating generative AI are a regulatory risk, mentioned in a risk factor."
+   },
+   {
+    "id": "yarr24-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Conditional statement that being unable to use generative AI could hurt efficiency and competitiveness."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "yarr24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0281837,
+  "duration_s": 7.3,
+  "turns": 2,
+  "input_tokens": 19184,
+  "output_tokens": 698,
+  "outputs": [
+   {
+    "id": "yarr24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Lists AI-enhanced or AI-facilitated cyberattacks as a threat to the company's information systems."
+   },
+   {
+    "id": "yarr24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Employees' use of generative AI exposes the company to privacy law obligations. It frames this as a compliance risk, though it implies current use."
+   },
+   {
+    "id": "yarr24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says governments are passing more laws on generative AI. This is a regulatory risk in a risk-factor section."
+   },
+   {
+    "id": "yarr24-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's business could be less efficient and at a competitive disadvantage if it cannot use generative AI. This is a risk statement."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "yarr24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0295577,
+  "duration_s": 7.7,
+  "turns": 2,
+  "input_tokens": 19165,
+  "output_tokens": 843,
+  "outputs": [
+   {
+    "id": "yarr24-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Lists AI-enhanced attacks as a cybersecurity threat that could harm operations, which is an AI-related risk factor."
+   },
+   {
+    "id": "yarr24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.7,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Employee use of generative AI exposes personal data to privacy law obligations, a compliance risk, though it also implies current use."
+   },
+   {
+    "id": "yarr24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Notes new and likely further laws regulating generative AI, which is a regulatory risk to the company."
+   },
+   {
+    "id": "yarr24-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says being unable to use generative AI could reduce efficiency and cause competitive disadvantage, which is a conditional risk statement."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "yarr24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "yarr24-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

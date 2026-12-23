@@ -534,6 +534,295 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.033608599999999995,
+  "duration_s": 14.3,
+  "turns": 3,
+  "input_tokens": 29823,
+  "output_tokens": 998,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.15,
+     "NotAI": 0.8
+    },
+    "why": "Describes a government executive order that eliminated an HHS AI task force. This is policy background, not the company's AI use, demand or risk."
+   },
+   {
+    "id": "rapt25-1a-002",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.15,
+     "NotAI": 0.8
+    },
+    "why": "Describes a government executive order that eliminated an HHS AI task force. This is policy background, not the company's AI use, demand or risk."
+   },
+   {
+    "id": "rapt25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Lists cybersecurity threats to the company, including deep fakes and attacks enhanced or facilitated by AI, as a risk."
+   },
+   {
+    "id": "rapt25-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States that sensitive company data could leak through personnel or vendors using generative AI. This is a data-security risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rapt25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0310533,
+  "duration_s": 11.6,
+  "turns": 2,
+  "input_tokens": 19341,
+  "output_tokens": 905,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.8,
+     "NotAI": 0.1
+    },
+    "why": "Passing mention of a rescinded executive order on a federal AI task force. It has nothing to do with the company's own AI use."
+   },
+   {
+    "id": "rapt25-1a-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.8,
+     "NotAI": 0.1
+    },
+    "why": "Same as the previous record: a government AI task force is mentioned in a policy context unrelated to the company's own AI."
+   },
+   {
+    "id": "rapt25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Lists AI-enhanced attacks and deep fakes among the cybersecurity threats the company faces, so AI is framed as a risk."
+   },
+   {
+    "id": "rapt25-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that sensitive data could leak through personnel or vendors using generative AI, which is a risk from AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rapt25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0305933,
+  "duration_s": 10.4,
+  "turns": 2,
+  "input_tokens": 19341,
+  "output_tokens": 859,
+  "outputs": [
+   {
+    "id": "rapt25-1-001",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.2,
+     "NotAI": 0.75
+    },
+    "why": "Incidental mention of a prior executive order on an HHS AI task force. It says nothing about the company's AI use or AI-specific risk."
+   },
+   {
+    "id": "rapt25-1a-002",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.2,
+     "NotAI": 0.75
+    },
+    "why": "Same incidental reference to a rescinded executive order on an HHS AI task force. It has no bearing on the company's AI."
+   },
+   {
+    "id": "rapt25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.1,
+     "NotAI": 0.1
+    },
+    "why": "Lists attacks enhanced or facilitated by AI, including deep fakes, among cybersecurity threats. This is an AI-related risk factor, though only one item in a long list."
+   },
+   {
+    "id": "rapt25-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that sensitive company data could leak through personnel or vendors using generative AI. This is a direct AI-specific risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "rapt25-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "rapt25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

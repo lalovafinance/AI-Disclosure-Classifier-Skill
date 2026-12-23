@@ -741,6 +741,408 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0362473,
+  "duration_s": 13.6,
+  "turns": 2,
+  "input_tokens": 19321,
+  "output_tokens": 1448,
+  "outputs": [
+   {
+    "id": "mett24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.1
+    },
+    "why": "The company says it already offers AI-driven image recognition solutions for fresh goods."
+   },
+   {
+    "id": "mett24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "In a cybersecurity risk factor, it says rapid AI evolution and adoption amplify the cyber concerns."
+   },
+   {
+    "id": "mett24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "It points to uncertain, growing AI regulation that could hurt compliance and product launches."
+   },
+   {
+    "id": "mett24-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "The sentence is cut off. It sits in a risk factor and describes introducing AI into the company's platform, so likely a risk."
+   },
+   {
+    "id": "mett24-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.1,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "It warns that not adopting AI could bring price pressure from competitors using lower-cost AI systems."
+   },
+   {
+    "id": "mett24-1a-006",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.25,
+     "Generic": 0.3,
+     "NotAI": 0.05
+    },
+    "why": "The sentence is a fragment. It describes customers using AI and machine learning to sell and grow, which suggests a market trend."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "mett24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0360013,
+  "duration_s": 12.4,
+  "turns": 2,
+  "input_tokens": 19342,
+  "output_tokens": 1415,
+  "outputs": [
+   {
+    "id": "mett24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company states it currently offers AI-driven image recognition solutions for fresh goods."
+   },
+   {
+    "id": "mett24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the rapid evolution and adoption of AI amplifies cybersecurity concerns, framed as a risk factor."
+   },
+   {
+    "id": "mett24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Risk factor on uncertain, expanding AI and machine learning regulation and its compliance impact."
+   },
+   {
+    "id": "mett24-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Truncated clause about introducing AI into the platform, which opens a risk-factor discussion. Intent is ambiguous."
+   },
+   {
+    "id": "mett24-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that failing to adopt AI could bring price pressure from competitors using lower-cost AI systems."
+   },
+   {
+    "id": "mett24-1a-006",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.45,
+     "Risk": 0.3,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "Truncated fragment about customers using AI and ML to sell and support their own customers. This is likely a customer-adoption or competitive-pressure context."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "mett24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0354973,
+  "duration_s": 12.1,
+  "turns": 2,
+  "input_tokens": 19321,
+  "output_tokens": 1373,
+  "outputs": [
+   {
+    "id": "mett24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "The company says it currently offers AI-driven image recognition solutions for fresh goods."
+   },
+   {
+    "id": "mett24-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "Risk factor saying the rapid evolution and adoption of AI amplifies cybersecurity concerns."
+   },
+   {
+    "id": "mett24-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.06,
+     "NotAI": 0.01
+    },
+    "why": "Risk factor on uncertain, expanding AI and machine learning regulation that could affect products and compliance."
+   },
+   {
+    "id": "mett24-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Truncated fragment about introducing AI into the platform. It sits in a risk factor and likely leads into risks."
+   },
+   {
+    "id": "mett24-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "Warns that failing to adopt AI could mean price pressure from competitors using lower-cost AI systems."
+   },
+   {
+    "id": "mett24-1a-006",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.45,
+     "Risk": 0.3,
+     "Generic": 0.23,
+     "NotAI": 0.02
+    },
+    "why": "Fragment saying customers use AI and machine learning solutions to interact with suppliers. This signals market or customer expectations in a competitive-risk context."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "mett24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "mett24-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

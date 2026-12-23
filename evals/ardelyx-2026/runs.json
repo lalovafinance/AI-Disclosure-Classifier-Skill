@@ -846,6 +846,466 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0363489,
+  "duration_s": 9.7,
+  "turns": 2,
+  "input_tokens": 20005,
+  "output_tokens": 1183,
+  "outputs": [
+   {
+    "id": "arde26-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "States the company uses AI Technologies in its business now, but gives no detail. It also sets up the risk discussion that follows."
+   },
+   {
+    "id": "arde26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Plan_": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Describes the evolving AI regulatory landscape as a source of legal and compliance uncertainty within a risk factor."
+   },
+   {
+    "id": "arde26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Existing laws could be interpreted in ways that affect how AI Technologies operate. This is a regulatory risk."
+   },
+   {
+    "id": "arde26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "New or reinterpreted laws could limit the company's use of AI and hurt product performance and the business."
+   },
+   {
+    "id": "arde26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI compliance costs and reporting obligations could be significant and raise operating expenses."
+   },
+   {
+    "id": "arde26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.0,
+     "NotAI": 0.1
+    },
+    "why": "Attackers using AI tools may make breaches harder to investigate and remediate. This is a cybersecurity risk."
+   },
+   {
+    "id": "arde26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Integrating AI into operations, products or services is expected to pose new or unknown cybersecurity risks."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "arde26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0360889,
+  "duration_s": 9.6,
+  "turns": 2,
+  "input_tokens": 20005,
+  "output_tokens": 1157,
+  "outputs": [
+   {
+    "id": "arde26-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "The company says it currently uses AI Technologies in its business. It gives no detail, but it is a direct statement of use."
+   },
+   {
+    "id": "arde26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Describes the rapidly evolving AI regulatory framework as a legal and regulatory risk factor."
+   },
+   {
+    "id": "arde26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Warns that existing laws may be interpreted in ways that affect how AI Technologies operate, which is regulatory uncertainty."
+   },
+   {
+    "id": "arde26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "New or reinterpreted laws could limit the company's AI use or hurt its product performance."
+   },
+   {
+    "id": "arde26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "AI compliance costs and reporting obligations could raise operating expenses and hurt the business."
+   },
+   {
+    "id": "arde26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.05
+    },
+    "why": "Attackers using AI could make it harder to investigate or remediate security incidents, which is a cybersecurity risk."
+   },
+   {
+    "id": "arde26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Integrating AI into the company's or third parties' operations is expected to bring new or unknown cybersecurity risks."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "arde26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0358689,
+  "duration_s": 8.9,
+  "turns": 2,
+  "input_tokens": 20005,
+  "output_tokens": 1135,
+  "outputs": [
+   {
+    "id": "arde26-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "States the company currently uses AI Technologies in its business, though without any detail."
+   },
+   {
+    "id": "arde26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Describes the evolving AI regulatory framework as a legal and compliance risk within a risk-factor discussion."
+   },
+   {
+    "id": "arde26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Says existing laws may be interpreted in ways that affect how AI operates, which is regulatory uncertainty risk."
+   },
+   {
+    "id": "arde26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "New or reinterpreted laws could limit the company's AI use and hurt product performance, which is a regulatory risk."
+   },
+   {
+    "id": "arde26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Compliance costs and reporting obligations for AI use could raise operating expenses, which is a risk."
+   },
+   {
+    "id": "arde26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Attackers using AI tools to evade controls and detection make incident remediation harder, which is a cybersecurity risk."
+   },
+   {
+    "id": "arde26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Integrating AI is expected to bring new or unknown cybersecurity risks, which is a risk statement."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "arde26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "arde26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

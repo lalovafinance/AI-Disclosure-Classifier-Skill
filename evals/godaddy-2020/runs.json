@@ -232,6 +232,125 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0239153,
+  "duration_s": 8.2,
+  "turns": 3,
+  "input_tokens": 28016,
+  "output_tokens": 411,
+  "outputs": [
+   {
+    "id": "goda20-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.86,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Conditional failure-to-predict language names AI as an emerging trend whose mishandling could harm the business; a risk statement, not a description of any AI use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "goda20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0239153,
+  "duration_s": 8.1,
+  "turns": 3,
+  "input_tokens": 28016,
+  "output_tokens": 411,
+  "outputs": [
+   {
+    "id": "goda20-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.02,
+     "Demand": 0.03,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Conditional risk statement: failing to anticipate technology trends such as AI, or realize investment benefits, could harm the business. AI is named only as an example."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "goda20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0210407,
+  "duration_s": 5.2,
+  "turns": 2,
+  "input_tokens": 18446,
+  "output_tokens": 275,
+  "outputs": [
+   {
+    "id": "goda20-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.02,
+     "Risk": 0.8,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Risk-factor conditional: failing to anticipate emerging technology trends like AI could harm the business. AI is named only as an example, with no specific use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "goda20-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

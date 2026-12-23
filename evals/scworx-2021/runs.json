@@ -227,6 +227,123 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0214965,
+  "duration_s": 6.3,
+  "turns": 2,
+  "input_tokens": 18538,
+  "output_tokens": 283,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.05
+    },
+    "why": "Says customers use the company's software today, with dynamic AI connections that automatically structure, repair and synchronize systems. That is a present deployed AI capability, though the wording is promotional."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "scwo21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0213565,
+  "duration_s": 5.9,
+  "turns": 2,
+  "input_tokens": 18538,
+  "output_tokens": 269,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.18,
+     "NotAI": 0.02
+    },
+    "why": "States that customers use the company's software with dynamic AI connections that automatically structure, repair and synchronize systems. This describes a present product capability."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "scwo21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0213865,
+  "duration_s": 6.2,
+  "turns": 2,
+  "input_tokens": 18538,
+  "output_tokens": 272,
+  "outputs": [
+   {
+    "id": "scwo21-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.05
+    },
+    "why": "Says customers use the software today, which relies on dynamic AI connections that structure, repair and synchronize systems. This describes a deployed AI capability."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "scwo21-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

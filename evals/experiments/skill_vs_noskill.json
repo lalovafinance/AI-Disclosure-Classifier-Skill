@@ -1,0 +1,1170 @@
+{
+ "quality": {
+  "all_50": {
+   "filings": 50,
+   "skill": {
+    "sentences": 488,
+    "same_label_3_runs": 467,
+    "pairwise_agreement": 0.986,
+    "fleiss_kappa": 0.979,
+    "majority_vs_judge": 476,
+    "single_run_accuracy": 0.967,
+    "accuracy_by_run": [
+     0.959,
+     0.965,
+     0.977
+    ],
+    "macro_f1": 0.97,
+    "by_class": {
+     "Current": {
+      "n": 167,
+      "precision": 0.953,
+      "recall": 0.982
+     },
+     "Plan": {
+      "n": 10,
+      "precision": 0.909,
+      "recall": 1.0
+     },
+     "Demand": {
+      "n": 21,
+      "precision": 1.0,
+      "recall": 0.952
+     },
+     "Risk": {
+      "n": 215,
+      "precision": 0.991,
+      "recall": 1.0
+     },
+     "Generic": {
+      "n": 66,
+      "precision": 0.983,
+      "recall": 0.879
+     },
+     "NotAI": {
+      "n": 9,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "labels_missing": 13,
+    "no_majority": 0,
+    "errors": {
+     "Generic->Current": 7,
+     "Current->Risk": 2,
+     "Generic->Plan": 1,
+     "Demand->Current": 1,
+     "Current->Generic": 1
+    }
+   },
+   "noskill": {
+    "sentences": 488,
+    "same_label_3_runs": 445,
+    "pairwise_agreement": 0.941,
+    "fleiss_kappa": 0.917,
+    "majority_vs_judge": 402,
+    "single_run_accuracy": 0.828,
+    "accuracy_by_run": [
+     0.834,
+     0.822,
+     0.828
+    ],
+    "macro_f1": 0.71,
+    "by_class": {
+     "Current": {
+      "n": 167,
+      "precision": 0.91,
+      "recall": 0.904
+     },
+     "Plan": {
+      "n": 10,
+      "precision": 0.321,
+      "recall": 0.9
+     },
+     "Demand": {
+      "n": 21,
+      "precision": 0.429,
+      "recall": 0.857
+     },
+     "Risk": {
+      "n": 215,
+      "precision": 0.968,
+      "recall": 0.851
+     },
+     "Generic": {
+      "n": 66,
+      "precision": 0.627,
+      "recall": 0.485
+     },
+     "NotAI": {
+      "n": 9,
+      "precision": 0.75,
+      "recall": 1.0
+     }
+    },
+    "labels_missing": 0,
+    "no_majority": 0,
+    "errors": {
+     "Risk->Generic": 18,
+     "Generic->Demand": 13,
+     "Generic->Current": 12,
+     "Current->Plan": 11,
+     "Risk->Demand": 10,
+     "Generic->Plan": 8,
+     "Current->Risk": 3,
+     "Risk->NotAI": 3,
+     "Demand->Risk": 2,
+     "Current->Demand": 1,
+     "Risk->Current": 1,
+     "Plan->Current": 1,
+     "Generic->Risk": 1,
+     "Demand->Current": 1,
+     "Current->Generic": 1
+    }
+   },
+   "paired": {
+    "skill_right_only": 76,
+    "noskill_right_only": 2,
+    "both_right": 400,
+    "both_wrong": 10,
+    "difference": 0.152,
+    "ci95": [
+     0.114,
+     0.196
+    ]
+   }
+  },
+  "tuning_5": {
+   "filings": 5,
+   "skill": {
+    "sentences": 145,
+    "same_label_3_runs": 131,
+    "pairwise_agreement": 0.985,
+    "fleiss_kappa": 0.981,
+    "majority_vs_judge": 138,
+    "single_run_accuracy": 0.922,
+    "accuracy_by_run": [
+     0.89,
+     0.924,
+     0.952
+    ],
+    "macro_f1": 0.968,
+    "by_class": {
+     "Current": {
+      "n": 47,
+      "precision": 0.885,
+      "recall": 0.979
+     },
+     "Plan": {
+      "n": 1,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "Demand": {
+      "n": 21,
+      "precision": 1.0,
+      "recall": 0.952
+     },
+     "Risk": {
+      "n": 35,
+      "precision": 0.972,
+      "recall": 1.0
+     },
+     "Generic": {
+      "n": 32,
+      "precision": 1.0,
+      "recall": 0.844
+     },
+     "NotAI": {
+      "n": 9,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "labels_missing": 13,
+    "no_majority": 0,
+    "errors": {
+     "Generic->Current": 5,
+     "Current->Risk": 1,
+     "Demand->Current": 1
+    }
+   },
+   "noskill": {
+    "sentences": 145,
+    "same_label_3_runs": 127,
+    "pairwise_agreement": 0.917,
+    "fleiss_kappa": 0.892,
+    "majority_vs_judge": 116,
+    "single_run_accuracy": 0.798,
+    "accuracy_by_run": [
+     0.807,
+     0.793,
+     0.793
+    ],
+    "macro_f1": 0.696,
+    "by_class": {
+     "Current": {
+      "n": 47,
+      "precision": 0.827,
+      "recall": 0.915
+     },
+     "Plan": {
+      "n": 1,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "Demand": {
+      "n": 21,
+      "precision": 0.818,
+      "recall": 0.857
+     },
+     "Risk": {
+      "n": 35,
+      "precision": 0.875,
+      "recall": 0.8
+     },
+     "Generic": {
+      "n": 32,
+      "precision": 0.72,
+      "recall": 0.562
+     },
+     "NotAI": {
+      "n": 9,
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "labels_missing": 0,
+    "no_majority": 0,
+    "errors": {
+     "Generic->Current": 6,
+     "Risk->Generic": 6,
+     "Generic->Demand": 4,
+     "Generic->Plan": 3,
+     "Current->Plan": 2,
+     "Demand->Risk": 2,
+     "Risk->Current": 1,
+     "Plan->Current": 1,
+     "Current->Risk": 1,
+     "Generic->Risk": 1,
+     "Demand->Current": 1,
+     "Current->Generic": 1
+    }
+   },
+   "paired": {
+    "skill_right_only": 23,
+    "noskill_right_only": 1,
+    "both_right": 115,
+    "both_wrong": 6,
+    "difference": 0.152,
+    "ci95": [
+     0.101,
+     0.28
+    ]
+   }
+  },
+  "other_45": {
+   "filings": 45,
+   "skill": {
+    "sentences": 343,
+    "same_label_3_runs": 336,
+    "pairwise_agreement": 0.986,
+    "fleiss_kappa": 0.977,
+    "majority_vs_judge": 338,
+    "single_run_accuracy": 0.986,
+    "accuracy_by_run": [
+     0.988,
+     0.983,
+     0.988
+    ],
+    "macro_f1": 0.967,
+    "by_class": {
+     "Current": {
+      "n": 120,
+      "precision": 0.983,
+      "recall": 0.983
+     },
+     "Plan": {
+      "n": 9,
+      "precision": 0.9,
+      "recall": 1.0
+     },
+     "Demand": {
+      "n": 0,
+      "precision": null,
+      "recall": null
+     },
+     "Risk": {
+      "n": 180,
+      "precision": 0.994,
+      "recall": 1.0
+     },
+     "Generic": {
+      "n": 34,
+      "precision": 0.969,
+      "recall": 0.912
+     },
+     "NotAI": {
+      "n": 0,
+      "precision": null,
+      "recall": null
+     }
+    },
+    "labels_missing": 0,
+    "no_majority": 0,
+    "errors": {
+     "Generic->Current": 2,
+     "Generic->Plan": 1,
+     "Current->Generic": 1,
+     "Current->Risk": 1
+    }
+   },
+   "noskill": {
+    "sentences": 343,
+    "same_label_3_runs": 318,
+    "pairwise_agreement": 0.951,
+    "fleiss_kappa": 0.926,
+    "majority_vs_judge": 286,
+    "single_run_accuracy": 0.841,
+    "accuracy_by_run": [
+     0.845,
+     0.834,
+     0.843
+    ],
+    "macro_f1": 0.718,
+    "by_class": {
+     "Current": {
+      "n": 120,
+      "precision": 0.947,
+      "recall": 0.9
+     },
+     "Plan": {
+      "n": 9,
+      "precision": 0.391,
+      "recall": 1.0
+     },
+     "Demand": {
+      "n": 0,
+      "precision": 0.0,
+      "recall": null
+     },
+     "Risk": {
+      "n": 180,
+      "precision": 0.987,
+      "recall": 0.861
+     },
+     "Generic": {
+      "n": 34,
+      "precision": 0.538,
+      "recall": 0.412
+     },
+     "NotAI": {
+      "n": 0,
+      "precision": 0.0,
+      "recall": null
+     }
+    },
+    "labels_missing": 0,
+    "no_majority": 0,
+    "errors": {
+     "Risk->Generic": 12,
+     "Risk->Demand": 10,
+     "Current->Plan": 9,
+     "Generic->Demand": 9,
+     "Generic->Current": 6,
+     "Generic->Plan": 5,
+     "Risk->NotAI": 3,
+     "Current->Risk": 2,
+     "Current->Demand": 1
+    }
+   },
+   "paired": {
+    "skill_right_only": 53,
+    "noskill_right_only": 1,
+    "both_right": 285,
+    "both_wrong": 4,
+    "difference": 0.152,
+    "ci95": [
+     0.105,
+     0.201
+    ]
+   }
+  }
+ },
+ "speed": {
+  "timed_filings": {
+   "filings": 20,
+   "skill": {
+    "runs": 60,
+    "median_s_per_run": 27.0,
+    "mean_s_per_run": 29.6,
+    "s_per_sentence": 1.55,
+    "output_tokens_per_sentence": 243,
+    "cost_per_100_sentences": 0.68,
+    "total_cost": 7.78,
+    "mean_turns": 4.9,
+    "skill_triggered": 60
+   },
+   "noskill": {
+    "runs": 60,
+    "median_s_per_run": 17.3,
+    "mean_s_per_run": 19.2,
+    "s_per_sentence": 1.0,
+    "output_tokens_per_sentence": 156,
+    "cost_per_100_sentences": 0.35,
+    "total_cost": 3.96,
+    "mean_turns": 2.1,
+    "skill_triggered": 0
+   }
+  },
+  "1_to_5_sentences": {
+   "filings": 4,
+   "skill": {
+    "runs": 12,
+    "median_s_per_run": 8.9,
+    "mean_s_per_run": 10.1,
+    "s_per_sentence": 3.68,
+    "output_tokens_per_sentence": 380,
+    "cost_per_100_sentences": 2.59,
+    "total_cost": 0.86,
+    "mean_turns": 4.4,
+    "skill_triggered": 12
+   },
+   "noskill": {
+    "runs": 12,
+    "median_s_per_run": 7.1,
+    "mean_s_per_run": 7.1,
+    "s_per_sentence": 2.59,
+    "output_tokens_per_sentence": 203,
+    "cost_per_100_sentences": 0.97,
+    "total_cost": 0.32,
+    "mean_turns": 2.3,
+    "skill_triggered": 0
+   }
+  },
+  "6_to_20_sentences": {
+   "filings": 11,
+   "skill": {
+    "runs": 33,
+    "median_s_per_run": 26.0,
+    "mean_s_per_run": 26.3,
+    "s_per_sentence": 1.66,
+    "output_tokens_per_sentence": 251,
+    "cost_per_100_sentences": 0.77,
+    "total_cost": 4.0,
+    "mean_turns": 4.9,
+    "skill_triggered": 33
+   },
+   "noskill": {
+    "runs": 33,
+    "median_s_per_run": 17.1,
+    "mean_s_per_run": 17.2,
+    "s_per_sentence": 1.09,
+    "output_tokens_per_sentence": 161,
+    "cost_per_100_sentences": 0.37,
+    "total_cost": 1.94,
+    "mean_turns": 2.0,
+    "skill_triggered": 0
+   }
+  },
+  "over_20_sentences": {
+   "filings": 5,
+   "skill": {
+    "runs": 15,
+    "median_s_per_run": 48.8,
+    "mean_s_per_run": 52.3,
+    "s_per_sentence": 1.33,
+    "output_tokens_per_sentence": 229,
+    "cost_per_100_sentences": 0.5,
+    "total_cost": 2.93,
+    "mean_turns": 5.3,
+    "skill_triggered": 15
+   },
+   "noskill": {
+    "runs": 15,
+    "median_s_per_run": 36.9,
+    "mean_s_per_run": 33.2,
+    "s_per_sentence": 0.84,
+    "output_tokens_per_sentence": 150,
+    "cost_per_100_sentences": 0.29,
+    "total_cost": 1.7,
+    "mean_turns": 2,
+    "skill_triggered": 0
+   }
+  }
+ },
+ "speed_noskill_all_50": {
+  "runs": 150,
+  "median_s_per_run": 8.9,
+  "mean_s_per_run": 12.8,
+  "s_per_sentence": 1.31,
+  "output_tokens_per_sentence": 169,
+  "cost_per_100_sentences": 0.45,
+  "total_cost": 6.55,
+  "mean_turns": 2.2,
+  "skill_triggered": 0
+ },
+ "filings_where_noskill_is_faster": 20,
+ "skill_rerun_check": {
+  "sentences": 382,
+  "same_label_3_runs": 370,
+  "pairwise_agreement": 0.982,
+  "fleiss_kappa": 0.974,
+  "majority_vs_judge": 374,
+  "single_run_accuracy": 0.976,
+  "accuracy_by_run": [
+   0.966,
+   0.982,
+   0.979
+  ],
+  "macro_f1": 0.978,
+  "by_class": {
+   "Current": {
+    "n": 134,
+    "precision": 0.95,
+    "recall": 0.993
+   },
+   "Plan": {
+    "n": 6,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "Demand": {
+    "n": 21,
+    "precision": 1.0,
+    "recall": 0.905
+   },
+   "Risk": {
+    "n": 157,
+    "precision": 0.994,
+    "recall": 1.0
+   },
+   "Generic": {
+    "n": 55,
+    "precision": 1.0,
+    "recall": 0.909
+   },
+   "NotAI": {
+    "n": 9,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "labels_missing": 2,
+  "no_majority": 0,
+  "errors": {
+   "Generic->Current": 5,
+   "Demand->Current": 2,
+   "Current->Risk": 1
+  }
+ },
+ "skill_original_same_filings": {
+  "sentences": 382,
+  "same_label_3_runs": 365,
+  "pairwise_agreement": 0.989,
+  "fleiss_kappa": 0.984,
+  "majority_vs_judge": 373,
+  "single_run_accuracy": 0.966,
+  "accuracy_by_run": [
+   0.955,
+   0.969,
+   0.974
+  ],
+  "macro_f1": 0.979,
+  "by_class": {
+   "Current": {
+    "n": 134,
+    "precision": 0.95,
+    "recall": 0.985
+   },
+   "Plan": {
+    "n": 6,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "Demand": {
+    "n": 21,
+    "precision": 1.0,
+    "recall": 0.952
+   },
+   "Risk": {
+    "n": 157,
+    "precision": 0.994,
+    "recall": 1.0
+   },
+   "Generic": {
+    "n": 55,
+    "precision": 0.98,
+    "recall": 0.891
+   },
+   "NotAI": {
+    "n": 9,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "labels_missing": 13,
+  "no_majority": 0,
+  "errors": {
+   "Generic->Current": 6,
+   "Current->Risk": 1,
+   "Demand->Current": 1,
+   "Current->Generic": 1
+  }
+ },
+ "majority_differences": [
+  {
+   "filing": "airwa-2021",
+   "id": "airw21-1-001",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "airwa-2021",
+   "id": "airw21-7-003",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "axe-compute-2023",
+   "id": "axec23-1-012",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "axe-compute-2023",
+   "id": "axec23-1-017",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "axe-compute-2023",
+   "id": "axec23-1-018",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "axe-compute-2023",
+   "id": "axec23-1-020",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "axe-compute-2023",
+   "id": "axec23-1-022",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "axe-compute-2023",
+   "id": "axec23-7-029",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "butterfly-network-2024",
+   "id": "bfly24-1-002",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "butterfly-network-2024",
+   "id": "bfly24-1-005",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "butterfly-network-2024",
+   "id": "bfly24-1-013",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-7-024",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-7-025",
+   "judge": "Generic",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-1a-032",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-1a-033",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-1a-034",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-1a-035",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-1a-036",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-1a-037",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "ccc-intelligent-solutions-2025",
+   "id": "ccci25-1a-039",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "cross-country-healthcare-2026",
+   "id": "cros26-1a-004",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "cross-country-healthcare-2026",
+   "id": "cros26-1a-008",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "cross-country-healthcare-2026",
+   "id": "cros26-1a-009",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "cross-country-healthcare-2026",
+   "id": "cros26-1a-010",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "cross-country-healthcare-2026",
+   "id": "cros26-1a-014",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-014",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-031",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Current"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-032",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1-033",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-7-045",
+   "judge": "Plan",
+   "skill": "Plan",
+   "noskill": "Current"
+  },
+  {
+   "filing": "dariohealth-2026",
+   "id": "drio26-1a-053",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Risk"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-025",
+   "judge": "Demand",
+   "skill": "Demand",
+   "noskill": "Risk"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-026",
+   "judge": "Demand",
+   "skill": "Demand",
+   "noskill": "Risk"
+  },
+  {
+   "filing": "enovix-2026",
+   "id": "envx26-1a-035",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-1-001",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-1-010",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-1-011",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "extreme-networks-2018",
+   "id": "extr18-7-012",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "global-payments-2026",
+   "id": "gpn26-1-001",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "global-payments-2026",
+   "id": "gpn26-7-004",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-008",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-011",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1-015",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-7-019",
+   "judge": "Generic",
+   "skill": "Current",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "gsi-technology-2024",
+   "id": "gsit24-1a-020",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "health-catalyst-2022",
+   "id": "heal22-1-001",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "health-catalyst-2022",
+   "id": "heal22-1-004",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "health-catalyst-2022",
+   "id": "heal22-1-008",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "health-catalyst-2022",
+   "id": "heal22-1a-011",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Risk"
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1-002",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1-005",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1-006",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1-008",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1-009",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "henry-schein-2026",
+   "id": "hsic26-1a-018",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-006",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "iff-2026",
+   "id": "iff26-1a-013",
+   "judge": "Current",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "instil-bio-2025",
+   "id": "inst25-1-001",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "kalaris-therapeutics-2025",
+   "id": "kala25-1a-003",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "kalaris-therapeutics-2025",
+   "id": "kala25-1a-004",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "kalaris-therapeutics-2025",
+   "id": "kala25-1a-005",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "kalaris-therapeutics-2025",
+   "id": "kala25-1a-006",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "mettler-toledo-2024",
+   "id": "mett24-1a-006",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "oculus-2021",
+   "id": "ocul21-1-002",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "oculus-2021",
+   "id": "ocul21-1-003",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Current"
+  },
+  {
+   "filing": "park-ohio-2026",
+   "id": "park26-1a-001",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "perspecta-2020",
+   "id": "pers20-1-001",
+   "judge": "Generic",
+   "skill": "Generic",
+   "noskill": "Demand"
+  },
+  {
+   "filing": "playtika-2025",
+   "id": "pltk25-1-002",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "rapt-therapeutics-2025",
+   "id": "rapt25-1-001",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "NotAI"
+  },
+  {
+   "filing": "rapt-therapeutics-2025",
+   "id": "rapt25-1a-002",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "NotAI"
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-009",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-010",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-011",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-012",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-013",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "repligen-2026",
+   "id": "rgen26-1a-014",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "Generic"
+  },
+  {
+   "filing": "t-mobile-2026",
+   "id": "tmus26-1-003",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "trisalus-life-sciences-2026",
+   "id": "tris26-1-001",
+   "judge": "Current",
+   "skill": "Current",
+   "noskill": "Plan"
+  },
+  {
+   "filing": "trisalus-life-sciences-2026",
+   "id": "tris26-1-002",
+   "judge": "Risk",
+   "skill": "Risk",
+   "noskill": "NotAI"
+  }
+ ]
+}

@@ -4160,6 +4160,1150 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.06595909999999999,
+  "duration_s": 18.8,
+  "turns": 2,
+  "input_tokens": 22907,
+  "output_tokens": 2984,
+  "outputs": [
+   {
+    "id": "bfly24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.01
+    },
+    "why": "Devices ship with a suite of AI tools available to providers in the app today."
+   },
+   {
+    "id": "bfly24-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.1,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Belief statement about AI's strategic role in adoption of handheld ultrasound; no specific deployment described."
+   },
+   {
+    "id": "bfly24-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "Company launched an AI partnership ecosystem and opened its SDK for third-party AI apps."
+   },
+   {
+    "id": "bfly24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "ScanLab is an existing AI-powered educational application offered by the company."
+   },
+   {
+    "id": "bfly24-1-005",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Cites harnessing AI and deep learning as an industry trend aligned with the company's technology."
+   },
+   {
+    "id": "bfly24-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "States the company launched an AI marketplace as a new revenue stream."
+   },
+   {
+    "id": "bfly24-1-007",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.6,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Identified an opportunity to apply existing AI tools to more lucrative animal groups; forward-looking expansion."
+   },
+   {
+    "id": "bfly24-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "Proprietary software uses AI for image acquisition guidance, analysis and quality control in select countries."
+   },
+   {
+    "id": "bfly24-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Existing devices have anatomical presets generated in part with AI."
+   },
+   {
+    "id": "bfly24-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "FDA-cleared and launched AI-enabled Auto B-line Counter using deep learning."
+   },
+   {
+    "id": "bfly24-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "ScanLab app, already live, provides AI image quality indicators and AI labeling."
+   },
+   {
+    "id": "bfly24-1-012",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.85,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Explicitly plans to develop future applications leveraging AI, subject to marketing authorization."
+   },
+   {
+    "id": "bfly24-1-013",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.35,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "Aspirational positioning statement listing AI among strengths; no concrete AI initiative."
+   },
+   {
+    "id": "bfly24-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.1
+    },
+    "why": "Owned and in-licensed patents cover machine learning for ultrasound applications; indicates existing AI-related IP."
+   },
+   {
+    "id": "bfly24-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Regulators evaluating how to regulate AI; regulatory risk factor."
+   },
+   {
+    "id": "bfly24-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Increased AI adoption may heighten cyber-attack risk."
+   },
+   {
+    "id": "bfly24-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Using AI internally presents risks, including creating new attack methods for adversaries."
+   },
+   {
+    "id": "bfly24-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Describes inherent data privacy, IP and security risks of using AI in business operations."
+   },
+   {
+    "id": "bfly24-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Failure to implement safeguards could cause AI to produce inaccurate outcomes and operational vulnerabilities."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "bfly24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0696028,
+  "duration_s": 20.3,
+  "turns": 3,
+  "input_tokens": 36924,
+  "output_tokens": 3154,
+  "outputs": [
+   {
+    "id": "bfly24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.06,
+     "NotAI": 0.02
+    },
+    "why": "Devices currently include a suite of AI tools in the shipping mobile app."
+   },
+   {
+    "id": "bfly24-1-002",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Belief that AI integration will drive adoption of handheld ultrasound by removing barriers; a market-driver claim."
+   },
+   {
+    "id": "bfly24-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company launched an AI partnership ecosystem and opened its SDK for third-party AI apps."
+   },
+   {
+    "id": "bfly24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "ScanLab is an existing AI-powered educational app offered by the company."
+   },
+   {
+    "id": "bfly24-1-005",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "Lists AI and deep learning as an industry trend its technology aligns with; vague market-trend framing."
+   },
+   {
+    "id": "bfly24-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company launched a Garden AI marketplace as a new revenue stream."
+   },
+   {
+    "id": "bfly24-1-007",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Identified opportunity to extend existing AI tools to new animal groups; forward-looking, built on current tools."
+   },
+   {
+    "id": "bfly24-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Proprietary software currently uses AI for image acquisition, analysis and quality control in select countries."
+   },
+   {
+    "id": "bfly24-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Existing device presets were generated in part with AI."
+   },
+   {
+    "id": "bfly24-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.02
+    },
+    "why": "FDA-cleared, launched AI-enabled Auto B-line Counter using deep learning."
+   },
+   {
+    "id": "bfly24-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.02
+    },
+    "why": "ScanLab app currently provides AI image quality indicators and AI labeling."
+   },
+   {
+    "id": "bfly24-1-012",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.9,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Explicitly plans to develop future applications leveraging AI-based software improvement, subject to authorization."
+   },
+   {
+    "id": "bfly24-1-013",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.45,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "Forward-looking belief that product development with AI will position the company at the forefront; aspirational."
+   },
+   {
+    "id": "bfly24-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.05
+    },
+    "why": "Owned patents cover machine learning for ultrasound, indicating existing AI-related IP; descriptive."
+   },
+   {
+    "id": "bfly24-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "Regulators evaluating how to regulate AI, presented as regulatory risk under privacy laws."
+   },
+   {
+    "id": "bfly24-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Increased AI adoption may heighten cyber-attack risk."
+   },
+   {
+    "id": "bfly24-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Using AI internally presents risks, including new attack methods for adversaries."
+   },
+   {
+    "id": "bfly24-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "AI use in operations carries data privacy, IP, security and implementation risks."
+   },
+   {
+    "id": "bfly24-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Failure to implement safeguards may cause AI to produce inaccurate outcomes and operational vulnerabilities."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "bfly24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.06400510000000001,
+  "duration_s": 17.1,
+  "turns": 2,
+  "input_tokens": 22901,
+  "output_tokens": 2791,
+  "outputs": [
+   {
+    "id": "bfly24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Devices currently include a suite of AI calculation tools in the app."
+   },
+   {
+    "id": "bfly24-1-002",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Belief that AI integration will accelerate market adoption of handheld ultrasound; AI framed as a demand driver."
+   },
+   {
+    "id": "bfly24-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.07,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company already launched an AI partnership ecosystem opening its SDK to third-party AI developers."
+   },
+   {
+    "id": "bfly24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.02
+    },
+    "why": "ScanLab is an existing AI-powered educational application."
+   },
+   {
+    "id": "bfly24-1-005",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "AI appears only as one item in a list of industry trends, with no specifics."
+   },
+   {
+    "id": "bfly24-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Launched Garden AI marketplace as a new revenue stream."
+   },
+   {
+    "id": "bfly24-1-007",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.65,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Identified an opportunity to extend current AI tools to production cattle; forward-looking application."
+   },
+   {
+    "id": "bfly24-1-008",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Proprietary software already uses AI for image acquisition, analysis and quality control in select countries."
+   },
+   {
+    "id": "bfly24-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Existing devices have anatomical presets generated in part with AI."
+   },
+   {
+    "id": "bfly24-1-010",
+    "label": "Current",
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "FDA-cleared and launched AI-enabled Auto B-line Counter using deep learning."
+   },
+   {
+    "id": "bfly24-1-011",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "ScanLab app provides AI image quality indicators and AI labeling today."
+   },
+   {
+    "id": "bfly24-1-012",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.9,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "States plan to develop future applications leveraging AI, subject to authorization."
+   },
+   {
+    "id": "bfly24-1-013",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.6,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Forward-looking belief about product development positioning with AI among other focuses; somewhat vague."
+   },
+   {
+    "id": "bfly24-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.25
+    },
+    "why": "Owned patents cover machine learning for ultrasound applications, indicating existing AI technology."
+   },
+   {
+    "id": "bfly24-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Regulators evaluating AI regulation, presented as a regulatory risk factor."
+   },
+   {
+    "id": "bfly24-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Increased AI adoption may heighten cyber-attack risk."
+   },
+   {
+    "id": "bfly24-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Using AI internally presents risks, including new attack methods for adversaries."
+   },
+   {
+    "id": "bfly24-1a-018",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "AI use in business operations carries data privacy, IP and security risks."
+   },
+   {
+    "id": "bfly24-1a-019",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.97,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Inadequate safeguards could make AI introduce operational vulnerabilities and inaccurate outcomes."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "bfly24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "bfly24-1a-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -7258,5 +8402,1048 @@
   "missing_ids": [],
   "extra_ids": [],
   "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.12351039999999999,
+  "duration_s": 23.6,
+  "turns": 5,
+  "input_tokens": 56863,
+  "output_tokens": 3844,
+  "outputs": [
+   {
+    "id": "bfly24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"allowing providers to access ... a suite of Artificial Intelligence (\"AI\") and other calculation tools\" describes the company's product features"
+   },
+   {
+    "id": "bfly24-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.06,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"We believe AI integration will be one key to accelerating the transition\" is an opinion about AI, not an action"
+   },
+   {
+    "id": "bfly24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.03,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we launched an AI partnership ecosystem ... opened our software development kit\" is a completed launch that is still in place"
+   },
+   {
+    "id": "bfly24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"ScanLab™, our AI-powered educational application\" is the company's own AI product"
+   },
+   {
+    "id": "bfly24-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.94,
+     "NotAI": 0.0
+    },
+    "why": "\"recent industry trends, including ... harnessing of AI and deep learning\" is trend commentary with no company action"
+   },
+   {
+    "id": "bfly24-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We launched new revenue streams including through our ... Garden™ AI marketplace\" asserts a launched AI offering"
+   },
+   {
+    "id": "bfly24-1-007",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.7,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"identified a key opportunity to leverage our current AI tools on more lucrative animal groups\" extends AI to new groups not yet served"
+   },
+   {
+    "id": "bfly24-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our proprietary software harnesses AI designed to drive ease-of-use for image acquisition\" describes the company's product"
+   },
+   {
+    "id": "bfly24-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"anatomical presets generated in part with AI\" in the company's devices shows AI used in the product"
+   },
+   {
+    "id": "bfly24-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"received FDA 510(k) clearance and launched our AI-enabled Auto B-line Counter\" is a launched AI product"
+   },
+   {
+    "id": "bfly24-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI-powered, educational ScanLab™ app provides ... AI image quality indicators\" describes a live AI product"
+   },
+   {
+    "id": "bfly24-1-012",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.83,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We plan to develop future applications ... improving our software using AI\" is a stated intention not yet underway"
+   },
+   {
+    "id": "bfly24-1-013",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "\"continued focus on ... an intuitive interface and AI\" is a focus area and belief, with no stated action"
+   },
+   {
+    "id": "bfly24-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"patents owned and in-licensed by us are ... directed to ... machine learning for ultrasound applications\" shows AI patents held"
+   },
+   {
+    "id": "bfly24-1a-015",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"regulators ... are evaluating how best to regulate development and use of data as well as AI technologies\" is regulatory uncertainty"
+   },
+   {
+    "id": "bfly24-1a-016",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increased adoption of AI technologies, may further heighten the risk of cyber-attacks\" is a cyber threat"
+   },
+   {
+    "id": "bfly24-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging AI capabilities to potentially improve internal functions ... presents further risks and challenges\" asserts exposure"
+   },
+   {
+    "id": "bfly24-1a-018",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI to support business operations carries inherent risks related to data privacy, IP, and security\" asserts risk"
+   },
+   {
+    "id": "bfly24-1a-019",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may introduce additional operational vulnerabilities by producing inaccurate outcomes\" is a threat from AI use"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1313624,
+  "duration_s": 29.8,
+  "turns": 5,
+  "input_tokens": 56891,
+  "output_tokens": 4618,
+  "outputs": [
+   {
+    "id": "bfly24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"a suite of Artificial Intelligence and other calculation tools via [FIRM]'s simple mobile application\" describes AI in the company's product; AI is one item in a bundle."
+   },
+   {
+    "id": "bfly24-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.82,
+     "NotAI": 0.0
+    },
+    "why": "\"We believe AI integration will be one key to accelerating the transition\" is an opinion about AI with no stated company action."
+   },
+   {
+    "id": "bfly24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.03,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"we launched an AI partnership ecosystem\" that opened the SDK so third parties can build AI applications on the platform."
+   },
+   {
+    "id": "bfly24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"ScanLab™, our AI-powered educational application for ultrasound scanning practice\" is a named AI product the company offers."
+   },
+   {
+    "id": "bfly24-1-005",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.92,
+     "NotAI": 0.0
+    },
+    "why": "\"recent industry trends, including ... harnessing of AI and deep learning\" is commentary on trends, with no company action."
+   },
+   {
+    "id": "bfly24-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.94,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"We launched new revenue streams including through our [FIRM] Garden™ AI marketplace\" asserts a launched AI marketplace."
+   },
+   {
+    "id": "bfly24-1-007",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"identified a key opportunity to leverage our current AI tools on more lucrative animal groups, including production cattle\" extends AI to new markets, which is Plan."
+   },
+   {
+    "id": "bfly24-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"our proprietary software harnesses AI designed to drive ease-of-use for image acquisition\" describes AI in the company's product."
+   },
+   {
+    "id": "bfly24-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"over 20 ready-to-use anatomical presets generated in part with AI\" shows AI used in building the company's product."
+   },
+   {
+    "id": "bfly24-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"received FDA 510(k) clearance and launched our AI-enabled Auto B-line Counter\" is a named AI product launched."
+   },
+   {
+    "id": "bfly24-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI-powered, educational ScanLab™ app\" with AI image quality indicators and AI labeling is a described AI product."
+   },
+   {
+    "id": "bfly24-1-012",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.8,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We plan to develop future applications ... to leverage ... our software using AI\" states an intention not yet underway; no application is named."
+   },
+   {
+    "id": "bfly24-1-013",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "\"we believe we will be positioned ... with ... an intuitive interface and AI to unlock the power of point-of-care information\" is a vague aspiration."
+   },
+   {
+    "id": "bfly24-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"patents owned and in-licensed by us are ... directed to ... machine learning for ultrasound applications\" means company AI patents (close call C12)."
+   },
+   {
+    "id": "bfly24-1a-015",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.87,
+     "Generic": 0.13,
+     "NotAI": 0.0
+    },
+    "why": "\"regulators ... are evaluating how best to regulate development and use of data as well as AI technologies\" is regulatory uncertainty."
+   },
+   {
+    "id": "bfly24-1a-016",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"increased adoption of AI technologies, may further heighten the risk of cyber-attacks\" is an AI-related cyber threat."
+   },
+   {
+    "id": "bfly24-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging AI capabilities to potentially improve internal functions and operations presents further risks and challenges\" asserts exposure, with AI use only presupposed."
+   },
+   {
+    "id": "bfly24-1a-018",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"The use of AI to support business operations carries inherent risks related to data privacy, IP, and security\" asserts risk."
+   },
+   {
+    "id": "bfly24-1a-019",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"If we fail to implement adequate safeguards, the use of AI may introduce additional operational vulnerabilities\" is a conditional risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "bfly24-1-001": [
+    "why > 25 words"
+   ],
+   "bfly24-1-007": [
+    "why > 25 words"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.12855460000000002,
+  "duration_s": 26.6,
+  "turns": 5,
+  "input_tokens": 56916,
+  "output_tokens": 4328,
+  "outputs": [
+   {
+    "id": "bfly24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"allowing providers to access ... a suite of Artificial Intelligence (\"AI\") and other calculation tools via [FIRM]'s ... application\" describes the company's AI features in its product."
+   },
+   {
+    "id": "bfly24-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.8,
+     "NotAI": 0.0
+    },
+    "why": "\"We believe AI integration will be one key to accelerating the transition\" is an opinion about AI with no stated company action."
+   },
+   {
+    "id": "bfly24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.04,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"we launched an AI partnership ecosystem ... that opened our software development kit\" so third parties can deploy AI applications on our platform."
+   },
+   {
+    "id": "bfly24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"ScanLab™, our AI-powered educational application for ultrasound scanning practice\" is a named company AI product."
+   },
+   {
+    "id": "bfly24-1-005",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"industry trends, including ... harnessing of AI and deep learning\" is trend commentary with no company activity."
+   },
+   {
+    "id": "bfly24-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"We launched new revenue streams including through our ... Garden™ AI marketplace\" asserts a launched AI offering."
+   },
+   {
+    "id": "bfly24-1-007",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "use",
+    "label": "Plan",
+    "concrete": true,
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"identified a key opportunity to leverage our current AI tools on more lucrative animal groups, including production cattle\" extends AI to new, not-yet-served markets."
+   },
+   {
+    "id": "bfly24-1-008",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our proprietary software harnesses AI designed to drive ease-of-use for image acquisition\" describes the company's product."
+   },
+   {
+    "id": "bfly24-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"over 20 ready-to-use anatomical presets generated in part with AI\" in the company's devices."
+   },
+   {
+    "id": "bfly24-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"received FDA 510(k) clearance and launched our AI-enabled Auto B-line Counter\" leveraging deep learning."
+   },
+   {
+    "id": "bfly24-1-011",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.97,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"Our AI-powered, educational ScanLab™ app\" with AI image quality indicators and interactive AI labeling."
+   },
+   {
+    "id": "bfly24-1-012",
+    "owner": "firm",
+    "timing": "planned",
+    "kind": "build",
+    "label": "Plan",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.78,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"We plan to develop future applications ... to leverage ... our software using AI\" states an intention not yet underway."
+   },
+   {
+    "id": "bfly24-1-013",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "\"we believe we will be positioned ... with ... AI to unlock the power of point-of-care information\" is a vague aspiration, not a stated action."
+   },
+   {
+    "id": "bfly24-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"patents owned and in-licensed by us are ... directed to ... machine learning for ultrasound applications\" are company AI patents."
+   },
+   {
+    "id": "bfly24-1a-015",
+    "owner": "others",
+    "timing": "now",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"regulators ... are evaluating how best to regulate development and use of data as well as AI technologies\" is regulatory uncertainty."
+   },
+   {
+    "id": "bfly24-1a-016",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"increased adoption of AI technologies, may further heighten the risk of cyber-attacks\" is a stated threat."
+   },
+   {
+    "id": "bfly24-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.84,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"leveraging AI capabilities to potentially improve internal functions ... presents further risks and challenges\" asserts a risk; the use is presupposed."
+   },
+   {
+    "id": "bfly24-1a-018",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"use of AI to support business operations carries inherent risks related to data privacy, IP, and security\" asserts a threat."
+   },
+   {
+    "id": "bfly24-1a-019",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"the use of AI may introduce additional operational vulnerabilities by producing inaccurate outcomes\" is a stated risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "bfly24-1-001": [
+    "why > 25 words"
+   ]
+  }
  }
 ]

@@ -637,6 +637,351 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0324449,
+  "duration_s": 8.7,
+  "turns": 2,
+  "input_tokens": 19984,
+  "output_tokens": 801,
+  "outputs": [
+   {
+    "id": "park26-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.65,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Hedged 'may be incorporating' AI in a risk-factor passage, followed by statement of associated risks; no firm current use or plan."
+   },
+   {
+    "id": "park26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes new or expanded regulatory, litigation, confidentiality and reputational risks from introducing AI and generative AI."
+   },
+   {
+    "id": "park26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk that personnel could improperly use AI and machine-learning tools without the company's knowledge."
+   },
+   {
+    "id": "park26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI use in third-party services and product development could cause IP loss, infringement, privacy and cybersecurity risks."
+   },
+   {
+    "id": "park26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI may produce inaccurate or biased output, harming reputation and business and creating exposure to liability."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "park26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0324429,
+  "duration_s": 7.9,
+  "turns": 2,
+  "input_tokens": 19986,
+  "output_tokens": 800,
+  "outputs": [
+   {
+    "id": "park26-1a-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Hedged 'may be incorporating' AI into products and processes signals possible, tentative adoption rather than confirmed current use; it is not framed as a risk."
+   },
+   {
+    "id": "park26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says introducing AI may create new risks and liabilities, including regulatory scrutiny, litigation and reputational harm."
+   },
+   {
+    "id": "park26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that employees could improperly use AI tools without the company knowing, which is a risk from AI use."
+   },
+   {
+    "id": "park26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI use could cause IP loss, infringement, privacy and cybersecurity exposure."
+   },
+   {
+    "id": "park26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI can produce inaccurate or biased output that could harm reputation and create liability."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "park26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0322129,
+  "duration_s": 7.0,
+  "turns": 2,
+  "input_tokens": 19966,
+  "output_tokens": 785,
+  "outputs": [
+   {
+    "id": "park26-1a-001",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.25,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Hedged 'may be incorporating' AI into products, services and processes; a tentative statement of intended adoption, not confirmed use."
+   },
+   {
+    "id": "park26-1a-002",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Describes new or expanded regulatory, litigation, confidentiality and reputational risks from introducing AI and generative AI."
+   },
+   {
+    "id": "park26-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk that personnel could improperly use AI and machine-learning tools without the company's knowledge."
+   },
+   {
+    "id": "park26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Risk of IP loss, infringement, privacy and cybersecurity exposure from AI use in third-party services and product development."
+   },
+   {
+    "id": "park26-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Risk that AI produces inaccurate, biased or discriminatory output that could harm reputation and business."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "park26-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "park26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -947,6 +1292,324 @@
      "NotAI": 0.0
     },
     "why": "\"can lead to unintended consequences... could harm our reputation\" asserts harm from AI errors and bias."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.09027879999999999,
+  "duration_s": 15.6,
+  "turns": 5,
+  "input_tokens": 51070,
+  "output_tokens": 1693,
+  "outputs": [
+   {
+    "id": "park26-1a-001",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.18,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.17,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "\"We may be incorporating AI technologies\" is a possibility with no commitment and no threat stated in the sentence itself."
+   },
+   {
+    "id": "park26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"may result in new or expanded risks and liabilities\" asserts a threat from introducing AI."
+   },
+   {
+    "id": "park26-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"our personnel could... improperly utilize AI\" is employee misuse of AI, stated as a threat."
+   },
+   {
+    "id": "park26-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"could also cause loss of intellectual property\" asserts exposure from AI use; use is presupposed (C5)."
+   },
+   {
+    "id": "park26-1a-005",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"can lead to unintended consequences... could harm our reputation\" asserts harm from AI errors and bias."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0893789,
+  "duration_s": 14.4,
+  "turns": 5,
+  "input_tokens": 51076,
+  "output_tokens": 1601,
+  "outputs": [
+   {
+    "id": "park26-1a-001",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.58,
+     "NotAI": 0.0
+    },
+    "why": "\"may be incorporating AI technologies\" is a possibility with no commitment and no threat stated in the sentence itself."
+   },
+   {
+    "id": "park26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.04,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may result in new or expanded risks and liabilities\" from introducing AI asserts a threat."
+   },
+   {
+    "id": "park26-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our personnel could... improperly utilize AI\" is employee misuse of AI, a stated threat."
+   },
+   {
+    "id": "park26-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"could also cause loss of intellectual property... subject us to risks\" presupposes AI use and asserts exposure (C5)."
+   },
+   {
+    "id": "park26-1a-005",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"can lead to unintended consequences... harm our reputation and business\" asserts a threat from AI."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.09010080000000001,
+  "duration_s": 16.0,
+  "turns": 5,
+  "input_tokens": 51023,
+  "output_tokens": 1694,
+  "outputs": [
+   {
+    "id": "park26-1a-001",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.18,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "\"We may be incorporating AI technologies\" is only a possibility, with no stated deployment, plan or threat."
+   },
+   {
+    "id": "park26-1a-002",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"may result in new or expanded risks and liabilities\" asserts a threat from introducing AI."
+   },
+   {
+    "id": "park26-1a-003",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"our personnel could... improperly utilize AI\" is employee misuse of AI, stated as a threat."
+   },
+   {
+    "id": "park26-1a-004",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.91,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "\"could also cause loss of intellectual property\" asserts exposure from AI use; the use is presupposed."
+   },
+   {
+    "id": "park26-1a-005",
+    "owner": "none",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"can lead to unintended consequences... biases and discriminatory outcomes, which could harm our reputation\" states AI errors as a threat."
    }
   ],
   "missing_ids": [],

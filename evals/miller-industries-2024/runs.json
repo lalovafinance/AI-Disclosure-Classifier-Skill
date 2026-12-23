@@ -226,6 +226,123 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0226889,
+  "duration_s": 6.1,
+  "turns": 2,
+  "input_tokens": 18460,
+  "output_tokens": 435,
+  "outputs": [
+   {
+    "id": "mill24-1a-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.05,
+     "Risk": 0.25,
+     "Generic": 0.63,
+     "NotAI": 0.02
+    },
+    "why": "Passing mention of AI as an example of industry-wide technological change. It says nothing about the company's own AI use, plans, or specific exposure."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "mill24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0226189,
+  "duration_s": 5.9,
+  "turns": 2,
+  "input_tokens": 18460,
+  "output_tokens": 428,
+  "outputs": [
+   {
+    "id": "mill24-1a-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.02,
+     "Demand": 0.03,
+     "Risk": 0.25,
+     "Generic": 0.68,
+     "NotAI": 0.02
+    },
+    "why": "AI and machine learning appear only as an example of industry-wide technological change. The sentence doesn't say the company uses AI or that AI is a specific threat."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "mill24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0211089,
+  "duration_s": 4.3,
+  "turns": 2,
+  "input_tokens": 18460,
+  "output_tokens": 277,
+  "outputs": [
+   {
+    "id": "mill24-1a-001",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.02,
+     "Demand": 0.1,
+     "Risk": 0.2,
+     "Generic": 0.63,
+     "NotAI": 0.02
+    },
+    "why": "Mentions AI and machine learning only as examples of industry-wide technological change. It doesn't describe the company's own use, plans or a specific AI risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "mill24-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

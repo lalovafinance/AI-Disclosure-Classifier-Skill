@@ -1862,6 +1862,1035 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0638477,
+  "duration_s": 18.8,
+  "turns": 2,
+  "input_tokens": 22650,
+  "output_tokens": 2878,
+  "outputs": [
+   {
+    "id": "cros26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company describes itself as delivering an AI-powered digital platform, which is a present offering."
+   },
+   {
+    "id": "cros26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Intellify product is described as powered by AI-driven insights, a current product capability."
+   },
+   {
+    "id": "cros26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company continued investing in systems with a focus on using AI and automation, describing ongoing activity."
+   },
+   {
+    "id": "cros26-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.5,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "AI-related changes may speed alternative healthcare delivery modes, a competitive and market-change risk factor."
+   },
+   {
+    "id": "cros26-1a-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company is currently using agentic agents and AI automation platforms to improve productivity."
+   },
+   {
+    "id": "cros26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.5,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "AI advances could disrupt traditional staffing models, which is a competitive and industry disruption risk."
+   },
+   {
+    "id": "cros26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.75,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Competitors may invest more in AI-enabled tools and matching, a competitive risk. The sentence is truncated."
+   },
+   {
+    "id": "cros26-1a-008",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.35,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Clients adopting AI to automate functions the company provides could substitute for its services and reduce demand."
+   },
+   {
+    "id": "cros26-1a-009",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.15,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Explicitly says client AI use could reduce reliance on staffing firms and lower demand for the company's services."
+   },
+   {
+    "id": "cros26-1a-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.2,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "AI may let clients raise permanent staff productivity or shift labor models, reducing need for temporary staffing."
+   },
+   {
+    "id": "cros26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.45,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Developing AI-based service lines requires significant ongoing investment, framed as a competitive and cost challenge."
+   },
+   {
+    "id": "cros26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI social, ethical and security issues may cause reputational harm and liability."
+   },
+   {
+    "id": "cros26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Employees using non-approved AI could cause reputational harm and hurt operations."
+   },
+   {
+    "id": "cros26-1a-014",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.6,
+     "Demand": 0.0,
+     "Risk": 0.05,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Company may incorporate generative AI and agentic tools into its systems and products over time, a hedged future intention."
+   },
+   {
+    "id": "cros26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Growing AI use creates opportunities for loss or misuse of personal data, a data-privacy risk."
+   },
+   {
+    "id": "cros26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Risk that the company lacks the technology and AI talent to incorporate advancements into its AI initiatives."
+   },
+   {
+    "id": "cros26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Rapid AI evolution and possible regulation will require significant resources, raising cost and compliance risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "cros26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.062361700000000006,
+  "duration_s": 17.5,
+  "turns": 2,
+  "input_tokens": 22636,
+  "output_tokens": 2735,
+  "outputs": [
+   {
+    "id": "cros26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "Describes the company as delivering an AI-powered digital platform, which is a present offering."
+   },
+   {
+    "id": "cros26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says Intellify is powered by AI-driven insights today, so AI is in a current product."
+   },
+   {
+    "id": "cros26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "The company continued to invest in AI and automation technologies as part of its IT strategy."
+   },
+   {
+    "id": "cros26-1a-004",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.45,
+     "Risk": 0.35,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "AI may speed up alternative healthcare delivery modes, shifting the market the company serves."
+   },
+   {
+    "id": "cros26-1a-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company is currently using agentic agents and AI automation platforms to improve productivity."
+   },
+   {
+    "id": "cros26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.5,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI advances could materially disrupt traditional staffing models, which is a competitive threat."
+   },
+   {
+    "id": "cros26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.65,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Competitors may invest more aggressively in AI tools and matching, which is a competitive risk. The sentence is truncated."
+   },
+   {
+    "id": "cros26-1a-008",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.25,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Clients may adopt AI systems that automate functions the company provides, which would reduce demand for its services."
+   },
+   {
+    "id": "cros26-1a-009",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.15,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "If clients use AI to build their own staffing capability, demand for the company's services could fall."
+   },
+   {
+    "id": "cros26-1a-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.15,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "AI could raise permanent-staff productivity or shift labor models, reducing the need for temporary staffing."
+   },
+   {
+    "id": "cros26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Developing AI-based service lines needs significant ongoing investment and continuing innovation, which is a resource and competitive burden."
+   },
+   {
+    "id": "cros26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Social, ethical and security issues with AI use could cause reputational harm and liability."
+   },
+   {
+    "id": "cros26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Employees using non-approved AI could cause reputational harm and hurt operations."
+   },
+   {
+    "id": "cros26-1a-014",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.65,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says the company may incorporate generative AI and agentic tools into its systems and products over time."
+   },
+   {
+    "id": "cros26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Growing technology and AI use creates opportunities for loss or misuse of personal data."
+   },
+   {
+    "id": "cros26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company may lack the technology and qualified AI personnel to adequately incorporate AI advancements into its initiatives."
+   },
+   {
+    "id": "cros26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Rapid AI evolution and potential regulation will require significant resources, which could bring higher costs and penalties."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "cros26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.062321699999999994,
+  "duration_s": 17.4,
+  "turns": 2,
+  "input_tokens": 22636,
+  "output_tokens": 2731,
+  "outputs": [
+   {
+    "id": "cros26-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Describes the company as delivering an AI-powered digital platform, which is a current offering."
+   },
+   {
+    "id": "cros26-1-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Intellify is stated to be powered by AI-driven insights today."
+   },
+   {
+    "id": "cros26-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "The company continued to invest in technology with a focus on using AI, which is ongoing activity."
+   },
+   {
+    "id": "cros26-1a-004",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.45,
+     "Risk": 0.35,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "AI may speed shifts to alternative healthcare delivery models, which changes the demand environment for staffing."
+   },
+   {
+    "id": "cros26-1a-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "States the company is currently using agentic agents and AI automation platforms to improve productivity."
+   },
+   {
+    "id": "cros26-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.5,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Warns that AI advances could disrupt traditional staffing models, which is a competitive and business risk."
+   },
+   {
+    "id": "cros26-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.75,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Competitors may invest more in AI-enabled tools, which is a competitive risk."
+   },
+   {
+    "id": "cros26-1a-008",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.15,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Clients may adopt AI systems that replace functions the company provides, reducing demand for its services."
+   },
+   {
+    "id": "cros26-1a-009",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Client AI use to build in-house staffing could reduce demand for the company's services."
+   },
+   {
+    "id": "cros26-1a-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.1,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI may raise client staff productivity or shift labor models, reducing the need for temporary staffing."
+   },
+   {
+    "id": "cros26-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.6,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Says AI-based service development needs significant ongoing investment and innovation, framed as a competitive and cost risk."
+   },
+   {
+    "id": "cros26-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "AI social, ethical and security issues may cause reputational harm and liability."
+   },
+   {
+    "id": "cros26-1a-013",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Employee use of non-approved AI could cause reputational harm and hurt operations."
+   },
+   {
+    "id": "cros26-1a-014",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.55,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says the company 'may incorporate' generative AI and agentic tools into its systems, which is a possible future adoption."
+   },
+   {
+    "id": "cros26-1a-015",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Growing use of technology including AI creates opportunities for loss or misuse of personal data."
+   },
+   {
+    "id": "cros26-1a-016",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.0,
+     "NotAI": 0.0
+    },
+    "why": "Risk that the company lacks the technology and AI talent to carry out its AI initiatives."
+   },
+   {
+    "id": "cros26-1a-017",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Rapid AI evolution and possible regulation will require significant resources and may raise costs and legal exposure."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "cros26-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "cros26-1a-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -2785,6 +3814,936 @@
      "NotAI": 0.0
     },
     "why": "\"The rapid evolution of AI, including potential government regulations, will require significant resources\" states regulatory cost."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1322527,
+  "duration_s": 28.6,
+  "turns": 5,
+  "input_tokens": 56351,
+  "output_tokens": 4503,
+  "outputs": [
+   {
+    "id": "cros26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"delivering an AI-powered digital platform\" describes the company's own AI product as sold now"
+   },
+   {
+    "id": "cros26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Powered by real-time analytics and AI-driven insights, Intellify® helps leaders\" is a product description of the firm's AI features"
+   },
+   {
+    "id": "cros26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.82,
+     "Plan": 0.08,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"we continued to invest in technologies ... with a focus on utilizing artificial intelligence\" asserts ongoing spending, stated vaguely"
+   },
+   {
+    "id": "cros26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.8,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "\"potential changes related to AI, which may accelerate alternative modes of healthcare delivery\" is a competitive-pressure risk"
+   },
+   {
+    "id": "cros26-1a-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we are currently using agentic agents to streamline work flow, and other AI automation platforms\" asserts present use"
+   },
+   {
+    "id": "cros26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"could materially disrupt traditional healthcare staffing models\" states a threat from AI advances"
+   },
+   {
+    "id": "cros26-1a-007",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.18,
+     "NotAI": 0.0
+    },
+    "why": "\"Competitors ... may invest more aggressively in AI-enabled tools\" is a competitive threat (fragment, read with the risk context)"
+   },
+   {
+    "id": "cros26-1a-008",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.85,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"clients may increasingly adopt AI-based systems that automate ... functions we have historically provided\" threatens the firm's services"
+   },
+   {
+    "id": "cros26-1a-009",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"If clients use AI tools ... demand for our services could decline\" states a threat"
+   },
+   {
+    "id": "cros26-1a-010",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.88,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"AI may also make it easier for clients ... each of which could reduce the need for temporary staffing\" is a demand-reduction risk"
+   },
+   {
+    "id": "cros26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.37,
+     "NotAI": 0.0
+    },
+    "why": "\"using advanced technology solutions, including but not limited to AI, requires significant ongoing investment\" states a dependence or burden, with no stated deployment"
+   },
+   {
+    "id": "cros26-1a-012",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"issues relating to the use of AI may result in reputational harm and liability\" is a harm"
+   },
+   {
+    "id": "cros26-1a-013",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Should any of these employees utilize non-approved AI, this could result in reputational harm\" is misuse by employees"
+   },
+   {
+    "id": "cros26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.27,
+     "Demand": 0.0,
+     "Risk": 0.13,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "\"we may incorporate traditional and generative AI solutions\" is a possibility with no commitment and no threat stated"
+   },
+   {
+    "id": "cros26-1a-015",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"use and evolution of technology, including AI, creates opportunities for the potential loss or misuse of personal data\" is a data risk"
+   },
+   {
+    "id": "cros26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.82,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"a risk that we may not have access to ... qualified AI personnel ... our AI initiatives\" presupposes initiatives and asserts a risk"
+   },
+   {
+    "id": "cros26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.03,
+     "Demand": 0.0,
+     "Risk": 0.78,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"rapid evolution of AI, including potential government regulations, will require significant resources\" is a regulatory and cost burden"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.13042969999999998,
+  "duration_s": 30.8,
+  "turns": 5,
+  "input_tokens": 56345,
+  "output_tokens": 4639,
+  "outputs": [
+   {
+    "id": "cros26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"delivering an AI-powered digital platform\" describes the company's own AI product, stated broadly"
+   },
+   {
+    "id": "cros26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Powered by real-time analytics and AI-driven insights, Intellify® helps leaders\" is a product description of a named platform"
+   },
+   {
+    "id": "cros26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.78,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"we continued to invest in technologies ... utilizing artificial intelligence\" asserts ongoing spending, stated vaguely"
+   },
+   {
+    "id": "cros26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.55,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"potential changes related to AI, which may accelerate alternative modes of healthcare delivery\" is a hypothetical disruption to the business"
+   },
+   {
+    "id": "cros26-1a-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we are currently using agentic agents to streamline work flow\" asserts present use for a specific purpose"
+   },
+   {
+    "id": "cros26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"could materially disrupt traditional healthcare staffing models\" states a threat from AI"
+   },
+   {
+    "id": "cros26-1a-007",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Competitors ... may invest more aggressively in AI-enabled tools\" is a competitive threat (truncated fragment)"
+   },
+   {
+    "id": "cros26-1a-008",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"clients may increasingly adopt AI-based systems that automate ... functions we have historically provided\" is a named competitive threat"
+   },
+   {
+    "id": "cros26-1a-009",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"demand for our services could decline\" if clients use AI tools in-house"
+   },
+   {
+    "id": "cros26-1a-010",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"each of which could reduce the need for temporary staffing\" states a threat from AI"
+   },
+   {
+    "id": "cros26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.12,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.58,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"requires significant ongoing investment and continuing innovation\" states a dependence and cost burden, with no specific AI activity"
+   },
+   {
+    "id": "cros26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"may result in reputational harm and liability\" from AI use"
+   },
+   {
+    "id": "cros26-1a-013",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"employees utilize non-approved AI\" could cause reputational harm; misuse of public tools is owner others"
+   },
+   {
+    "id": "cros26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.25,
+     "Demand": 0.0,
+     "Risk": 0.1,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "\"we may incorporate ... AI solutions\" is a possibility with no commitment and no threat stated"
+   },
+   {
+    "id": "cros26-1a-015",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"creates opportunities for the potential loss or misuse of personal data\" is a threat linked to AI"
+   },
+   {
+    "id": "cros26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"risk that we may not have access to ... qualified AI personnel\" for \"our AI initiatives\" is a presupposed use with an exposure (C5)"
+   },
+   {
+    "id": "cros26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.72,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"potential government regulations, will require significant resources\" to maintain our platforms and implement AI responsibly"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.13193349999999998,
+  "duration_s": 29.8,
+  "turns": 5,
+  "input_tokens": 56401,
+  "output_tokens": 4774,
+  "outputs": [
+   {
+    "id": "cros26-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"delivering an AI-powered digital platform\" describes the company's own AI product in current use"
+   },
+   {
+    "id": "cros26-1-002",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Powered by real-time analytics and AI-driven insights, Intellify helps leaders\" is a product description of the company's platform"
+   },
+   {
+    "id": "cros26-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"continued to invest in technologies... utilizing artificial intelligence\" asserts ongoing spending, stated vaguely"
+   },
+   {
+    "id": "cros26-1a-004",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.85,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"potential changes related to AI, which may accelerate alternative modes of healthcare delivery\" is a possible competitive threat"
+   },
+   {
+    "id": "cros26-1a-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "use",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.96,
+     "Plan": 0.01,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "\"we are currently using agentic agents to streamline work flow\" asserts present use"
+   },
+   {
+    "id": "cros26-1a-006",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"could materially disrupt traditional healthcare staffing models\" states a threat from AI"
+   },
+   {
+    "id": "cros26-1a-007",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"Competitors... may invest more aggressively in AI-enabled tools\" is a competitive threat (fragment)"
+   },
+   {
+    "id": "cros26-1a-008",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": true,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"clients may increasingly adopt AI-based systems that automate... functions we have historically provided\" threatens the company's services"
+   },
+   {
+    "id": "cros26-1a-009",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"If clients use AI tools... demand for our services could decline\" states a threat"
+   },
+   {
+    "id": "cros26-1a-010",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"AI may also make it easier for clients... which could reduce the need for temporary staffing\" states a threat"
+   },
+   {
+    "id": "cros26-1a-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.5,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"requires significant ongoing investment and continuing innovation\" states a burden and dependence; no deployment is asserted"
+   },
+   {
+    "id": "cros26-1a-012",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "\"issues relating to the use of AI may result in reputational harm and liability\" states a risk"
+   },
+   {
+    "id": "cros26-1a-013",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Should any of these employees utilize non-approved AI, this could result in reputational harm\" states a risk"
+   },
+   {
+    "id": "cros26-1a-014",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "use",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.38,
+     "Demand": 0.0,
+     "Risk": 0.09,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "\"we may incorporate traditional and generative AI solutions\" is a possibility with no commitment or threat stated"
+   },
+   {
+    "id": "cros26-1a-015",
+    "owner": "others",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"creates opportunities for the potential loss or misuse of personal data\" states a data risk from AI"
+   },
+   {
+    "id": "cros26-1a-016",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "threat",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"risk that we may not have access to... qualified AI personnel\" asserts exposure about presupposed \"our AI initiatives\""
+   },
+   {
+    "id": "cros26-1a-017",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "regulation",
+    "label": "Risk",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.72,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"rapid evolution of AI, including potential government regulations, will require significant resources\" states a cost and regulatory burden"
    }
   ],
   "missing_ids": [],

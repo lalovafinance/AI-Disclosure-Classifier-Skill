@@ -227,6 +227,123 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0231551,
+  "duration_s": 6.0,
+  "turns": 2,
+  "input_tokens": 18536,
+  "output_tokens": 452,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.3,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "States ORME, an investee, currently uses AI licensed from third parties such as Amazon and ChatGPT. The 'nascent and rapidly evolving' wording only hints at risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "xcel25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.022695100000000003,
+  "duration_s": 5.6,
+  "turns": 2,
+  "input_tokens": 18536,
+  "output_tokens": 406,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.28,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "States that the ORME investment presently uses third-party licensed AI (Amazon, ChatGPT). The 'nascent and rapidly evolving' wording and the risk-factor setting add some risk flavor."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "xcel25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.022765100000000003,
+  "duration_s": 5.1,
+  "turns": 2,
+  "input_tokens": 18536,
+  "output_tokens": 413,
+  "outputs": [
+   {
+    "id": "xcel25-1a-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.38,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "States that the ORME investment currently uses AI licensed from third parties. The 'nascent and rapidly evolving' wording adds some risk framing, but the sentence mainly describes present use."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "xcel25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": false,

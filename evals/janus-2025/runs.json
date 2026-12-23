@@ -1359,6 +1359,750 @@
   "violations": {}
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.048356300000000005,
+  "duration_s": 13.0,
+  "turns": 2,
+  "input_tokens": 21421,
+  "output_tokens": 1815,
+  "outputs": [
+   {
+    "id": "janu25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI development and use could cause legal or regulatory action, reputational damage and material harm."
+   },
+   {
+    "id": "janu25-1a-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company says it has begun implementing certain AI tools in its business, and it is still exploring more."
+   },
+   {
+    "id": "janu25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's AI use may fail and may create business, compliance and reputational risks."
+   },
+   {
+    "id": "janu25-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Generative AI is said to bring opportunities and risks, and the sentence stresses the negative business impact."
+   },
+   {
+    "id": "janu25-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Flawed or biased AI algorithms and data could cause competitive harm, penalties, liability and reputational harm."
+   },
+   {
+    "id": "janu25-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.85,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Failing to deploy AI in time could hurt competitiveness. This is a risk of falling behind trends."
+   },
+   {
+    "id": "janu25-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI is complex, and the company may not resolve ethical or legal issues in time. Its technologies may be flawed."
+   },
+   {
+    "id": "janu25-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI outputs can be inaccurate or misleading, which could harm the company's reputation and business."
+   },
+   {
+    "id": "janu25-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Evolving AI laws and regulations could impose significant costs and obligations on the company."
+   },
+   {
+    "id": "janu25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Emerging AI regulation on privacy, ethics and intellectual property is a regulatory risk."
+   },
+   {
+    "id": "janu25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company's AI use could bring legal or regulatory action, scrutiny, liability and reputational or business harm."
+   },
+   {
+    "id": "janu25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.1
+    },
+    "why": "Products with IoT or AI that malfunction or are compromised could cause financial loss, legal exposure and reputational damage."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "janu25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0479863,
+  "duration_s": 12.7,
+  "turns": 2,
+  "input_tokens": 21421,
+  "output_tokens": 1778,
+  "outputs": [
+   {
+    "id": "janu25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI development and use could cause legal action, reputational damage and material harm to the business."
+   },
+   {
+    "id": "janu25-1a-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company says it has begun using AI tools in its business. It is also exploring more opportunities."
+   },
+   {
+    "id": "janu25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns the company's AI use may fail and may create business, compliance and reputational risks."
+   },
+   {
+    "id": "janu25-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says generative AI offers opportunities but has risks that could hurt the business. The emphasis is on risk."
+   },
+   {
+    "id": "janu25-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Says biased or flawed AI could cause competitive harm, regulatory penalties, legal liability and reputational harm."
+   },
+   {
+    "id": "janu25-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.05,
+     "Demand": 0.1,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Warns that failing to deploy AI in time could hurt competitiveness against industry trends and consumer demands."
+   },
+   {
+    "id": "janu25-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI is complex and the company may fail to resolve issues, so its AI may be flawed."
+   },
+   {
+    "id": "janu25-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Says AI can produce inaccurate outputs that could harm the company's reputation and business and create exposure."
+   },
+   {
+    "id": "janu25-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "Says changing AI laws and regulations could impose significant costs and obligations on the company."
+   },
+   {
+    "id": "janu25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.85,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says emerging regulations on privacy, ethics and IP in AI may affect the company, a regulatory risk."
+   },
+   {
+    "id": "janu25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.02,
+     "NotAI": 0.0
+    },
+    "why": "Says the company's AI use could lead to legal or regulatory action, scrutiny, liability and reputational harm."
+   },
+   {
+    "id": "janu25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.8,
+     "Generic": 0.05,
+     "NotAI": 0.1
+    },
+    "why": "Says products with IoT or AI that fail or are compromised could cause financial loss and legal or reputational damage. AI is one item in a list."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "janu25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.04856630000000001,
+  "duration_s": 12.6,
+  "turns": 2,
+  "input_tokens": 21421,
+  "output_tokens": 1836,
+  "outputs": [
+   {
+    "id": "janu25-1a-001",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Emerging AI issues could cause legal action, reputational damage and material harm; a risk-factor statement."
+   },
+   {
+    "id": "janu25-1a-002",
+    "label": "Current",
+    "probs": {
+     "Current": 0.72,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.02,
+     "Generic": 0.06,
+     "NotAI": 0.0
+    },
+    "why": "Company says it has begun implementing certain AI tools in its business, which is actual use. It is also exploring further opportunities."
+   },
+   {
+    "id": "janu25-1a-003",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.92,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Its AI use may fail and may present business, compliance and reputational risks."
+   },
+   {
+    "id": "janu25-1a-004",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.75,
+     "Generic": 0.23,
+     "NotAI": 0.02
+    },
+    "why": "Generative AI presents opportunities and risks that could hurt the business. The framing is general, but the emphasis is on risk."
+   },
+   {
+    "id": "janu25-1a-005",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.95,
+     "Generic": 0.04,
+     "NotAI": 0.01
+    },
+    "why": "Flawed or biased AI could cause competitive harm, penalties, liability and reputational damage."
+   },
+   {
+    "id": "janu25-1a-006",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.03,
+     "Demand": 0.07,
+     "Risk": 0.86,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "Failure to deploy AI effectively in offerings could hurt competitiveness; a competitive risk, with a mild demand angle."
+   },
+   {
+    "id": "janu25-1a-007",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.9,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "AI is complex, and the company may fail to resolve ethical and legal issues, so its technologies may be flawed."
+   },
+   {
+    "id": "janu25-1a-008",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.96,
+     "Generic": 0.03,
+     "NotAI": 0.01
+    },
+    "why": "AI can produce inaccurate outputs that harm reputation and business and create exposure."
+   },
+   {
+    "id": "janu25-1a-009",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.93,
+     "Generic": 0.05,
+     "NotAI": 0.02
+    },
+    "why": "Evolving AI laws and regulations could impose significant costs and obligations; a regulatory risk."
+   },
+   {
+    "id": "janu25-1a-010",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.88,
+     "Generic": 0.1,
+     "NotAI": 0.02
+    },
+    "why": "Emerging AI regulations on privacy, ethics and IP could affect the company; a regulatory risk."
+   },
+   {
+    "id": "janu25-1a-011",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.94,
+     "Generic": 0.03,
+     "NotAI": 0.0
+    },
+    "why": "Its AI use could bring legal or regulatory action, scrutiny, liability and reputational harm."
+   },
+   {
+    "id": "janu25-1a-012",
+    "label": "Risk",
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.84,
+     "Generic": 0.04,
+     "NotAI": 0.04
+    },
+    "why": "Products including AI that fail or are compromised could cause financial loss and legal exposure. It is mainly a cybersecurity and product risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "janu25-1a-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "janu25-1a-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-v06-r1",
   "skill_triggered": true,
   "read_examples": true,

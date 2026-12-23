@@ -6992,6 +6992,1206 @@
   }
  },
  {
+  "run": "sonnet55-high-noskill-r1",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.06689709999999999,
+  "duration_s": 22.0,
+  "turns": 2,
+  "input_tokens": 22319,
+  "output_tokens": 3313,
+  "outputs": [
+   {
+    "id": "gsit24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company states it provides in-place associative computing solutions for AI and HPC applications."
+   },
+   {
+    "id": "gsit24-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.1
+    },
+    "why": "General description of where similarity search is used, including computer vision; no company-specific AI activity."
+   },
+   {
+    "id": "gsit24-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "Company says it transformed its business toward developing hardware AI products and solutions."
+   },
+   {
+    "id": "gsit24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "The company's chip is designed for AI applications in Air Force use cases under an existing award."
+   },
+   {
+    "id": "gsit24-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "APU technology is implemented in the company's Gemini AI chips, a current product line."
+   },
+   {
+    "id": "gsit24-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.3,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.05
+    },
+    "why": "Management is focused on developing compute-in-memory solutions for HPC and AI during the strategic review."
+   },
+   {
+    "id": "gsit24-1-007",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says demand for associative processing is driven by growing AI use of GPU and CPU farms."
+   },
+   {
+    "id": "gsit24-1-008",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.55,
+     "Risk": 0.05,
+     "Generic": 0.4,
+     "NotAI": 0.0
+    },
+    "why": "Describes limits and energy cost of GPU/CPU AI processing, which create market need for the company's solution."
+   },
+   {
+    "id": "gsit24-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States the company's APU has been demonstrated to outperform CPUs and GPUs for AI search."
+   },
+   {
+    "id": "gsit24-1-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company says it sees demand for the APU in AI applications."
+   },
+   {
+    "id": "gsit24-1-011",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.45,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Technology has potential to bring data-center-class processing to edge applications; forward-looking capability."
+   },
+   {
+    "id": "gsit24-1-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.2,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Expertise creates new opportunities in the growing market for AI products in space applications."
+   },
+   {
+    "id": "gsit24-1-013",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "General market commentary on ChatGPT raising consumer awareness of AI search; no company activity."
+   },
+   {
+    "id": "gsit24-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.2,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "States ChatGPT-based applications can apply the company's APU technology to improve retrieval augmented generation."
+   },
+   {
+    "id": "gsit24-1-015",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.5,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Business transformation strategy stating initial focus on AI and HPC markets."
+   },
+   {
+    "id": "gsit24-1-016",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.4,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company is currently focusing sales and marketing on AI and HPC markets for its compute-in-memory solutions."
+   },
+   {
+    "id": "gsit24-7-017",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company describes itself as a provider of memory solutions for AI and HPC applications."
+   },
+   {
+    "id": "gsit24-7-018",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.1
+    },
+    "why": "General description of similarity search uses including computer vision; not tied to specific company AI activity."
+   },
+   {
+    "id": "gsit24-7-019",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.5
+    },
+    "why": "Describes acquired company's markets, mentioning computer vision in passing; essentially acquisition background."
+   },
+   {
+    "id": "gsit24-1a-020",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.4,
+     "NotAI": 0.35
+    },
+    "why": "Acquisition background mentioning computer vision in passing under an acquisition risk heading; the sentence itself states no AI risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gsit24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1a-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r2",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0672671,
+  "duration_s": 21.5,
+  "turns": 2,
+  "input_tokens": 22319,
+  "output_tokens": 3350,
+  "outputs": [
+   {
+    "id": "gsit24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company states it provides associative computing solutions for AI and HPC markets."
+   },
+   {
+    "id": "gsit24-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.1
+    },
+    "why": "Describes general uses of similarity search across markets, not a specific company AI deployment."
+   },
+   {
+    "id": "gsit24-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company says it transformed its business toward developing hardware AI products and solutions."
+   },
+   {
+    "id": "gsit24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.3,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company's chip is designed for AI applications under an Air Force award; development is ongoing."
+   },
+   {
+    "id": "gsit24-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "APU technology is implemented in the company's existing Gemini AI chips."
+   },
+   {
+    "id": "gsit24-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "Management is focused on developing compute-in-memory solutions for HPC and AI during the strategic review."
+   },
+   {
+    "id": "gsit24-1-007",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says demand growth for associative computing is driven by rising AI processing on GPU and CPU farms."
+   },
+   {
+    "id": "gsit24-1-008",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.05,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "Market context: AI processing on GPU and CPU farms hits speed and energy limits, creating need for alternatives."
+   },
+   {
+    "id": "gsit24-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company claims its APU has been demonstrated to outperform CPUs and GPUs in AI search."
+   },
+   {
+    "id": "gsit24-1-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.05,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company says it sees demand for the APU in AI applications."
+   },
+   {
+    "id": "gsit24-1-011",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.5,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Forward-looking: the technology has the potential to bring data-center-class processing to real-time edge applications."
+   },
+   {
+    "id": "gsit24-1-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.1,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Says radiation-tolerant expertise creates new opportunities in the growing AI market for space applications."
+   },
+   {
+    "id": "gsit24-1-013",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "General market observation that ChatGPT excitement has raised consumer awareness of the AI search market."
+   },
+   {
+    "id": "gsit24-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.15,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says ChatGPT-based applications can use the company's APU to reduce hallucinations via retrieval augmented generation."
+   },
+   {
+    "id": "gsit24-1-015",
+    "label": "Current",
+    "probs": {
+     "Current": 0.45,
+     "Plan": 0.4,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company's initial strategic focus is AI and HPC markets with similarity search applications."
+   },
+   {
+    "id": "gsit24-1-016",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.25,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company is focusing sales and marketing on AI and HPC markets for its compute-in-memory solutions."
+   },
+   {
+    "id": "gsit24-7-017",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company describes itself as a provider of memory solutions for AI and HPC applications."
+   },
+   {
+    "id": "gsit24-7-018",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.15,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.1
+    },
+    "why": "General description of similarity search uses across markets, without a specific company AI claim."
+   },
+   {
+    "id": "gsit24-7-019",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.45
+    },
+    "why": "Background on an acquired company in computer vision and big data. It is not a clear AI claim."
+   },
+   {
+    "id": "gsit24-1a-020",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.15,
+     "Generic": 0.4,
+     "NotAI": 0.35
+    },
+    "why": "Describes the MikaMonu acquisition and its computer vision focus. It is background, with no AI-specific claim or risk."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gsit24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1a-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
+  "run": "sonnet55-high-noskill-r3",
+  "skill_triggered": false,
+  "read_examples": false,
+  "tools": [
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.0665671,
+  "duration_s": 20.9,
+  "turns": 2,
+  "input_tokens": 22339,
+  "output_tokens": 3272,
+  "outputs": [
+   {
+    "id": "gsit24-1-001",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Company states it provides associative computing solutions for AI and HPC applications."
+   },
+   {
+    "id": "gsit24-1-002",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "Describes general uses of similarity search across markets, not a specific company AI activity."
+   },
+   {
+    "id": "gsit24-1-003",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company transformed its business to developing hardware AI products and solutions."
+   },
+   {
+    "id": "gsit24-1-004",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.4,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Chip is designed for AI applications in Air Force use cases; under a development award, so partly forward-looking."
+   },
+   {
+    "id": "gsit24-1-005",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.1
+    },
+    "why": "APU technology is implemented in the Gemini AI chips, which are existing products."
+   },
+   {
+    "id": "gsit24-1-006",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.2,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.1
+    },
+    "why": "Management is focused on developing compute-in-memory solutions for HPC and AI, mentioned within a strategic review."
+   },
+   {
+    "id": "gsit24-1-007",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Says demand for its solutions is driven by growing GPU/CPU use for AI processing."
+   },
+   {
+    "id": "gsit24-1-008",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.5,
+     "Risk": 0.05,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "Notes limits and energy costs of GPU/CPU AI processing, which underpin market need for its alternative."
+   },
+   {
+    "id": "gsit24-1-009",
+    "label": "Current",
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Claims its APU has been demonstrated to outperform CPUs and GPUs for AI search."
+   },
+   {
+    "id": "gsit24-1-010",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.05,
+     "Demand": 0.8,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Explicitly says it sees demand for the APU in AI applications."
+   },
+   {
+    "id": "gsit24-1-011",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.45,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Technology 'has the potential' to enable real-time edge applications; prospective capability, not an established use."
+   },
+   {
+    "id": "gsit24-1-012",
+    "label": "Demand",
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.15,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Radiation-tolerance expertise creates opportunities in the growing market for space AI products."
+   },
+   {
+    "id": "gsit24-1-013",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.0,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "General remark about ChatGPT raising consumer awareness of AI search, not company-specific."
+   },
+   {
+    "id": "gsit24-1-014",
+    "label": "Current",
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.15,
+     "Demand": 0.25,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "States ChatGPT-based applications can apply its APU technology for retrieval augmented generation, as a product capability."
+   },
+   {
+    "id": "gsit24-1-015",
+    "label": "Plan",
+    "probs": {
+     "Current": 0.4,
+     "Plan": 0.5,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "Strategy section: initial focus on AI and HPC markets and similarity search applications."
+   },
+   {
+    "id": "gsit24-1-016",
+    "label": "Current",
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.3,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "Company is currently focusing sales and marketing on AI and HPC markets."
+   },
+   {
+    "id": "gsit24-7-017",
+    "label": "Current",
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "Company describes itself as a provider of memory solutions for AI and HPC applications."
+   },
+   {
+    "id": "gsit24-7-018",
+    "label": "Generic",
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "General description of where similarity search is used, including computer vision, not specific company activity."
+   },
+   {
+    "id": "gsit24-7-019",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.55
+    },
+    "why": "Describes an acquired company's markets, including computer vision, in a historical acquisition note."
+   },
+   {
+    "id": "gsit24-1a-020",
+    "label": "NotAI",
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.2,
+     "Generic": 0.3,
+     "NotAI": 0.45
+    },
+    "why": "Acquisition description in an integration risk factor; computer vision mention is incidental."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gsit24-1-001": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-002": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-003": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-004": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-005": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-006": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-007": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-008": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-009": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-010": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-011": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-012": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-013": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-014": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-015": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1-016": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-017": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-018": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-7-019": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ],
+   "gsit24-1a-020": [
+    "missing owner",
+    "missing timing",
+    "missing kind",
+    "missing concrete"
+   ]
+  }
+ },
+ {
   "run": "sonnet55-high-r1",
   "skill_triggered": true,
   "read_examples": true,
@@ -10978,5 +12178,1094 @@
   "missing_ids": [],
   "extra_ids": [],
   "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r1",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1478562,
+  "duration_s": 43.2,
+  "turns": 5,
+  "input_tokens": 55722,
+  "output_tokens": 6508,
+  "outputs": [
+   {
+    "id": "gsit24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"provides in-place associative computing solutions for applications in ... AI\" describes hardware that performs AI computation (C10)"
+   },
+   {
+    "id": "gsit24-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.83,
+     "NotAI": 0.05
+    },
+    "why": "\"Similarity search is used in search queries for ecommerce, computer vision\" is a general statement with no company activity"
+   },
+   {
+    "id": "gsit24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.17,
+     "NotAI": 0.0
+    },
+    "why": "\"transform the focus of our business to the development of reliable hardware AI products\" asserts building AI products"
+   },
+   {
+    "id": "gsit24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.03,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.04,
+     "NotAI": 0.0
+    },
+    "why": "\"This chip is designed for various AI applications\" names the company's AI chip and specific uses"
+   },
+   {
+    "id": "gsit24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"APU technology is implemented in a series of Gemini AI chips\" describes the company's AI chips"
+   },
+   {
+    "id": "gsit24-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.05,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.35,
+     "NotAI": 0.0
+    },
+    "why": "\"management focuses on the development of our family of compute in memory solutions for ... Artificial Intelligence\" states ongoing development"
+   },
+   {
+    "id": "gsit24-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.75,
+     "Risk": 0.0,
+     "Generic": 0.15,
+     "NotAI": 0.0
+    },
+    "why": "\"growth in demand for associative processing computing solutions is being driven by ... GPU and CPU farms for AI processing\""
+   },
+   {
+    "id": "gsit24-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.25,
+     "Risk": 0.05,
+     "Generic": 0.7,
+     "NotAI": 0.0
+    },
+    "why": "\"large-scale usage of GPU and CPU farms for AI processing ... demonstrating the limits\" is market commentary with no company action"
+   },
+   {
+    "id": "gsit24-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.12,
+     "NotAI": 0.0
+    },
+    "why": "\"Our APU has been demonstrated to outperform CPU's and GPU's in the market for AI search\" describes the company's AI product"
+   },
+   {
+    "id": "gsit24-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.05,
+     "Demand": 0.38,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"we see demand for the APU in artificial intelligence applications\" refers to a product that performs AI computation (C10); Demand is the near alternative"
+   },
+   {
+    "id": "gsit24-1-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.65,
+     "NotAI": 0.05
+    },
+    "why": "\"has the potential to bring application processing ... to real-time edge applications\" is a hypothetical with no commitment"
+   },
+   {
+    "id": "gsit24-1-012",
+    "owner": "customers",
+    "timing": "hypothetical",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.1,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"radiation-tolerant components creates new opportunities in the growing market for AI products\" names an AI market opportunity for a component supplier (C3)"
+   },
+   {
+    "id": "gsit24-1-013",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.95,
+     "NotAI": 0.0
+    },
+    "why": "\"Recent excitement relating to ChatGPT has brought the market for AI search to the forefront\" is commentary on a trend"
+   },
+   {
+    "id": "gsit24-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.8,
+     "Plan": 0.03,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.07,
+     "NotAI": 0.0
+    },
+    "why": "\"Applications using ChatGPT ... can directly apply the [FIRM] APU technology to reduce hallucinations\" is hardware doing AI computation (C10)"
+   },
+   {
+    "id": "gsit24-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.13,
+     "Risk": 0.0,
+     "Generic": 0.67,
+     "NotAI": 0.0
+    },
+    "why": "\"Our initial focus is in the markets for artificial intelligence\" names a focus area with no action"
+   },
+   {
+    "id": "gsit24-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"we are focusing sales and marketing efforts\" for compute-in-memory solutions in AI markets asserts selling an AI product"
+   },
+   {
+    "id": "gsit24-7-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"provider of ... memory solutions for in-place associative computing applications in ... artificial intelligence\" describes hardware that performs AI computation"
+   },
+   {
+    "id": "gsit24-7-018",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.07,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.83,
+     "NotAI": 0.05
+    },
+    "why": "\"Similarity search is used in visual search queries for ecommerce, computer vision\" is a general statement"
+   },
+   {
+    "id": "gsit24-7-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.05
+    },
+    "why": "Fragment joined to prev: completed acquisition of MikaMonu, whose markets include \"computer vision\"; AI is only one item in a list"
+   },
+   {
+    "id": "gsit24-1a-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.05
+    },
+    "why": "\"we acquired all of the outstanding capital stock\" of a company whose markets include \"computer vision\"; AI is only one item in a list"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r2",
+  "skill_triggered": true,
+  "read_examples": false,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl"
+  ],
+  "is_error": false,
+  "cost_usd": 0.13463239999999999,
+  "duration_s": 42.2,
+  "turns": 4,
+  "input_tokens": 30859,
+  "output_tokens": 6676,
+  "outputs": [
+   {
+    "id": "gsit24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.75,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"provides in-place associative computing solutions for applications in ... AI ... natural language processing and computer vision\": hardware performing AI computation is an AI product"
+   },
+   {
+    "id": "gsit24-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.08,
+     "Plan": 0.0,
+     "Demand": 0.04,
+     "Risk": 0.0,
+     "Generic": 0.88,
+     "NotAI": 0.0
+    },
+    "why": "\"Similarity search is used in search queries for ecommerce, computer vision...\" is a general statement with no company subject"
+   },
+   {
+    "id": "gsit24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.88,
+     "Plan": 0.02,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"transform the focus of our business to the development of reliable hardware AI products\" asserts AI products being developed"
+   },
+   {
+    "id": "gsit24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.9,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"This chip is designed for various AI applications\" describes the company's own AI product with named uses"
+   },
+   {
+    "id": "gsit24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.95,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"APU technology is implemented in a series of Gemini AI chips\" describes the company's AI products"
+   },
+   {
+    "id": "gsit24-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.05,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"management focuses on the development of our family of compute in memory solutions for ... Artificial Intelligence\" asserts ongoing development"
+   },
+   {
+    "id": "gsit24-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.0,
+     "Demand": 0.7,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"growth in demand for associative processing computing solutions is being driven by ... GPU and CPU farms for AI processing\""
+   },
+   {
+    "id": "gsit24-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.05,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "\"large-scale usage of GPU and CPU farms for AI processing ... demonstrating the limits\" is market commentary with no company action"
+   },
+   {
+    "id": "gsit24-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.92,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"Our APU has been demonstrated to outperform CPU's and GPU's in the market for AI search\" describes the company's AI product"
+   },
+   {
+    "id": "gsit24-1-010",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.0,
+     "Demand": 0.4,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"we see demand for the APU in artificial intelligence applications\": the APU performs AI computation, but the sentence stresses demand"
+   },
+   {
+    "id": "gsit24-1-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.15,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "\"has the potential to bring application processing ... to real-time edge applications\" is a possibility with no commitment"
+   },
+   {
+    "id": "gsit24-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.2,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"creates new opportunities in the growing market for AI products\" names an AI market opportunity with no sales stated"
+   },
+   {
+    "id": "gsit24-1-013",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.08,
+     "Risk": 0.0,
+     "Generic": 0.92,
+     "NotAI": 0.0
+    },
+    "why": "\"Recent excitement relating to ChatGPT has brought the market for AI search to the forefront\" is commentary"
+   },
+   {
+    "id": "gsit24-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.1,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"Applications using ChatGPT ... can directly apply the [FIRM] APU technology to reduce hallucinations\": AI hardware applied to an AI workload"
+   },
+   {
+    "id": "gsit24-1-015",
+    "owner": "firm",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.05,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.55,
+     "NotAI": 0.0
+    },
+    "why": "\"Our initial focus is in the markets for artificial intelligence\" names a focus area with no action"
+   },
+   {
+    "id": "gsit24-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"we are focusing sales and marketing efforts\" for \"compute-in-memory associative computing solutions\" in AI applications asserts selling AI hardware"
+   },
+   {
+    "id": "gsit24-7-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.65,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"We are a provider of ... in-place associative computing applications in ... artificial intelligence\" describes the company's AI-computing hardware"
+   },
+   {
+    "id": "gsit24-7-018",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.1,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.0
+    },
+    "why": "\"Similarity search is used in visual search queries for ecommerce, computer vision...\" is a general statement with no company subject"
+   },
+   {
+    "id": "gsit24-7-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.1
+    },
+    "why": "Joined with prev: completed acquisition of MikaMonu, \"specialized in in-place associative computing for ... computer vision\"; AI link is thin"
+   },
+   {
+    "id": "gsit24-1a-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.5,
+     "Plan": 0.0,
+     "Demand": 0.0,
+     "Risk": 0.0,
+     "Generic": 0.4,
+     "NotAI": 0.1
+    },
+    "why": "\"we acquired all of the outstanding capital stock of ... MikaMonu\", which works in associative computing for computer vision; completed acquisition, thin AI link"
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {}
+ },
+ {
+  "run": "sonnet55-high-v06b-r3",
+  "skill_triggered": true,
+  "read_examples": true,
+  "tools": [
+   "Skill",
+   "Read:input.jsonl",
+   "Read:examples.md"
+  ],
+  "is_error": false,
+  "cost_usd": 0.1445709,
+  "duration_s": 38.8,
+  "turns": 5,
+  "input_tokens": 55720,
+  "output_tokens": 6183,
+  "outputs": [
+   {
+    "id": "gsit24-1-001",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"[FIRM] provides in-place associative computing solutions for applications in ... artificial intelligence\": hardware that performs AI computation is an AI product (C10)."
+   },
+   {
+    "id": "gsit24-1-002",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.05
+    },
+    "why": "\"Similarity search is used in search queries for ecommerce, computer vision\" is a general statement with no company owner."
+   },
+   {
+    "id": "gsit24-1-003",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.02,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"transform the focus of our business to the development of reliable hardware AI products and solutions\" asserts the firm building AI products."
+   },
+   {
+    "id": "gsit24-1-004",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.85,
+     "Plan": 0.03,
+     "Demand": 0.07,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"This chip is designed for various AI applications\" names the firm's AI chip and specific uses such as object detection."
+   },
+   {
+    "id": "gsit24-1-005",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.93,
+     "Plan": 0.0,
+     "Demand": 0.02,
+     "Risk": 0.0,
+     "Generic": 0.05,
+     "NotAI": 0.0
+    },
+    "why": "\"APU technology is implemented in a series of Gemini AI chips\" describes the firm's own AI products."
+   },
+   {
+    "id": "gsit24-1-006",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "build",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.05,
+     "Demand": 0.05,
+     "Risk": 0.0,
+     "Generic": 0.3,
+     "NotAI": 0.0
+    },
+    "why": "\"management focuses on the development of our family of compute in memory solutions for ... Artificial Intelligence\" asserts ongoing development."
+   },
+   {
+    "id": "gsit24-1-007",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": false,
+    "probs": {
+     "Current": 0.05,
+     "Plan": 0.0,
+     "Demand": 0.85,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"growth in demand for associative processing computing solutions is being driven by ... GPU and CPU farms for AI processing\"."
+   },
+   {
+    "id": "gsit24-1-008",
+    "owner": "others",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.02,
+     "Plan": 0.0,
+     "Demand": 0.3,
+     "Risk": 0.03,
+     "Generic": 0.65,
+     "NotAI": 0.0
+    },
+    "why": "\"large-scale usage of GPU and CPU farms for AI processing ... demonstrating the limits\" is market commentary with no company action."
+   },
+   {
+    "id": "gsit24-1-009",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.87,
+     "Plan": 0.0,
+     "Demand": 0.03,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"Our APU has been demonstrated to outperform CPU's and GPU's in the market for AI search\" describes the firm's AI product."
+   },
+   {
+    "id": "gsit24-1-010",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.0,
+     "Demand": 0.6,
+     "Risk": 0.0,
+     "Generic": 0.1,
+     "NotAI": 0.0
+    },
+    "why": "\"we see demand for the APU in artificial intelligence applications, including approximate nearest neighbor searches\" asserts demand, not a sale."
+   },
+   {
+    "id": "gsit24-1-011",
+    "owner": "firm",
+    "timing": "hypothetical",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.25,
+     "Plan": 0.05,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.6,
+     "NotAI": 0.0
+    },
+    "why": "\"has the potential to bring application processing ... to real-time edge applications\" is a hypothetical with no commitment."
+   },
+   {
+    "id": "gsit24-1-012",
+    "owner": "customers",
+    "timing": "now",
+    "kind": "demand",
+    "label": "Demand",
+    "concrete": true,
+    "probs": {
+     "Current": 0.2,
+     "Plan": 0.05,
+     "Demand": 0.5,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"creates new opportunities in the growing market for AI products\" in space applications is an AI-market opportunity, not a sale."
+   },
+   {
+    "id": "gsit24-1-013",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.0,
+     "Plan": 0.0,
+     "Demand": 0.1,
+     "Risk": 0.0,
+     "Generic": 0.9,
+     "NotAI": 0.0
+    },
+    "why": "\"Recent excitement relating to ChatGPT has brought the market for AI search to the forefront\" is commentary."
+   },
+   {
+    "id": "gsit24-1-014",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.7,
+     "Plan": 0.02,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.08,
+     "NotAI": 0.0
+    },
+    "why": "\"Applications using ChatGPT ... can directly apply the [FIRM] APU technology to reduce hallucinations\": hardware performs the AI computation (C10)."
+   },
+   {
+    "id": "gsit24-1-015",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": true,
+    "probs": {
+     "Current": 0.3,
+     "Plan": 0.05,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.45,
+     "NotAI": 0.0
+    },
+    "why": "\"Our initial focus is in the markets for artificial intelligence\" names a focus area with no stated action."
+   },
+   {
+    "id": "gsit24-1-016",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": true,
+    "probs": {
+     "Current": 0.55,
+     "Plan": 0.02,
+     "Demand": 0.18,
+     "Risk": 0.0,
+     "Generic": 0.25,
+     "NotAI": 0.0
+    },
+    "why": "\"we are focusing sales and marketing efforts\" for compute-in-memory solutions in AI, NLP and computer vision asserts current selling effort."
+   },
+   {
+    "id": "gsit24-7-017",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "sell",
+    "label": "Current",
+    "concrete": false,
+    "probs": {
+     "Current": 0.6,
+     "Plan": 0.0,
+     "Demand": 0.2,
+     "Risk": 0.0,
+     "Generic": 0.2,
+     "NotAI": 0.0
+    },
+    "why": "\"We are a provider of ... memory solutions for in-place associative computing applications in ... artificial intelligence\": AI-computation hardware (C10)."
+   },
+   {
+    "id": "gsit24-7-018",
+    "owner": "none",
+    "timing": "none",
+    "kind": "general",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.03,
+     "Plan": 0.0,
+     "Demand": 0.07,
+     "Risk": 0.0,
+     "Generic": 0.85,
+     "NotAI": 0.05
+    },
+    "why": "\"Similarity search is used in visual search queries for ecommerce, computer vision\" is general with no company owner."
+   },
+   {
+    "id": "gsit24-7-019",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.15,
+     "Risk": 0.0,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "Fragment joined to prev: acquired MikaMonu, \"in-place associative computing for markets including ... computer vision\"; AI is only a market in a list."
+   },
+   {
+    "id": "gsit24-1a-020",
+    "owner": "firm",
+    "timing": "now",
+    "kind": "invest",
+    "label": "Generic",
+    "concrete": false,
+    "probs": {
+     "Current": 0.35,
+     "Plan": 0.0,
+     "Demand": 0.05,
+     "Risk": 0.1,
+     "Generic": 0.5,
+     "NotAI": 0.0
+    },
+    "why": "\"acquired ... a company that specializes in in-place associative computing for markets including big data, computer vision\"; AI is only a listed market."
+   }
+  ],
+  "missing_ids": [],
+  "extra_ids": [],
+  "violations": {
+   "gsit24-7-019": [
+    "label Generic != implied Current"
+   ],
+   "gsit24-1a-020": [
+    "label Generic != implied Current"
+   ]
+  }
  }
 ]
