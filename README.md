@@ -20,9 +20,9 @@ Sonnet 5.5 (high effort) with and without the skill, on 488 AI sentences from 50
 | **Speed:** median seconds per filing | 27 | **17** |
 | **Cost** per 100 sentences, per run | $0.68 | **$0.35** |
 
-"With the skill" is the version 0.6 candidate, not the published 0.4. "Without" gives Sonnet only the class names and
-the output format. Accuracy is measured against a Claude judge that follows the skill's own rules, not human labels, so
-it probably favors the skill. Speed and cost come from 20 of the filings. Details are in
+"With the skill" uses the version 0.6 rules. "Without" gives Sonnet only the class names and the output format.
+Accuracy is measured against a Claude judge that follows the skill's own rules, not human labels, so it probably
+favors the skill. Speed and cost come from 20 of the filings. Details are in
 [`evals/SKILL_VS_NO_SKILL.md`](evals/SKILL_VS_NO_SKILL.md).
 
 A Claude skill that classifies sentences from 10-K filings that mention artificial intelligence into six classes:
@@ -39,10 +39,10 @@ A Claude skill that classifies sentences from 10-K filings that mention artifici
 For each sentence it returns one JSON object: the class, a probability for each class, a flag for concrete claims and
 a short reason.
 
-**Status:** version 0.4.0. The labeling rules are not yet validated against human labels. The tests in `evals/` score
+**Status:** version 0.6.0. The labeling rules are not yet validated against human labels. The tests in `evals/` score
 them against a blinded Claude judge instead. The triggering tests and the TF-IDF baseline in
-`references/validation.md` have not been run yet. A candidate version 0.6, which makes the models agree more often, is
-in `evals/experiments/` and has not been adopted.
+`references/validation.md` have not been run yet. Version 0.6 replaced 0.4 on December 23, 2026; it adds fixed answers
+for close calls, which make different models agree more often.
 
 ## Contents
 
@@ -50,7 +50,7 @@ in `evals/experiments/` and has not been adopted.
 ai-disclosure-classifier/        the skill (this folder is what you install)
   SKILL.md                       instructions and frontmatter
   references/
-    examples.md                  34 worked examples
+    examples.md                  46 worked examples
     measures.md                  how labels become firm-year measures
     validation.md                human labels, quality bars, tuning, distillation, tests
     papers.md                    full citations for the papers the skill relies on
@@ -62,7 +62,7 @@ ai-disclosure-classifier/        the skill (this folder is what you install)
     tenk_parse.py                HTML to text, Items 1/1A/7, sentences, AI dictionary
     positioned_html.py           paragraphs and headings for page-layout filings
 docs/
-  AI_Disclosure_Classifier_Skill_10K_v0.4.docx   full specification
+  AI_Disclosure_Classifier_Skill_10K_v0.6.docx   full specification
 evals/                           tests on 50 10-Ks (not part of the skill)
 ```
 
@@ -109,7 +109,7 @@ which the measures need but the model must not see. Check the records for people
 - `evals/POOLED_REPORT.md`: version 0.4 on 145 sentences from five 10-Ks, comparing the three models.
 - `evals/CONSISTENCY_REPORT.md`: whether version 0.4 gives the same labels when run five times.
 - `evals/SKILL_VS_NO_SKILL.md`: Sonnet 5.5 with and without the skill on 50 10-Ks: consistency, accuracy and speed.
-- `evals/experiments/README.md`: candidate rule versions 0.5 and 0.6, a bare-prompt baseline, a Haiku-then-Sonnet
+- `evals/experiments/README.md`: rule versions 0.5 and 0.6, a bare-prompt baseline, a Haiku-then-Sonnet
   cascade, and version 0.6 on 488 sentences from 50 10-Ks. There, each model's majority label matches the judge on
   96.7% to 97.5% of sentences.
 

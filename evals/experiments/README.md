@@ -125,6 +125,8 @@ its new rules, and test it on harder sentences, ideally human-labeled and rich i
 
 ## v0.6: tuning for agreement across models
 
+**Adopted on 2026-12-23** as skill version 0.6.0, with the same labeling rules and examples as `skill_v06_candidate/`.
+
 **Goal:** Sonnet 5.5 high, Opus 5.5 medium and Haiku 5.5 high should give the same label to the same sentence.
 
 **What changed** (`skill_v06_candidate/`): v0.6 is v0.5 plus a "Close calls: fixed answers" table in SKILL.md.

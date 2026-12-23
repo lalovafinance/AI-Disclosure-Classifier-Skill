@@ -1,7 +1,7 @@
 # Papers behind the skill
 
 The full citations for every paper the skill relies on, and where each one is used. Matches the References section of
-`AI_Disclosure_Classifier_Skill_10K_v0.4.docx`. Labeling mode does not need this file; read it when building the
+`AI_Disclosure_Classifier_Skill_10K_v0.6.docx`. Labeling mode does not need this file; read it when building the
 benchmark measures, tuning or validating the classifier, or when someone asks where a method comes from.
 
 ## Contents

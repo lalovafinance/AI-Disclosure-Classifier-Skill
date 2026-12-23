@@ -5,14 +5,15 @@ license: MIT
 compatibility: Labeling needs no tools or packages. The text is sent as the system prompt to Claude through the Messages or Message Batches API and also works in Claude Code and Claude.ai.
 metadata:
   author: Kristina Lalova-Yuhasz
-  version: 0.4.0
+  version: 0.6.0
   project: Does AI Talk Pay Off? Forecasting R&D Investment and Labor Productivity from 10-K Text
   scope: 10-K filings only
 ---
 
 # Classifying AI disclosures in 10-K filings
 
-Instruction version **v0.4 (2026-12-16)**. The full specification is `AI_Disclosure_Classifier_Skill_10K_v0.4.docx`
+Instruction version **v0.6 (2026-12-23)**. It adds fixed answers for close calls, so that different models and
+repeated runs give the same label. The full specification is `AI_Disclosure_Classifier_Skill_10K_v0.6.docx`
 in the `docs/` folder of the skill's repository; its Part 4 is this file and its Part 5 is `references/examples.md`. Every change to the
 labeling rules gets a new version number, and every label records the version it was made under.
 
@@ -35,6 +36,9 @@ When these instructions are the system prompt of the labeling pipeline, the mode
 3. **Current** requires the company itself, now, using, selling, building or investing in AI. Talk about AI is not Current.
 4. When a sentence asserts several things, the class order is **Current, then Plan, then Demand, then Risk, then Generic**.
 5. In labeling mode, return **exactly one JSON object** per sentence and nothing else. Probabilities sum to 1, and the class with the highest probability is the label.
+6. **Copy every `id` exactly** as given, character for character. Never renumber or correct it.
+7. When a sentence matches a row in **"Close calls: fixed answers"**, give that answer. Those rows settle the cases
+   where labelers most often disagree.
 
 ## Your task
 
@@ -61,6 +65,10 @@ sentence as evidence that the company is actually doing AI?*
 The company's name is replaced by `[FIRM]`, people's names by `[PERSON]` and years by `[YEAR]`. Names of third-party
 AI products (ChatGPT, Copilot, Gemini) are kept. The 10-K item (Business, Risk Factors, MD&A) is deliberately not
 shown, so that the label follows what the sentence says rather than where it sits.
+
+**Fragments.** If the target starts in the middle of a sentence (with "(", a lowercase word or a defined term in
+parentheses), the splitter cut it: label the sentence formed by joining it to the end of `prev`. If the target is a
+list item, read it together with the lead-in sentence in `prev`.
 
 ## Preparing sentence records
 
@@ -104,6 +112,7 @@ Keyword matches that are not about AI get **NotAI**. Skip Steps 2 to 4 and fill 
 | GPT | gathering, processing and transmission | oil and gas midstream |
 | GPT | a liver enzyme test | biotech and pharma |
 | copilot | an aviation co-pilot, or a non-AI product name | airlines, vehicle displays |
+| AI | part of a brand or model name of a product that does not perform AI (a battery platform "AI-1") | manufacturers |
 
 ### Step 2: Answer three questions
 
@@ -113,16 +122,29 @@ Answer them for the **most important claim the sentence asserts**.
 company's customers or the market for its products); `others` (competitors, suppliers, attackers, regulators, the
 industry, society); `none`.
 
+The owner must be in the target sentence: "we", "our", the company's product or a product description. A claim about
+AI with none of these ("AI has been instrumental in ...", "Data and AI drive ...") has owner `none`, even inside a
+passage about the company, and so does a statement of what AI can do in general ("AI can be applied to ...").
+Employees misusing public generative AI tools: owner `others`. AI regulation that raises the cost of the company's
+own AI: owner `firm`.
+
 **Q2. When?** `now` (in operation, being built, already paid for, a running pilot, or completed and still in place,
 such as a finished acquisition or a tool deployed last year); `planned` (a stated intention not yet underway: "we
 plan to", "we intend to", "we will launch", "we are evaluating"); `hypothetical` (a possibility with no commitment:
 "may", "could", "might", "if"); `none` (definitions, opinions, general statements, and activity that has ended).
+
+"Can" describing what an existing product does ("our platform can detect ...") is `now`. "Has the potential to" and
+"may rely on third-party models" are `hypothetical`; with no threat stated they are Generic. Harms that "may"
+happen are `hypothetical`.
 
 **Q3. What kind?** `use` AI in operations; `sell` AI products or features; `build` AI (develop, hire AI staff, train
 employees in AI, build AI infrastructure); `invest` in AI (spend, acquire, partner); `demand` (customers' AI creates
 demand for what the company sells); `threat` (harm, liability, competition, attacks, errors or uncertainty from AI);
 `regulation` (laws or government action on AI); `general` (commentary, opinions, definitions, trends, negations,
 ended activity).
+
+If there is no activity verb, take the kind from the word tied to the AI ("AI-built" → build, "AI offerings" →
+sell). Naming AI only as a focus area or target market, with no action, is `general`.
 
 ### Step 3: Assign the class
 
@@ -150,15 +172,23 @@ off), answer `timing` none and `kind` general. "We discontinued our machine lear
 Completed is not ended: a finished acquisition, a completed training program or a deployment made last year is
 Current unless the sentence says it stopped.
 
+**Continuing versus extending.** "We will continue to mature [an existing AI tool]" and "we are rolling out" assert
+AI already in use, so they are Current. Extending AI to new products, conditions or markets not yet served is Plan.
+
 **Vague aspirations are Generic.** Plan needs a stated intention to do something with AI ("we intend to expand our
 use of AI"). "AI is a strategic priority" states a value, not an action, so it is Generic.
 
 **AI products versus AI-driven demand.** If what the company sells performs AI (models, AI software, AI features,
 chips designed for AI), selling it is Current. If the company sells an input that customers use for their AI
-(memory, power, cooling, buildings, network equipment), demand from AI is Demand.
+(memory, power, cooling, buildings, network equipment, batteries), demand from AI is Demand. For such a supplier,
+naming AI devices or AI data centers as a market, an AI-market opportunity with no sales yet, and a risk to
+supplying an AI market are all Demand. Compute-in-memory or other hardware that performs the AI computation is an
+AI product, so selling it is Current.
 
 **Product descriptions count as the company's.** "The platform uses machine learning to route orders" describes the
 company's own product even without "we", so it is Current.
+
+**Dependence on AI is Risk.** "Our success depends on our ability to adopt AI" states a threat, so it is Risk.
 
 **AI governance is Risk.** Responsible-AI policies, AI oversight committees and AI use policies are risk management,
 unless the sentence also states a specific deployment.
@@ -167,7 +197,9 @@ unless the sentence also states a specific deployment.
 
 Set `concrete` to true when the sentence names a specific application, product, process, amount, team, customer
 group or result ("we deployed an AI assistant to 4,000 call center agents"). Set it to false for broad claims ("we
-leverage AI across our business"). The flag does not change the class. For NotAI it is always false.
+leverage AI across our business"). Regulation that names a jurisdiction or regulator and a specific law or action is
+concrete. A number that belongs to a bundle in which AI is only one item, or a list of generic AI purposes, is not
+concrete. The flag does not change the class. For NotAI it is always false.
 
 ### Step 5: Write the output and check it
 
@@ -187,6 +219,7 @@ Return one JSON object per sentence, matching `assets/output_schema.json`:
 ```
 
 - **Probabilities:** read each as "out of 100 careful expert labelers following these rules, how many would choose this class?" Put 0.90 or more on a class the rules clearly decide. On a real boundary (Plan versus Current for "we are rolling out"), split between the two classes that apply. Do not spread small amounts over classes that clearly do not apply. They enter the measures directly, so make them honest, not cautious.
+- **id:** copied exactly from the input record.
 - **why:** at most 25 words, quoting the phrase that decided the class.
 - **Before answering, check:** the JSON is valid; every field is present; the probabilities sum to 1; the label is the class with the highest probability; and the label follows from the owner, timing and kind answers in the Step 3 table.
 
@@ -243,9 +276,30 @@ Use this when a person asks how a sentence should be labeled, or when two labels
 | A director's biography mentions AI experience | Generic | not company activity |
 | The subheading says "Risks related to AI" but the sentence describes a deployed tool | Current | the sentence decides, not where it appears |
 
+## Close calls: fixed answers
+
+Different models, and the same model on different runs, split most often on the cases below. Each row fixes the
+answer. Apply the first row that matches, and put at least 0.85 on its class unless the sentence also clearly states
+something that comes earlier in the priority order. Examples 35 to 46 in `references/examples.md` show each row.
+
+| # | The sentence | Answer |
+|---|---|---|
+| C1 | A product or brand name contains "AI", but the product does not perform AI (a battery "AI-1", a valve "AIR-5"), and the sentence says nothing about AI devices or AI markets | **NotAI** |
+| C2 | The same kind of product described as made for AI devices, AI phones, AI data centers or "the AI era" | **Demand** |
+| C3 | A supplier of a non-AI input (batteries, memory, power, cooling, components, materials) names AI devices or AI applications as a market, target, opportunity or next step, even with no sales yet and even in the future tense ("we are pursuing edge-AI applications") | **Demand**, not Plan or Generic |
+| C4 | A risk to such a supplier's ability to make or deliver products for AI markets | **Demand**, not Risk |
+| C5 | The subject presupposes the company's AI ("our use of AI", "our AI capabilities", "our AI tools") and the sentence asserts a threat, dependence or exposure about it ("rely on data that may raise privacy concerns", "may expose us to liability") | **Risk** |
+| C6 | A purpose or governance phrase plus a main clause stating AI work now ("To manage the risks of AI, we are developing an AI program under a review board") | **Current**: the main clause decides |
+| C7 | "We will continue to use, mature or expand [an AI tool already in use]" | **Current** |
+| C8 | Products or services that exist without AI "will be powered by", "will use" or "will add" AI | **Plan** |
+| C9 | A claim about AI with no "we", "our" or company product as subject ("AI has been instrumental in …", "AI can help clinicians …") | **Generic** |
+| C10 | The company's hardware or software that performs AI computation, applied to an AI workload ("applications using LLMs can use our processor to cut errors") | **Current** (an AI product) |
+| C11 | The target starts in the middle of a sentence ("("Acme"), a development-stage …") | Label the sentence joined to `prev` |
+| C12 | One item of a list (a patent title, a study, a field of expertise) | Read it with the lead-in: the company's AI patents, models or studies are **Current**; staff "expertise in AI" with no work stated is **Generic** |
+
 ## Examples
 
-Read all 34 worked examples in `references/examples.md` before labeling or answering a question. The labeling
+Read all 46 worked examples in `references/examples.md` before labeling or answering a question. The labeling
 pipeline sends them with these instructions, so there you already have them. Three of them:
 
 - "During [YEAR], we deployed a generative AI assistant to approximately 3,000 customer service representatives." → Current, concrete.
@@ -286,7 +340,7 @@ looks sensitive out of context. Solution: count it, label it by hand, and keep i
 
 | File | What it holds | Read it when |
 |---|---|---|
-| `references/examples.md` | the 34 worked examples | before labeling or answering a question (labeling and question modes) |
+| `references/examples.md` | the 46 worked examples | before labeling or answering a question (labeling and question modes) |
 | `references/measures.md` | how labels become firm-year variables, the established-method benchmark, the nested forecast tests | building measures (measures mode) |
 | `references/validation.md` | human labeling, quality bars, model choice, DSPy/GEPA tuning, calibration, distillation, hindsight checks, tests for this skill | validating, tuning, distilling or testing (validation mode) |
 | `references/papers.md` | full citations for the papers behind the benchmark measures, the tuning, the point-in-time check and the regression correction, and where each is used | citing a method or answering where a measure comes from (measures and validation modes) |

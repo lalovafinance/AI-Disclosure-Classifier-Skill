@@ -1,9 +1,9 @@
-# Worked examples (instruction version v0.4, 10-K only)
+# Worked examples (instruction version v0.6, 10-K only)
 
 These sentences are invented. They resemble 10-K language but are not taken from any filing, so they can never
 overlap the human-labeled test set. Each label is a research decision; change any you disagree with before human
 labeling starts, and update the examples whenever a rule in SKILL.md changes. This list is identical to Part 5 of
-`AI_Disclosure_Classifier_Skill_10K_v0.4.docx`.
+`AI_Disclosure_Classifier_Skill_10K_v0.6.docx`.
 
 Format: sentence → class, concrete flag. Reason. NotAI rows always have owner none, timing none, kind not_ai and concrete false.
 
@@ -58,3 +58,18 @@ Format: sentence → class, concrete flag. Reason. NotAI rows always have owner 
 32. "Our GPT segment gathers, processes and transports natural gas in the Permian Basin." → **NotAI**. Oil and gas segment.
 33. "The breeding program relies on AI and embryo transfer to improve herd genetics." → **NotAI**. Artificial insemination.
 34. "Subcontractors must name us as an additional insured (AI) on their liability policies." → **NotAI**. Insurance abbreviation.
+
+## Close calls (rows C1 to C12 in SKILL.md)
+
+35. "We shipped the first production units of our AIR-5 control valve to two pipeline operators." → **NotAI**. C1: a product name, the valve does not perform AI.
+36. "Our AIR-5 cells are designed for the power demands of AI-enabled laptops and wearables." → **Demand**, concrete. C2: a non-AI product made for AI devices.
+37. "Beyond industrial markets, we are pursuing opportunities to supply our capacitors to edge-AI devices." → **Demand**, not concrete. C3: a supplier naming AI devices as a target, even in the future tense.
+38. "If we cannot scale production, we may be unable to supply customers building AI servers." → **Demand**, not concrete. C4: a risk to supplying an AI market.
+39. "Our AI tools depend on customer data, and the use of that data may subject us to privacy claims." → **Risk**, not concrete. C5: the AI is presupposed; the sentence asserts dependence and exposure.
+40. "To address the risks of generative AI, we are building an internal assistant under the oversight of an AI review board." → **Current**, concrete. C6: the main clause states building now.
+41. "We will continue to expand our use of the machine learning scheduler we deployed in our plants last year." → **Current**, concrete. C7: continuing an AI tool already in use.
+42. "Our existing wellness programs will also be powered by our AI engine in the coming year." → **Plan**, concrete. C8: AI to be added to products that run without it today.
+43. "Artificial intelligence has been central to delivering more personal care." → **Generic**, not concrete. C9: no "we", "our" or company product.
+44. "Developers running large language models can use our search accelerator to reduce retrieval errors." → **Current**, concrete. C10: the company's hardware performs the AI computation.
+45. Target "("Acme"), a development-stage company specializing in computer vision." after prev "In [YEAR], we acquired all of the outstanding stock of Acme Vision Ltd." → **Current**, concrete. C11: label the joined sentence, a completed acquisition of an AI company.
+46. Target "expertise in machine learning and data science;" after a lead-in listing "the qualifications of our board" → **Generic**, not concrete. C12: expertise, no AI work stated.

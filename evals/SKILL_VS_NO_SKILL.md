@@ -20,7 +20,8 @@ consistent, but takes about 54% longer and costs about twice as much.
 
 ## Setups
 
-- **With the skill:** the v0.6 candidate (`experiments/skill_v06_candidate/`), not the published v0.4.
+- **With the skill:** the v0.6 rules, tested as a candidate (`experiments/skill_v06_candidate/`) and adopted afterwards,
+  on 2026-12-23, as version 0.6.0.
 - **Without the skill:** no skill installed. The prompt gives the six class names and the output format, but no
   definitions, rules or examples.
 - **Accuracy and consistency** with the skill come from the 50-filing runs of 2026-12-16 and 17 (Claude Code 2.1.330).
@@ -52,7 +53,7 @@ how well the skill transmits its definitions, more than how well Sonnet understa
 v0.6 was tuned on five of the filings, but the gain is the same on the other 45: 338 of 343 (98.5%) with the skill and
 286 of 343 (83.4%) without.
 
-On the 12 filings where the published v0.4 was also run, majority accuracy is 255 of 267 (95.5%) for v0.4, 259 (97.0%)
+On the 12 filings where v0.4, the earlier published version, was also run, majority accuracy is 255 of 267 (95.5%) for v0.4, 259 (97.0%)
 for v0.6 and 224 (83.9%) without a skill.
 
 ## Consistency

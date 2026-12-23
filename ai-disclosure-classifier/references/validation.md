@@ -1,6 +1,6 @@
 # Validating and tuning the classifier
 
-Instruction version v0.4 (10-K only). How to build human labels, measure accuracy, tune the instructions with DSPy, distill to a small model and check for hindsight. Matches Parts 6 and 9 of `AI_Disclosure_Classifier_Skill_10K_v0.4.docx`. Full citations for the papers named here are in `papers.md`.
+Instruction version v0.6 (10-K only). How to build human labels, measure accuracy, tune the instructions with DSPy, distill to a small model and check for hindsight. Matches Parts 6 and 9 of `AI_Disclosure_Classifier_Skill_10K_v0.6.docx`. Full citations for the papers named here are in `papers.md`.
 
 ## Contents
 1. Human labels
