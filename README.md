@@ -1,11 +1,29 @@
 # AI Disclosure Classifier Skill
 
+## Overview
+
 More and more companies talk about artificial intelligence in their annual reports, but counting how often a 10-K
 says "AI" doesn't tell you whether the company is actually doing anything with it. I built this skill to separate real
 AI activity, such as a company using or selling AI today, from plans, from demand created by customers' AI, from risk
 warnings and from general talk. I use these labels in my research project, *Does AI Talk Pay Off?*, to test whether
 companies that describe concrete AI activity go on to invest more in R&D and become more productive. I'm sharing the
 skill so others can label AI disclosures the same way, check the rules and help improve them.
+
+Sonnet 5.5 (high effort) with and without the skill, on 488 AI sentences from 50 10-Ks, three runs each:
+
+| | With the skill | Without the skill |
+|---|---|---|
+| **Accuracy:** majority label matches the judge | **97.5%** | 82.4% |
+| **Accuracy:** single run | **96.7%** | 82.8% |
+| **Consistency:** same label in all three runs | **95.7%** | 91.2% |
+| **Speed:** seconds per sentence | 1.55 | **1.00** |
+| **Speed:** median seconds per filing | 27 | **17** |
+| **Cost** per 100 sentences, per run | $0.68 | **$0.35** |
+
+"With the skill" is the version 0.6 candidate, not the published 0.4. "Without" gives Sonnet only the class names and
+the output format. Accuracy is measured against a Claude judge that follows the skill's own rules, not human labels, so
+it probably favors the skill. Speed and cost come from 20 of the filings. Details are in
+[`evals/SKILL_VS_NO_SKILL.md`](evals/SKILL_VS_NO_SKILL.md).
 
 A Claude skill that classifies sentences from 10-K filings that mention artificial intelligence into six classes:
 
