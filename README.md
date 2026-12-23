@@ -9,22 +9,6 @@ warnings and from general talk. I use these labels in my research project, *Does
 companies that describe concrete AI activity go on to invest more in R&D and become more productive. I'm sharing the
 skill so others can label AI disclosures the same way, check the rules and help improve them.
 
-Sonnet 5.5 (high effort) with and without the skill, on 488 AI sentences from 50 10-Ks, three runs each:
-
-| | With the skill | Without the skill |
-|---|---|---|
-| **Accuracy:** majority label matches the judge | **97.5%** | 82.4% |
-| **Accuracy:** single run | **96.7%** | 82.8% |
-| **Consistency:** same label in all three runs | **95.7%** | 91.2% |
-| **Speed:** seconds per sentence | 1.55 | **1.00** |
-| **Speed:** median seconds per filing | 27 | **17** |
-| **Cost** per 100 sentences, per run | $0.68 | **$0.35** |
-
-"With the skill" uses the version 0.6 rules. "Without" gives Sonnet only the class names and the output format.
-Accuracy is measured against a Claude judge that follows the skill's own rules, not human labels, so it probably
-favors the skill. Speed and cost come from 20 of the filings. Details are in
-[`evals/SKILL_VS_NO_SKILL.md`](evals/SKILL_VS_NO_SKILL.md).
-
 A Claude skill that classifies sentences from 10-K filings that mention artificial intelligence into six classes:
 
 | Class | Meaning | Example |
@@ -43,6 +27,24 @@ a short reason.
 them against a blinded Claude judge instead. The triggering tests and the TF-IDF baseline in
 `references/validation.md` have not been run yet. Version 0.6 replaced 0.4 on December 23, 2026; it adds fixed answers
 for close calls, which make different models agree more often.
+
+## Results
+
+Sonnet 5.5 (high effort) with and without the skill, on 488 AI sentences from 50 10-Ks, three runs each:
+
+| | With the skill | Without the skill |
+|---|---|---|
+| **Accuracy:** majority label matches the judge | **97.5%** | 82.4% |
+| **Accuracy:** single run | **96.7%** | 82.8% |
+| **Consistency:** same label in all three runs | **95.7%** | 91.2% |
+| **Speed:** seconds per sentence | 1.55 | **1.00** |
+| **Speed:** median seconds per filing | 27 | **17** |
+| **Cost** per 100 sentences, per run | $0.68 | **$0.35** |
+
+"With the skill" uses the version 0.6 rules. "Without" gives Sonnet only the class names and the output format.
+Accuracy is measured against a Claude judge that follows the skill's own rules, not human labels, so it probably
+favors the skill. Speed and cost come from 20 of the filings. Details are in
+[`evals/SKILL_VS_NO_SKILL.md`](evals/SKILL_VS_NO_SKILL.md).
 
 ## Contents
 
