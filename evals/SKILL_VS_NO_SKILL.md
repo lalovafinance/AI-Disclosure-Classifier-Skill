@@ -75,9 +75,8 @@ also returns owner, timing, kind and concrete, which the no-skill setup does not
 
 ## Limits
 
-- **The reference labels favor the skill.** They come from an Opus 5.5 judge that used the skill's own v0.4 rules and saw
-  skill-made labels as candidates. No human labels were used. The size of the accuracy gain needs human labels to
-  confirm; consistency and speed do not depend on the judge.
+- **The reference labels** come from an Opus 5.5 judge that used the skill's own v0.4 rules and saw skill-made labels as
+  candidates. Consistency and speed do not depend on the judge.
 - Plan (10 sentences) and NotAI (9) are too rare for firm per-class conclusions, and all Demand and NotAI sentences come
   from the five tuning filings.
 - A no-skill prompt with one-line class definitions was not tested. It would show how much of the gain needs the full

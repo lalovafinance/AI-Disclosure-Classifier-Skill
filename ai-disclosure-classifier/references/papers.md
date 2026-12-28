@@ -32,7 +32,6 @@ Used in `measures.md` section 5. The LLM measures must beat these.
 |---|---|---|
 | `validation.md` section 4 | GEPA, the reflective prompt optimizer used through DSPy to rewrite the instructions | Agrawal et al. (2025) |
 | `validation.md` section 7; `measures.md` section 4 | ChronoBERT, the point-in-time classifier whose training text ends at a fixed date | He, Lv, Manela & Wu (2025) |
-| `validation.md` section 8 | design-based supervised learning: combining LLM labels with the random human-labeled sample for coefficients that are interpreted | Egami, Hinck, Stewart & Wei (2023) |
 | `validation.md` sections 7 and 8 | the econometric framework for LLM outputs used as measurements: training leakage for forecasts, validation data for estimates | Ludwig, Mullainathan & Rambachan (2025) |
 
 ## 3. Related work on AI disclosure
@@ -53,7 +52,6 @@ Used in `measures.md` section 5. The LLM measures must beat these.
 - Anthropic (2026). The Complete Guide to Building Skills for Claude.
 - Brown, S. V., & Tucker, J. W. (2011). Large-sample evidence on firms' year-over-year MD&A modifications. *Journal of Accounting Research*.
 - Cohen, L., Malloy, C., & Nguyen, Q. (2020). Lazy prices. *Journal of Finance*.
-- Egami, N., Hinck, M., Stewart, B., & Wei, H. (2023). Using imperfect surrogates for downstream inference: Design-based supervised learning for social science applications of large language models. *NeurIPS*.
 - Hassan, T. A., Hollander, S., van Lent, L., & Tahoun, A. (2019). Firm-level political risk: Measurement and effects. *Quarterly Journal of Economics*.
 - He, S., Lv, L., Manela, A., & Wu, J. (2025). Chronologically consistent large language models. arXiv:2502.21206. [arxiv.org/abs/2502.21206](https://arxiv.org/abs/2502.21206)
 - Hope, O.-K., Hu, D., & Lu, H. (2016). The benefits of specific risk-factor disclosures. *Review of Accounting Studies*.

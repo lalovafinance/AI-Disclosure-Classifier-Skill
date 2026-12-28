@@ -71,8 +71,8 @@ overhead, so use the ratio between the models, not the amounts.
 
 **Bottom line:** on these 145 sentences, Sonnet 5.5 at high effort is at least as accurate as Opus 5.5 at medium
 effort, for about half the cost. Opus is somewhat more consistent across runs. The skill's own rule is to "choose the
-cheapest model that meets the bars", and on this evidence that is Sonnet. That conclusion should be confirmed on the
-human-labeled select set before it is final.
+cheapest model that meets the bars", and on this evidence that is Sonnet. That conclusion should be confirmed on
+more filings before it is final.
 
 ## Adding Haiku 5.5 (high)
 
@@ -116,7 +116,7 @@ It could still be worth testing as a first pass, with Sonnet relabeling what Hai
 A v0.5 candidate built from these themes was tested on the same records: see `experiments/README.md`.
 
 The judge proposed a rule fix on 34 of the 145 sentences (23%). They group into nine themes, below. Each needs
-human review, a new version number and updated examples before it is adopted.
+review, a new version number and updated examples before it is adopted.
 
 1. **Owner taken from context.**
    - AI claims with no "we", "our" or product ("AI has been instrumental in …", "Data and AI drives …") are Generic,
@@ -169,7 +169,7 @@ unchanged.
 
 ## Limits
 
-- There are no human labels; the judge is the reference. It is the same model family as one of the candidates, but
+- The judge is the reference. It is the same model family as one of the candidates, but
   it was blinded and in fact sided more often with Sonnet.
 - Plan appears once and NotAI only as one brand name. The Plan vs Current boundary, the one the skill flags as
   hardest, is barely tested.

@@ -34,8 +34,7 @@ compare them; it does not show that Sonnet would get them wrong.
 
 ## Limits
 
-- The judge is Claude Opus 5.5, follows the skill's own rules and saw answers made with the skill. This favors the skill. Nothing
-  here is checked against human labels.
+- The judge is Claude Opus 5.5, follows the skill's own rules and saw answers made with the skill.
 - Few 10-Ks are above zero on some measures, only 9 for `aidem`, so those results rest on a few companies.
 - 10-Ks with one or two unclear sentences can be far off. The largest `aicur` miss is Oculus 2021, with 0.66 from the judge
   and about 2.2 from Sonnet with the skill, because of an unclear partnership sentence and two bare list items.

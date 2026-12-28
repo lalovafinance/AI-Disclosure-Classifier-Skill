@@ -1,7 +1,7 @@
 # Worked examples (instruction version v0.6, 10-K only)
 
 These sentences are invented. They resemble 10-K language but are not taken from any filing, so they can never
-overlap the human-labeled test set. Each label is a research decision; change any you disagree with before human
+overlap the test set. Each label is a research decision; change any you disagree with before
 labeling starts, and update the examples whenever a rule in SKILL.md changes. This list is identical to Part 5 of
 `AI_Disclosure_Classifier_Skill_10K_v0.6.docx`.
 

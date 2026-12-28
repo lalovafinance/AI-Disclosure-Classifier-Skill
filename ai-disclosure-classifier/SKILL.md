@@ -26,7 +26,7 @@ labeling rules gets a new version number, and every label records the version it
 | A person asks how a sentence should be labeled, or two labels for it disagree | **Question** | this file and `references/examples.md` | a short answer in prose, then the JSON (see "Question mode") |
 | Numbers for a company's AI language from its labeled 10-K, or a comparison across years or peers | **Measures** | `references/measures.md`, section 3a | run `scripts/company_measures.py` (see "Company measures"); never calculate the numbers by hand |
 | Build the firm-year measures (AICur, AICurConc, AIPlan, AIDem, AIRisk, Agg), the established-method benchmark or the nested forecast tests | **Measures** | `references/measures.md` | follow that file; the sentence labels come from labeling mode |
-| Human labeling, quality bars, choosing the model, tuning with DSPy or GEPA, calibration, distillation, hindsight checks, or testing this skill | **Validation** | `references/validation.md` | follow that file |
+| Reference labels, quality bars, choosing the model, tuning with DSPy or GEPA, calibration, distillation, hindsight checks, or testing this skill | **Validation** | `references/validation.md` | follow that file |
 
 When these instructions are the system prompt of the labeling pipeline, the mode is always Labeling.
 
@@ -236,8 +236,8 @@ Return one JSON object per sentence, matching `assets/output_schema.json`:
 
 ## Question mode
 
-Use this when a person asks how a sentence should be labeled, or when two labels for the same sentence disagree
-(two human labelers, or the model and a person). The answer is for a person, so write it in prose:
+Use this when a person asks how a sentence should be labeled, or when two labels for the same sentence disagree.
+The answer is for a person, so write it in prose:
 
 1. Give the three answers (owner, timing, kind), the label and the concrete flag, quoting the phrase that decides it.
 2. Name what decides it: a rule in Step 3, a row in "Hard cases", or a worked example by its number in `references/examples.md`.
@@ -342,10 +342,10 @@ question mode; do not answer with bare JSON.
 generated inconsistently. Solution: the pipeline reruns the row; do not repair it by hand.
 
 **Error: the label does not follow from the owner, timing and kind answers.** Cause: either the three answers or the
-label is wrong. Solution: send the row to human review; these rows are the most useful for improving the rules.
+label is wrong. Solution: review the row; these rows are the most useful for improving the rules.
 
 **Error: the model refuses or returns no JSON.** Cause: usually a sentence about weapons, security or health that
-looks sensitive out of context. Solution: count it, label it by hand, and keep it in the refusal log.
+looks sensitive out of context. Solution: count it, keep it in the refusal log, and tell the user it has no label.
 
 ## Files
 
@@ -353,7 +353,7 @@ looks sensitive out of context. Solution: count it, label it by hand, and keep i
 |---|---|---|
 | `references/examples.md` | the 46 worked examples | before labeling or answering a question (labeling and question modes) |
 | `references/measures.md` | how labels become firm-year variables, the established-method benchmark, the nested forecast tests | building measures (measures mode) |
-| `references/validation.md` | human labeling, quality bars, model choice, DSPy/GEPA tuning, calibration, distillation, hindsight checks, tests for this skill | validating, tuning, distilling or testing (validation mode) |
+| `references/validation.md` | reference labels, quality bars, model choice, DSPy/GEPA tuning, calibration, distillation, hindsight checks, tests for this skill | validating, tuning, distilling or testing (validation mode) |
 | `references/papers.md` | full citations for the papers behind the benchmark measures, the tuning, the point-in-time check and the regression correction, and where each is used | citing a method or answering where a measure comes from (measures and validation modes) |
 | `assets/output_schema.json` | the JSON schema for the output | writing or checking labeling output (Step 5) |
 | `scripts/fetch_10k.py` | downloads a 10-K from SEC EDGAR by ticker or CIK | the user has no 10-K file yet (preparing records) |

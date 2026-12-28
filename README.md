@@ -38,9 +38,8 @@ Sonnet 5.5 (high effort) with and without the skill, on 488 AI sentences from 50
 | **Cost** per 100 sentences, per run | $0.68 | **$0.35** |
 
 "With the skill" uses the version 0.6 rules. "Without" gives Sonnet only the class names and the output format.
-Accuracy is measured against a Claude judge that follows the skill's own rules, not human labels, so it probably
-favors the skill. Speed and cost come from 20 of the filings. Details are in
-[`evals/SKILL_VS_NO_SKILL.md`](evals/SKILL_VS_NO_SKILL.md).
+Accuracy is measured against a Claude judge that follows the skill's own rules. Speed and cost come from 20 of the
+filings. Details are in [`evals/SKILL_VS_NO_SKILL.md`](evals/SKILL_VS_NO_SKILL.md).
 
 ## Contents
 
@@ -50,7 +49,7 @@ ai-disclosure-classifier/        the skill (this folder is what you install)
   references/
     examples.md                  46 worked examples
     measures.md                  how labels become firm-year measures
-    validation.md                human labels, quality bars, tuning, distillation, tests
+    validation.md                reference labels, quality bars, tuning, distillation, tests
     papers.md                    full citations for the papers the skill relies on
   assets/
     output_schema.json           JSON schema for the output

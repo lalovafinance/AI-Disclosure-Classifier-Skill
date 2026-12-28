@@ -1,7 +1,7 @@
 # Three cheap tests: v0.5 rules, bare prompt, Haiku-then-Sonnet cascade
 
 Run 2026-12-16 on the same 145 records from five 10-Ks as `../POOLED_REPORT.md`, scored against the same blinded
-Opus 5.5 judge labels. No human labels were used, so "accuracy" means agreement with that judge.
+Opus 5.5 judge labels. "Accuracy" means agreement with that judge.
 
 All new runs are Sonnet 5.5 at high effort, 3 runs per filing, with the setup in `../POOLED_REPORT.md`. Only the
 skill changes:
@@ -45,7 +45,7 @@ Numbers are in `results.json` (pooled, as in `../pooled_results.json`) and `casc
   hypothetical for "may"). Treat this as unscored, not as worse.
 - **Still wrong:** 3 sentences the judge calls Generic stay Current, and the 1 Plan sentence is still called Current.
 - **Caveat:** the nine themes came from these same 145 sentences, so the gain is likely overstated. v0.5 has to be
-  checked on new filings (and on human labels) before it replaces v0.4, and `references/examples.md` needs examples
+  checked on new filings before it replaces v0.4, and `references/examples.md` needs examples
   for the new rules.
 
 ### Bare prompt vs the full skill
@@ -121,7 +121,7 @@ labels (so any bias favors v0.4). Numbers are in `new_filings_results.json`; eac
 
 **Conclusion:** v0.5 holds up on new filings: it fixed the one sentence it targets and broke nothing. The evidence
 is still weak, because these filings rarely hit the hard boundaries. Before adopting v0.5: add worked examples for
-its new rules, and test it on harder sentences, ideally human-labeled and rich in Plan, Demand and Generic.
+its new rules, and test it on harder sentences, rich in Plan, Demand and Generic.
 
 ## v0.6: tuning for agreement across models
 
@@ -181,7 +181,7 @@ The pipeline should check that each returned id is in the input. A run with an u
 v0.6 makes the models agree on the hard cases it names: on the tuning filings, agreement across models went from 79% to 98% and Haiku reached Sonnet's accuracy. It did not hurt agreement on new filings, but those were already at the ceiling, so the held-out test cannot confirm that the gain generalizes.
 
 Next steps:
-1. **Test on harder held-out sentences.** These should be rich in Demand, Plan and Generic, ideally from 10-Ks of hardware suppliers and of firms with AI product names, and ideally human-labeled.
+1. **Test on harder held-out sentences.** These should be rich in Demand, Plan and Generic, ideally from 10-Ks of hardware suppliers and of firms with AI product names.
 2. **Add an id check to the pipeline** rather than relying on the prompt.
 3. **Keep the close-calls table short.** Haiku's slight loss of stability suggests that each extra row has a cost for small models.
 
@@ -259,7 +259,7 @@ They are candidates for v0.7 and are listed in each filing's `judge.json`.
 - **Haiku is the cost choice:** 96.4% on the new filings at about 1/13 of Sonnet's cost and 1/24 of Opus's. Sonnet is the accuracy choice. Opus medium is the most expensive and not the most accurate here.
 - **Agreement between models predicts accuracy.** All 205 sentences where the three agree match the judge, so a cheap screen is possible: run Haiku and Sonnet and send only their disagreements to review. This is the cascade idea, now with v0.6 numbers behind it.
 - **Caveats:**
-  - These are accuracy against one Opus judge, not human labels.
+  - These are accuracy against one Opus judge.
   - The judge saw only Sonnet's and Opus's labels as candidates, never Haiku's. This may favor the two candidate models a little; the judge still chose "neither" on 8 sentences.
   - The judge ran under v0.4 rules while the models ran under v0.6. v0.6's rows C1 to C12 are not in the judge's rules, but no class v0.6 changes most (Demand, NotAI) occurs in the new filings.
 

@@ -58,7 +58,7 @@ These are candidates for v0.5, not changes. Each would need a new version number
 
 - One filing and 19 sentences. Only Current and Risk occur, so this test cannot separate the models on Plan,
   Demand, Generic or NotAI. Those are the harder boundaries.
-- There are no human labels. The judge is a model from the same family as one candidate. Blinding reduces that
+- The judge, which sets the reference labels, is a model from the same family as one candidate. Blinding reduces that
   bias but does not remove it.
 - Each headless run uses about 63,000 input tokens, mostly Claude Code's own prompt plus the skill and examples. Cost
   per sentence in the Message Batches pipeline will be much lower; the ratio between the two models is the useful

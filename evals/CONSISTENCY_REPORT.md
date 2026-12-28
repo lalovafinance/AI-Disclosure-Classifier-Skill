@@ -42,7 +42,7 @@ the final labels almost fully stable: going from 3 runs to 5 changed the majorit
 example `envx26-7-017` came back as `envx26-1-017`), so 43 of its 725 labels could not be matched to their sentence.
 
 All three models are well above the usual bar for agreement (kappa 0.8 is "almost perfect"). The skill's own bar for
-two human labelers is kappa 0.7 (`references/validation.md`); each model agrees with itself more than that.
+two sets of reference labels is kappa 0.7 (`references/validation.md`); each model agrees with itself more than that.
 
 ## What varies
 
@@ -102,7 +102,7 @@ against the judge, Opus's from 90.3% to 93.1% and Haiku's from 69.7% to 80.7%.
 
 ## Limits
 
-- No human labels: accuracy means agreement with one Opus judge.
+- Accuracy means agreement with one Opus judge.
 - Runs 4 and 5 were made a few hours after runs 1 to 3 and with `--strict-mcp-config` (so no claude.ai
   connectors were loaded). Same Claude Code version, skill, records and prompt.
 - Five filings, 145 sentences. Plan has one sentence and NotAI nine.
