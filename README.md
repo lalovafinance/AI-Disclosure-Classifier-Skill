@@ -21,7 +21,8 @@ A Claude skill that classifies sentences from 10-K filings that mention artifici
 | **NotAI** | the keyword means something else | "Outbreaks of highly pathogenic AI (avian influenza)…" |
 
 For each sentence it returns one JSON object: the class, a probability for each class, a flag for concrete claims and
-a short reason.
+a short reason. It can also turn the labels into numbers for each company, such as how much of its AI talk is specific and
+current, and whether it sells AI or uses it itself ([how they are calculated](#how-the-numbers-are-calculated)).
 
 **Status:** version 0.6.0. The labeling rules are not yet validated against human labels. The tests in `evals/` score
 them against a blinded Claude judge instead. The triggering tests and the TF-IDF baseline in
@@ -117,8 +118,62 @@ python ai-disclosure-classifier/scripts/company_measures.py add labels.jsonl --m
 python ai-disclosure-classifier/scripts/company_measures.py panel measures.csv --out panel.csv
 ```
 
-The second command adds the change from the year before. The measures and how stable they are, are described in
-[`measures.md`](ai-disclosure-classifier/references/measures.md).
+The second command adds the change from the year before and, with `--industry`, the rank among peers.
+
+### How the numbers are calculated
+
+Each sentence label comes with a probability for each class, for example 80% Current and 20% Plan. The script adds up these
+probabilities instead of counting labels, so an unclear sentence counts partly in each class. Most sums are then divided by
+the length of the 10-K, so that long filings do not score higher just for being long:
+
+> measure = 10,000 × sum of the probabilities ÷ number of words in the sections used
+
+| Measure | What it tells you | What is added up | Divided by |
+|---|---|---|---|
+| `ai_talk` | how much it talks about AI | 1 − P(NotAI), all sentences | words |
+| `aicur` | AI activity now | P(Current) | words |
+| `aicur_conc` | specific AI activity now | P(Current), concrete sentences only | words |
+| `aisell` | AI in what it sells | P(Current), sentences of kind `sell` | words |
+| `aiuse` | AI in its own operations | P(Current), sentences of kind `use` | words |
+| `aiplan` | plans | P(Plan) | words |
+| `aidem` | demand from customers' AI | P(Demand) | words |
+| `airisk` | AI risks | P(Risk), also in Item 1A | words, with Item 1A |
+| `substance_share` | how much of the talk is specific and current | P(Current), concrete sentences only | 1 − P(NotAI), all sentences |
+| `product_share` | selling AI, against using or building it | P(Current), kind `sell` | P(Current), all kinds |
+
+The words and sentences come from Items 1 (business) and 7 (management's discussion); only `airisk` adds Item 1A (risk
+factors). The two shares run from 0 to 1 and are not divided by words. The classifier sets the kind and the concrete flag
+for each sentence. A sentence repeated in the filing counts once.
+
+**Example** with made-up sentences: 20,000 words in Items 1 and 7, and 10,000 in Item 1A.
+
+| Sentence | Item | Kind | Concrete | Probabilities |
+|---|---|---|---|---|
+| "Our software uses machine learning to detect fraud for banks." | 1 | sell | yes | Current 0.9, Generic 0.1 |
+| "We use AI to schedule our service calls and are extending it to billing." | 7 | use | yes | Current 0.8, Plan 0.2 |
+| "We intend to build an AI assistant for our customers." | 1 | build | no | Plan 0.9, Current 0.1 |
+| "AI data centers raised demand for our cooling units." | 7 | demand | yes | Demand 0.9, Generic 0.1 |
+| "AI is changing every industry." | 1 | general | no | Generic 1.0 |
+| "Our AI tools could make errors that harm our reputation." | 1A | threat | no | Risk 1.0 |
+
+- `aicur` = 10,000 × (0.9 + 0.8 + 0.1) ÷ 20,000 = **0.90**
+- `aicur_conc` = 10,000 × (0.9 + 0.8) ÷ 20,000 = **0.85**
+- `aiplan` = 10,000 × (0.2 + 0.9) ÷ 20,000 = **0.55**
+- `airisk` = 10,000 × 1.0 ÷ 30,000 = **0.33**
+- `substance_share` = (0.9 + 0.8) ÷ 5 sentences = **0.34**
+- `product_share` = 0.9 ÷ (0.9 + 0.8 + 0.1) = **0.50**
+
+**Comparisons.** The change (`d_`) is this year's value minus the value of the 10-K about a year earlier. The percentile (`pct_`)
+is the share of companies in the same industry and fiscal year with a lower value, with ties counted half. It needs at least 10
+companies.
+
+**When a number is blank or rough.** A blank means unknown, not zero: the sections have under 2,000 words, Item 1A was not
+labeled, or there is too little AI text for a share. The `note` column marks 10-Ks with fewer than five AI sentences. If only a
+random sample of the sentences was labeled, the sums are scaled up to the full number and the row is marked `sample`; the
+`add` command itself requires a label for every sentence.
+
+The numbers describe what a company writes, not whether it is true, and have not been shown to predict anything. How stable each
+measure is can be found in [`measures.md`](ai-disclosure-classifier/references/measures.md).
 
 ## Evaluations
 
