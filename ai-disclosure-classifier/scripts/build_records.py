@@ -5,9 +5,10 @@
 
 FILING is the 10-K's primary HTML document (.htm, .html, or gzipped .gz), e.g. from fetch_10k.py.
 
-Writes two files:
+Writes three files:
   OUT             one classifier input per line: id, target, prev, next, subheading (what SKILL.md expects)
   OUT.meta.jsonl  id, item (1, 1A or 7) and the matched AI terms, for building measures; never sent to the model
+  OUT.words.json  number of words in Items 1, 1A and 7, for building measures
 
 Rules (references/measures.md section 2):
   - AI sentences are those matching the dictionary in tenk_parse.py, in Items 1, 1A and 7.
@@ -139,6 +140,7 @@ def main():
     with meta.open("w", encoding="utf-8") as f:
         for r in records:
             f.write(json.dumps({k: r[k] for k in ("id", "item", "terms")}) + "\n")
+    meta.with_name(meta.name.replace(".meta.jsonl", ".words.json")).write_text(json.dumps(words) + "\n", encoding="utf-8")
     print(f"{len(records)} AI sentences -> {out} (items and terms -> {meta})")
     for code in ("1", "1a", "7"):
         n = sum(r["item"] == code for r in records)

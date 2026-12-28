@@ -1,7 +1,7 @@
 # From sentence labels to firm-year measures (v0.6, 10-K only)
 
 This file turns classifier output into the variables used in the forecasting model. It matches Part 8 of
-`AI_Disclosure_Classifier_Skill_10K_v0.6.docx`. The equations of the forecasting model are in the research
+`AI_Disclosure_Classifier_Skill_10K_v0.6.docx`, except for section 3a, which was added later. The equations of the forecasting model are in the research
 project's `Model_Specification_RD_and_Productivity_v2.docx`, which is not part of this skill.
 
 ## 1. Timing
@@ -34,6 +34,45 @@ $$
 | NotAI | | | dropped; its share by year is reported to check the dictionary |
 
 Because the keyword total stays in the model, each class coefficient is measured relative to Generic sentences.
+
+## 3a. One row of numbers per 10-K
+
+`scripts/company_measures.py` calculates the measures above and five more from the labels of one 10-K:
+
+| Column | What it tells you | Formula |
+|---|---|---|
+| `ai_talk` | how much the company talks about AI | sentences, less P(NotAI), per 10,000 words |
+| `aicur`, `aicur_conc`, `aiplan`, `aidem`, `airisk` | the five measures of section 3 | as above |
+| `aisell` | AI in what it sells | P(Current) of sentences with kind `sell`, per 10,000 words |
+| `aiuse` | AI in its own operations | the same for kind `use` |
+| `substance_share` | how much of its AI talk is specific, current activity | concrete Current / all AI sentences |
+| `product_share` | selling AI, against using, building or investing in it | `sell` / all Current |
+
+All but `airisk` use Items 1 and 7. The kinds `build` and `invest` count in `aicur` and `product_share` but have no column of
+their own, because such a column was unreliable (0.57 on the split-half test below).
+
+**Reading a row.** Blank means unknown or undefined, never zero: Items 1 and 7 have under 2,000 words, Item 1A was not
+labeled, or a share has less than half an expected sentence below the line. `note` marks fewer than five AI sentences (rough numbers)
+and 10-Ks where only a sample was labeled. Read `aicur` together with the two shares. One company in the test, a maker of
+less-lethal launchers, had a high `aicur` (7.0) and `substance_share` (0.91) but a `product_share` of 0: its AI ran its advertising.
+
+**Test results.** *Split-half*: agreement between two random halves of a 10-K's labels, on 1,173 10-Ks with six or more. *Rerun*: average
+rank agreement between three labeling runs of Sonnet 5.5 on 45 10-Ks; the many zeros raise it.
+
+| Column | Split-half | Rerun | Rank correlation with the number of AI sentences per word |
+|---|---|---|---|
+| `aicur` | 0.95 | 0.999 | 0.83 |
+| `aicur_conc` | 0.88 | 0.98 | 0.73 |
+| `aisell` | 0.88 | 0.999 | 0.68 |
+| `aidem` | 0.81 | 0.82 | 0.37 |
+| `substance_share` | 0.74 | 0.96 | 0.10 |
+| `product_share` | 0.69 | 0.998 | 0.23 |
+| `aiuse` | 0.65 | 0.97 | 0.24 |
+| `aiplan` | 0.59 | 0.95 | 0.50 |
+| `airisk` | not tested | 0.998 | not tested |
+
+`aiplan` is weak, because few sentences are plans. These results show that the numbers are stable, not that they are right or
+that they predict anything. Most of the 10-Ks tested were chosen because they mention AI, so typical values for all companies are lower.
 
 ## 4. Variants for robustness
 

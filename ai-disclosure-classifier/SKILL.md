@@ -24,6 +24,7 @@ labeling rules gets a new version number, and every label records the version it
 | One or more sentence records (`id`, `target`, `prev`, `next`, `subheading`), from the pipeline or pasted by the user | **Labeling** | this file and `references/examples.md` | one JSON object per sentence and nothing else (Step 5) |
 | A 10-K (a file, a ticker or a CIK) instead of sentence records | **Preparing records**, then Labeling | "Preparing sentence records" below | the records file, then one JSON object per sentence |
 | A person asks how a sentence should be labeled, or two labels for it disagree | **Question** | this file and `references/examples.md` | a short answer in prose, then the JSON (see "Question mode") |
+| Numbers for a company's AI language from its labeled 10-K, or a comparison across years or peers | **Measures** | `references/measures.md`, section 3a | run `scripts/company_measures.py` (see "Company measures"); never calculate the numbers by hand |
 | Build the firm-year measures (AICur, AICurConc, AIPlan, AIDem, AIRisk, Agg), the established-method benchmark or the nested forecast tests | **Measures** | `references/measures.md` | follow that file; the sentence labels come from labeling mode |
 | Human labeling, quality bars, choosing the model, tuning with DSPy or GEPA, calibration, distillation, hindsight checks, or testing this skill | **Validation** | `references/validation.md` | follow that file |
 
@@ -86,7 +87,17 @@ scripts in `scripts/`. They need Python 3.9 or later and no packages.
    missed. If the script prints parse warnings, read some records first and tell the user what looks wrong:
    `fragments` means broken sentences, `token:X` means a product name such as X may be counted as AI, and
    `long_section:N` means item N runs past its end. Then label every record in `records.jsonl`. The item for each
-   record is in `records.meta.jsonl`, for the measures only. Do not show it to the labeler.
+   record is in `records.meta.jsonl` and the word counts are in `records.words.json`, for the measures only. Do not show it to the labeler.
+
+## Company measures
+
+When the user wants numbers for a company, label **every** record of its 10-K, save the output as `labels.jsonl`, then run:
+
+`python scripts/company_measures.py add labels.jsonl --meta records.meta.jsonl --words records.words.json --cik CIK --company "NAME" --report-date YYYY-MM-DD --out measures.csv`
+
+It adds one row per 10-K. With several rows, `python scripts/company_measures.py panel measures.csv --out panel.csv` adds the change
+from the year before and, with `--industry FILE` (columns `cik, industry`), the percentile among peers. When you present the
+numbers, say in words what each one means, pass on the `note` column, and do not present them as a forecast or as investment advice.
 
 ## Instructions
 
@@ -347,4 +358,5 @@ looks sensitive out of context. Solution: count it, label it by hand, and keep i
 | `assets/output_schema.json` | the JSON schema for the output | writing or checking labeling output (Step 5) |
 | `scripts/fetch_10k.py` | downloads a 10-K from SEC EDGAR by ticker or CIK | the user has no 10-K file yet (preparing records) |
 | `scripts/build_records.py` | turns a 10-K into masked sentence records | preparing records |
+| `scripts/company_measures.py` | turns the labels of a 10-K into one row of measures; compares years and peers | calculating measures (measures mode) |
 | `scripts/tenk_parse.py`, `scripts/positioned_html.py` | HTML to text, Items 1/1A/7, sentence splitting, the AI dictionary | used by build_records.py; read only to explain or change how sentences are found |

@@ -61,11 +61,13 @@ ai-disclosure-classifier/        the skill (this folder is what you install)
   scripts/                       Python 3.9+, standard library only
     fetch_10k.py                 download a 10-K from SEC EDGAR by ticker or CIK
     build_records.py             turn a 10-K into masked sentence records
+    company_measures.py          turn the labels into numbers for each company and 10-K
     tenk_parse.py                HTML to text, Items 1/1A/7, sentences, AI dictionary
     positioned_html.py           paragraphs and headings for page-layout filings
 docs/
   AI_Disclosure_Classifier_Skill_10K_v0.6.docx   full specification
 evals/                           tests on 50 10-Ks (not part of the skill)
+tests/                           checks for company_measures.py: python tests/test_measures.py
 ```
 
 ## Install
@@ -100,8 +102,23 @@ python ai-disclosure-classifier/scripts/build_records.py filings/1000228_..._hsi
 ```
 
 `records.jsonl` holds one classifier input per AI sentence. `records.meta.jsonl` holds each sentence's 10-K item,
-which the measures need but the model must not see. Check the records for people's names and replace them with
+and `records.words.json` the number of words per item. The measures need both, but the model must not see them. Check the records for people's names and replace them with
 `[PERSON]`; the script masks only the company's name and years.
+
+### From labels to numbers for each company
+
+`company_measures.py` turns the labels of one 10-K into one row of numbers: how much the company talks about AI, how much
+of it is current activity, plans, demand or risk, whether it sells AI or uses it itself, and how much of the talk is
+specific. Save the labels as `labels.jsonl`, then:
+
+```
+python ai-disclosure-classifier/scripts/company_measures.py add labels.jsonl --meta records.meta.jsonl \
+    --words records.words.json --cik 1000228 --company "Henry Schein" --report-date 2025-12-27 --out measures.csv
+python ai-disclosure-classifier/scripts/company_measures.py panel measures.csv --out panel.csv
+```
+
+The second command adds the change from the year before. The measures and how stable they are, are described in
+[`measures.md`](ai-disclosure-classifier/references/measures.md).
 
 ## Evaluations
 
