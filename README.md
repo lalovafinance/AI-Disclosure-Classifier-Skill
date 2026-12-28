@@ -24,11 +24,6 @@ For each sentence it returns one JSON object: the class, a probability for each 
 a short reason. It can also turn the labels into numbers for each company, such as how much of its AI talk is specific and
 current, and whether it sells AI or uses it itself ([how they are calculated](#how-the-numbers-are-calculated)).
 
-**Status:** version 0.6.0. The labeling rules are not yet validated against human labels. The tests in `evals/` score
-them against a blinded Claude judge instead. The triggering tests and the TF-IDF baseline in
-`references/validation.md` have not been run yet. Version 0.6 replaced 0.4 on December 23, 2026; it adds fixed answers
-for close calls, which make different models agree more often.
-
 ## Results
 
 Sonnet 5.5 (high effort) with and without the skill, on 488 AI sentences from 50 10-Ks, three runs each:
