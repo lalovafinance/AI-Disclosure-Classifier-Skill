@@ -140,23 +140,43 @@ The words and sentences come from Items 1 (business) and 7 (management's discuss
 factors). The two shares run from 0 to 1 and are not divided by words. The classifier sets the kind and the concrete flag
 for each sentence. A sentence repeated in the filing counts once.
 
-**Example** with made-up sentences: 20,000 words in Items 1 and 7, and 10,000 in Item 1A.
+**Example: Playtika's 10-K for 2024.** Playtika makes mobile games. This [10-K](https://www.sec.gov/Archives/edgar/data/1828016/000182801625000011/),
+filed in 2025, has 14,480 words in Items 1 and 7, 35,828 in Item 1A, and 12 AI sentences, none of them in Item 7. The labels are from one run of
+Sonnet 5.5 with the skill. The sentences are summarized here; the full text and labels are in
+[`evals/playtika-2025`](evals/playtika-2025).
 
-| Sentence | Item | Kind | Concrete | Probabilities |
+| What the sentence says | Item | Kind | Concrete | Probabilities |
 |---|---|---|---|---|
-| "Our software uses machine learning to detect fraud for banks." | 1 | sell | yes | Current 0.9, Generic 0.1 |
-| "We use AI to schedule our service calls and are extending it to billing." | 7 | use | yes | Current 0.8, Plan 0.2 |
-| "We intend to build an AI assistant for our customers." | 1 | build | no | Plan 0.9, Current 0.1 |
-| "AI data centers raised demand for our cooling units." | 7 | demand | yes | Demand 0.9, Generic 0.1 |
-| "AI is changing every industry." | 1 | general | no | Generic 1.0 |
-| "Our AI tools could make errors that harm our reputation." | 1A | threat | no | Risk 1.0 |
+| Its platform runs on machine learning and AI engines for marketing, game operations and monetization | 1 | use | yes | Current 0.95, Generic 0.03, Plan 0.02 |
+| A studio suite in development uses generative AI for artwork and customer support | 1 | build | yes | Current 0.86, Plan 0.11, Generic 0.03 |
+| It automates the making of promotional content with generative AI | 1 | use | yes | Current 0.95, Generic 0.03, Plan 0.02 |
+| Its support agents get suggestions from large language models | 1 | use | yes | Current 0.94, Plan 0.03, Generic 0.03 |
+| A marketing suite has AI models that recommend how to spend budgets | 1 | sell | yes | Current 0.94, Generic 0.05, Plan 0.01 |
+| A testing tool gives AI recommendations | 1 | use | yes | Current 0.93, Generic 0.06, Plan 0.01 |
+| It has software to support AI and machine learning models | 1 | build | no | Current 0.88, Generic 0.10, Plan 0.02 |
+| Laws it may face, including AI rules such as the EU AI Act | 1 | regulation | yes | Risk 0.93, Generic 0.07 |
+| The rest of that sentence: the U.S. executive order on AI | 1 | regulation | yes | Risk 0.93, Generic 0.07 |
+| AI rules such as the EU AI Act, in the risk factors | 1A | regulation | yes | Risk 0.94, Generic 0.06 |
+| The rest of that sentence: possible penalties and new compliance duties | 1A | regulation | yes | Risk 0.95, Generic 0.05 |
+| Attackers use AI to get around security controls | 1A | threat | yes | Risk 0.95, Generic 0.05 |
 
-- `aicur` = 10,000 × (0.9 + 0.8 + 0.1) ÷ 20,000 = **0.90**
-- `aicur_conc` = 10,000 × (0.9 + 0.8) ÷ 20,000 = **0.85**
-- `aiplan` = 10,000 × (0.2 + 0.9) ÷ 20,000 = **0.55**
-- `airisk` = 10,000 × 1.0 ÷ 30,000 = **0.33**
-- `substance_share` = (0.9 + 0.8) ÷ 5 sentences = **0.34**
-- `product_share` = 0.9 ÷ (0.9 + 0.8 + 0.1) = **0.50**
+The first seven sentences are about current AI. Adding up the probabilities in Items 1 and 7:
+
+- `aicur` = 10,000 × 6.45 ÷ 14,480 = **4.45**
+- `aicur_conc` = 10,000 × 5.57 ÷ 14,480 = **3.85** (without the seventh sentence, which is not concrete)
+- `aiuse` = 10,000 × 3.77 ÷ 14,480 = **2.60** (four sentences of kind `use`)
+- `aisell` = 10,000 × 0.94 ÷ 14,480 = **0.65** (one sentence of kind `sell`)
+- `aiplan` = 10,000 × 0.22 ÷ 14,480 = **0.15**
+- `airisk` = 10,000 × (1.86 + 2.84) ÷ 50,308 = **0.93** (with the three sentences and the words of Item 1A)
+- `substance_share` = 5.57 ÷ 9 sentences = **0.62**
+- `product_share` = 0.94 ÷ 6.45 = **0.15**
+
+In words: most of what Playtika writes about AI in these sections is specific and current, and it mainly uses AI to run its
+own games and marketing. Little of it is about AI in what it sells.
+
+**One label can matter.** The judge labeled the marketing suite (fifth row) `use`, because it is Playtika's own tool, while this
+run said `sell`. With the judge's kind, `aisell` and `product_share` would be 0 and `aiuse` would be 3.25. `aicur` would not
+change. With only a few AI sentences, read the split between selling and using AI with care.
 
 **Comparisons.** The change (`d_`) is this year's value minus the value of the 10-K about a year earlier. The percentile (`pct_`)
 is the share of companies in the same industry and fiscal year with a lower value, with ties counted half. It needs at least 10
