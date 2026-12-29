@@ -3,19 +3,26 @@
 ## Overview
 
 More and more companies talk about artificial intelligence in their annual reports, but counting how often a 10-K
-says "AI" doesn't tell you whether the company is actually doing anything with it. I built this Claude skill to find out.
-It reads each sentence that mentions AI and decides whether it describes real activity today, a plan, demand created by
-customers' AI, a risk, or just general talk. It then combines these labels into a few numbers for each company, by adding
-up the sentences of each type and dividing by the length of the text, so that a longer filing doesn't score higher just
-for being long. The numbers show how much of a company's AI talk is specific and about today, and whether it sells AI or
-uses it itself, which makes it possible to compare companies and follow them over time. I use the labels in my research project,
-*Does AI Talk Pay Off?*, to test whether companies that describe concrete AI activity go on to invest more in R&D and
-become more productive. I'm sharing the skill so others can label AI disclosures the same way, check the rules and help
-improve them.
+says "AI" doesn't tell you whether the company is actually doing anything with it. This skill makes Claude more accurate
+when it analyzes what a 10-K says about AI, and lets it turn that qualitative information into a single quantitative
+profile of the company. The profile shows how much of a company's AI talk is specific and about today, and whether it
+sells AI or uses it itself, which makes it possible to compare companies and follow them over time.
 
-## The six classes
+## Technical specification
 
-Each sentence that mentions AI goes into one of six classes:
+The skill works in two main steps: it classifies every sentence about AI in a 10-K, then turns those labels into one row
+of numbers for that 10-K.
+
+### Step 1: Classify the sentences
+
+Scripts pull the sentences that mention AI from the business section (Item 1), the risk factors (Item 1A) and
+management's discussion (Item 7), and hide the company's name and the years so that Claude judges only the words. The skill
+then primes Claude with context on how to read the language of 10-Ks: written rules, fixed answers for close calls and
+46 worked examples. The design draws on research on company filings. For example, the split between real activity, general
+talk and risk warnings comes from work on AI washing (Woo, working paper). The papers are listed in
+[`papers.md`](ai-disclosure-classifier/references/papers.md).
+
+Claude puts each sentence into one of six classes:
 
 | Class | Meaning | Example |
 |---|---|---|
@@ -26,9 +33,24 @@ Each sentence that mentions AI goes into one of six classes:
 | **Generic** | talk about AI with no activity by the company | "AI is transforming the way financial services are delivered." |
 | **NotAI** | the keyword means something else | "Outbreaks of highly pathogenic AI (avian influenza)…" |
 
-For each sentence, the skill returns the class, a probability for each class, whether the claim is specific, and a short
-reason. [How the numbers are calculated](#how-the-numbers-are-calculated) shows how these become numbers for a company,
-with Playtika's 10-K as an example.
+It also gives a probability for each class, says whether the claim is specific, notes the kind of activity (such as using,
+selling or building AI) and adds a short reason.
+
+### Step 2: Turn the labels into numbers
+
+A script then combines all the labels from one 10-K into one row of numbers:
+
+1. **Add up each type of sentence.** The script adds the probabilities rather than counting labels, so a sentence that
+   could fit two classes counts partly toward each.
+2. **Adjust for length.** Each total is divided by the number of words in the sections it comes from and shown per 10,000
+   words, so a longer filing doesn't score higher just for being long.
+3. **Calculate two shares.** One is how much of the AI talk is specific and about today. The other is how much of the
+   current AI activity is in what the company sells, rather than what it uses or builds.
+4. **Compare.** With more than one 10-K, the script can add the change from the year before and the rank among companies in
+   the same industry.
+
+The formulas and a full example with Playtika's 10-K are in
+[How the numbers are calculated](#how-the-numbers-are-calculated).
 
 ## Results
 
