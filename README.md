@@ -21,8 +21,18 @@ A Claude skill that classifies sentences from 10-K filings that mention artifici
 | **NotAI** | the keyword means something else | "Outbreaks of highly pathogenic AI (avian influenza)…" |
 
 For each sentence it returns one JSON object: the class, a probability for each class, a flag for concrete claims and
-a short reason. It can also turn the labels into numbers for each company, such as how much of its AI talk is specific and
-current, and whether it sells AI or uses it itself ([how they are calculated](#how-the-numbers-are-calculated)).
+a short reason.
+
+The skill can also turn the labels from a company's 10-K into a set of numbers. They show how much the company talks about
+AI, how much of that is about what it does today, its plans, demand from customers' AI or risks, and whether it sells AI or
+uses it itself. To get them, a script adds up the AI sentences of each type and divides by the length of the 10-K sections
+they come from, so a company doesn't score higher just because its filing is longer. A sentence that could fit two types
+counts partly toward each. Two of the numbers are shares instead: how much of the AI talk is specific and about today, and
+how much of the current AI activity is in what the company sells.
+
+For example, Playtika's 10-K for 2024 scores 4.45 for current AI activity, which means about 4 to 5 sentences' worth for
+every 10,000 words. The formulas and the full example are in
+[How the numbers are calculated](#how-the-numbers-are-calculated).
 
 ## Results
 
