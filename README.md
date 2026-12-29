@@ -3,13 +3,19 @@
 ## Overview
 
 More and more companies talk about artificial intelligence in their annual reports, but counting how often a 10-K
-says "AI" doesn't tell you whether the company is actually doing anything with it. I built this skill to separate real
-AI activity, such as a company using or selling AI today, from plans, from demand created by customers' AI, from risk
-warnings and from general talk. I use these labels in my research project, *Does AI Talk Pay Off?*, to test whether
-companies that describe concrete AI activity go on to invest more in R&D and become more productive. I'm sharing the
-skill so others can label AI disclosures the same way, check the rules and help improve them.
+says "AI" doesn't tell you whether the company is actually doing anything with it. I built this Claude skill to find out.
+It reads each sentence that mentions AI and decides whether it describes real activity today, a plan, demand created by
+customers' AI, a risk, or just general talk. It then combines these labels into a few numbers for each company, by adding
+up the sentences of each type and dividing by the length of the text, so that a longer filing doesn't score higher just
+for being long. The numbers show how much of a company's AI talk is specific and about today, and whether it sells AI or
+uses it itself, which makes it possible to compare companies and follow them over time. I use the labels in my research project,
+*Does AI Talk Pay Off?*, to test whether companies that describe concrete AI activity go on to invest more in R&D and
+become more productive. I'm sharing the skill so others can label AI disclosures the same way, check the rules and help
+improve them.
 
-A Claude skill that classifies sentences from 10-K filings that mention artificial intelligence into six classes:
+## The six classes
+
+Each sentence that mentions AI goes into one of six classes:
 
 | Class | Meaning | Example |
 |---|---|---|
@@ -20,19 +26,9 @@ A Claude skill that classifies sentences from 10-K filings that mention artifici
 | **Generic** | talk about AI with no activity by the company | "AI is transforming the way financial services are delivered." |
 | **NotAI** | the keyword means something else | "Outbreaks of highly pathogenic AI (avian influenza)…" |
 
-For each sentence it returns one JSON object: the class, a probability for each class, a flag for concrete claims and
-a short reason.
-
-The skill can also turn the labels from a company's 10-K into a set of numbers. They show how much the company talks about
-AI, how much of that is about what it does today, its plans, demand from customers' AI or risks, and whether it sells AI or
-uses it itself. To get them, a script adds up the AI sentences of each type and divides by the length of the 10-K sections
-they come from, so a company doesn't score higher just because its filing is longer. A sentence that could fit two types
-counts partly toward each. Two of the numbers are shares instead: how much of the AI talk is specific and about today, and
-how much of the current AI activity is in what the company sells.
-
-For example, Playtika's 10-K for 2024 scores 4.45 for current AI activity, which means about 4 to 5 sentences' worth for
-every 10,000 words. The formulas and the full example are in
-[How the numbers are calculated](#how-the-numbers-are-calculated).
+For each sentence, the skill returns the class, a probability for each class, whether the claim is specific, and a short
+reason. [How the numbers are calculated](#how-the-numbers-are-calculated) shows how these become numbers for a company,
+with Playtika's 10-K as an example.
 
 ## Results
 
