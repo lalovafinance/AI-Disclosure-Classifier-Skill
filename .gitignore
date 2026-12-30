@@ -12,3 +12,9 @@ filings/
 __pycache__/
 *.pyc
 ~$*
+
+# student training outputs and local datasets
+training/data/
+training/runs/
+*.egg-info/
+.pytest_cache/
