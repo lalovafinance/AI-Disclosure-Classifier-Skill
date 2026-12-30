@@ -1,0 +1,64 @@
+# Unquantized bf16 LoRA training config for Qwen/Qwen3.5-2B on a 12 GB RTX 4070 Ti.
+# Drop-in compatible with other HF backbones (e.g., Qwen/Qwen3-4B, microsoft/deberta-v3-large).
+
+model:
+  name_or_path: "Qwen/Qwen3.5-2B"
+  dtype: "bfloat16"
+  attn_implementation: "sdpa"
+  drop_vision_tower: true         # Qwen3.5-2B is natively multimodal; drop unused visual tower for text-only 10-K records
+  gradient_checkpointing: true
+  max_input_length: 448           # Covers [SUBHEADING] + [PREV] + [TARGET] + [NEXT]
+  max_why_length: 48              # Train-only auxiliary `why` rationale tokens (<= 25 words)
+  head_hidden_dim: 512
+  head_dropout: 0.1
+
+lora:
+  enabled: true
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  # Covers both full Gated Attention (q/k/v/o_proj), Gated DeltaNet (in_proj_*/out_proj), and MLP layers.
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "in_proj_qkv"
+    - "in_proj_z"
+    - "in_proj_b"
+    - "in_proj_a"
+    - "out_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+loss:
+  probs_kl_weight: 2.0            # Primary soft-target distillation loss on 6-class teacher probs
+  owner_weight: 0.5               # Step 2 auxiliary head
+  timing_weight: 0.5              # Step 2 auxiliary head
+  kind_weight: 1.0                # Step 2 auxiliary head (also needed by company_measures.py for aisell/aiuse)
+  concrete_weight: 0.75           # Step 4 concrete flag (needed for aicur_conc & substance_share)
+  consistency_weight: 0.5         # Penalizes Step 3 probs that contradict predicted (owner, timing, kind)
+  why_lm_weight: 0.25             # Train-only Distilling Step-by-Step loss on teacher `why`; set 0.0 to disable
+  use_class_balanced_ce: false    # Keep false when distilling calibrated soft probs; enable only for extreme imbalance ablations
+
+training:
+  seed: 42
+  output_dir: "runs/qwen3_5_2b_bf16"
+  epochs: 5
+  batch_size: 4                   # Micro-batch size (safe for 12 GB VRAM in pure bf16)
+  eval_batch_size: 16
+  grad_accum_steps: 8             # Effective batch size = 32
+  learning_rate: 2.0e-4           # LoRA + classification heads learning rate
+  head_learning_rate: 5.0e-4      # Slightly higher LR for freshly initialized classification heads
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  num_workers: 0                  # 0 is safest on Windows multiprocessing
+  log_every_steps: 10
+  calibrate_on_select: true
+
+data:
+  train_path: "data/train.jsonl"
+  select_path: "data/select.jsonl"
+  test_path: "data/test.jsonl"

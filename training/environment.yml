@@ -1,0 +1,29 @@
+# Conda environment for unquantized bf16 LoRA distillation of Qwen/Qwen3.5-2B on Windows/Linux CUDA GPUs.
+#
+# Create:
+#   conda env create -f training/environment.yml
+#   conda activate ai-disclosure-student
+#
+# Check `nvidia-smi` first: pin matches CUDA 13.x drivers (cu132); use `cu128` + `torch==2.11.0+cu128` on older CUDA 12.8 drivers.
+name: ai-disclosure-student
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip>=24.0
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu132
+      - torch==2.16.0+cu132
+      - transformers>=5.0.0
+      - peft>=0.15.0
+      - accelerate>=1.5.0
+      - safetensors>=0.5.0
+      - sentencepiece>=0.2.0
+      - pyyaml>=6.0
+      - numpy>=1.26.0
+      - scikit-learn>=1.5.0
+      - scipy>=1.13.0
+      - tqdm>=4.66.0
+      - anthropic>=0.49.0
+      - pytest>=8.0
+      - -e .
